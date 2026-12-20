@@ -175,12 +175,24 @@ $("shareapp").onclick=async e=>{
 const standalone=matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
 const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==="MacIntel"&&navigator.maxTouchPoints>1);
 let installEvt=null;
-addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e;$("install").hidden=false});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
 addEventListener("appinstalled",()=>{installEvt=null;$("install").hidden=true;say("Installed! Open Brothers Nation from your apps.")});
-if(isIOS&&!standalone)$("install").hidden=false;
+// The button always shows (except inside the installed app). If the browser can't pop up its own
+// install box, the button explains how to install in that browser instead.
+$("install").hidden=standalone;
+function installHelp(){
+  const ua=navigator.userAgent;
+  if(isIOS)return"On iPhone: open this page in Safari, tap the Share button (the square with an arrow), then choose “Add to Home Screen”.";
+  if(/Claude\//.test(ua))return"This is Claude's built-in browser, which can't install apps. Open "+APP_URL+" in Chrome or Edge, then click Install app there.";
+  if(/Android/i.test(ua))return"In Chrome, tap the three dots at the top right, then “Add to Home screen” or “Install app”.";
+  if(/Edg\//.test(ua))return"In Edge, click the three dots at the top right, then Apps, then “Install Brothers Nation”.";
+  if(/Firefox\//.test(ua))return"Firefox can't install apps. Open this page in Chrome or Edge, then click Install app there.";
+  if(/Chrome\//.test(ua))return"If it's already installed, open Brothers Nation from your Start menu. If not: click the three dots at the top right of Chrome, then “Cast, save and share”, then “Install page as app”.";
+  return"On a Mac in Safari: click Share, then “Add to Dock”. In other browsers, open this page in Chrome and click Install app.";
+}
 $("install").onclick=async()=>{
   if(installEvt){installEvt.prompt();const r=await installEvt.userChoice.catch(()=>null);if(r?.outcome==="accepted")$("install").hidden=true;installEvt=null;return}
-  say("On iPhone: open this page in Safari, tap the Share button (the square with an arrow), then choose “Add to Home Screen”.");
+  say(installHelp());
 };
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 

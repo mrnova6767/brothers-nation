@@ -98,4 +98,11 @@ writeFileSync(path.join(OUT, 'icon-192.png'), png(192));
 writeFileSync(path.join(OUT, 'icon-512.png'), png(512));
 writeFileSync(path.join(OUT, 'icon-maskable-512.png'), png(512, { maskable: true }));
 writeFileSync(path.join(OUT, 'apple-touch-icon.png'), png(180, { opaque: true }));
+
+// Windows .ico (for the desktop shortcut): a 256px PNG inside a small ICO wrapper.
+const p256 = png(256), ico = Buffer.alloc(22);
+ico.writeUInt16LE(1, 2); ico.writeUInt16LE(1, 4);          // type: icon, one image
+ico.writeUInt16LE(1, 10); ico.writeUInt16LE(32, 12);        // planes, bits per pixel (width/height bytes 0 = 256)
+ico.writeUInt32LE(p256.length, 14); ico.writeUInt32LE(22, 18);
+writeFileSync(path.join(OUT, 'brothers-nation.ico'), Buffer.concat([ico, p256]));
 console.log('Icons written to site/icons');
