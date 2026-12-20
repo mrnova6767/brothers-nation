@@ -1,0 +1,16 @@
+{
+  "name": "brothers-nation",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Brothers Nation - personal breaking-news app",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "test-feeds": "node scripts/fetch-news.mjs --test-feeds",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0",
+    "fast-xml-parser": "^4.5.0"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "breaking": [
+    { "name": "NPR", "url": "https://feeds.npr.org/1001/rss.xml" },
+    { "name": "ABC News", "url": "https://abcnews.go.com/abcnews/topstories" },
+    { "name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/main" },
+    { "name": "NBC News", "url": "https://feeds.nbcnews.com/nbcnews/public/news" },
+    { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/rss.xml" },
+    { "name": "Fox News", "url": "https://moxie.foxnews.com/google-publisher/latest.xml" }
+  ],
+  "orlando": [
+    { "name": "FOX 35 Orlando", "url": "https://www.fox35orlando.com/rss/category/local-news" },
+    { "name": "FOX 35 Orlando", "url": "https://www.fox35orlando.com/rss/category/news" },
+    { "name": "WESH 2", "url": "https://www.wesh.com/topstories-rss" },
+    { "name": "WKMG News 6", "url": "https://www.clickorlando.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml" },
+    { "name": "WFTV 9", "url": "https://www.wftv.com/arc/outboundfeeds/rss/category/news/local/?outputType=xml" },
+    { "name": "Orlando Weekly", "url": "https://www.orlandoweekly.com/feed/" },
+    { "name": "Florida Phoenix", "url": "https://floridaphoenix.com/feed/", "fallback": true }
+  ],
+  "politics": [
+    { "name": "NPR", "url": "https://feeds.npr.org/1014/rss.xml" },
+    { "name": "Politico", "url": "https://rss.politico.com/politics-news.xml" },
+    { "name": "The Hill", "url": "https://thehill.com/homenews/feed/" },
+    { "name": "Fox News", "url": "https://moxie.foxnews.com/google-publisher/politics.xml" },
+    { "name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/politics" }
+  ],
+  "world": [
+    { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/rss.xml" },
+    { "name": "NPR", "url": "https://feeds.npr.org/1004/rss.xml" },
+    { "name": "Al Jazeera", "url": "https://www.aljazeera.com/xml/rss/all.xml" },
+    { "name": "France 24", "url": "https://www.france24.com/en/rss" },
+    { "name": "CBS News", "url": "https://www.cbsnews.com/latest/rss/world" }
+  ],
+  "money": [
+    { "name": "CNBC", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html" },
+    { "name": "MarketWatch", "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+    { "name": "Yahoo Finance", "url": "https://feeds.finance.yahoo.com/rss/2.0/headline?s=%5EGSPC&region=US&lang=en-US" },
+    { "name": "Fortune", "url": "https://fortune.com/feed/" }
+  ],
+  "tech": [
+    { "name": "The Verge", "url": "https://www.theverge.com/rss/index.xml" },
+    { "name": "TechCrunch", "url": "https://techcrunch.com/feed/" },
+    { "name": "Ars Technica", "url": "https://feeds.arstechnica.com/arstechnica/index" }
+  ],
+  "movies": [
+    { "name": "Variety", "url": "https://variety.com/feed/" },
+    { "name": "Deadline", "url": "https://deadline.com/feed/" },
+    { "name": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/feed/" }
+  ],
+  "celebs": [
+    { "name": "Us Weekly", "url": "https://www.usmagazine.com/feed/" },
+    { "name": "Page Six", "url": "https://pagesix.com/feed/" },
+    { "name": "E! News", "url": "https://www.eonline.com/syndication/feeds/rssfeeds/topstories.xml" },
+    { "name": "TMZ", "url": "https://www.tmz.com/rss.xml" }
+  ],
+  "sports": [
+    { "name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/" },
+    { "name": "Yahoo Sports", "url": "https://sports.yahoo.com/rss/" },
+    { "name": "FOX Sports", "url": "https://api.foxsports.com/v2/content/optimized-rss?partnerKey=MB0Wehpmuj2lUhuRhQaafhBjAJqaPU244mlTDK1i&size=30" }
+  ],
+  "viral": [
+    { "name": "Dexerto", "url": "https://www.dexerto.com/feed/" },
+    { "name": "Know Your Meme", "url": "https://knowyourmeme.com/newsfeed.rss" },
+    { "name": "Mashable", "url": "https://mashable.com/feeds/rss/all" },
+    { "name": "BuzzFeed", "url": "https://www.buzzfeed.com/index.xml" },
+    { "name": "The Daily Dot", "url": "https://www.dailydot.com/feed/" }
+  ],
+  "youtube": [
+    { "name": "Tubefilter", "url": "https://www.tubefilter.com/feed/" },
+    { "name": "Tubefilter", "url": "https://www.tubefilter.com/category/youtube/feed/" },
+    { "name": "Dexerto", "url": "https://www.dexerto.com/entertainment/feed/" }
+  ]
+}

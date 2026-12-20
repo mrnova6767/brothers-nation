@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Brothers Nation</title>
+<meta name="description" content="Brothers Nation: breaking news for the brothers.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1e3fe0">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Brothers Nation">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="mast">
+  <div class="wrap">
+    <div class="logo">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 3l7 15 16 2-12 11 3 17-14-8-14 8 3-17L9 20l16-2z" fill="#fff"/><path d="M32 14l4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z" fill="#ff2e43"/></svg>
+      <div><h1>BROTHERS <span>NATION</span></h1><span class="sub" id="clock">&nbsp;</span></div>
+    </div>
+    <div class="ctl">
+      <div class="live"><i></i><span id="upd">Loading…</span></div>
+      <button class="pill" id="upbtn" type="button">Update now</button>
+      <button class="pill ghost" id="install" type="button" hidden>Install app</button>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<div class="tick" aria-label="Headline ticker"><div class="row" id="tick"></div></div>
+
+<button class="newpill" id="newpill" type="button" hidden>🔴 New stories — tap to load</button>
+
+<main class="wrap">
+  <div class="deckhead"><h2>Top stories</h2><div class="arrows"><button type="button" id="prev" aria-label="Previous story">←</button><button type="button" id="next" aria-label="Next story">→</button></div></div>
+  <div class="deck" id="deck" tabindex="0" aria-label="Top stories, swipe or use arrow keys"></div>
+  <div class="dots" id="dots"></div>
+
+  <section class="mk" id="mk" aria-label="Markets"></section>
+  <div class="bar">
+    <div class="chips" id="chips" role="toolbar" aria-label="Sections"></div>
+    <input class="q" id="q" type="search" placeholder="Search Brothers Nation" aria-label="Search headlines">
+  </div>
+
+  <div id="feed"></div>
+
+  <section class="send" aria-label="Send to a friend">
+    <div>
+      <h2>Put a brother on</h2>
+      <p>Send Brothers Nation to your brother so he gets the same feed.</p>
+      <ol><li>Tap the button below to share or copy the link.</li><li>Send it in a text or DM.</li><li>He opens it and taps <b>Install app</b> (on iPhone: Share, then <b>Add to Home Screen</b>).</li></ol>
+      <button class="pill" id="shareapp" type="button">Send Brothers Nation link</button>
+    </div>
+    <svg viewBox="0 0 200 140" aria-hidden="true"><rect x="20" y="24" width="70" height="100" rx="12" fill="#1e3fe0" stroke="#fff" stroke-width="3"/><rect x="30" y="38" width="50" height="10" rx="3" fill="#ff2e43"/><rect x="30" y="56" width="50" height="6" rx="3" fill="#fff" opacity=".7"/><rect x="30" y="68" width="40" height="6" rx="3" fill="#fff" opacity=".5"/><rect x="110" y="24" width="70" height="100" rx="12" fill="#1e3fe0" stroke="#fff" stroke-width="3"/><rect x="120" y="38" width="50" height="10" rx="3" fill="#ff2e43"/><rect x="120" y="56" width="50" height="6" rx="3" fill="#fff" opacity=".7"/><rect x="120" y="68" width="40" height="6" rx="3" fill="#fff" opacity=".5"/><path d="M92 74h14m-6-6 6 6-6 6" stroke="#ffd9de" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </section>
+  <footer class="foot">Photos and stories belong to their publishers. Tap a story to read it on their site. Market figures are recent prices, not live quotes. Saved stories stay on this device.</footer>
+</main>
+
+<dialog id="sheet" aria-label="Story">
+  <button class="close" id="xclose" type="button" aria-label="Close">✕</button>
+  <div id="sheetbody"></div>
+</dialog>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

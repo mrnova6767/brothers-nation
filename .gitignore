@@ -1,0 +1,8 @@
+node_modules/
+# local-only files (not needed on GitHub)
+.claude/
+current-app/
+BUILD_PLAN.md
+.DS_Store
+Thumbs.db
+*.log
