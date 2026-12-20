@@ -192,6 +192,9 @@ function installHelp(){
 }
 $("install").onclick=async()=>{
   if(installEvt){installEvt.prompt();const r=await installEvt.userChoice.catch(()=>null);if(r?.outcome==="accepted")$("install").hidden=true;installEvt=null;return}
+  if(/Claude\//.test(navigator.userAgent)){ // Claude's built-in browser can't install: hand over the link instead
+    let copied=false;try{await navigator.clipboard.writeText(APP_URL);copied=true}catch(e){}
+    say((copied?"Link copied. ":"")+"Claude's built-in browser can't install apps. Open Google Chrome, paste the link into the address bar, press Enter, then click Install app there.");return}
   say(installHelp());
 };
 if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
