@@ -1,6 +1,85 @@
 {
- "updated": "2026-12-20T15:10:37.573Z",
+ "updated": "2026-12-20T15:42:23.102Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "This week on \"Sunday Morning\" (Dec. 20)",
+   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
+   "source": "CBS News",
+   "time": "Dec 20, 10:33 AM ET",
+   "publishedAt": "2026-12-20T15:33:55.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Nature: Snow geese and trumpeter swans",
+   "summary": "We leave you this Sunday morning with snow geese and trumpeter swans at the Loess Bluffs National Wildlife Refuge in Missouri. Videographer: Keven Kjergaard.",
+   "url": "https://www.cbsnews.com/video/nature-snow-geese-and-trumpeter-swans/",
+   "source": "CBS News",
+   "time": "Dec 20, 10:30 AM ET",
+   "publishedAt": "2026-12-20T15:30:15.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/47bc814e-b053-4074-aa35-7a57d83d2a21/thumbnail/1200x630/47db8963fe67330a36a2033e132c7874/nature-geese-1920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
+   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "source": "CBS News",
+   "time": "Dec 20, 10:28 AM ET",
+   "publishedAt": "2026-12-20T15:28:33.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "New robot could deliver your dinner without delivery fees",
+   "summary": "HYPRLABS' Roobot! delivery robot travels up to 25 mph, climbs curbs into restaurants, and could cut delivery costs to roughly 20 cents per delivery.",
+   "url": "https://www.foxnews.com/tech/new-robot-could-deliver-dinner-without-delivery-fees",
+   "source": "Fox News",
+   "time": "Dec 20, 10:23 AM ET",
+   "publishedAt": "2026-12-20T15:23:38.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/03/1200/675/gettyimages-1421456329.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
+   "summary": "The annual defense funding bill failed to pass in the Senate early Sunday.",
+   "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
+   "source": "ABC News",
+   "time": "Dec 20, 10:17 AM ET",
+   "publishedAt": "2026-12-20T15:17:15.000Z",
+   "image": "https://s.abcnews.com/images/US/lutnick-25-gty-gmh-261217_1797520046618_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Tim Scott says he’s unsure Howard Lutnick gave ‘the whole truth’ at hearing on chip diversion to China",
+   "summary": "Sen. Tim Scott, R-S.C., said he isn’t sure whether Commerce Secretary Howard Lutnick was entirely truthful in his testimony at a Senate Banking Committee hearing last week that focused on the Trump administration’s…",
+   "url": "https://www.nbcnews.com/politics/congress/tim-scott-howard-lutnick-nvidia-megaspeed-chip-smuggling-china-rcna615593",
+   "source": "NBC News",
+   "time": "Dec 20, 10:13 AM ET",
+   "publishedAt": "2026-12-20T15:13:56.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261220-tim-scott-vl-1011a-2296d1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "U.S. spy powers set for temporary extension, but defense bill fails to advance",
+   "summary": "The Senate approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and catching spies…",
+   "url": "https://www.nbcnews.com/politics/congress/congress-fisa-spy-powers-trump-defense-bill-iran-rcna615594",
+   "source": "NBC News",
+   "time": "Dec 20, 10:12 AM ET",
+   "publishedAt": "2026-12-20T15:12:15.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-01/260107-john-thune-mike-johnson-vl-1202p-e10ea7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "Has Tribe created selection decision? SA-England player ratings",
@@ -11,28 +90,6 @@
    "publishedAt": "2026-12-20T15:04:09.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/184a/live/53653d40-fc6b-11f1-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "This week on \"Sunday Morning\" (Dec. 20)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "source": "CBS News",
-   "time": "Dec 20, 10:02 AM ET",
-   "publishedAt": "2026-12-20T15:02:38.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "A little bit of Christmas magic, in miniature",
-   "summary": "Christmas is one of our biggest holidays. But the town of Brattleboro, Vt., is making a name for itself by thinking small – filling storefront windows with more than 100 tiny holiday scenes. Faith Salie reports on the…",
-   "url": "https://www.cbsnews.com/video/a-little-bit-of-christmas-magic-in-miniature/",
-   "source": "CBS News",
-   "time": "Dec 20, 10:01 AM ET",
-   "publishedAt": "2026-12-20T15:01:19.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/9447cceb-26c1-445c-a823-d790ebaaf143/thumbnail/1200x630/dea72a77e28e07ccf77cc79cdceefc83/miniature-doll-house-1920.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -58,29 +115,7 @@
   },
   {
    "cat": "breaking",
-   "headline": "Cruise passengers risk losing entire fare under strict new cancellation deadlines from major line",
-   "summary": "New fare tiers from Norwegian Cruise Line make most deposits nonrefundable, and a travel expert says passengers should consider cancel \"for any reason\" insurance.",
-   "url": "https://www.foxnews.com/travel/cruise-passengers-risk-losing-fare-under-strict-cancellation-deadlines-from-major-line",
-   "source": "Fox News",
-   "time": "Dec 20, 10:00 AM ET",
-   "publishedAt": "2026-12-20T15:00:14.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/passengers-disembarking-norwegian-joy-costa-maya.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "The power of Kirk Franklin's message",
-   "summary": "By fusing hip hop and gospel, Kirk Franklin's blend of modern music and raw vulnerability has found crossover success, while collecting 20 Grammys. He talks about his struggles and troubled childhood, and taking risks…",
-   "url": "https://www.cbsnews.com/news/the-power-of-kirk-franklins-message/",
-   "source": "CBS News",
-   "time": "Dec 20, 9:55 AM ET",
-   "publishedAt": "2026-12-20T14:55:33.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/604937a5-9908-4ff5-8a69-0142fac8e68e/thumbnail/1200x630/fb8f2fb00b88144a475a0311ee4fcaca/kirk-franklin-at-the-piano-1280.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "England begin Fleming era with statement win in South Africa",
+   "headline": "Root leads England to statement win in South Africa",
    "summary": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
    "url": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -91,48 +126,48 @@
   },
   {
    "cat": "breaking",
-   "headline": "Sen. Reed says 'critical issues' need to be addressed after Senate fails to pass NDAA",
-   "summary": "The annual defense funding bill failed to pass in the Senate early Sunday.",
-   "url": "https://abcnews.com/Politics/sen-jack-reed-critical-issues-addressed-after-senate/story?id=139071938",
-   "source": "ABC News",
-   "time": "Dec 20, 9:32 AM ET",
-   "publishedAt": "2026-12-20T14:32:30.000Z",
-   "image": "https://s.abcnews.com/images/US/lutnick-25-gty-gmh-261217_1797520046618_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-   "summary": "Vice President JD Vance, a potential candidate for the 2028 presidential nomination, confronted young voters that booed him at a Turning Point USA event in Phoenix on Saturday, acknowledging “there are people who wish…",
-   "url": "https://www.today.com/video/jd-vance-heckled-during-speech-with-never-vance-chants-275611717931",
+   "headline": "Tim Scott says ‘I can only speculate’ on why President Trump vetoed Epstein bill",
+   "summary": "In an exclusive interview with Meet the Press, Sen. Tim Scott (R-S.C.) says his vote to override President Trump’s Epstein bill veto was about “restoring trust” and responding to his “bosses” in South Carolina.",
+   "url": "https://www.nbcnews.com/meet-the-press/video/tim-scott-says-i-can-only-speculate-on-why-president-trump-vetoed-epstein-bill-275611717942",
    "source": "NBC News",
    "time": "Dec 20, 9:16 AM ET",
-   "publishedAt": "2026-12-20T14:16:40.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797776193449_tdy_sun_odonnell_vance_booed_261220_S3_1920x1080-ih9ngp.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64",
+   "publishedAt": "2026-12-20T14:16:58.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797776213499_Mtp_clip_scottepstein_261220_S3_1920x1080-utbypq.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Man killed, another seriously injured in I-95 crash in Brevard County",
+   "summary": "Troopers say neither of them was wearing a seatbelt during the crash.",
+   "url": "https://www.wesh.com/article/man-killed-seriously-injured-i-95-crash-brevard-county/74752521",
+   "source": "WESH 2",
+   "time": "Dec 20, 10:31 AM ET",
+   "publishedAt": "2026-12-20T15:31:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/gettyimages-1399782864-64f0c0c281b9a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Snow is on the way - but will it last until Christmas?",
-   "summary": "Wintry conditions to start the new week in the festive run-up but milder air is on its way for Christmas itself",
-   "url": "https://www.bbc.co.uk/weather/articles/c60rrwgerpzno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 8:34 AM ET",
-   "publishedAt": "2026-12-20T13:34:53.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da13/live/bab6b680-fc6c-11f1-833b-81c7d06cc3f7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Community mourns former teacher found in retention pond",
+   "summary": "The community is mourning the loss of a former teacher who was found in a retention pond. FOX 35 reporter Stephanie Buffamonte covered the heartbreaking story, highlighting the community’s grief and the impact of the…",
+   "url": "https://www.fox35orlando.com/video/fmc-g7xie2oz5ui7havp",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 20, 10:21 AM ET",
+   "publishedAt": "2026-12-20T15:21:33.000Z",
+   "image": "https://static-media.fox.com/fmcv3/prod/fts/8sg27cxf9yi2jd4a/6vcm8sszxtjjaawb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
-   "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
-   "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
-   "source": "ABC News",
-   "time": "Dec 20, 6:17 AM ET",
-   "publishedAt": "2026-12-20T11:17:31.000Z",
-   "image": "https://s.abcnews.com/images/Politics/vance-gty-jt-261219_1797713657559_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Senate fails to advance defense bill, passes college sports overhaul in marathon weekend session",
+   "summary": "The Senate passed some major bills in a flurry of overnight votes, but one major priority didn't make the cut.",
+   "url": "https://www.wesh.com/article/senate-fails-advance-defense-bill-passes-college-sports-overhaul-marathon-weekend-session/74752271",
+   "source": "WESH 2",
+   "time": "Dec 20, 10:06 AM ET",
+   "publishedAt": "2026-12-20T15:06:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/3f56a28b-a64c-4711-98fd-344032c641ec.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -155,17 +190,6 @@
    "publishedAt": "2026-12-20T14:24:03.000Z",
    "image": "https://www.wftv.com/resizer/v2/EAYYS36QUNAA5BGMYVMD2IFJUM.png?auth=0b87a5bc2380640237395c47c46cfd93c9ffcd1e409865175484f281ab7c5a8e&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Israel's prime minister condemns Tel Aviv protest that turned violent",
-   "summary": "Israel’s new prime minister, Gadi Eisenkot, on Sunday condemned the violence that erupted during a mass demonstration by supporters of his predecessor, Benjamin Netanyahu.",
-   "url": "https://www.wesh.com/article/israels-prime-minister-condemns-tel-aviv-protest/74752344",
-   "source": "WESH 2",
-   "time": "Dec 20, 9:18 AM ET",
-   "publishedAt": "2026-12-20T14:18:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/0b74e7bf-d1cd-4cd9-b959-e24775794fab.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -198,30 +222,7 @@
    "time": "Dec 20, 8:57 AM ET",
    "publishedAt": "2026-12-20T13:57:38.000Z",
    "image": "https://static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/12/gettyimages-102205183.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Winter solstice 2026: What to know about the shortest day of the year",
-   "summary": "The winter solstice marks the start of astronomical winter. It's also the shortest day of the year.",
-   "url": "https://www.fox35orlando.com/news/winter-solstice-2026-what-know-about-shortest-day-year",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 20, 8:50 AM ET",
-   "publishedAt": "2026-12-20T13:50:55.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-898355082-scaled.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Senate refuses to confirm Trump's nominee for critical watchdog agency",
-   "summary": "President Donald Trump’s pick to lead the Government Accountability Office faltered without confirmation in the final days of the Republican-controlled Senate.",
-   "url": "https://www.wesh.com/article/senate-refuses-trumps-nominee-critical-watchdog-agency/74752234",
-   "source": "WESH 2",
-   "time": "Dec 20, 8:15 AM ET",
-   "publishedAt": "2026-12-20T13:15:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/418d7756-1084-4f99-8640-c77076e346ac.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -269,6 +270,39 @@
   },
   {
    "cat": "politics",
+   "headline": "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’",
+   "summary": "House Speaker Mike Johnson (R-La.) said that he voted for a recent bill aimed at releasing more files linked to convicted sex offender Jeffrey Epstein out of respect for “the equities of the House.” “We have to have…",
+   "url": "https://thehill.com/homenews/house/6293292-johnson-votes-epstein-transparency/",
+   "source": "The Hill",
+   "time": "Dec 20, 10:25 AM ET",
+   "publishedAt": "2026-12-20T15:25:30.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/johnsonmike_120826gn09_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Senate burns the midnight oil in last gasp of 119th Congress",
+   "summary": "The Senate wrapped up work for the year in the early hours of Sunday morning. They approved a federal overhaul for college sports but did not pass an annual defense bill.",
+   "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+   "source": "NPR",
+   "time": "Dec 20, 10:23 AM ET",
+   "publishedAt": "2026-12-20T15:23:20.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5504x3669+0+0/resize/5504x3669!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faf%2F73%2F5be1c0364538ba84cc795b65a564%2Fgettyimages-2309420741.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "How far is Gina Hinojosa willing to go with Elon Musk?",
+   "summary": "When Hinojosa is sworn in as governor, she will have a decision to make.",
+   "url": "https://thehill.com/opinion/technology/6290703-hinojosa-musk-boka-chica-standoff/",
+   "source": "The Hill",
+   "time": "Dec 20, 10:00 AM ET",
+   "publishedAt": "2026-12-20T15:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/hinojosa_gina_11052026_AP26309770819271-2.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Trump submits report on election fraud",
    "summary": "President Trump on Sunday said his administration has submitted a report on alleged election fraud and foreign election interference, without giving further details about either. \"We have submitted a Report on Election…",
    "url": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/",
@@ -287,17 +321,6 @@
    "time": "Dec 20, 9:40 AM ET",
    "publishedAt": "2026-12-20T14:40:03.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/brittkatie_092926gn01_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Live updates: Lame-duck winds down after early Senate votes",
-   "summary": "It was a busy night for the Senate. Senators worked into early Sunday morning to wrap up the GOP-led 119th Congress, passing several big bills and confirming a group of controversial nominees that were among President…",
-   "url": "https://thehill.com/homenews/administration/6293212-live-updates-lame-duck-winds-down-after-early-senate-votes/",
-   "source": "The Hill",
-   "time": "Dec 20, 9:16 AM ET",
-   "publishedAt": "2026-12-20T14:16:32.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/dome_capitol_111126gn01_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -332,17 +355,6 @@
    "publishedAt": "2026-12-20T14:00:31.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/president-donald-trump-filibuster.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "The US can’t reindustrialize alone",
-   "summary": "Donald Trump should prioritize strengthening North American industrial supply chains through new agreements with Canada and Mexico to counter China's global manufacturing dominance.",
-   "url": "https://thehill.com/opinion/international/6289982-near-global-economy-coalition/",
-   "source": "The Hill",
-   "time": "Dec 20, 9:00 AM ET",
-   "publishedAt": "2026-12-20T14:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a452810e72e79.62793339.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -389,15 +401,60 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Border Patrol agent’s murder case tests where deadly force crosses the line into criminal conduct",
-   "summary": "Border Patrol agent Jesus Ochoa faces two counts of second-degree murder in Minnesota as experts weigh whether supremacy clause immunity will shield him.",
-   "url": "https://www.foxnews.com/politics/border-patrol-agent-murder-case-tests-deadly-force-crosses-line-criminal-conduct",
-   "source": "Fox News",
-   "time": "Dec 20, 7:00 AM ET",
-   "publishedAt": "2026-12-20T12:00:04.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/alex-pretti-minneapolis-shooting.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+   "summary": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+   "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+   "source": "France 24",
+   "time": "Dec 20, 10:37 AM ET",
+   "publishedAt": "2026-12-20T15:37:00.000Z",
+   "image": "https://s.france24.com/media/display/51a806c0-fc8b-11f1-ac4f-dda51d11c6f2/w:1024/p:16x9/2026-12-20T131023Z-344827785-RC2OBPA57GU2-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "France holds teens on terror charges over suspected plot against hard-left",
+   "summary": "French prosecutors have charged two teenagers with terror offences over a suspected plot to attack targets including the headquarters of the hard-left France Unbowed (LFI) party, a judicial source said on Sunday.",
+   "url": "https://www.france24.com/en/france-holds-teens-on-terror-charges-over-suspected-plot-against-hard-left",
+   "source": "France 24",
+   "time": "Dec 20, 10:35 AM ET",
+   "publishedAt": "2026-12-20T15:35:27.000Z",
+   "image": "https://s.france24.com/media/display/9e67defa-fc8a-11f1-b4ba-216aed18483f/w:1024/p:16x9/capture-094051e7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Vance calls out hecklers as he's booed at conservative conference",
+   "summary": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 10:29 AM ET",
+   "publishedAt": "2026-12-20T15:29:13.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0dc/live/052d4110-fc6e-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Photos of the week",
+   "summary": "\"Sunday Morning\" looks at some of the most evocative images captured the week of Dec. 13-19, 2026.",
+   "url": "https://www.cbsnews.com/video/photos-of-the-week-122026/",
+   "source": "CBS News",
+   "time": "Dec 20, 10:18 AM ET",
+   "publishedAt": "2026-12-20T15:18:06.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/0f26fd59-22b1-412e-9db4-9bba686a45f5/thumbnail/1200x630/fd4c502edf03a26d494a0a01dd349beb/gallery-palestinian-parkour-1920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump’s Iran dilemma: Is ‘no war, no peace’ working?",
+   "summary": "Analyst Vali Nasr argues that Trump cannot sign a deal with Iran because it would be 'politically costly' at home.",
+   "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/20/trumps-iran-dilemma-is-no-war-no-peace-working?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 10:16 AM ET",
+   "publishedAt": "2026-12-20T15:16:10.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797779749.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -463,8 +520,7 @@
    "time": "Dec 20, 9:38 AM ET",
    "publishedAt": "2026-12-20T14:38:23.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b7b1/live/0cedb9d0-fc77-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -478,60 +534,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-   "summary": "Leo made the comments at the close of his weekly Sunday noon blessing, his last before he presides over the Vatican's festive Christmas celebrations at the end of the week.",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine",
-   "source": "NPR",
-   "time": "Dec 20, 9:12 AM ET",
-   "publishedAt": "2026-12-20T14:12:40.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2570x1713+0+0/resize/2570x1713!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fda%2Fd3%2F0af0b854425a85af190303c336bd%2Fap26354417616161.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Iran orders one-day government shutdown to save energy",
-   "summary": "The country, which is home to some of the world's largest gas reserves, has been grappling with gas and energy shortages in recent years — particularly in winter.",
-   "url": "https://www.cbsnews.com/news/iran-government-shutdown-save-energy-us-sanctions/",
-   "source": "CBS News",
-   "time": "Dec 20, 9:09 AM ET",
-   "publishedAt": "2026-12-20T14:09:05.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/f9c98a51-7ec2-4763-a910-7dc0004fa6bb/thumbnail/1200x630/fe0a8051ebe6d3ccca6511c01257708b/gettyimages-2309608703.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Fire kills furniture factory workers in India",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/fire-kills-furniture-factory-workers-in-india?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 9:04 AM ET",
-   "publishedAt": "2026-12-20T14:04:24.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/india-factory-fire-horizontal-thumb-1797775384.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Hezbollah supporters stream into Beirut for anti-government protest",
-   "summary": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
-   "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
-   "source": "NPR",
-   "time": "Dec 20, 8:41 AM ET",
-   "publishedAt": "2026-12-20T13:41:34.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7842x5228+0+0/resize/7842x5228!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F8a%2Fcfce4f3242f59b2aa318f796a9ee%2Fap26354332692069.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Christmas cheer in Indonesia masks fears for religious freedom",
-   "summary": "Hijab-clad women sell tinsel and Santa hats for Christmas at a market in Jakarta -- a show of religious tolerance in the world's largest Muslim-majority country that critics say hides a painful reality.",
-   "url": "https://www.france24.com/en/christmas-cheer-in-indonesia-masks-fears-for-religious-freedom",
-   "source": "France 24",
-   "time": "Dec 20, 8:33 AM ET",
-   "publishedAt": "2026-12-20T13:33:48.000Z",
-   "image": "https://s.france24.com/media/display/e1a432e8-fc78-11f1-8d86-dda51d11c6f2/w:1024/p:16x9/EN-20261220-132227-132401-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Paychex Pays Retirees a 4.3% Yield and Has Raised Its Dividend 164% in 10 Years. Here’s What $1,000 Became",
+   "summary": "Paychex kept raising its payout for a decade, yet the stock trailed the market at every stretch we checked. Debt, a thin cash buffer, and a stalling job market now test whether those dividends can keep rescuing returns.",
+   "url": "https://247wallst.com/investing/2026/12/20/paychex-pays-retirees-a-4-3-yield-and-has-raised-its-dividend-164-in-10-years-heres-what-1000-became/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 10:07 AM ET",
+   "publishedAt": "2026-12-20T15:07:52.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2022/10/imageForEntry10-kIT.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -568,6 +579,28 @@
   },
   {
    "cat": "money",
+   "headline": "Meet the grandmother living out of a 400-ft ‘granny pod’ to save money and help with child care—it’s become an American ‘economic necessity’",
+   "summary": "Retiree Denise Martin is part of a growing movement of Americans buying affordable tiny homes to live close to family and cut costs—and the trend helps out working parents.",
+   "url": "https://fortune.com/article/meet-the-grandmother-living-out-of-a-400-ft-granny-pod-to-save-money-and-help-with-child-care-its-become-an-american-economic-necessity/",
+   "source": "Fortune",
+   "time": "Dec 20, 9:24 AM ET",
+   "publishedAt": "2026-12-20T14:24:37.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/02/DeniseMartin.png?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "L’Oreal exec tells Gen Z new hires to grab their manager’s coffee more—instead of making you look junior, she says it can get you noticed",
+   "summary": "Say yes to the coffee run: L’Oréal’s top HR boss says office “housework” can put Gen Z ahead",
+   "url": "https://fortune.com/article/loreal-exec-tells-gen-z-new-hires-to-grab-their-managers-coffee-it-can-get-you-noticed-promotion-career-advice/",
+   "source": "Fortune",
+   "time": "Dec 20, 9:21 AM ET",
+   "publishedAt": "2026-12-20T14:21:20.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2244178571-e1796386561316.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
    "summary": "Three to six months' worth of expenses sounds like a lot, but it may not be as much as you think. Focus on what you actually need.",
    "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
@@ -590,25 +623,14 @@
   },
   {
    "cat": "money",
-   "headline": "Will Higher Interest Rates Trigger a Bear Market in 2027? Here's What History Says.",
-   "summary": "Despite their highly bearish reputation, interest rate hikes are not guaranteed to always produce bear markets.",
-   "url": "https://www.fool.com/investing/2026/12/20/will-higher-interest-rates-trigger-a-bear-market-in-2027-heres-what-history-says/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 8:49 AM ET",
-   "publishedAt": "2026-12-20T13:49:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05581ecd8eeb90200c290f88773766d23b0e72a2-1280x853.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Better Payments Stock for 2027: Visa or Mastercard?",
-   "summary": "These two dominant networks look like twins, but one appears to have a healthier mix of growth.",
-   "url": "https://www.fool.com/investing/2026/12/20/better-payments-stock-for-2027-visa-or-mastercard/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 8:49 AM ET",
-   "publishedAt": "2026-12-20T13:49:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fad6b2bfbf430f5bbd5327a77653d2979adfcd66a-1280x720.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+   "headline": "Admiral Gary Roughead: No one should profit from war. Congress can make sure of it",
+   "summary": "National security can never be a path to profit.",
+   "url": "https://fortune.com/2026/12/20/roughead-death-bets-act-prediction-markets-war-death-ban/",
+   "source": "Fortune",
+   "time": "Dec 20, 8:30 AM ET",
+   "publishedAt": "2026-12-20T13:30:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/gary-roughead.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -623,17 +645,6 @@
   },
   {
    "cat": "money",
-   "headline": "Admiral Gary Roughead: No one should profit from war. Congress can make sure of it",
-   "summary": "National security can never be a path to profit.",
-   "url": "https://fortune.com/2026/12/20/roughead-death-bets-act-prediction-markets-war-death-ban/",
-   "source": "Fortune",
-   "time": "Dec 20, 8:30 AM ET",
-   "publishedAt": "2026-12-20T13:30:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/gary-roughead.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
    "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
    "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
@@ -641,8 +652,7 @@
    "time": "Dec 20, 8:26 AM ET",
    "publishedAt": "2026-12-20T13:26:34.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108565201-1796477991724-gettyimages-2307085204-AFP_D93J39G.jpeg?v=1797771234&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -654,17 +664,6 @@
    "publishedAt": "2026-12-20T13:08:38.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108222780-1762471362605-gettyimages-2244888103-SUT-L-Flight-Reductions-.jpeg?v=1797452859&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "I made $7.50 an hour at Kmart. Now I charge $750 as a psychotherapist. I felt ashamed of both",
-   "summary": "Shame at $7.50 an hour, guilt at $750 a session",
-   "url": "https://fortune.com/2026/12/20/kmart-cashier-psychotherapist-750-session-shame-pay-worth/",
-   "source": "Fortune",
-   "time": "Dec 20, 8:00 AM ET",
-   "publishedAt": "2026-12-20T13:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/david-bright_1817c9.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "viral",
@@ -679,17 +678,6 @@
   },
   {
    "cat": "viral",
-   "headline": "38 Things For People Who Want To Be Organized But Have Never Met A Surface They Couldn’t Clutter",
-   "summary": "Imagine being able to set down your coffee without first having to make room for it.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/moumita_roy/genius-organizing-products-for-clutter-prone-homes",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 10:01 AM ET",
-   "publishedAt": "2026-12-20T15:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/21/thumb/PydeYfgtb.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
    "summary": "Timothée Chalamet closed his SNL episode by asking those in power to put guardrails on AI, adding an f-bomb for emphasis.",
    "url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
@@ -698,39 +686,6 @@
    "publishedAt": "2026-12-20T15:00:21.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/05dj4eE96Bk0AbJ4NUuI83s/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Everyone Is Either Tacky Christmas, Clean Christmas, Or Classic Christmas — Take This Quiz To Find Out Which Type Of Christmas You Are",
-   "summary": "Who said there was anything wrong with being a bit tacky?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/janedoe_2010/what-kind-of-christmas-are-you",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 9:51 AM ET",
-   "publishedAt": "2026-12-20T14:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/21/thumb/QW4gYC0rM.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "30 Products To Handle The Cooking Problems You're Currently Googling",
-   "summary": "Finally something that'll make the perfect hardboiled egg on your behalf.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/kitchen-products-problem-solvers",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 9:31 AM ET",
-   "publishedAt": "2026-12-20T14:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/02/thumb/ggqWCu7q6.jpg?crop=2985%3A1990%3B7%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "The Dream Dating Profile You Create Might Reveal More About Your Love Life Than You Think",
-   "summary": "Maybe dating apps can find your true loveView Entire Post ›",
-   "url": "https://www.buzzfeed.com/salimahmccullough/your-dating-profile-reveals-romantic-type",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 9:31 AM ET",
-   "publishedAt": "2026-12-20T14:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/RCDgR-RS2.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -796,6 +751,50 @@
    "time": "Dec 20, 5:35 AM ET",
    "publishedAt": "2026-12-20T10:35:19.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/Steam-Racer-game.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The 10 best hookup apps of 2026: I swiped until my thumb hurt",
+   "summary": "I tested the best hookup apps for casual sex, FWBs, and discreet connections. Here’s where I’d start.",
+   "url": "https://mashable.com/roundup/best-hookup-apps-2026",
+   "source": "Mashable",
+   "time": "Dec 20, 5:00 AM ET",
+   "publishedAt": "2026-12-20T10:00:21.000Z",
+   "image": "https://helios-i.mashable.com/imagery/roundups/03sRx1yuBDqh99mwiCwW8zu/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
+   "summary": "The NBA has found the Milwaukee Bucks guilty of circumventing salary-cap rules through an agreement with veteran guard Gary Trent Jr.",
+   "url": "https://www.dexerto.com/sports/bucks-lose-two-first-round-picks-and-face-64-million-cap-hit-over-gary-trent-jr-deal-3438250/",
+   "source": "Dexerto",
+   "time": "Dec 19, 9:57 PM ET",
+   "publishedAt": "2026-12-20T02:57:44.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/gary-trent-jr.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Asmongold finally gets house deep-cleaned after years of cockroach horror stories",
+   "summary": "Asmongold showed photos of his home after a two-day deep clean, weeks after saying its “aura of rot” was affecting his girlfriend Kaise.",
+   "url": "https://www.dexerto.com/twitch/asmongold-finally-gets-house-deep-cleaned-after-years-of-cockroach-horror-stories-3438232/",
+   "source": "Dexerto",
+   "time": "Dec 19, 3:19 PM ET",
+   "publishedAt": "2026-12-19T20:19:25.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/asmongold-room.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Viral trivia game pits strangers against each other to crown the world’s smartest country",
+   "summary": "Smartest Country, a viral browser quiz, matches you with a stranger for five questions, with every answer counting toward a world ranking of countries.",
+   "url": "https://www.dexerto.com/entertainment/viral-trivia-game-pits-strangers-against-each-other-to-crown-the-worlds-smartest-country-3438226/",
+   "source": "Dexerto",
+   "time": "Dec 19, 12:09 PM ET",
+   "publishedAt": "2026-12-19T17:09:48.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Flag-collage.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -1087,6 +1086,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Surprise! Amazon's Super Sunday Sale Has Deals on Kate Spade, Nike and Shark",
+   "summary": "Black Friday and Cyber Monday may be behind Us, but Amazon isn’t quite finished handing out impressive holiday deals. The retailer’s Super Sunday sale has unbeatable markdowns on everything from Kate Spade accessories…",
+   "url": "https://www.usmagazine.com/shopping/news/amazon-super-sunday-sale-last-minute-gifts/",
+   "source": "Us Weekly",
+   "time": "Dec 20, 4:15 AM ET",
+   "publishedAt": "2026-12-20T09:15:27.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/McClatchy-Templates.png?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Kyle Richards Said This Amazon Sweater Is a 'Cute Basic' That 'We All Need'",
    "summary": "Buying a plush, luxe-looking sweater is usually a pricey venture — but not when we have Kyle Richards to guide Us. She found the most elevated knit top that she called “so cute and cozy and soft,” and it’s secretly on…",
    "url": "https://www.usmagazine.com/shopping/news/kyle-richards-ykr-creamy-sweater-amazon/",
@@ -1105,17 +1115,6 @@
    "time": "Dec 20, 1:35 AM ET",
    "publishedAt": "2026-12-20T06:35:46.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Timothee-Chalamet-Mocks-Opera-and-Manspreading-Controversies-on-SNL-e1797745540165.jpg?crop=592px%2C37px%2C996px%2C565px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Celine Dion Shares Rare Family Photo With 3 Sons in Honor of Late Husband",
-   "summary": "Céline Dion has commemorated what would have been her 32nd wedding anniversary to her late husband, René Angélil, in a truly powerful way. The “Where Does My Heart Beat Now” singer, 58, shared a rare family photo with…",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/celine-dion-shares-rare-family-photo-with-3-sons/",
-   "source": "Us Weekly",
-   "time": "Dec 19, 11:59 PM ET",
-   "publishedAt": "2026-12-20T04:59:13.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-73424506-Celine-Dion-Shares-Rare-Family-Photo-With-3-Sons-Rene-Angelil-e1797741710785.jpg?crop=0px%2C98px%2C1367px%2C773px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
@@ -1215,8 +1214,7 @@
    "time": "Dec 19, 1:00 PM ET",
    "publishedAt": "2026-12-19T18:00:00.000Z",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1253,113 +1251,115 @@
   },
   {
    "cat": "sports",
-   "headline": "T.J. Hockenson is expected to play on Sunday night",
-   "summary": "The Vikings came into the weekend with a key offensive player listed as questionable to face the Lions on Sunday night, but it looks like they will have tight end T.J.",
-   "url": "https://sports.yahoo.com/nfl/articles/t-j-hockenson-expected-play-150542877.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 10:05 AM ET",
-   "publishedAt": "2026-12-20T15:05:42.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/02ada1603e1c166041b9952964c88a16331085304ce6e7d790cc28cad658ef20/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F54cb5a8bfbd9bc416f755ac0f470da45.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kimi Antonelli Took His F1 Car Out for 20,000 Fans at Imola, and Now He’s Getting His Own Stamp",
-   "summary": "Andrea Kimi Antonelli celebrated his 2026 F1 drivers’ championship victory with fans at Imola on Saturday, Dec. 19, at his “Kimi: From Here” event. After taking the F1 drivers’ trophy at the FIA Gala in Shanghai on…",
-   "url": "https://sports.yahoo.com/f1/articles/kimi-antonelli-took-f1-car-150500718.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 10:05 AM ET",
-   "publishedAt": "2026-12-20T15:05:00.000Z",
-   "image": "https://media.zenfs.com/en/motorbiscuit_articles_333/3df07b61f8cb835df5d436c161ea5eaa",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Iowa upset of Tennessee was vintage Kirk Ferentz football, as legendary coach collects greatest triumph yet",
-   "summary": "Classic blend of takeaways, special teams mastery and pure grit sent Ferentz and Hawkeyes to Cotton Bowl for CFP quarterfinal showdown with Notre Dame",
-   "url": "https://www.cbssports.com/college-football/news/iowa-upset-tennessee-kirk-ferentz-greatest-triumph-college-football-playoff/",
+   "headline": "Cowboys vs. Rams odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+   "summary": "Here's a closer look at the top markets available at Kalshi for Cowboys vs. Rams as part of NFL Week 15 on Sunday",
+   "url": "https://www.cbssports.com/prediction/news/cowboys-rams-odds-week-15-nfl-predictions-best-kalshi-promo-code-cbssports55-55-bonus/",
    "source": "CBS Sports",
-   "time": "Dec 20, 10:03 AM ET",
-   "publishedAt": "2026-12-20T15:03:13.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/fdecf5b7-98b4-45fc-a955-347369c6a499/kirk-ferentz.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Falcons vs. Commanders live updates: Start time, TV channel, inactives",
-   "summary": "The Atlanta Falcons are facing the Washington Commanders on Sunday at Northwest Stadium. Follow live updates.",
-   "url": "https://sports.yahoo.com/nfl/articles/falcons-vs-commanders-live-updates-150131297.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 10:01 AM ET",
-   "publishedAt": "2026-12-20T15:01:31.000Z",
-   "image": "https://media.zenfs.com/en/atlanta_falcon_wire_usa_today_sports_articles_463/54cc05dde570025d4a89db160007459a.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Titans vs Indianapolis Colts score, live updates, stats, highlights from Week 15 NFL game",
-   "summary": "The Tennessee Titans face the Indianapolis Colts in an NFL Week 15 game at Nissan Stadium. Follow our live score updates.",
-   "url": "https://sports.yahoo.com/nfl/articles/titans-vs-indianapolis-colts-score-150127340.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 10:01 AM ET",
-   "publishedAt": "2026-12-20T15:01:27.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b93c8c65cb5a6066f63910f7285132de57d38700105a9da7b6876c36d0d47d9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-tennessean%2Fa562f67252f59a9301692203131a30da.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "What Jayson Tatum said about Celtics' red-hot third quarter vs. Jazz",
-   "summary": "Jayson Tatum played a key role in the Boston Celtics high-scoring third quarter against the Utah Jazz",
-   "url": "https://sports.yahoo.com/nba/articles/jayson-tatum-said-celtics-red-150125714.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 10:01 AM ET",
-   "publishedAt": "2026-12-20T15:01:25.000Z",
-   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/1cba1bc2ebc995d5cc039e8c43d5a1ea.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Lions vs. Vikings picks, predictions, player props: Brinson's NFL Week 15 best bets for Sunday Night Football",
-   "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday Night Football",
-   "url": "https://www.cbssports.com/betting/news/lions-vs-vikings-picks-predictions-player-props-brinsons-nfl-week-15-best-bets-for-sunday-night-football/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 10:00 AM ET",
-   "publishedAt": "2026-12-20T15:00:14.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/10/29/fecb72a0-dba5-40cf-a559-7b5c95336869/amon-ra-st-brown-lions.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Use DraftKings promo code to get $150 bonus bets for Browns-Giants, Rams-Cowboys, Lions-Vikings, NFL Week 15",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-browns-giants-rams-cowboys-lions-vikings-nfl-week-15/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 10:00 AM ET",
-   "publishedAt": "2026-12-20T15:00:12.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Lions vs. Vikings odds, Sunday Night Football preview: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-   "summary": "Here are the prediction markets available at Kalshi for Lions-Vikings SNF in NFL Week 15",
-   "url": "https://www.cbssports.com/prediction/news/lions-vs-vikings-odds-sunday-night-football-preview-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 9:59 AM ET",
-   "publishedAt": "2026-12-20T14:59:15.000Z",
+   "time": "Dec 20, 10:35 AM ET",
+   "publishedAt": "2026-12-20T15:35:29.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Week 15 NFL player props: Five anytime TD bets to consider, including Jordan Mason",
-   "summary": "Skip the low-payout chalk and find value on Malik Willis returning against Green Bay, Cam Skattebo and Texans running back Jawhar Jordan",
-   "url": "https://www.cbssports.com/nfl/news/week-15-nfl-player-props-five-anytime-td-bets/",
+   "headline": "SportsLine Newsletter December 20, 2026",
+   "summary": "Sunday Betting Guide: NFL Week 15 picks including Bengals vs. Panthers, Cowboys vs. Rams and Lions vs. Vikings on 'SNF'",
+   "url": "https://www.cbssports.com/",
    "source": "CBS Sports",
-   "time": "Dec 20, 9:55 AM ET",
-   "publishedAt": "2026-12-20T14:55:47.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/7bfb889f-eabe-4365-bc17-33ec1b0c0460/jordan.jpg",
+   "time": "Dec 20, 10:34 AM ET",
+   "publishedAt": "2026-12-20T15:34:48.000Z",
+   "image": "https://sportsfly.cbsistatic.com/fly-941/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+   "summary": "Here's everything bettors need to know for Jets vs. Cardinals in NFL Week 15",
+   "url": "https://www.cbssports.com/betting/news/jets-cardinals-odds-picks-prediction-spread-nfl-week-15-betting-preview-best-bets-sunday/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 10:32 AM ET",
+   "publishedAt": "2026-12-20T15:32:36.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/17/a1bea389-5319-4331-95e0-bf88dd221807/breece-hall-jets-imagn.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Virat Kohli scripts history, draws level with Don Bradman with unbeaten century against Sri Lanka",
+   "summary": "India clinched the deciding ODI against Sri Lanka to win the series 2-1. Virat Kohli struck 107, his 57th ODI hundred, 88th international century, and second hundred of the series. The innings matched Don Bradman’s…",
+   "url": "https://sports.yahoo.com/general/articles/virat-kohli-scripts-history-draws-153200629.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 10:32 AM ET",
+   "publishedAt": "2026-12-20T15:32:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/81a04ef88e43056e47996b913b2f21ff.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "5 things we learned about Texas vs. Boise State: Cooper is RB answer",
+   "summary": "Texas got a comfortable CFP win, handling Boise State 44-18. Here are the five things we learned about the Longhorns to start their CFP run:",
+   "url": "https://sports.yahoo.com/college-football/articles/5-things-learned-texas-vs-153150081.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 10:31 AM ET",
+   "publishedAt": "2026-12-20T15:31:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a2d971643bfc217c234f94434f1b0174dc7f55a0d915049e7ce89af31e6735a2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flonghorns_wire_usa_today_articles_557%2Fb0a726f1a98de053dbc1c151461f1072.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Dolphins vs. Packers start time, TV channel, online stream, weather, odds, more",
+   "summary": "How can you watch today’s Miami Dolphins at Green Bay Packers game? We have everything you need to know.",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-vs-packers-start-time-153143461.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 10:31 AM ET",
+   "publishedAt": "2026-12-20T15:31:43.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/4e7fb591e148f206a572571e02a3798e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Detroit Lions making offensive line swap vs. Vikings",
+   "summary": "The Detroit Lions are making an offensive line swap for their \"Sunday Night Football\" date at the Minnesota Vikings.",
+   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-making-offensive-line-153101662.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 10:31 AM ET",
+   "publishedAt": "2026-12-20T15:31:01.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/dc1acfbb6d82488d1cfb6aaa3ad079951f4ad221303d6f42afc1a9f927d1af9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_lines_wire_usa_today_sports_articles_856%2F5e6df32afdbd62fb21e68c4f1399bce4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "LIVE Giants vs Browns score, updates and highlights from MetLife",
+   "summary": "Follow Art Stapleton's live updates as the Giants host the Cleveland Browns at MetLife Stadium on Sunday.",
+   "url": "https://sports.yahoo.com/nfl/articles/live-giants-vs-browns-score-153055649.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 10:30 AM ET",
+   "publishedAt": "2026-12-20T15:30:55.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/4d45c2ad54652873e342b90de80e1b699a7709f51f2531a65e46f8fa5467bbdd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-bergen-record%2Fdc57943ac8676aa5cdec0ed4a9ca0fc2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Giants vs. Browns prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+   "summary": "SportsLine's model reveals its Cleveland Browns vs. New York Giants best bets for Sunday's matchup on CBS and Paramount+",
+   "url": "https://www.cbssports.com/betting/news/giants-browns-prediction-odds-time-spread-2026-week-15-nfl-picks/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 10:28 AM ET",
+   "publishedAt": "2026-12-20T15:28:07.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/10/ead25088-4796-4f3d-9e17-778cd8404ece/shedeur-sanders-cleveland-browns-imagn-images-ii.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Ravens vs. Steelers odds, Week 15 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "summary": "Use the latest Polymarket promo code to make predictions for Ravens vs. Steelers in NFL Week 15",
+   "url": "https://www.cbssports.com/prediction/news/ravens-steelers-odds-week-15-nfl-predictions-polymarket-promo-code-cbssports-25-bonus/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 10:24 AM ET",
+   "publishedAt": "2026-12-20T15:24:05.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/02/17924011-7cc4-4ab6-9e83-3cd423dc69af/zay-flowers-baltimore-ravens-imagn-images.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,219",
-   "change": "−2.33%",
+   "value": "$46,381",
+   "change": "−2.03%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,527",
-   "change": "−2.36%",
+   "value": "$1,532",
+   "change": "−1.99%",
    "dir": "down",
    "note": "24h"
   },
@@ -1430,17 +1430,17 @@
   }
  ],
  "ticker": [
-  "Falcons vs. Commanders live updates: Start time, TV channel, inactives",
+  "SportsLine Newsletter December 20, 2026",
+  "Jets vs. Cardinals odds, picks, prediction, spread: NFL Week 15 betting preview, best bets for Sunday",
+  "5 things we learned about Texas vs. Boise State: Cooper is RB answer",
+  "Man killed, another seriously injured in I-95 crash in Brevard County",
+  "Vance calls out hecklers as he's booed at conservative conference",
+  "Cross-country storm threatens holiday travel ahead of Christmas",
+  "U.S. spy powers set for temporary extension, but defense bill fails to advance",
   "Timothée Chalamet drops F-bomb on ‘SNL’ with ominous AI warning: ‘We don’t all want to f–king die’",
-  "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "JD Vance Heckled During Speech With ‘Never Vance’ Chants",
-  "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-  "Antti Niemi, goalie who helped lead Chicago Blackhawks to 2010 Stanley Cup, dies at 43",
-  "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
-  "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-  "Has Tribe created selection decision? SA-England player ratings",
-  "Rohingya ‘held for ransom’ on uninhabited Thai island",
-  "This week on \"Sunday Morning\" (Dec. 20)",
-  "A little bit of Christmas magic, in miniature"
+  "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+  "France holds teens on terror charges over suspected plot against hard-left",
+  "Nature: Snow geese and trumpeter swans",
+  "Johnson says he voted for Epstein bill in respect for ‘the equities of the House’"
  ]
 }
