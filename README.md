@@ -9,6 +9,16 @@ from trusted news outlets, and refreshes itself for free about every 15 minutes.
 
 ## Install it
 
+**Windows computer (the real app)**
+1. Open the app link and click **Download app** at the top.
+2. Open `Brothers-Nation-Setup.exe` from your Downloads.
+3. If a blue "Windows protected your PC" box appears, click **More info**, then **Run anyway**.
+   (It shows because the app has no paid certificate. Those cost money.)
+
+The app goes on your Desktop and Start menu with the star logo, and you can pin it to the taskbar.
+It shows the live site, so it is always up to date. To rebuild the installer after changing
+`desktop/`, run `desktop\build.ps1`, then upload the new file to the repo's Releases page.
+
 **iPhone**
 1. Open the app link in **Safari**.
 2. Tap the **Share** button (the square with an arrow pointing up).
