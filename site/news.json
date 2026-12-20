@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:35:57.767Z",
+ "updated": "2026-12-20T09:45:51.326Z",
  "items": [
   {
    "cat": "breaking",
@@ -12,6 +12,17 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+   "summary": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
+   "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 4:03 AM ET",
+   "publishedAt": "2026-12-20T09:03:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/73f1/live/52d2f930-fac7-11f1-ae35-e9a3296410f4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -44,17 +55,6 @@
    "time": "Dec 20, 2:45 AM ET",
    "publishedAt": "2026-12-20T07:45:20.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Doctors could have saved my husband's life - but they let him die",
-   "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
-   "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 2:27 AM ET",
-   "publishedAt": "2026-12-20T07:27:37.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -403,14 +403,25 @@
   },
   {
    "cat": "world",
-   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:24 AM ET",
-   "publishedAt": "2026-12-20T09:24:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "headline": "Iran bans sale of GTA 6 over violence and nudity",
+   "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 4:37 AM ET",
+   "publishedAt": "2026-12-20T09:37:08.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
+   "summary": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control. Outnumbered officers had…",
+   "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
+   "source": "France 24",
+   "time": "Dec 20, 4:35 AM ET",
+   "publishedAt": "2026-12-20T09:35:40.000Z",
+   "image": "https://s.france24.com/media/display/cca01d7c-fc54-11f1-8aab-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-20122026-3092808-v1-HighRes-NetanyahuSupportersRallyInTelAvivTo.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -422,17 +433,6 @@
    "publishedAt": "2026-12-20T09:24:29.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Belgian students protest police brutality and tuition fees",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:20 AM ET",
-   "publishedAt": "2026-12-20T09:20:18.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/belgium-protests-horizontal-thumb-1797758342.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -469,6 +469,18 @@
   },
   {
    "cat": "world",
+   "headline": "Cyberattack hits Australia’s Home Affairs Department",
+   "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 4:04 AM ET",
+   "publishedAt": "2026-12-20T09:04:55.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/2026-05-28T100002Z_1135925787_RC28ILAQV7NQ_RTRMADP_3_USA-MILITARY-SURVEILLANCE-1782183365.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
    "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -476,8 +488,7 @@
    "time": "Dec 20, 3:42 AM ET",
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -503,14 +514,14 @@
   },
   {
    "cat": "world",
-   "headline": "Live: Russian strikes kill four in Ukraine's Zaporizhzhia, Zelensky says",
-   "summary": "Russian attacks on the southeastern city of Zaporizhzhia have left at least four people dead and 65 injured in 24 hours, President Volodymyr Zelensky said on Sunday, with rail, power and mobile networks also hit…",
-   "url": "https://www.france24.com/en/europe/20261220-live-ukraine-launches-new-attack-on-key-bridge-to-crimea-russia-says",
-   "source": "France 24",
-   "time": "Dec 20, 1:45 AM ET",
-   "publishedAt": "2026-12-20T06:45:19.000Z",
-   "image": "https://s.france24.com/media/display/dba82138-fc55-11f1-b0c7-dda51d11c6f2/w:1024/p:16x9/2026-12-19T085710Z-374581822-RC2MAPA9ZFQU-RTRMADP-3-UKRAINE-CRISIS-ATTACK-ZAPORIZHZHIA.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "headline": "British universities can no longer take international students for granted",
+   "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 2:47 AM ET",
+   "publishedAt": "2026-12-20T07:47:06.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27784c-1797748812.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -524,15 +535,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
-   "summary": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
-   "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 12:26 AM ET",
-   "publishedAt": "2026-12-20T05:26:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbe6/live/4726de50-fc32-11f1-9af4-f919084a1bc2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "3 Dividend Stocks to Buy in December and Hold Forever",
+   "summary": "These companies have the brand power and scale to keep growing profits and dividends for decades.",
+   "url": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 4:26 AM ET",
+   "publishedAt": "2026-12-20T09:26:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcb3e3ee7cc459b18d7ca762c9d13f0b1be57d993-2120x1414.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -588,17 +599,6 @@
    "publishedAt": "2026-12-20T06:58:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5f2514056ada0341a983dac68d90dc92861331bf-1290x860.png&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Gold And Stocks Steal Bitcoin’s Thunder In A Five-Year Performance Showdown: BTC Back Where It Started",
-   "summary": "Gold has been the best performer of the three over the past five years. Its gain peaked at about 190% in early 2026 and has since narrowed to about 103%.",
-   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/gold-and-stocks-steal-bitcoin-s-thunder-in-a-five-year-performance-showdown-btc-back-where-it-started/cNdBpjoRad9?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 12:22 AM ET",
-   "publishedAt": "2026-12-20T05:22:18.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2294418140_d703d1d7b8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -674,8 +674,19 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 4:31 AM ET",
    "publishedAt": "2026-12-20T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/Gw4nQIHpEw.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/L2DibbDJl.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The best last-minute deals on Pokémon: 30th Celebration, Mega Forces Tins, Ascended Heroes, Lego, and more",
+   "summary": "Shop Amazon’s best last-minute Pokémon TCG and LEGO deals, with stocking stuffers from $12.87 and Christmas delivery options.",
+   "url": "https://mashable.com/life/best-last-minute-christmas-amazon-super-sunday-pokemon-deals-2026-clone",
+   "source": "Mashable",
+   "time": "Dec 20, 4:09 AM ET",
+   "publishedAt": "2026-12-20T09:09:13.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01w2wJ55WM9zkqBUigQlfiH/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -723,17 +734,6 @@
   },
   {
    "cat": "viral",
-   "headline": "How to watch Deportivo vs. Real Madrid online for free",
-   "summary": "How to watch La Liga for free. Live stream Deportivo vs. Real Madrid in La Liga for free from anywhere in the world.",
-   "url": "https://mashable.com/entertainment/deportivo-real-madrid-la-liga-2026-live-stream-for-free",
-   "source": "Mashable",
-   "time": "Dec 20, 4:00 AM ET",
-   "publishedAt": "2026-12-20T09:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00gqmDyib9Jyr61JHdXp5EO/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "\"It’s Sorcery, I’m Convinced\" — 37 Products So Amazing Even Procrastinators Will Buy Them Right *NOW*",
    "summary": "There's even a cozy sleep set for when you go back to your procrastinating ways.View Entire Post ›",
    "url": "https://www.buzzfeed.com/danielboan/amazing-products-procrastinators-buy-december-2026-an",
@@ -751,7 +751,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 3:01 AM ET",
    "publishedAt": "2026-12-20T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/J77swqtgS.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/SgTtSYKTd.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1253,46 +1253,46 @@
   },
   {
    "cat": "sports",
-   "headline": "Cruzeiro’s Eduardo Pape: Why Europe’s Biggest Clubs are Interested",
-   "summary": "Cruzeiro's Eduardo Pape has attracted attention from some of Europe's biggest clubs after an impressive year with Cruzeiro and the national Under-17 team. Atlético Madrid, Chelsea, and Real Madrid are among the sides…",
-   "url": "https://sports.yahoo.com/soccer/articles/cruzeiro-eduardo-pape-why-europe-092437661.html",
+   "headline": "Texas Tech’s Joey McGuire explains costly call that resulted in INT late vs. Miami",
+   "summary": "Texas Tech lost the bulk of its elite defense to the 2026 NFL Draft, got embroiled in a tense standoff with the NCAA following the Brendan Sorsby gambling scandal, got into another one after Thomas Castellanos was…",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-tech-joey-mcguire-explains-093739917.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:24 AM ET",
-   "publishedAt": "2026-12-20T09:24:37.000Z",
-   "image": "https://media.zenfs.com/en/last_word_on_sports_293/ef4cec530dbdd80f5e365e157269c2dd.jpg",
+   "time": "Dec 20, 4:37 AM ET",
+   "publishedAt": "2026-12-20T09:37:39.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/411623c64f68558b9463f681443c8834.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Baker beauty removes Mulder to leave England six wickets from victory over SA",
-   "summary": "Follow live text updates from day four of the first Test as England face South Africa in Johannesburg.",
-   "url": "https://sports.yahoo.com/cricket/articles/robinson-removes-ackerman-england-hunt-083606687.html",
+   "headline": "‘We Had To Be At Our Best’: Leam Richardson On Foxes Win",
+   "summary": "The Royals put in an excellent display to see off fellow promotion hopefuls Leicester City.",
+   "url": "https://sports.yahoo.com/soccer/articles/had-best-leam-richardson-foxes-093625293.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:22 AM ET",
-   "publishedAt": "2026-12-20T09:22:38.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/caf6105ade40d283ae979b2b0310138000f984033b7967d385188f49833ef1c5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1978e721aaa7e374f75221a7cd3c491d.jpg",
+   "time": "Dec 20, 4:36 AM ET",
+   "publishedAt": "2026-12-20T09:36:25.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fc7e6331a33a60478f4ba3dba2aad5d4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "12 centuries against one team! Virat Kohli creates unbelievable ODI record",
-   "summary": "Virat Kohli is now level with Sachin Tendulkar for the most international hundreds against a single opponent. Tendulkar scored 20 centuries against Australia and 17 against Sri Lanka. Don Bradman had 19 Test centuries…",
-   "url": "https://sports.yahoo.com/cricket/articles/12-centuries-against-one-team-092000097.html",
+   "headline": "Snap judgments, Super 25 results from weekend in high school basketball",
+   "summary": "",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/snap-judgments-super-25-results-093526879.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:20 AM ET",
-   "publishedAt": "2026-12-20T09:20:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/740a6876042bf85e2c68046e16890ef9.jpg",
+   "time": "Dec 20, 4:35 AM ET",
+   "publishedAt": "2026-12-20T09:35:26.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/943b718d2897d6a91d545c4b5b00c929dd52adf60c26fe296ef7c54328b2346c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findystar-the-indianapolis-star%2F3c373da53ca9891fba3cdb28c2ee05fc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Serie A: Atalanta vs. Napoli – Probable line-ups and where to watch on TV",
-   "summary": "Massimiliano Allegri is expected to start Scott McTominay and Rasmus Højlund as his injury-hit Napoli visit Maurizio Sarri’s Atalanta, with Amir Rrahmani and Kevin De Bruyne both left out of the sq...",
-   "url": "https://sports.yahoo.com/soccer/articles/serie-atalanta-vs-napoli-probable-092000262.html",
+   "headline": "Marc Márquez tribute divides Barça fans between cheers and boos",
+   "summary": "Marc Márquez roared into Spotify Camp Nou on his Ducati for the ceremonial kick-off before Barça–Real Sociedad, but the tribute to him divided the crowd. Applause mingled with whistles and politic...",
+   "url": "https://sports.yahoo.com/general/articles/marc-m-rquez-tribute-divides-093300119.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:20 AM ET",
-   "publishedAt": "2026-12-20T09:20:00.000Z",
-   "image": "https://media.zenfs.com/en/football_italia_articles_132/f7b7ff70ec29d1507f305cafdc05ea10.jpg_up.jpg",
+   "time": "Dec 20, 4:33 AM ET",
+   "publishedAt": "2026-12-20T09:33:00.000Z",
+   "image": "https://media.zenfs.com/en/onefootball_articles_802/889e121d727b458b7fc8a26c00ba7627.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,488",
-   "change": "−1.01%",
+   "value": "$46,532",
+   "change": "−0.90%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,551",
-   "change": "−0.94%",
+   "value": "$1,552",
+   "change": "−0.87%",
    "dir": "down",
    "note": "24h"
   },
@@ -1432,14 +1432,14 @@
  "ticker": [
   "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
   "New Zealand declare to set up thrilling finish v Australia",
-  "Romania accuses Russia of attacking its ships, shoots down drone",
+  "Cyberattack hits Australia’s Home Affairs Department",
   "Senate passes landmark college sports bill, sending it to Trump",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-  "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-  "Belgian students protest police brutality and tuition fees",
+  "Iran bans sale of GTA 6 over violence and nudity",
+  "3 Dividend Stocks to Buy in December and Hold Forever",
   "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
   "Cody Gakpo hits brace as Liverpool return to winning ways against Spurs"
  ]
