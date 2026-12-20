@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:10:24.075Z",
+ "updated": "2026-12-20T10:38:56.605Z",
  "items": [
   {
    "cat": "breaking",
@@ -54,8 +54,7 @@
    "time": "Dec 20, 4:05 AM ET",
    "publishedAt": "2026-12-20T09:05:24.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eb60/live/e46c1a80-fc4c-11f1-87cf-b1b1af6440af.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -92,6 +91,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+   "summary": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
+   "url": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
+   "source": "Fox News",
+   "time": "Dec 20, 2:21 AM ET",
+   "publishedAt": "2026-12-20T07:21:33.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "4 charged in deadly campsite shooting of Florida State student",
    "summary": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
    "url": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
@@ -124,15 +134,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "WATCH: Toys you can still order in time for Christmas",
-   "summary": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
-   "url": "https://abcnews.com/video/139059735/",
-   "source": "ABC News",
-   "time": "Dec 19, 8:46 PM ET",
-   "publishedAt": "2026-12-20T01:46:38.000Z",
-   "image": "https://s.abcnews.com/images/GMA/261219_gma_mushro_toy1_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
+   "summary": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors.",
+   "url": "https://www.wesh.com/article/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel/74750829",
+   "source": "WESH 2",
+   "time": "Dec 20, 5:29 AM ET",
+   "publishedAt": "2026-12-20T10:29:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/6fb92ce8-3ece-4301-bedc-e1f63b548eb0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Thousands gather for Israel's biggest protest since Prime Minister Eisenkot took office",
+   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month.",
+   "url": "https://www.wesh.com/article/thousands-gather-israel-protest-prime-minister-eisenkot-took-office/74750695",
+   "source": "WESH 2",
+   "time": "Dec 20, 5:26 AM ET",
+   "publishedAt": "2026-12-20T10:26:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/5f2f81c6-ca87-46b2-939c-5875e7061567.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "US spy powers set for temporary extension as Congress gives final approval",
+   "summary": "The Senate early Sunday approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and…",
+   "url": "https://www.wesh.com/article/us-spy-powers-temporary-extension-congress-approval/74750998",
+   "source": "WESH 2",
+   "time": "Dec 20, 5:23 AM ET",
+   "publishedAt": "2026-12-20T10:23:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/495ce590-40a6-40c1-a437-c2975655057f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -155,39 +188,6 @@
    "publishedAt": "2026-12-20T10:00:00.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/e7d5d29a-4480-4387-abd4-3fc368d1f612/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Senate confirms more than 100 Trump nominees",
-   "summary": "Republicans are trying to fill as many positions as possible before they lose power at the beginning of next year.",
-   "url": "https://www.wesh.com/article/senate-confirms-more-than-100-trump-nominees/74751673",
-   "source": "WESH 2",
-   "time": "Dec 20, 4:57 AM ET",
-   "publishedAt": "2026-12-20T09:57:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/3f56a28b-a64c-4711-98fd-344032c641ec.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Congress approves sweeping overhaul of college sports",
-   "summary": "The bill would dramatically reshape college sports by establishing national rules governing athlete compensation and transfers.",
-   "url": "https://www.wesh.com/article/congress-approves-overhaul-of-college-sports/74751711",
-   "source": "WESH 2",
-   "time": "Dec 20, 2:10 AM ET",
-   "publishedAt": "2026-12-20T07:10:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/ac04d441-1129-4283-a675-af5e3d525c0f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Mensah and Miami survive Texas Tech in 2OT CFP classic",
-   "summary": "Down late in regulation, then behind again in overtime, Darian Mensah and Miami found a way to extend the season and keep national-title hopes alive.",
-   "url": "https://www.wesh.com/article/texas-tech-miami-cfp/74751403",
-   "source": "WESH 2",
-   "time": "Dec 20, 1:04 AM ET",
-   "publishedAt": "2026-12-20T06:04:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/7566cb5f-d5e8-4aa6-b17d-2a8e97cc9709.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -268,6 +268,28 @@
   },
   {
    "cat": "politics",
+   "headline": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
+   "summary": "Senate Republicans closed the 119th Congress as Democrats blocked the NDAA, breaking a 65-year streak and delaying a 6% service member pay bump.",
+   "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
+   "source": "Fox News",
+   "time": "Dec 20, 5:00 AM ET",
+   "publishedAt": "2026-12-20T10:00:36.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/john-thune-senate-gop-capitol-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Immigrant business owner turns tables on his socialist councilman who sat for Pledge of Allegiance: 'Disgrace'",
+   "summary": "Julio Jaramillo brought a Porto's Bakery bread basket to the Burbank City Council, warning socialism may bring bread lines and slamming Nolan Southerland.",
+   "url": "https://www.foxnews.com/politics/immigrant-business-owner-turns-tables-socialist-councilman-sat-pledge-allegiance-disgrace",
+   "source": "Fox News",
+   "time": "Dec 20, 5:00 AM ET",
+   "publishedAt": "2026-12-20T10:00:22.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Nolan-Southerland-Julio-2-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "4 million Americans have no vote in Congress. Who represents them?",
    "summary": "Residents of Guam, American Samoa, Northern Mariana Islands, U.S. Virgin Islands, Puerto Rico and Washington, D.C., contribute to the economy and serve in the military, but have no vote in Congress.",
    "url": "https://www.npr.org/2026/12/20/nx-s1-6043192/nonvoting-members-congress",
@@ -324,17 +346,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
-   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while…",
-   "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
-   "source": "NPR",
-   "time": "Dec 20, 1:27 AM ET",
-   "publishedAt": "2026-12-20T06:27:11.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
    "summary": "Minnesota restored Easter to the 2027 legislative calendar after backlash, with Rep. Harry Niska crediting public outcry for the welcome reversal.",
    "url": "https://www.foxnews.com/politics/minnesota-lawmakers-restore-easter-legislative-calendar-widespread-backlash",
@@ -354,28 +365,6 @@
    "publishedAt": "2026-12-20T04:47:46.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/20/5535b884-ec2c-4ad2-a21b-3ca93ea46703/thumbnail/1200x630/a062c9319c1488ee374e8cb10095ccd5/saturday-drug-boat-strike.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
-   "summary": "Brandon Tatum ripped into \"groypers\" and the \"woke right\" at Turning Point USA's AmericaFest in Phoenix, while defending Erika Kirk against critics.",
-   "url": "https://www.foxnews.com/politics/brandon-tatum-rips-little-weirdos-woke-right-fiery-americafest-speech-amid-conservative-infighting",
-   "source": "Fox News",
-   "time": "Dec 19, 10:19 PM ET",
-   "publishedAt": "2026-12-20T03:19:41.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brandon-tpusa.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
-   "summary": "Tulsi Gabbard says air marshals shadowed her every flight under the Biden administration's Quiet Skies program, calling it a \"gross abuse of power.\"",
-   "url": "https://www.foxnews.com/politics/tulsi-gabbard-says-biden-era-air-marshals-tracked-her-without-warrant-because-my-politics",
-   "source": "Fox News",
-   "time": "Dec 19, 9:56 PM ET",
-   "publishedAt": "2026-12-20T02:56:48.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tulsi-gabbard-tpusa-dec-19-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -402,6 +391,95 @@
    "top": true
   },
   {
+   "cat": "politics",
+   "headline": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "summary": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+   "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+   "source": "CBS News",
+   "time": "Dec 19, 6:56 PM ET",
+   "publishedAt": "2026-12-19T23:56:26.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/8aea84d5-a6fe-4b52-a445-7ddda13b005f/thumbnail/1200x630/8ef03aa02d3995d7b8ebd07ad78d68b9/gettyimages-2278429002.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hezbollah supporters set for show of force in major Beirut rally",
+   "summary": "Paul Hefel-James is live from Beirut.",
+   "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
+   "source": "France 24",
+   "time": "Dec 20, 5:35 AM ET",
+   "publishedAt": "2026-12-20T10:35:48.000Z",
+   "image": "https://s.france24.com/media/display/a49dced0-fc60-11f1-aef2-dda51d11c6f2/w:1024/p:16x9/2026-12-20T100425Z-697000608-RC2KBPAZCF67-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "JD Vance booed and heckled at conservative conference in Arizona",
+   "summary": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 5:34 AM ET",
+   "publishedAt": "2026-12-20T10:34:46.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797762880.jpg?resize=1918%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Bangladesh deploys thousands of security personnel after protest deaths",
+   "summary": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+   "url": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+   "source": "France 24",
+   "time": "Dec 20, 5:28 AM ET",
+   "publishedAt": "2026-12-20T10:28:20.000Z",
+   "image": "https://s.france24.com/media/display/74bff482-fc5f-11f1-b0e7-216aed18483f/w:1024/p:16x9/capture-f9f9ad39.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
+   "summary": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
+   "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
+   "source": "France 24",
+   "time": "Dec 20, 5:17 AM ET",
+   "publishedAt": "2026-12-20T10:17:00.000Z",
+   "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+   "summary": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
+   "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+   "source": "France 24",
+   "time": "Dec 20, 5:14 AM ET",
+   "publishedAt": "2026-12-20T10:14:56.000Z",
+   "image": "https://s.france24.com/media/display/30c724dc-fc53-11f1-8999-b345180e84f4/w:1024/p:16x9/EN-20261220-080831-081035-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Huge storm threatening Christmas travels in US East Coast: What to know",
+   "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 5:05 AM ET",
+   "publishedAt": "2026-12-20T10:05:09.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/AP26081489324932-1774206001.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
+   "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
+   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 5:01 AM ET",
+   "publishedAt": "2026-12-20T10:01:03.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ac518f3d9326-1791301875.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
    "cat": "world",
    "headline": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
    "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
@@ -425,28 +503,6 @@
   },
   {
    "cat": "world",
-   "headline": "Netanyahu supporters riot in Tel Aviv, leaving 43 police injured",
-   "summary": "Rioters threw rocks and fireworks at police and lit fires on a major highway in Tel Aviv on Saturday after a rally against Israel's new prime minister, Gadi Eisenkot, spiralled out of control. Outnumbered officers had…",
-   "url": "https://www.france24.com/en/middle-east/20261220-netanyahu-supporters-riot-in-tel-aviv-leaving-43-police-injured",
-   "source": "France 24",
-   "time": "Dec 20, 4:35 AM ET",
-   "publishedAt": "2026-12-20T09:35:40.000Z",
-   "image": "https://s.france24.com/media/display/cca01d7c-fc54-11f1-8aab-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-20122026-3092808-v1-HighRes-NetanyahuSupportersRallyInTelAvivTo.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
-   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:24 AM ET",
-   "publishedAt": "2026-12-20T09:24:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -458,39 +514,6 @@
   },
   {
    "cat": "world",
-   "headline": "Belgian students protest police brutality and tuition fees",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:20 AM ET",
-   "publishedAt": "2026-12-20T09:20:18.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/belgium-protests-horizontal-thumb-1797758342.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-   "summary": "The Swiss pair teamed up to play Andy Murray and Gael Monfils to raise money for charity.",
-   "url": "https://www.aljazeera.com/sports/2026/12/20/wawrinka-bids-farewell-to-tennis-in-doubles-exhibition-with-federer?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:18 AM ET",
-   "publishedAt": "2026-12-20T09:18:24.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b277c10ba8b-1797749776.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Cody Gakpo hits brace as Liverpool return to winning ways against Spurs",
-   "summary": "Andoni Iraola's side moved back up to third place in the Premier League with a 2-1 win, with the Dutch international scoring his first league goals since the opening day of the campaign.",
-   "url": "https://www.france24.com/en/tv-shows/sports/20261220-cody-gakpo-hits-brace-as-liverpool-return-to-winning-ways-against-spurs",
-   "source": "France 24",
-   "time": "Dec 20, 4:12 AM ET",
-   "publishedAt": "2026-12-20T09:12:37.000Z",
-   "image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
    "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -498,30 +521,7 @@
    "time": "Dec 20, 3:42 AM ET",
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Hezbollah steps up Beirut protests with rally near Lebanese PM's office",
-   "summary": "Hezbollah supporters are due to gather near the Lebanese prime minister's office in Beirut on Sunday after almost three weeks of protests and roadblocks. The Iran-backed group, led by Naim Qassem, wants the government…",
-   "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office",
-   "source": "France 24",
-   "time": "Dec 20, 3:30 AM ET",
-   "publishedAt": "2026-12-20T08:30:52.000Z",
-   "image": "https://s.france24.com/media/display/8525a372-fc4f-11f1-b499-b345180e84f4/w:1024/p:16x9/AFP-20261219-AA-19122026-3091816-v1-HighRes-ProtestsEnter18thDayInBeirutOverGov.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russian drones turn Ukrainian city into kill zone",
-   "summary": "Military robots drive beneath a canopy of drone netting on the road heading in. In the city centre, the windows of the mostly abandoned buildings have been blown out and the streets are empty except for a few people…",
-   "url": "https://www.france24.com/en/russian-drones-turn-ukrainian-city-into-kill-zone",
-   "source": "France 24",
-   "time": "Dec 20, 3:11 AM ET",
-   "publishedAt": "2026-12-20T08:11:49.000Z",
-   "image": "https://s.france24.com/media/display/6bb7e6d0-fc49-11f1-9cfc-c96e65c7c051/w:1024/p:16x9/EN-20261220-073809-074013-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -533,6 +533,17 @@
    "publishedAt": "2026-12-20T06:37:04.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/beff54d9-9b8c-4b1f-bc3f-a0772004137d/thumbnail/1200x630/8453a3c967a1c3451788110ebdecc201/gettyimages-2309072295.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "If the Stock Market Crashes, Warren Buffett Said This Is the Smartest Move Investors Can Make",
+   "summary": "Warren Buffett believed market drawdowns are a good opportunity to buy quality stocks at discounted prices.",
+   "url": "https://www.fool.com/investing/2026/12/20/stock-market-crash-warren-buffett-smartest-move-investors-make/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 5:05 AM ET",
+   "publishedAt": "2026-12-20T10:05:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7fd8b46d78cce92012e0d761751bff862dc69c0d-2560x1707.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -569,17 +580,6 @@
   },
   {
    "cat": "money",
-   "headline": "Tom Lee Spots A Bullish Signal After Brutal Stock Rout, Asks ‘You Sure It Makes Sense To Be Bearish?’",
-   "summary": "Lee said he believes investor confidence has been badly shaken, even as he sees room for a strong turnaround before the year ends.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-bullish-signal-sp-500-after-brutal-stock-rout/cNdBvcIRadL?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 3:50 AM ET",
-   "publishedAt": "2026-12-20T08:50:48.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2275037786_a59770c5e4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Global energy construction is beginning to boom from Middle East rebuild to AI power—just not the way it was envisioned",
    "summary": "The Worley CEO sees plenty of potential to grow in a chaotic geopolitical world in constant flux.",
    "url": "https://fortune.com/2026/12/20/global-energy-construction-boom-middle-east-rebuild-ai-power/",
@@ -599,17 +599,6 @@
    "publishedAt": "2026-12-20T08:00:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1241872636-e1794670847337.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "IBM Stock Is Up About 21% in a Month. Here's My Take on It Now.",
-   "summary": "The tech giant's new quantum forecast is a lot smaller than it sounds.",
-   "url": "https://www.fool.com/investing/2026/12/20/ibm-stock-is-up-about-21-in-a-month-here-s-my-take-on-it-now/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 1:58 AM ET",
-   "publishedAt": "2026-12-20T06:58:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5f2514056ada0341a983dac68d90dc92861331bf-1290x860.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -667,6 +656,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
+   "cat": "money",
+   "headline": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+   "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+   "source": "CNBC",
+   "time": "Dec 19, 1:19 PM ET",
+   "publishedAt": "2026-12-19T18:19:58.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Indie dev quitting games after ChatGPT used to clone his game in 20 minutes",
+   "summary": "Rozz Games says he’ll quit game development after SPGP Super Polygon Grand Prix was cloned using ChatGPT and posted on GitHub for free.",
+   "url": "https://www.dexerto.com/gaming/indie-dev-quitting-games-after-chatgpt-used-to-clone-his-game-in-20-minutes-3438299/",
+   "source": "Dexerto",
+   "time": "Dec 20, 5:35 AM ET",
+   "publishedAt": "2026-12-20T10:35:19.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/Steam-Racer-game.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "34 Things Reviewers Said Were The Best Thing They Bought In 2026",
+   "summary": "Or the best thing they’ve ever purchased, as of 2026.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/maitlandquitmeyer/things-reviewers-call-best-buy-in-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 5:31 AM ET",
+   "publishedAt": "2026-12-20T10:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/p5cC4Fvq6.jpg?crop=2987%3A1991%3B7%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"We Lost Our Job On Our Wedding Day\": Women Are Revealing The Rights They Were Denied Decades Ago...Just For Being A WOMAN, And I Don't Think We All Realize How Far We've Come…",
+   "summary": "\"The '50s were a politically driven time to 'put women in their place.' History has a nasty way of repeating itself. VOTE.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jennifer_mcphee/women-share-how-oppressive-life-was-before-1980s",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 5:31 AM ET",
+   "publishedAt": "2026-12-20T10:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/16/thumb/EVThmULVK.jpg?crop=1244%3A829%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
    "cat": "viral",
    "headline": "30 Flight Attendant-Approved Items That’ll Upgrade Your Next Trip",
    "summary": "Take it from the pros: your next flight is about to be a whole lot smoother.View Entire Post ›",
@@ -674,7 +707,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 5:01 AM ET",
    "publishedAt": "2026-12-20T10:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/18/thumb/TU1WoAi5W.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/18/thumb/8BNTQHh4r.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -729,29 +762,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 4:31 AM ET",
    "publishedAt": "2026-12-20T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/Gw4nQIHpEw.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "39 Products That Are Basically Tiny Everyday Life Hacks",
-   "summary": "The collapsible water bottle is going to make you feel like a magician.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/products-tiny-everyday-life-hacks-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 4:00 AM ET",
-   "publishedAt": "2026-12-20T09:00:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/16/17/thumb/_w7LXEWto.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"It’s Sorcery, I’m Convinced\" — 37 Products So Amazing Even Procrastinators Will Buy Them Right *NOW*",
-   "summary": "There's even a cozy sleep set for when you go back to your procrastinating ways.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/danielboan/amazing-products-procrastinators-buy-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 3:31 AM ET",
-   "publishedAt": "2026-12-20T08:31:04.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-02/18/22/thumb/9eCqHvSZR.jpg?crop=1245:830;3,0&resize=1250:830",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/kyr4sHfCa.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -786,17 +797,6 @@
    "time": "Dec 19, 12:09 PM ET",
    "publishedAt": "2026-12-19T17:09:48.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Flag-collage.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "CS2 streamer makes his own Operation with it’s own battle pass while waiting for Valve’s first",
-   "summary": "CS2 streamer dima_wallhacks has released his own Operation, with a 100-level battle pass, 86 missions and a new Hatchet melee weapon.",
-   "url": "https://www.dexerto.com/counter-strike-2/cs2-streamer-makes-his-own-operation-with-its-own-battle-pass-while-waiting-for-valves-first-3438215/",
-   "source": "Dexerto",
-   "time": "Dec 19, 11:29 AM ET",
-   "publishedAt": "2026-12-19T16:29:11.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Dima-CS2-operation.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -1253,58 +1253,80 @@
   },
   {
    "cat": "sports",
-   "headline": "Today in Boston Celtics history: Pierce goes for 42; Bird scores 40, Mariaschin passes",
-   "summary": "Today in Boston Celtics history, it is the date that Celtics guard Saul Mariaschin left us in 1990.",
-   "url": "https://sports.yahoo.com/nba/articles/today-boston-celtics-history-pierce-100200953.html",
+   "headline": "Bills’ Dion Dawkins gets brutally honest on sealing AFC East crown – ‘Don’t mean nothing’",
+   "summary": "The Buffalo Bills have secured another AFC East championship, but not everyone in the locker room is treating the achievement as a reason to celebrate. For veteran offensive tackle Dion Dawkins, winning the division is…",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-dion-dawkins-gets-brutally-103038543.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:02 AM ET",
-   "publishedAt": "2026-12-20T10:02:00.000Z",
-   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/8e9c94dd6ff7c7d2cb5cfb774aaca3d7.jpg",
+   "time": "Dec 20, 5:30 AM ET",
+   "publishedAt": "2026-12-20T10:30:38.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/b44f6db0be00dfd0058199237426e9cd.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "England six wickets from win over SA after Baker & Robinson strike on fourth morning",
-   "summary": "Follow live text updates from day four of the first Test as England face South Africa in Johannesburg.",
-   "url": "https://sports.yahoo.com/cricket/articles/robinson-removes-ackerman-england-hunt-083606687.html",
+   "headline": "Tribe hits Jersey record in Italy World Cup qualifier win",
+   "summary": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
+   "url": "https://sports.yahoo.com/cricket/articles/tribe-hits-jersey-record-italy-101440442.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:01 AM ET",
-   "publishedAt": "2026-12-20T10:01:56.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/caf6105ade40d283ae979b2b0310138000f984033b7967d385188f49833ef1c5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1978e721aaa7e374f75221a7cd3c491d.jpg",
+   "time": "Dec 20, 5:30 AM ET",
+   "publishedAt": "2026-12-20T10:30:08.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/ad813280582c173880376afc1ca7cc27.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Where to watch Arsenal vs. Man United live stream, TV channel, start time for Premier League match",
-   "summary": "Man United live stream, TV channel, start time for Premier League match originally appeared on The Sporting News. Add The Sporting News as a Preferred Source by clicking here.",
-   "url": "https://sports.yahoo.com/soccer/articles/where-watch-arsenal-vs-man-100001040.html",
+   "headline": "Where to watch Journeymen Collegiate Duals: Channel, live stream, time, schedule for Penn State wrestling and more",
+   "summary": "The top-ranked Nittany Lions lead a six-team field for a full day of wrestling. Here's when and where to tune in.",
+   "url": "https://sports.yahoo.com/wrestling/articles/where-watch-journeymen-collegiate-duals-103001574.html",
    "source": "Yahoo Sports",
+   "time": "Dec 20, 5:30 AM ET",
+   "publishedAt": "2026-12-20T10:30:01.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/39d8095fbbe212ab55bde3239c6ac4dc",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Barcelona megastar to spend Christmas holidays in Dubai with club physiotherapist",
+   "summary": "Lamine Yamal will spend the Christmas break in Dubai, but his time away from Barcelona will include a carefully managed recovery programme.According to Mundo Deportivo, the 19-year-old will travel to ...",
+   "url": "https://sports.yahoo.com/soccer/articles/barcelona-megastar-spend-christmas-holidays-103000795.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 5:30 AM ET",
+   "publishedAt": "2026-12-20T10:30:00.000Z",
+   "image": "https://media.zenfs.com/en/barca_universal_articles_732/287b2a402a7ae26833965e2f09bf5675.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tennessee’s Braylon Staley shares moment with his father after major mistake in CFP loss to Iowa",
+   "summary": "Tennessee Volunteers WR Braylon Staley was embracing his father on the field after dropping a catch that led to their CFP elimination with a 25-24 loss to the Iowa Hawkeyes. Staley could have sealed a first-round win…",
+   "url": "https://sports.yahoo.com/college-football/articles/tennessee-braylon-staley-shares-moment-103000995.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 5:30 AM ET",
+   "publishedAt": "2026-12-20T10:30:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/403e914bebf27818820a0fc69ccc66ea.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Dolphins vs. Packers odds, Week 15 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+   "summary": "The Dolphins and Packers play in Week 15, and we'll look at the prediction markets available for the game on Kalshi",
+   "url": "https://www.cbssports.com/prediction/news/dolphins-vs-packers-odds-week-15-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+   "source": "CBS Sports",
    "time": "Dec 20, 5:00 AM ET",
-   "publishedAt": "2026-12-20T10:00:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/6ad4db66f8019d9dcdb703d147fc742b",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-20T10:00:18.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "How to Watch Pitt vs. Louisville Volleyball: Channel, Live Stream & Start Time for NCAA Championship",
-   "summary": "Here is everything you need to know about Pitt vs. Louisville, including TV and streaming options for the match.",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-pitt-vs-louisville-volleyball-100001833.html",
-   "source": "Yahoo Sports",
+   "headline": "Ravens vs. Steelers odds, Week 15 NFL predictions: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "summary": "Use the latest Polymarket promo code to make predictions for Ravens vs. Steelers in NFL Week 15",
+   "url": "https://www.cbssports.com/prediction/news/ravens-vs-steelers-odds-week-15-nfl-predictions-use-polymarket-promo-code-cbssports-for-25-bonus/",
+   "source": "CBS Sports",
    "time": "Dec 20, 5:00 AM ET",
-   "publishedAt": "2026-12-20T10:00:01.000Z",
-   "image": "https://media.zenfs.com/en/sportsnet_pittsburgh_articles_927/545a77320abefb416e7ce5cd4d928e03",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Here are 15 Connecticut high school gymnasts to watch in the 2026-27 season",
-   "summary": "A look at 15 CIAC girls gymnasts to watch for the 2026-27 season.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/15-connecticut-high-school-gymnasts-100000204.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 20, 5:00 AM ET",
-   "publishedAt": "2026-12-20T10:00:00.000Z",
-   "image": "https://media.zenfs.com/en/ct_insider_187/2e7f4cebc279fd7e85a8d152728eb9f9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-20T10:00:17.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/02/17924011-7cc4-4ab6-9e83-3cd423dc69af/zay-flowers-baltimore-ravens-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1361,28 +1383,6 @@
    "publishedAt": "2026-12-20T06:18:08.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/20/d916f242-2ada-4ff9-adbf-ffb7ad001592/texas-tech-sad-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 1:01 AM ET",
-   "publishedAt": "2026-12-20T06:01:53.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Prisco's Week 15 NFL picks: Vikings tackle Lions in NFC North showdown, Rams edge Cowboys",
-   "summary": "Pete Prisco reveals all of his Week 15 picks, including the Broncos to roll over the Raiders",
-   "url": "https://www.cbssports.com/nfl/news/priscos-week-15-nfl-picks-bills-bears-vikings-lions/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 1:00 AM ET",
-   "publishedAt": "2026-12-20T06:00:17.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/1a7d8fbf-b759-4f78-af81-c73b0b42cd31/kirk-cousins-minnesota-vikings-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,426",
-   "change": "−1.21%",
+   "value": "$46,323",
+   "change": "−1.38%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,549",
-   "change": "−1.14%",
+   "value": "$1,550",
+   "change": "−0.88%",
    "dir": "down",
    "note": "24h"
   },
@@ -1430,17 +1430,17 @@
   }
  ],
  "ticker": [
+  "JD Vance booed and heckled at conservative conference in Arizona",
+  "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
   "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
-  "New Zealand declare to set up thrilling finish v Australia",
-  "Romania accuses Russia of attacking its ships, shoots down drone",
   "Senate passes landmark college sports bill, sending it to Trump",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-  "American Culture Quiz: Test yourself on retro revivals and holiday history",
-  "Wild temperatures swings through Christmas in Central Florida",
-  "What to know about Trump Accounts — and its $1,000 gift",
-  "5 analog gifts to get kids off screens this Christmas"
+  "Hezbollah supporters set for show of force in major Beirut rally",
+  "US spy powers set for temporary extension as Congress gives final approval",
+  "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+  "Huge storm threatening Christmas travels in US East Coast: What to know"
  ]
 }
