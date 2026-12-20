@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T11:06:47.383Z",
+ "updated": "2026-12-20T11:38:26.121Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
+   "summary": "Spencer Pratt vowed war on \"commies\" at Turning Point USA's AmericaFest in Phoenix, telling fans the Republican brand \"sucks\" and messaging must change.",
+   "url": "https://www.foxnews.com/media/spencer-pratt-wages-war-commies-barnburner-speech-turning-point-usa-americafest",
+   "source": "Fox News",
+   "time": "Dec 20, 6:17 AM ET",
+   "publishedAt": "2026-12-20T11:17:57.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/spencer-pratt-amfest-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Intended as rallying cry, Vance's Turning Point USA speech derailed by boos",
+   "summary": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
+   "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+   "source": "ABC News",
+   "time": "Dec 20, 6:17 AM ET",
+   "publishedAt": "2026-12-20T11:17:31.000Z",
+   "image": "https://s.abcnews.com/images/Politics/vance-gty-jt-261219_1797713657559_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "How fire saved eight 5,000-year-old bread loaves from rotting away",
@@ -21,17 +43,6 @@
    "time": "Dec 20, 6:00 AM ET",
    "publishedAt": "2026-12-20T11:00:19.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Airtag-tracking.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "American Culture Quiz: Test yourself on retro revivals and holiday history",
-   "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of retro revivals, holiday history and more.",
-   "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-retro-revivals-holiday-history",
-   "source": "Fox News",
-   "time": "Dec 20, 5:00 AM ET",
-   "publishedAt": "2026-12-20T10:00:02.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/quiz-collage-dec20.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -91,13 +102,13 @@
   },
   {
    "cat": "breaking",
-   "headline": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-   "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
+   "headline": "Doctors could have saved my husband's life - but they let him die",
+   "summary": "Former serviceman Raymond Morris needed urgent bowel surgery, but doctors decided not to operate.",
+   "url": "https://www.bbc.co.uk/news/articles/c6lym3mzexzgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 20, 2:45 AM ET",
-   "publishedAt": "2026-12-20T07:45:20.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
+   "time": "Dec 20, 2:27 AM ET",
+   "publishedAt": "2026-12-20T07:27:37.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa1e/live/1b6d5ba0-f98e-11f1-9271-195d8410df2e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -123,15 +134,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "WATCH: DOT expects busiest holiday air travel season in 20 years",
-   "summary": "Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.",
-   "url": "https://abcnews.com/video/139061427/",
-   "source": "ABC News",
-   "time": "Dec 19, 8:51 PM ET",
-   "publishedAt": "2026-12-20T01:51:21.000Z",
-   "image": "https://s.abcnews.com/images/Travel/261219_abcnl_11a_mcmichael_travel_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "summary": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe.",
+   "url": "https://www.wesh.com/article/romanian-president-russia-drone-attacks-ships-black-sea/74751942",
+   "source": "WESH 2",
+   "time": "Dec 20, 6:28 AM ET",
+   "publishedAt": "2026-12-20T11:28:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/57262d03-68dc-45fe-9f90-5c3548f34e35.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -155,17 +167,6 @@
    "image": "https://kubrick.htvapps.com/htv-prod/images/6fb92ce8-3ece-4301-bedc-e1f63b548eb0.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Thousands gather for Israel's biggest protest since Prime Minister Eisenkot took office",
-   "summary": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month.",
-   "url": "https://www.wesh.com/article/thousands-gather-israel-protest-prime-minister-eisenkot-took-office/74750695",
-   "source": "WESH 2",
-   "time": "Dec 20, 5:26 AM ET",
-   "publishedAt": "2026-12-20T10:26:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/5f2f81c6-ca87-46b2-939c-5875e7061567.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -402,6 +403,28 @@
   },
   {
    "cat": "world",
+   "headline": "Jordan executes three men over deadly church shooting",
+   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 6:32 AM ET",
+   "publishedAt": "2026-12-20T11:32:25.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 6:14 AM ET",
+   "publishedAt": "2026-12-20T11:14:22.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
    "summary": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi…",
    "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
@@ -413,14 +436,14 @@
   },
   {
    "cat": "world",
-   "headline": "Jordan executes three men over deadly church shooting",
-   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
-   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 5:57 AM ET",
-   "publishedAt": "2026-12-20T10:57:22.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "New Zealand eye drought-breaking victory in second Test against Australia",
+   "summary": "Australia would need to complete a record chase of 351 in the fourth innings to snatch an improbable win.",
+   "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 5:59 AM ET",
+   "publishedAt": "2026-12-20T10:59:25.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b279bc10338-1797757889.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -480,24 +503,13 @@
   },
   {
    "cat": "world",
-   "headline": "Huge storm threatening Christmas travels in US East Coast: What to know",
-   "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
+   "headline": "Huge storm threatening Christmas travel on US East Coast: What to know",
+   "summary": "Severe weather is sweeping across the United States, increasing the risk of travel disruptions over the holiday period.",
    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "Dec 20, 5:05 AM ET",
    "publishedAt": "2026-12-20T10:05:09.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/AP26081489324932-1774206001.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "War and poverty put pregnant women’s lives at risk in Yemen",
-   "summary": "As conflict intensifies and economic challenges persist, many women are unable to access prenatal care.",
-   "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 5:01 AM ET",
-   "publishedAt": "2026-12-20T10:01:03.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/ap_6ac518f3d9326-1791301875.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -513,17 +525,6 @@
   },
   {
    "cat": "world",
-   "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
-   "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
-   "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 4:24 AM ET",
-   "publishedAt": "2026-12-20T09:24:29.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
    "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -532,6 +533,28 @@
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
+   "summary": "Berkshire's 60-year record looks like a slam dunk for ditching your index fund. But the recent numbers tell a different story, and the gap between the two eras could change how you invest your next $10,000.",
+   "url": "https://247wallst.com/personal-finance/2026/12/20/100-from-1965-is-now-a-little-over-6-million-wes-moss-on-why-berkshire-is-beating-the-sp-4-to-1-without-buffett/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 6:22 AM ET",
+   "publishedAt": "2026-12-20T11:22:39.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2026/12/Wes-Moss-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Trump’s tax law ends Medicare for some legal immigrants Feb. 1. Social Security has warned 300,000",
+   "summary": "The letters cast a far wider net than the government's forecast. Recipients must prove eligibility by Feb. 1, and those who can't face full-price insurance.",
+   "url": "https://fortune.com/2026/12/20/medicare-immigrants-social-security-cutoff-letters/",
+   "source": "Fortune",
+   "time": "Dec 20, 5:27 AM ET",
+   "publishedAt": "2026-12-20T10:27:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2087258763.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -546,14 +569,14 @@
   },
   {
    "cat": "money",
-   "headline": "3 Dividend Stocks to Buy in December and Hold Forever",
-   "summary": "These companies have the brand power and scale to keep growing profits and dividends for decades.",
-   "url": "https://www.fool.com/investing/2026/12/20/3-dividend-stocks-to-buy-in-december-and-hold-forever/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 4:26 AM ET",
-   "publishedAt": "2026-12-20T09:26:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcb3e3ee7cc459b18d7ca762c9d13f0b1be57d993-2120x1414.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+   "headline": "This millennial founder found herself $500K in debt after starting a cleaning company at 19: ‘I felt trapped’ — she paid it off in eight years",
+   "summary": "After getting Student Maid out of the hole, leadership speaker and author Kristen Hadeed now helps bosses build stronger workplace cultures.",
+   "url": "https://fortune.com/2026/12/20/kristen-hadeed-500k-in-debt-after-starting-cleaning-company-at-19-felt-trapped-paid-off-in-8-years/",
+   "source": "Fortune",
+   "time": "Dec 20, 5:00 AM ET",
+   "publishedAt": "2026-12-20T10:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/1Kristen-Hadeed_Pink-Seated_Photo-Credit-Ling-Wang-Photography-e1797627740290.jpeg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -575,28 +598,6 @@
    "time": "Dec 20, 3:13 AM ET",
    "publishedAt": "2026-12-20T08:13:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2244497751-e1797545180332.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The super-rich have a stolen antiquities problem",
-   "summary": "Cambodia has spent a decade trying to bring its stolen gods home.",
-   "url": "https://fortune.com/2026/12/20/super-rich-antiquities-cambodia-looting/",
-   "source": "Fortune",
-   "time": "Dec 20, 3:00 AM ET",
-   "publishedAt": "2026-12-20T08:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/GettyImages-1241872636-e1794670847337.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Russia’s ‘everywhere war’ includes over 400 incidents in Europe this year. Now the U.S. thinks it’s behind the destruction of a vital explosives plant",
-   "summary": "\"Moscow is conducting a deliberate and sustained campaign of aggression against Europe (and the United States) across multiple domains, designed to meet its strategic ends without inviting a counterstrike.\"",
-   "url": "https://fortune.com/2026/12/19/russia-hybrid-war-grey-zone-attacks-europe-nato-ukraine-invasion-prva-iskra-serbia-explosives-plant/",
-   "source": "Fortune",
-   "time": "Dec 19, 6:55 PM ET",
-   "publishedAt": "2026-12-19T23:55:29.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2309072544-e1797719506800.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -667,35 +668,57 @@
   },
   {
    "cat": "viral",
-   "headline": "27 Products So Good, They’ll Earn A Permanent Spot In Your Home",
-   "summary": "Wine stain remover, hoodie hangers, a marshmallow comforter, and more things you'll want to make permanent members of your household.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jenae_sitzes/permanent-spot-in-home",
+   "headline": "Thinking About Drinking Less In 2027? These Alcohol-Free Alternatives Are Worth Knowing About",
+   "summary": "Who says alcohol-free has to mean boring?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/beccamonaghan/best-alcohol-free-drinks-2027",
    "source": "BuzzFeed",
-   "time": "Dec 20, 6:01 AM ET",
-   "publishedAt": "2026-12-20T11:01:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/19/thumb/56PqXOdXo.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 20, 6:34 AM ET",
+   "publishedAt": "2026-12-20T11:34:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/16/thumb/cggsDys8q.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"Write The Correct Contraction\": Adults Can't Even Get Halfway Through This Grammar Quiz Without \"Rage Quitting\"",
-   "summary": "Clause? Like...Santa Claus?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jeremyhayes/middle-school-grammar-quiz",
+   "headline": "39 Fashion Pieces From Amazon Our Readers Loved In 2026",
+   "summary": "This is the kind of yearly wrapped list we fashionistas look forward to.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/flaviacnunez/fashion-pieces-from-amazon-our-readers-loved-in-2026",
    "source": "BuzzFeed",
-   "time": "Dec 20, 6:01 AM ET",
-   "publishedAt": "2026-12-20T11:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/04/22/thumb/BBbZaXChM.jpg?crop=3000%3A2000%3B0%2C0",
+   "time": "Dec 20, 6:31 AM ET",
+   "publishedAt": "2026-12-20T11:31:05.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/03/03/thumb/Zs8lCMqml.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Let Me Guess Which Winter Symbol You Are Based On Your Snowy Vibes",
-   "summary": "It's called \"the most wonderful time of the year\" for a reason!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ellie4me/which-winter-symbol-are-you",
+   "headline": "Homeowners Are Sharing Their Best Home Upgrades, And They're Basically Describing My Dream House",
+   "summary": "\"I honestly don't know how people lived in our house for 50 years without this...\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/meganeliscomb/best-new-home-upgrades-fs2",
    "source": "BuzzFeed",
-   "time": "Dec 20, 5:51 AM ET",
-   "publishedAt": "2026-12-20T10:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/22/thumb/2yGF5J02w.jpg?crop=1245%3A830%3B2%2C0",
+   "time": "Dec 20, 6:31 AM ET",
+   "publishedAt": "2026-12-20T11:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-06/7/16/enhanced/f4f73e6f39ea/original-619-1717776503-2.jpg?crop=1243:829;0,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘I Genuinely Love It’: Remote Worker Reveals They’ve Stopped Putting in Extra Effort, and the Internet Weighs In",
+   "summary": "A Reddit user’s admission about barely working during the week has struck a chord with corporate employees. After more than four years at a major company, they say they no longer feel pressured to stay busy throughout…",
+   "url": "https://dailydot.com/employee-barely-works-corporate-job-reddit-confession/",
+   "source": "The Daily Dot",
+   "time": "Dec 20, 6:30 AM ET",
+   "publishedAt": "2026-12-20T11:30:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/reddit-employee-slacking-off-corporate-job-workplace-productivity.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Everyone Has A Perfect New Year's Resolution For Them Based On Their Dream Travel Destinations — What's Yours?",
+   "summary": "Who's ready for 2027? I am!!!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jbennett300/travel-around-the-world-and-find-out-what-your-focus-should-",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 6:21 AM ET",
+   "publishedAt": "2026-12-20T11:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/17/thumb/6JfsqEQpp.jpg?crop=3000%3A2000%3B0%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -708,17 +731,6 @@
    "publishedAt": "2026-12-20T10:35:19.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/Steam-Racer-game.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "34 Things Reviewers Said Were The Best Thing They Bought In 2026",
-   "summary": "Or the best thing they’ve ever purchased, as of 2026.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/maitlandquitmeyer/things-reviewers-call-best-buy-in-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 5:31 AM ET",
-   "publishedAt": "2026-12-20T10:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/P3Vo0l9MT.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -785,17 +797,6 @@
    "time": "Dec 19, 3:19 PM ET",
    "publishedAt": "2026-12-19T20:19:25.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/asmongold-room.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Viral trivia game pits strangers against each other to crown the world’s smartest country",
-   "summary": "Smartest Country, a viral browser quiz, matches you with a stranger for five questions, with every answer counting toward a world ranking of countries.",
-   "url": "https://www.dexerto.com/entertainment/viral-trivia-game-pits-strangers-against-each-other-to-crown-the-worlds-smartest-country-3438226/",
-   "source": "Dexerto",
-   "time": "Dec 19, 12:09 PM ET",
-   "publishedAt": "2026-12-19T17:09:48.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Flag-collage.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -1252,57 +1253,57 @@
   },
   {
    "cat": "sports",
-   "headline": "‘Kusal Mendis has not applied for NOC for PSL’: SLC frames policy to prevent last-minute player pullouts from leagues",
-   "summary": "Ahmedabad: Sri Lankan captain Kusal Mendis hit the headlines recently as he signed a three-year direct-signing agreement with Peshawar Zalmi for the Pakistan Super League (2027–2029), while withdrawing his name from…",
-   "url": "https://sports.yahoo.com/general/articles/kusal-mendis-not-applied-noc-110200798.html",
+   "headline": "What channel is Packers vs. Dolphins on today? Time, TV schedule to watch Week 15 game",
+   "summary": "How to watch the Packers vs. Dolphins in Week 15 action on Sunday, December 20.",
+   "url": "https://sports.yahoo.com/nfl/articles/channel-packers-vs-dolphins-today-113104031.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:02 AM ET",
-   "publishedAt": "2026-12-20T11:02:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/afefc43838acf486e16e27f0be9876ba.jpg",
+   "time": "Dec 20, 6:31 AM ET",
+   "publishedAt": "2026-12-20T11:31:04.000Z",
+   "image": "https://media.zenfs.com/en/green_bay_packers_wire_usa_today_sports_articles_327/07cf68cf60491e0a6ae6c8786d6c2577.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jamaal Charles discusses today's top NFL running backs",
-   "summary": "During his interview with @EdEastonJr, retired Kansas City Chiefs All-Pro Jamaal Charles discussed today's top NFL running backs",
-   "url": "https://sports.yahoo.com/nfl/articles/jamaal-charles-discusses-todays-top-110101663.html",
+   "headline": "ACC Roundup – Syracuse Was Special On Saturday As Ryan Moesch Dazzled",
+   "summary": "Ryan Moesch and the Orange woke up some ghosts of Syracuse Past.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/acc-roundup-syracuse-special-saturday-113100817.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:01 AM ET",
-   "publishedAt": "2026-12-20T11:01:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2795b273c69bcc78eff5dc0de8955379df4dbe92afa166f8299920d519a36f3c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkansas_city_chiefs_wire_usa_today_sports_articles_178%2Fbcb6be97f525dcf724864ed33c6c4927.jpg",
+   "time": "Dec 20, 6:31 AM ET",
+   "publishedAt": "2026-12-20T11:31:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/ff79d001c91f399201309faf31b1ce89.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“It Changes Hands” – Coco Gauff’s Ex-Coach Makes Bold Prediction About Elena Rybakina and Mirra Andreeva’s Rankings Ahead of Australian Open",
-   "summary": "Coco Gauff’s ex-coach Brad Gilbert believes Mirra Andreeva has a strong chance of overtaking Elena Rybakina to become the World No. 1 at the Australian Open.",
-   "url": "https://sports.yahoo.com/tennis/articles/changes-hands-coco-gauff-ex-110033286.html",
+   "headline": "Ravens' updated 53-man roster for Week 15 matchup against Steelers",
+   "summary": "An updated look at the Baltimore Ravens' 53-man roster by position and jersey number ahead of Sunday's AFC North matchup against Pittsburgh",
+   "url": "https://sports.yahoo.com/nfl/articles/ravens-updated-53-man-roster-113050598.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:00 AM ET",
-   "publishedAt": "2026-12-20T11:00:33.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/af6422458db43907d25bfa283a7c4306.png",
+   "time": "Dec 20, 6:30 AM ET",
+   "publishedAt": "2026-12-20T11:30:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3568c517261f1301b7eb3314c2055fbc625d698759c404ae8be70b79e86c20bc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbaltimore_ravens_wire_usa_today_sports_articles_532%2F849236d7dd6dd95b8cfa1b116aef4b35.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“The Dumbest Decision a Coach Could Possibly Make”: Former Michigan Analyst Rips Josh Heupel Over Costly CFP Gamble",
-   "summary": "Tennessee head coach Josh Heupel is facing criticism for a decision that contributed to the first-round playoff loss to Iowa. Tennessee trailed 16-7 late in the first half and had a chance to cut into Iowa’s lead.",
-   "url": "https://sports.yahoo.com/college-football/articles/dumbest-decision-coach-could-possibly-110016613.html",
+   "headline": "Boye Mafe continues to be a tremendous value signing for the Bengals",
+   "summary": "Mafe has a great case for being the top free agent signing of the year.",
+   "url": "https://sports.yahoo.com/nfl/articles/boye-mafe-continues-tremendous-value-113000892.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:00 AM ET",
-   "publishedAt": "2026-12-20T11:00:16.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/87e6bbd663b441028d0769914af9c002.jpg",
+   "time": "Dec 20, 6:30 AM ET",
+   "publishedAt": "2026-12-20T11:30:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/306c624d730c136b9591368537223597.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Cooper Flagg’s four word response on why he subbed out after scoring 48 points in Mavericks-Bulls",
-   "summary": "Dallas Mavericks forward Cooper Flagg was not chasing stats during his recent 48-point performance against the Chicago Bulls. The Mavericks picked up a 128-107 win over the Bulls, improving their record to 16-11 as…",
-   "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-four-word-response-110000150.html",
+   "headline": "Manchester United Women vs. Tottenham Women: game time, match thread and how to watch",
+   "summary": "Spurs have another opportunity for a historic win that will keep them in the top four.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/manchester-united-women-vs-tottenham-113000707.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:00 AM ET",
-   "publishedAt": "2026-12-20T11:00:00.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/a05a21b6ac51e62ece23e34b491e4e93.jpg",
+   "time": "Dec 20, 6:30 AM ET",
+   "publishedAt": "2026-12-20T11:30:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/c9e04df9be7f30e82956292da6e4fa1d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1336,8 +1337,7 @@
    "time": "Dec 20, 4:05 AM ET",
    "publishedAt": "2026-12-20T09:05:49.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/2026-12-20-nyj-vs-ari-prediction-1920x1080-1.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,371",
-   "change": "−1.56%",
+   "value": "$46,473",
+   "change": "−1.62%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,545",
-   "change": "−1.40%",
+   "value": "$1,551",
+   "change": "−1.09%",
    "dir": "down",
    "note": "24h"
   },
@@ -1430,17 +1430,17 @@
   }
  ],
  "ticker": [
+  "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
   "JD Vance booed and heckled at conservative conference in Arizona",
   "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
-  "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
   "Senate Passes Protect College Sports Act, Bill Heads To White House",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-  "How fire saved eight 5,000-year-old bread loaves from rotting away",
-  "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
-  "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
-  "Inflation, gas, stocks: These charts show the changes to the economy in 2026"
+  "Jordan executes three men over deadly church shooting",
+  "‘$100 From 1965 Is Now a Little Over 6 Million’: Wes Moss on Why Berkshire Is Beating the S&P 4-to-1 Without Buffett",
+  "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
+  "How fire saved eight 5,000-year-old bread loaves from rotting away"
  ]
 }
