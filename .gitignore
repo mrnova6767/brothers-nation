@@ -1,4 +1,6 @@
 node_modules/
+desktop/dist/
+desktop/icon.png
 # local-only files (not needed on GitHub)
 .claude/
 current-app/

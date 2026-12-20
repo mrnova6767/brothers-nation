@@ -179,7 +179,14 @@ addEventListener("beforeinstallprompt",e=>{e.preventDefault();installEvt=e});
 addEventListener("appinstalled",()=>{installEvt=null;$("install").hidden=true;say("Installed! Open Brothers Nation from your apps.")});
 // The button always shows (except inside the installed app). If the browser can't pop up its own
 // install box, the button explains how to install in that browser instead.
-$("install").hidden=standalone;
+// On a Windows computer the button downloads the real Brothers Nation app (an installer file).
+// On phones and other computers it installs the page as an app instead.
+const DOWNLOAD="https://github.com/mrnova6767/brothers-nation/releases/latest/download/Brothers-Nation-Setup.exe";
+let inApp=new URLSearchParams(location.search).has("app");
+try{if(inApp)sessionStorage.setItem("bn-app","1");else inApp=sessionStorage.getItem("bn-app")==="1"}catch(e){}
+const isWinPC=/Windows NT/.test(navigator.userAgent)&&!/Mobile|Android/i.test(navigator.userAgent);
+$("install").hidden=standalone||inApp;
+if(isWinPC)$("install").textContent="Download app";
 function installHelp(){
   const ua=navigator.userAgent;
   if(isIOS)return"On iPhone: open this page in Safari, tap the Share button (the square with an arrow), then choose “Add to Home Screen”.";
@@ -191,6 +198,10 @@ function installHelp(){
   return"On a Mac in Safari: click Share, then “Add to Dock”. In other browsers, open this page in Chrome and click Install app.";
 }
 $("install").onclick=async()=>{
+  if(isWinPC){
+    const a=document.createElement("a");a.href=DOWNLOAD;a.download="";document.body.append(a);a.click();a.remove();
+    say("Downloading Brothers-Nation-Setup.exe. When it finishes, open it from your Downloads to install. If Windows shows a blue “Windows protected your PC” box, click “More info”, then “Run anyway”. (Nothing downloading? Open this page in Chrome and click Download app again.)");
+    return}
   if(installEvt){installEvt.prompt();const r=await installEvt.userChoice.catch(()=>null);if(r?.outcome==="accepted")$("install").hidden=true;installEvt=null;return}
   if(/Claude\//.test(navigator.userAgent)){ // Claude's built-in browser can't install: hand over the link instead
     let copied=false;try{await navigator.clipboard.writeText(APP_URL);copied=true}catch(e){}

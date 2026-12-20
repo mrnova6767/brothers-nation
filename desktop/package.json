@@ -1,0 +1,30 @@
+{
+  "name": "brothers-nation-desktop",
+  "productName": "Brothers Nation",
+  "version": "2.0.0",
+  "description": "Brothers Nation news app for Windows",
+  "main": "main.js",
+  "author": "Brothers Nation",
+  "license": "UNLICENSED",
+  "private": true,
+  "build": {
+    "appId": "io.github.mrnova6767.brothersnation",
+    "productName": "Brothers Nation",
+    "electronVersion": "45.8.2",
+    "directories": { "output": "dist" },
+    "files": ["main.js", "offline.html", "icon.png"],
+    "win": {
+      "target": [{ "target": "nsis", "arch": ["x64"] }],
+      "icon": "icon.png"
+    },
+    "nsis": {
+      "oneClick": true,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Brothers Nation",
+      "artifactName": "Brothers-Nation-Setup.${ext}"
+    }
+  }
+}
