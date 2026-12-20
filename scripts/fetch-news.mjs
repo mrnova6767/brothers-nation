@@ -41,7 +41,7 @@ async function pool(list, limit, fn) {
 }
 
 // Download text, giving up after 10 s and never reading more than maxBytes.
-async function getText(url, { maxBytes = 3_000_000, accept = '*/*' } = {}) {
+async function getText(url, { maxBytes = 12_000_000, accept = '*/*' } = {}) {
   const res = await fetch(url, {
     headers: { 'User-Agent': UA, Accept: accept, 'Accept-Language': 'en-US,en;q=0.9' },
     redirect: 'follow',
