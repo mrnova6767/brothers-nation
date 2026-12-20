@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-20T10:38:56.605Z",
+ "updated": "2026-12-20T11:06:47.383Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "How fire saved eight 5,000-year-old bread loaves from rotting away",
+   "summary": "Eight charred loaves from Seyitömer Mound in Kütahya, Turkey, survived an Early Bronze Age fire and sit on display at the Kütahya museum, showing what a pantry looked like 5,000 years ago.",
+   "url": "https://www.foxnews.com/food-drink/how-fire-saved-eight-5000-year-old-bread-loaves-rotting-away",
+   "source": "Fox News",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:29.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/TURKEY-ANCIENT-CHARRED-BREAD-ARCHAEOLOGY-DISCOVERY-HISTORY-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
+   "summary": "Placing a GPS tracking device on a spouse's car can lead to criminal charges, with Texas and Florida cases carrying jail time and felony penalties.",
+   "url": "https://www.foxnews.com/us/spouses-face-criminal-charges-allegedly-secretly-tracking-partners-gps-devices",
+   "source": "Fox News",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Airtag-tracking.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "American Culture Quiz: Test yourself on retro revivals and holiday history",
@@ -22,17 +44,6 @@
    "publishedAt": "2026-12-20T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4032x3024+0+0/resize/4032x3024!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F82%2Fab%2F8f27a6524bfb9f0bc072a42420ae%2F3.jpeg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "5 analog gifts to get kids off screens this Christmas",
-   "summary": "The best screen-free gifts to give kids this year, including creative Crayola kids and analog communication finds, like landlines and walkie-talkies.",
-   "url": "https://www.foxnews.com/deals/screen-free-gifts-for-kids",
-   "source": "Fox News",
-   "time": "Dec 20, 5:00 AM ET",
-   "publishedAt": "2026-12-20T10:00:00.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/holiday-presents.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -91,17 +102,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
-   "summary": "Sen. Ted Cruz and Maria Cantwell's Protect College Sports Act adds a five-year eligibility framework and a $200 million catastrophic injury fund.",
-   "url": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature",
-   "source": "Fox News",
-   "time": "Dec 20, 2:21 AM ET",
-   "publishedAt": "2026-12-20T07:21:33.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/ted-cruz-maria-cantwell-senate-fox-news-002.jpeg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "4 charged in deadly campsite shooting of Florida State student",
    "summary": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
    "url": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
@@ -135,6 +135,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "Inflation, gas, stocks: These charts show the changes to the economy in 2026",
+   "summary": "Six charts show how the economy changed in 2026, from food prices jumping to AI's impacts on the stock market.",
+   "url": "https://www.wesh.com/article/how-the-economy-changed-in-2026-charts/74699207",
+   "source": "WESH 2",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/8ebe1766-dba0-4377-a6d5-3f6c06aa2c5d.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
    "summary": "The U.S. military says it killed four people in a lethal strike Saturday on a small boat in the Caribbean Sea, while a separate attack a day earlier on a vessel in the eastern Pacific Ocean left three survivors.",
    "url": "https://www.wesh.com/article/3-people-survive-us-military-strike-alleged-drug-smuggling-vessel/74750829",
@@ -154,17 +165,6 @@
    "time": "Dec 20, 5:26 AM ET",
    "publishedAt": "2026-12-20T10:26:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/5f2f81c6-ca87-46b2-939c-5875e7061567.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "US spy powers set for temporary extension as Congress gives final approval",
-   "summary": "The Senate early Sunday approved a short-term renewal of a divisive national security surveillance tool, known as FISA, sending a bill authorizing the program that supporters say is vital to preventing terrorism and…",
-   "url": "https://www.wesh.com/article/us-spy-powers-temporary-extension-congress-approval/74750998",
-   "source": "WESH 2",
-   "time": "Dec 20, 5:23 AM ET",
-   "publishedAt": "2026-12-20T10:23:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/495ce590-40a6-40c1-a437-c2975655057f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -268,6 +268,39 @@
   },
   {
    "cat": "politics",
+   "headline": "Minnesota prosecution of Pretti killing likely to spark legal battle with Trump administration",
+   "summary": "The Trump administration has signaled it will go headlong into a legal tug-of-war over whether Minnesota has the power to prosecute a federal immigration officer for allegedly killing Alex Pretti during the Trump…",
+   "url": "https://thehill.com/regulation/court-battles/6291586-trump-administration-pretti-killing-charge-battle/",
+   "source": "The Hill",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Minnesota_Beitsch-Brams_AP_EllenSchmidt.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Senate wraps up 2026 session with late-night votes to pass remaining Trump priorities",
+   "summary": "Senators voted through the night and into early Sunday morning to wrap up their work for the 119th Congress, passing several major bills and confirming a group of controversial nominees that were among President…",
+   "url": "https://thehill.com/homenews/6293119-senate-wraps-marathon-votes-trump-priorities/",
+   "source": "The Hill",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26336844012096-1-e1797754421395.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Harris faces uphill battle as she weighs 2028 comeback",
+   "summary": "Former Vice President Kamala Harris faces headwinds as she publicly mulls a third run for the White House. Just two years after she lost to President Trump in a historic 107-day campaign, Harris said this week that…",
+   "url": "https://thehill.com/homenews/campaign/6292091-harris-2028-comeback-polling-doubts/",
+   "source": "The Hill",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Harris_Mueller_AP_JillConnelly.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
    "summary": "Senate Republicans closed the 119th Congress as Democrats blocked the NDAA, breaking a 65-year streak and delaying a 6% service member pay bump.",
    "url": "https://www.foxnews.com/politics/senate-overnight-scramble-ends-historic-pentagon-setback-last-minute-wins-trump",
@@ -309,40 +342,6 @@
    "publishedAt": "2026-12-20T08:38:03.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142615453649-e1797753218929.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Senate passes bipartisan health care package",
-   "summary": "The Senate in an early Sunday morning vote passed bipartisan health legislation that boosts price transparency, protects physician pay and reforms the business practices of pharmacy middlemen, sending it to President…",
-   "url": "https://thehill.com/policy/healthcare/6282542-senate-passes-bipartisan-health-act/",
-   "source": "The Hill",
-   "time": "Dec 20, 3:19 AM ET",
-   "publishedAt": "2026-12-20T08:19:38.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_120926gn06_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Senate passes short-term FISA renewal measures",
-   "summary": "The Senate passes a House-brokered bill to renew the nation's warrantless spy powers in exchange for greater details about the Trump administration’s use of Justice Department settlement funds in one of the final votes…",
-   "url": "https://thehill.com/homenews/senate/6292052-senate-passes-fisa-702-renewal/",
-   "source": "The Hill",
-   "time": "Dec 20, 3:15 AM ET",
-   "publishedAt": "2026-12-20T08:15:19.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/raskinjamie_121626gn04_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Senate passes landmark college sports bill, sending it to Trump",
-   "summary": "The Senate voted early Sunday morning to pass the Protect College Sports Act, a landmark piece of legislation seeking to regulate the growing business of college sports. Senators voted 71-27 in favor of the…",
-   "url": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/",
-   "source": "The Hill",
-   "time": "Dec 20, 1:48 AM ET",
-   "publishedAt": "2026-12-20T06:48:14.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cruzted_091426gn02_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
   },
   {
    "cat": "politics",
@@ -403,6 +402,50 @@
   },
   {
    "cat": "world",
+   "headline": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+   "summary": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi…",
+   "url": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+   "source": "France 24",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:27.000Z",
+   "image": "https://s.france24.com/media/display/c4676d20-fc60-11f1-8eac-216aed18483f/w:1024/p:16x9/AFP-20180401-13J33X-v1-HighRes-ThailandMyanmarBangladeshRohingyaRefugee.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Jordan executes three men over deadly church shooting",
+   "summary": "They were executed alongside six others in what is the country's biggest mass execution in nearly a decade.",
+   "url": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 5:57 AM ET",
+   "publishedAt": "2026-12-20T10:57:22.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "The week in pictures: Trump's golden idol, Ukrainian POWs freed, Christmas in Lahore",
+   "summary": "From a golden statue of US President Donald Trump unveiled at the G20 summit in Miami to the funeral of Brazilian Indigenous Chief Raoni Metuktire to a prisoner of war exchange between Ukraine and Russia, FRANCE 24…",
+   "url": "https://www.france24.com/en/americas/20261220-the-week-in-pictures-trump-s-golden-idol-ukrainian-pows-freed-christmas-in-lahore",
+   "source": "France 24",
+   "time": "Dec 20, 5:49 AM ET",
+   "publishedAt": "2026-12-20T10:49:38.000Z",
+   "image": "https://s.france24.com/media/display/bfb43542-fac6-11f1-bf70-dda51d11c6f2/w:1024/p:16x9/AP26348504130174.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Pakistan and India summon diplomats over border incident",
+   "summary": "Islamabad rejects New Delhi’s claims of cross-border infiltration, claims Indian forces fired on an unarmed civilian.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/pakistan-and-india-summon-diplomats-over-border-incident?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 5:38 AM ET",
+   "publishedAt": "2026-12-20T10:38:22.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-05-14T171719Z_64379619_RC2CHEAZV0V3_RTRMADP_3_INDIA-PAKISTAN-1797760240.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Hezbollah supporters set for show of force in major Beirut rally",
    "summary": "Paul Hefel-James is live from Beirut.",
    "url": "https://www.france24.com/en/hezbollah-supporters-set-for-show-of-force-in-major-beirut-rally",
@@ -437,28 +480,6 @@
   },
   {
    "cat": "world",
-   "headline": "Hezbollah holds major rally in Beirut amid tensions with Lebanese government",
-   "summary": "Filippo Dionigi, senior politics lecturer at Bristol University specialised in the Middle East.",
-   "url": "https://www.france24.com/en/hezbollah-holds-major-rally-in-beirut-amid-tensions-with-lebanese-government",
-   "source": "France 24",
-   "time": "Dec 20, 5:17 AM ET",
-   "publishedAt": "2026-12-20T10:17:00.000Z",
-   "image": "https://s.france24.com/media/display/587bb28a-fc5e-11f1-a8bc-dda51d11c6f2/w:1024/p:16x9/2026-12-20T083929Z-1688839212-RC2KBPAW5PMG-RTRMADP-3-LEBANON-SECURITY-HEZBOLLAH.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-   "summary": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
-   "url": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
-   "source": "France 24",
-   "time": "Dec 20, 5:14 AM ET",
-   "publishedAt": "2026-12-20T10:14:56.000Z",
-   "image": "https://s.france24.com/media/display/30c724dc-fc53-11f1-8999-b345180e84f4/w:1024/p:16x9/EN-20261220-080831-081035-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Huge storm threatening Christmas travels in US East Coast: What to know",
    "summary": "Severe weather is sweeping across the United States, with the risk of travel disruptions over the holiday period.",
    "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
@@ -481,17 +502,6 @@
   },
   {
    "cat": "world",
-   "headline": "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
-   "summary": "Five years after a global campaign stalled evictions in East Jerusalem neighbourhood, the state and settlers are back.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/in-sheikh-jarrah-the-palestinians-uphill-battle-to-stay-is-never-over?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:38 AM ET",
-   "publishedAt": "2026-12-20T09:38:58.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s2-copy-1797751087.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Iran bans sale of GTA 6 over violence and nudity",
    "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
    "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
@@ -509,7 +519,7 @@
    "source": "BBC News",
    "time": "Dec 20, 4:24 AM ET",
    "publishedAt": "2026-12-20T09:24:29.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/142f/live/e27483b0-fc61-11f1-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -521,17 +531,6 @@
    "time": "Dec 20, 3:42 AM ET",
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Serbia seeks international help in explosives blast probe",
-   "summary": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
-   "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
-   "source": "CBS News",
-   "time": "Dec 20, 1:37 AM ET",
-   "publishedAt": "2026-12-20T06:37:04.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/beff54d9-9b8c-4b1f-bc3f-a0772004137d/thumbnail/1200x630/8453a3c967a1c3451788110ebdecc201/gettyimages-2309072295.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
@@ -554,17 +553,6 @@
    "time": "Dec 20, 4:26 AM ET",
    "publishedAt": "2026-12-20T09:26:01.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fcb3e3ee7cc459b18d7ca762c9d13f0b1be57d993-2120x1414.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Stop Expecting an Average Year From the S&P 500",
-   "summary": "Monster rallies and painful losses are both normal for stocks, and knowing this could help investors stay the course.",
-   "url": "https://www.fool.com/investing/2026/12/20/stop-expecting-an-average-year-from-the-s-and-p-500/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 4:00 AM ET",
-   "publishedAt": "2026-12-20T09:00:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77bd33c1fe89fc60e72fc5ac20792353cda86b3e-4500x3000.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
@@ -667,6 +655,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
+   "cat": "money",
+   "headline": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+   "summary": "Friendship expert Anna Goldfarb shares her best advice for how to navigate complicated feelings about your friend's successes.",
+   "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+   "source": "CNBC",
+   "time": "Dec 19, 10:30 AM ET",
+   "publishedAt": "2026-12-19T15:30:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108574638-1797607308310-gettyimages-2203575344-rjtls033d.jpeg?v=1797607410&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "27 Products So Good, They’ll Earn A Permanent Spot In Your Home",
+   "summary": "Wine stain remover, hoodie hangers, a marshmallow comforter, and more things you'll want to make permanent members of your household.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jenae_sitzes/permanent-spot-in-home",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 6:01 AM ET",
+   "publishedAt": "2026-12-20T11:01:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/19/thumb/56PqXOdXo.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"Write The Correct Contraction\": Adults Can't Even Get Halfway Through This Grammar Quiz Without \"Rage Quitting\"",
+   "summary": "Clause? Like...Santa Claus?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jeremyhayes/middle-school-grammar-quiz",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 6:01 AM ET",
+   "publishedAt": "2026-12-20T11:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/04/22/thumb/BBbZaXChM.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Let Me Guess Which Winter Symbol You Are Based On Your Snowy Vibes",
+   "summary": "It's called \"the most wonderful time of the year\" for a reason!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/ellie4me/which-winter-symbol-are-you",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 5:51 AM ET",
+   "publishedAt": "2026-12-20T10:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/22/thumb/2yGF5J02w.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
    "cat": "viral",
    "headline": "Indie dev quitting games after ChatGPT used to clone his game in 20 minutes",
    "summary": "Rozz Games says he’ll quit game development after SPGP Super Polygon Grand Prix was cloned using ChatGPT and posted on GitHub for free.",
@@ -685,29 +717,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 5:31 AM ET",
    "publishedAt": "2026-12-20T10:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/p5cC4Fvq6.jpg?crop=2987%3A1991%3B7%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"We Lost Our Job On Our Wedding Day\": Women Are Revealing The Rights They Were Denied Decades Ago...Just For Being A WOMAN, And I Don't Think We All Realize How Far We've Come…",
-   "summary": "\"The '50s were a politically driven time to 'put women in their place.' History has a nasty way of repeating itself. VOTE.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jennifer_mcphee/women-share-how-oppressive-life-was-before-1980s",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 5:31 AM ET",
-   "publishedAt": "2026-12-20T10:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/16/thumb/EVThmULVK.jpg?crop=1244%3A829%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "30 Flight Attendant-Approved Items That’ll Upgrade Your Next Trip",
-   "summary": "Take it from the pros: your next flight is about to be a whole lot smoother.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/lily_burrill/flight-attendant-approved-items-upgrade-next-trip",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 5:01 AM ET",
-   "publishedAt": "2026-12-20T10:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/18/thumb/8BNTQHh4r.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/P3Vo0l9MT.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -753,17 +763,6 @@
    "publishedAt": "2026-12-20T10:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/03UKNqsyj5VhpvWcc2RTOSa/hero-image.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "32 Korean Beauty Products That'll Earn A Permanent Place In Your Routine In 2027",
-   "summary": "Between a viral cushion foundation, a lip oil you'll want in every purse, and glow-boosting toner, your current beauty lineup is about to have some serious competition.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/amberusher/korean-beauty-products-for-your-2027-routine",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 4:31 AM ET",
-   "publishedAt": "2026-12-20T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/kyr4sHfCa.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -1044,6 +1043,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Celine Dion Shares Rare Family Photo With 3 Sons in Honor of Late Husband",
+   "summary": "Céline Dion has commemorated what would have been her 32nd wedding anniversary to her late husband, René Angélil, in a truly powerful way. The “Where Does My Heart Beat Now” singer, 58, shared a rare family photo with…",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/celine-dion-shares-rare-family-photo-with-3-sons/",
+   "source": "Us Weekly",
+   "time": "Dec 19, 11:59 PM ET",
+   "publishedAt": "2026-12-20T04:59:13.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-73424506-Celine-Dion-Shares-Rare-Family-Photo-With-3-Sons-Rene-Angelil-e1797741710785.jpg?crop=0px%2C98px%2C1367px%2C773px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Alyssa Milano Shares 'No Makeup, No Filter' Selfie for 54th Birthday",
    "summary": "Charmed alum Alyssa Milano is keeping it natural for her 54th birthday. The TV actress-turned-documentary producer celebrated her milestone birthday on Saturday, December 19, by sharing a totally makeup and filter-free…",
    "url": "https://www.usmagazine.com/celebrity-body/news/alyssa-milano-shares-no-makeup-no-filter-selfie/",
@@ -1107,17 +1117,6 @@
    "publishedAt": "2026-12-20T01:27:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261219/48abf76c-e16d-42e0-8ad5-17a1e16c9315_1797729669.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lily Collins no-shows ‘Emily in Paris’ event after learning JD Vance would attend",
-   "summary": "According to Vanity Fair, Collins, 37, was expected to appear at French Ambassador Aurélien Lechevallier's residence in Washington, D.C., for a short conversation about the popular Netflix series.",
-   "url": "https://pagesix.com/2026/12/19/media/lily-collins-no-shows-emily-in-paris-event-after-learning-jd-vance-would-attend/",
-   "source": "Page Six",
-   "time": "Dec 19, 8:25 PM ET",
-   "publishedAt": "2026-12-20T01:25:29.000Z",
-   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fparis-france-actress-lily-collins-152315374.jpg?w%3D732",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1253,57 +1252,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Bills’ Dion Dawkins gets brutally honest on sealing AFC East crown – ‘Don’t mean nothing’",
-   "summary": "The Buffalo Bills have secured another AFC East championship, but not everyone in the locker room is treating the achievement as a reason to celebrate. For veteran offensive tackle Dion Dawkins, winning the division is…",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-dion-dawkins-gets-brutally-103038543.html",
+   "headline": "‘Kusal Mendis has not applied for NOC for PSL’: SLC frames policy to prevent last-minute player pullouts from leagues",
+   "summary": "Ahmedabad: Sri Lankan captain Kusal Mendis hit the headlines recently as he signed a three-year direct-signing agreement with Peshawar Zalmi for the Pakistan Super League (2027–2029), while withdrawing his name from…",
+   "url": "https://sports.yahoo.com/general/articles/kusal-mendis-not-applied-noc-110200798.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:30 AM ET",
-   "publishedAt": "2026-12-20T10:30:38.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/b44f6db0be00dfd0058199237426e9cd.jpg_up.jpg",
+   "time": "Dec 20, 6:02 AM ET",
+   "publishedAt": "2026-12-20T11:02:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/afefc43838acf486e16e27f0be9876ba.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Tribe hits Jersey record in Italy World Cup qualifier win",
-   "summary": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
-   "url": "https://sports.yahoo.com/cricket/articles/tribe-hits-jersey-record-italy-101440442.html",
+   "headline": "Jamaal Charles discusses today's top NFL running backs",
+   "summary": "During his interview with @EdEastonJr, retired Kansas City Chiefs All-Pro Jamaal Charles discussed today's top NFL running backs",
+   "url": "https://sports.yahoo.com/nfl/articles/jamaal-charles-discusses-todays-top-110101663.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:30 AM ET",
-   "publishedAt": "2026-12-20T10:30:08.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/ad813280582c173880376afc1ca7cc27.jpg",
+   "time": "Dec 20, 6:01 AM ET",
+   "publishedAt": "2026-12-20T11:01:01.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2795b273c69bcc78eff5dc0de8955379df4dbe92afa166f8299920d519a36f3c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkansas_city_chiefs_wire_usa_today_sports_articles_178%2Fbcb6be97f525dcf724864ed33c6c4927.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Where to watch Journeymen Collegiate Duals: Channel, live stream, time, schedule for Penn State wrestling and more",
-   "summary": "The top-ranked Nittany Lions lead a six-team field for a full day of wrestling. Here's when and where to tune in.",
-   "url": "https://sports.yahoo.com/wrestling/articles/where-watch-journeymen-collegiate-duals-103001574.html",
+   "headline": "“It Changes Hands” – Coco Gauff’s Ex-Coach Makes Bold Prediction About Elena Rybakina and Mirra Andreeva’s Rankings Ahead of Australian Open",
+   "summary": "Coco Gauff’s ex-coach Brad Gilbert believes Mirra Andreeva has a strong chance of overtaking Elena Rybakina to become the World No. 1 at the Australian Open.",
+   "url": "https://sports.yahoo.com/tennis/articles/changes-hands-coco-gauff-ex-110033286.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:30 AM ET",
-   "publishedAt": "2026-12-20T10:30:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/39d8095fbbe212ab55bde3239c6ac4dc",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:33.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/af6422458db43907d25bfa283a7c4306.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Barcelona megastar to spend Christmas holidays in Dubai with club physiotherapist",
-   "summary": "Lamine Yamal will spend the Christmas break in Dubai, but his time away from Barcelona will include a carefully managed recovery programme.According to Mundo Deportivo, the 19-year-old will travel to ...",
-   "url": "https://sports.yahoo.com/soccer/articles/barcelona-megastar-spend-christmas-holidays-103000795.html",
+   "headline": "“The Dumbest Decision a Coach Could Possibly Make”: Former Michigan Analyst Rips Josh Heupel Over Costly CFP Gamble",
+   "summary": "Tennessee head coach Josh Heupel is facing criticism for a decision that contributed to the first-round playoff loss to Iowa. Tennessee trailed 16-7 late in the first half and had a chance to cut into Iowa’s lead.",
+   "url": "https://sports.yahoo.com/college-football/articles/dumbest-decision-coach-could-possibly-110016613.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:30 AM ET",
-   "publishedAt": "2026-12-20T10:30:00.000Z",
-   "image": "https://media.zenfs.com/en/barca_universal_articles_732/287b2a402a7ae26833965e2f09bf5675.jpg",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:16.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/87e6bbd663b441028d0769914af9c002.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Tennessee’s Braylon Staley shares moment with his father after major mistake in CFP loss to Iowa",
-   "summary": "Tennessee Volunteers WR Braylon Staley was embracing his father on the field after dropping a catch that led to their CFP elimination with a 25-24 loss to the Iowa Hawkeyes. Staley could have sealed a first-round win…",
-   "url": "https://sports.yahoo.com/college-football/articles/tennessee-braylon-staley-shares-moment-103000995.html",
+   "headline": "Cooper Flagg’s four word response on why he subbed out after scoring 48 points in Mavericks-Bulls",
+   "summary": "Dallas Mavericks forward Cooper Flagg was not chasing stats during his recent 48-point performance against the Chicago Bulls. The Mavericks picked up a 128-107 win over the Bulls, improving their record to 16-11 as…",
+   "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-four-word-response-110000150.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 5:30 AM ET",
-   "publishedAt": "2026-12-20T10:30:00.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/403e914bebf27818820a0fc69ccc66ea.jpg",
+   "time": "Dec 20, 6:00 AM ET",
+   "publishedAt": "2026-12-20T11:00:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/a05a21b6ac51e62ece23e34b491e4e93.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1349,7 +1348,8 @@
    "time": "Dec 20, 3:14 AM ET",
    "publishedAt": "2026-12-20T08:14:42.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/09/gettyimages-2294819569-2-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,323",
-   "change": "−1.38%",
+   "value": "$46,371",
+   "change": "−1.56%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,550",
-   "change": "−0.88%",
+   "value": "$1,545",
+   "change": "−1.40%",
    "dir": "down",
    "note": "24h"
   },
@@ -1433,14 +1433,14 @@
   "JD Vance booed and heckled at conservative conference in Arizona",
   "US military kills 4 in strike on alleged drug boat in Caribbean while 3 survive in eastern Pacific",
   "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
-  "Senate passes landmark college sports bill, sending it to Trump",
+  "Senate Passes Protect College Sports Act, Bill Heads To White House",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
-  "Hezbollah supporters set for show of force in major Beirut rally",
-  "US spy powers set for temporary extension as Congress gives final approval",
-  "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
-  "Huge storm threatening Christmas travels in US East Coast: What to know"
+  "How fire saved eight 5,000-year-old bread loaves from rotting away",
+  "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+  "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
+  "Inflation, gas, stocks: These charts show the changes to the economy in 2026"
  ]
 }
