@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:34:18.749Z",
+ "updated": "2026-12-20T09:35:57.767Z",
  "items": [
   {
    "cat": "breaking",
@@ -403,6 +403,17 @@
   },
   {
    "cat": "world",
+   "headline": "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+   "summary": "Khazeen gas company attacked hours after Houthis warned they would target Saudi Red Sea ports.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 4:24 AM ET",
+   "publishedAt": "2026-12-20T09:24:33.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-09T091644Z_863798629_RC264PAES8MB_RTRMADP_3_IRAN-CRISIS-SAUDI-YEMEN-1797754792.jpg?resize=1920%2C1319",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
    "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
    "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
@@ -411,6 +422,17 @@
    "publishedAt": "2026-12-20T09:24:29.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f49/live/02e01730-fc36-11f1-a04b-0790bf298aef.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Belgian students protest police brutality and tuition fees",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/belgian-students-protest-police-brutality-and-tuition-fees?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 4:20 AM ET",
+   "publishedAt": "2026-12-20T09:20:18.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/belgium-protests-horizontal-thumb-1797758342.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -447,18 +469,6 @@
   },
   {
    "cat": "world",
-   "headline": "Cyberattack hits Australia’s Home Affairs Department",
-   "summary": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
-   "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:04 AM ET",
-   "publishedAt": "2026-12-20T09:04:55.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/06/2026-05-28T100002Z_1135925787_RC28ILAQV7NQ_RTRMADP_3_USA-MILITARY-SURVEILLANCE-1782183365.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Romania accuses Russia of attacking its ships, shoots down drone",
    "summary": "Romania shot down a drone in NATO airspace on Saturday, and accused Russia of carrying out Friday's attacks on 3 of its ships.",
    "url": "https://www.cbsnews.com/news/romania-russia-drone-ship-f16-interception-nato-war/",
@@ -466,7 +476,8 @@
    "time": "Dec 20, 3:42 AM ET",
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -489,17 +500,6 @@
    "publishedAt": "2026-12-20T08:11:49.000Z",
    "image": "https://s.france24.com/media/display/6bb7e6d0-fc49-11f1-9cfc-c96e65c7c051/w:1024/p:16x9/EN-20261220-073809-074013-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "British universities can no longer take international students for granted",
-   "summary": "The United Kingdom can no longer rely solely on its historical reputation to attract international students.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/20/british-universities-can-no-longer-take-international-students-for-granted?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 2:47 AM ET",
-   "publishedAt": "2026-12-20T07:47:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27784c-1797748812.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -674,8 +674,41 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 4:31 AM ET",
    "publishedAt": "2026-12-20T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/L2DibbDJl.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/Gw4nQIHpEw.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The 19 best last-minute tech deals in Amazons Super Sunday sale that will arrive in time for Christmas",
+   "summary": "The best last-minute Christmas tech deals include discounts on a Nintendo Switch 2 bundle, Sony headphones, and a color e-reader.",
+   "url": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-sunday-tech-deals-2026",
+   "source": "Mashable",
+   "time": "Dec 20, 4:07 AM ET",
+   "publishedAt": "2026-12-20T09:07:36.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03Mquvfcx2pkI6K3BBpBxDK/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The best Apple deals in Amazons Super Sunday sale: AirPods, Apple Watches, and more with fast delivery",
+   "summary": "Best deals in Amazon's last-minute Christmas sale. Save $45 on AirPods, $500 on a MacBook, and $150 on an iPad.",
+   "url": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-sunday-apple-deals-2026",
+   "source": "Mashable",
+   "time": "Dec 20, 4:06 AM ET",
+   "publishedAt": "2026-12-20T09:06:38.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01odxwiTd3LVTz6BQXCUxM1/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "50+ last-minute Amazon Super Sunday deals on Apple, Kindles, streaming, and more",
+   "summary": "We found over 50 great deals at Amazon that arrive before Christmas. Shop AirPods, Kindle e-readers, and Amazon Echo devices.",
+   "url": "https://mashable.com/tech/best-last-minute-christmas-amazon-super-sundayy-deals-2026-clone",
+   "source": "Mashable",
+   "time": "Dec 20, 4:05 AM ET",
+   "publishedAt": "2026-12-20T09:05:23.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00xsOOMFeGDzFwIC2Mk9zuO/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -687,6 +720,17 @@
    "publishedAt": "2026-12-20T09:00:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/16/17/thumb/_w7LXEWto.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "How to watch Deportivo vs. Real Madrid online for free",
+   "summary": "How to watch La Liga for free. Live stream Deportivo vs. Real Madrid in La Liga for free from anywhere in the world.",
+   "url": "https://mashable.com/entertainment/deportivo-real-madrid-la-liga-2026-live-stream-for-free",
+   "source": "Mashable",
+   "time": "Dec 20, 4:00 AM ET",
+   "publishedAt": "2026-12-20T09:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00gqmDyib9Jyr61JHdXp5EO/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -754,50 +798,6 @@
    "publishedAt": "2026-12-19T16:29:11.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/19/Dima-CS2-operation.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "TikToker’s Test Results Nearly Ended Her Relationship During Pregnancy: ‘Is that his character?’",
-   "summary": "A TikTok creator says a positive chlamydia test result late in her pregnancy nearly destroyed her relationship. She initially accused her partner of cheating, but her mother insisted on another test. Both follow-up…",
-   "url": "https://dailydot.com/pregnant-woman-false-positive-test-36-weeks/",
-   "source": "The Daily Dot",
-   "time": "Dec 19, 8:36 AM ET",
-   "publishedAt": "2026-12-19T13:36:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/maranda-tiktok-pregnancy-false-positive-test-36-weeks.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Teenager Says Her Online Boyfriend Died in a Car Crash, but One Detail Doesn’t Add Up",
-   "summary": "A teenager believed her online boyfriend had died after someone claiming to be a paramedic delivered the news. But inconsistencies involving the crash, the hospital and the stranger’s messages soon made her question…",
-   "url": "https://dailydot.com/teen-online-boyfriend-fake-car-crash-death-paramedic/",
-   "source": "The Daily Dot",
-   "time": "Dec 19, 8:15 AM ET",
-   "publishedAt": "2026-12-19T13:15:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/teen-online-boyfriend-fake-death-reddit-car-crash.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Woman Suspects Babysitter Has Feelings for Her Husband, Then She Uncovers His Alleged Plan",
-   "summary": "A woman said her 19-year-old babysitter uncovered disturbing messages involving her husband and a mysterious woman he was talking to. She initially suspected the teenager had feelings for him. Instead, the babysitter’s…",
-   "url": "https://dailydot.com/babysitter-warns-mom-husband-alleged-plan-anniversary-trip/",
-   "source": "The Daily Dot",
-   "time": "Dec 19, 7:45 AM ET",
-   "publishedAt": "2026-12-19T12:45:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/babysitter-warns-mom-husband-alleged-plan-tiktok-storytime.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Bride’s Child-Free Wedding Becomes a Family Dispute After Sister Announces Pregnancy",
-   "summary": "A bride planned a child-free wedding years before her sister announced she was expecting. When relatives began assuming the baby would be allowed to attend, the bride faced herself in an uncomfortable family…",
-   "url": "https://dailydot.com/bride-child-free-wedding-sister-baby-reddit-debate/",
-   "source": "The Daily Dot",
-   "time": "Dec 19, 7:00 AM ET",
-   "publishedAt": "2026-12-19T12:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/bride-child-free-wedding-sister-baby-reddit-debate.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,472",
-   "change": "−1.09%",
+   "value": "$46,488",
+   "change": "−1.01%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,550",
-   "change": "−1.02%",
+   "value": "$1,551",
+   "change": "−0.94%",
    "dir": "down",
    "note": "24h"
   },
@@ -1432,15 +1432,15 @@
  "ticker": [
   "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
   "New Zealand declare to set up thrilling finish v Australia",
-  "Cyberattack hits Australia’s Home Affairs Department",
+  "Romania accuses Russia of attacking its ships, shoots down drone",
   "Senate passes landmark college sports bill, sending it to Trump",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+  "Saudi-led coalition says Houthi drone hits Jeddah gas facility",
+  "Belgian students protest police brutality and tuition fees",
   "Wawrinka bids farewell to tennis in doubles exhibition with Federer",
-  "Cody Gakpo hits brace as Liverpool return to winning ways against Spurs",
-  "Rhetoric vs reality: Israel’s new PR offensive",
-  "Stop Expecting an Average Year From the S&P 500"
+  "Cody Gakpo hits brace as Liverpool return to winning ways against Spurs"
  ]
 }
