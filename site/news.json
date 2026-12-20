@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20T09:48:58.701Z",
+ "updated": "2026-12-20T09:56:52.977Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
+   "summary": "Eric Peppers, 20, was getting treated for gunshot wounds at Grady Memorial Hospital when he was able to escape police custody, authorities said.",
+   "url": "https://abcnews.com/US/manhunt-underway-murder-suspect-escaped-hospital-scrubs-police/story?id=139045008",
+   "source": "ABC News",
+   "time": "Dec 20, 4:50 AM ET",
+   "publishedAt": "2026-12-20T09:50:31.000Z",
+   "image": "https://s.abcnews.com/images/US/eric-peppers-ht-jt-261218_1797623317833_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "New Zealand declare to set up thrilling finish v Australia",
@@ -124,24 +135,13 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "WATCH: Toys you can still order in time for Christmas",
-   "summary": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
-   "url": "https://abcnews.com/video/139059735/",
-   "source": "ABC News",
-   "time": "Dec 19, 8:46 PM ET",
-   "publishedAt": "2026-12-20T01:46:38.000Z",
-   "image": "https://s.abcnews.com/images/GMA/261219_gma_mushro_toy1_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
    "cat": "orlando",
    "headline": "Senate confirms more than 100 Trump nominees",
    "summary": "Republicans are trying to fill as many positions as possible before they lose power at the beginning of next year.",
    "url": "https://www.wesh.com/article/senate-confirms-more-than-100-trump-nominees/74751673",
    "source": "WESH 2",
-   "time": "Dec 20, 1:26 AM ET",
-   "publishedAt": "2026-12-20T06:26:00.000Z",
+   "time": "Dec 20, 4:50 AM ET",
+   "publishedAt": "2026-12-20T09:50:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/3f56a28b-a64c-4711-98fd-344032c641ec.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
@@ -498,8 +498,7 @@
    "time": "Dec 20, 3:42 AM ET",
    "publishedAt": "2026-12-20T08:42:31.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/20/6ac82059-92e6-4552-9eef-c607aec60b97/thumbnail/1200x630/61268ac301304477c9ef7dedbcec4b69/screenshot-2026-12-20-at-08-24-29.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -555,6 +554,17 @@
    "publishedAt": "2026-12-20T09:00:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F77bd33c1fe89fc60e72fc5ac20792353cda86b3e-4500x3000.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Meet the 24-year-old who left Goldman Sachs and now teaches AI to middle-aged professionals—and is bringing in over $5 million this year",
+   "summary": "Nate Herk grew a 490,000 community of AI builders and is now charging $6,000 for a course that can certify inspiring AI consultants.",
+   "url": "https://fortune.com/2026/12/20/gen-z-founder-left-goldman-sachs-to-teach-ai-consulting/",
+   "source": "Fortune",
+   "time": "Dec 20, 4:00 AM ET",
+   "publishedAt": "2026-12-20T09:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/1000070298.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -624,17 +634,6 @@
   },
   {
    "cat": "money",
-   "headline": "Even central bankers are urging people to have enough cash handy as the financial sector faces mounting risks from AI-fueled cyberattacks",
-   "summary": "“The reality is there are probably going to be some more incidents. There are going to be outages, and so people should make sure they’re prepared for that.”",
-   "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
-   "source": "Fortune",
-   "time": "Dec 19, 5:04 PM ET",
-   "publishedAt": "2026-12-19T22:04:59.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2243988892-e1797713244545.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "summary": "“He’s promised to pay me back in full by the end of March.”",
    "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -674,7 +673,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 4:31 AM ET",
    "publishedAt": "2026-12-20T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/Gw4nQIHpEw.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/15/thumb/xaYyJpFN3.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -751,7 +750,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 3:01 AM ET",
    "publishedAt": "2026-12-20T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/SgTtSYKTd.jpg?crop=2988%3A1992%3B6%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/v9re8MrAN.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1253,58 +1252,59 @@
   },
   {
    "cat": "sports",
-   "headline": "India captain Shubman Gill confirms Test regulars will miss Zimbabwe ODI series",
-   "summary": "India's Test and ODI captain Shubman Gill confirmed that the team’s Test regulars will not be available for the home ODI series against Zimbabwe starting in January, as they would be busy with a preparatory camp for…",
-   "url": "https://sports.yahoo.com/cricket/articles/india-captain-shubman-gill-confirms-094300811.html",
+   "headline": "Vijay Hazare Trophy: SKY returns, but asks Sarfaraz Khan to continue as Mumbai captain",
+   "summary": "Ahmedabad: Prolific first-class batter Sarfaraz Khan will continue to lead Mumbai in the ongoing Vijay Hazare Trophy even after India's 2026 T20 World Cup-winning captain Suryakumar Yadav has joined the team in…",
+   "url": "https://sports.yahoo.com/cricket/articles/vijay-hazare-trophy-sky-returns-095100537.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:43 AM ET",
-   "publishedAt": "2026-12-20T09:43:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/4e8cf54cc2b698b10db93c1c4a479450.jpg",
+   "time": "Dec 20, 4:51 AM ET",
+   "publishedAt": "2026-12-20T09:51:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/3a673e8d478d09b1dc415f0fd20705fe.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Texas Tech’s Joey McGuire explains costly call that resulted in INT late vs. Miami",
-   "summary": "Texas Tech lost the bulk of its elite defense to the 2026 NFL Draft, got embroiled in a tense standoff with the NCAA following the Brendan Sorsby gambling scandal, got into another one after Thomas Castellanos was…",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-tech-joey-mcguire-explains-093739917.html",
+   "headline": "VAR audio of Barcelona defender’s red card against Real Sociedad released: ‘There was excessive force’",
+   "summary": "The VAR conversation behind Gerard Martin’s dismissal during Barcelona’s 3-0 victory over Real Sociedad has revealed how referee Francisco Jose Hernandez Maeso reached his decision after initially...",
+   "url": "https://sports.yahoo.com/soccer/articles/var-audio-barcelona-defender-red-095000603.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:37 AM ET",
-   "publishedAt": "2026-12-20T09:37:39.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/411623c64f68558b9463f681443c8834.jpg_up.jpg",
+   "time": "Dec 20, 4:50 AM ET",
+   "publishedAt": "2026-12-20T09:50:00.000Z",
+   "image": "https://media.zenfs.com/en/barca_universal_articles_732/79ff3a0618568ec0cb754330248f85d8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "‘We Had To Be At Our Best’: Leam Richardson On Foxes Win",
-   "summary": "The Royals put in an excellent display to see off fellow promotion hopefuls Leicester City.",
-   "url": "https://sports.yahoo.com/soccer/articles/had-best-leam-richardson-foxes-093625293.html",
+   "headline": "Bucky Irving receives Buccaneers support as insider shares latest update on his well-being",
+   "summary": "Bucky Irving’s future with the Tampa Bay Buccaneers remains uncertain after an insider provided a fresh update on the running back’s emotional well-being and the support he is receiving from the organisation. The…",
+   "url": "https://sports.yahoo.com/nfl/articles/bucky-irving-receives-buccaneers-support-094616763.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:36 AM ET",
-   "publishedAt": "2026-12-20T09:36:25.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fc7e6331a33a60478f4ba3dba2aad5d4.jpg",
+   "time": "Dec 20, 4:46 AM ET",
+   "publishedAt": "2026-12-20T09:46:16.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/df1ff9c53db72e7bafbec7d19b2042eb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Matheus Cunha admits Man Utd relegation fears as Mauricio Pochettino's side 'lost their footing' and 'forgot' club identity in horror season",
-   "summary": "Manchester United forward Matheus Cunha has confessed that the genuine threat of relegation is weighing heavily on the dressing room at Old Trafford. With the Red Devils languishing in 19th place, the Brazilian…",
-   "url": "https://sports.yahoo.com/soccer/articles/matheus-cunha-admits-man-utd-093542510.html",
+   "headline": "Detroit Lions make series of Saturday roster moves before Vikings game",
+   "summary": "Ahead of its Week 15 game at the Minnesota Vikings, the Detroit Lions made a series of Saturday roster moves.",
+   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-series-saturday-roster-094605611.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:35 AM ET",
-   "publishedAt": "2026-12-20T09:35:42.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/cd1a781bfe6017df751c5916d1f868ae.jpg",
+   "time": "Dec 20, 4:46 AM ET",
+   "publishedAt": "2026-12-20T09:46:05.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/7d1b703686868a627ef56245b2e259d405ede353ae0f4af50902030f54aa4a31/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_lines_wire_usa_today_sports_articles_856%2F50cb34332572720240a9aaa29d5e5068.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Snap judgments, Super 25 results from weekend in high school basketball",
-   "summary": "",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/snap-judgments-super-25-results-093526879.html",
+   "headline": "Dodgers, other MLB teams can no longer wear special Pride Night uniforms, commissioner's memo says",
+   "summary": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations.",
+   "url": "https://sports.yahoo.com/mlb/articles/dodgers-other-mlb-teams-no-094534761.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 4:35 AM ET",
-   "publishedAt": "2026-12-20T09:35:26.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/943b718d2897d6a91d545c4b5b00c929dd52adf60c26fe296ef7c54328b2346c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findystar-the-indianapolis-star%2F3c373da53ca9891fba3cdb28c2ee05fc.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "time": "Dec 20, 4:45 AM ET",
+   "publishedAt": "2026-12-20T09:45:34.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/d78762c6249d2dd245250eba4cfb191218c485e0e7d10b3e3eac177480f1d363/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkabc_articles_995%2F8dd83f05d02df4825aa6d3d76adb1f7f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1409,15 +1409,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,496",
-   "change": "−0.98%",
+   "value": "$46,494",
+   "change": "−1.14%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
    "value": "$1,550",
-   "change": "−0.93%",
+   "change": "−1.10%",
    "dir": "down",
    "note": "24h"
   },
@@ -1430,17 +1430,17 @@
   }
  ],
  "ticker": [
+  "Dodgers, other MLB teams can no longer wear special Pride Night uniforms, commissioner's memo says",
   "Jets vs. Cardinals Prediction, Odds, Pick For NFL Week 15",
   "New Zealand declare to set up thrilling finish v Australia",
-  "Romania accuses Russia of attacking its ships, shoots down drone",
   "Senate passes landmark college sports bill, sending it to Trump",
   "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
   "Bucks lose two first-round picks and face $64-million cap hit over Gary Trent Jr. deal",
   "Thousands of anti-government protesters rally in Tel Aviv",
   "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+  "Murder suspect detained after escape from hospital in scrubs, law enforcement says",
   "In Sheikh Jarrah, the Palestinians’ uphill battle to stay is never over",
   "Iran bans sale of GTA 6 over violence and nudity",
-  "3 Dividend Stocks to Buy in December and Hold Forever",
-  "Saudi-led coalition says Houthi drone hits Jeddah gas facility"
+  "3 Dividend Stocks to Buy in December and Hold Forever"
  ]
 }
