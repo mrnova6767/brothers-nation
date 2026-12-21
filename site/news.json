@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-20T23:26:57.654Z",
+ "updated": "2026-12-21T00:01:46.932Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Stanford student uses AI to reconstruct and organize shredded documents",
+   "summary": "A 20-year-old computer science major at Stanford University shredded four unrelated documents and used OpenAI's latest model, GPT-6.3 Astra, to reassemble all of them in about 20 minutes. Thijs Simonian joins CBS News…",
+   "url": "https://www.cbsnews.com/video/stanford-student-uses-ai-reconstruct-organize-shredded-documents/",
+   "source": "CBS News",
+   "time": "Dec 20, 6:51 PM ET",
+   "publishedAt": "2026-12-20T23:51:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/20/41638d85-74b1-47af-be4f-4040c1948893/thumbnail/1200x630/2bfcb4b1338186a8a91adecd05748fa1/cbsn-fusion-stanford-student-uses-ai-reconstruct-organize-shredded-documents-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Skipping one everyday food could raise your disease risk, major study warns",
+   "summary": "A major Lancet Public Health study linked low fruit intake to the largest share of diet-related disease burden, with high sodium and low whole grains as risks as well.",
+   "url": "https://www.foxnews.com/health/skipping-one-everyday-food-could-raise-disease-risk-study-warns",
+   "source": "Fox News",
+   "time": "Dec 20, 6:34 PM ET",
+   "publishedAt": "2026-12-20T23:34:50.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/man-gut-healthy-fruit-kiwi.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Debbie Dingell warns Gavin Newsom's California record won't impress voters ahead of possible 2028 launch",
+   "summary": "Rep. Debbie Dingell, D-Mich., told CNN that Gov. Gavin Newsom, D-Calif., doesn't understand politics as 2028 tensions with Rep. Ro Khanna, D-Calif., grow.",
+   "url": "https://www.foxnews.com/media/debbie-dingell-warns-gavin-newsoms-california-record-wont-impress-voters-ahead-possible-2028-launch",
+   "source": "Fox News",
+   "time": "Dec 20, 6:24 PM ET",
+   "publishedAt": "2026-12-20T23:24:49.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/gavin-newsom-fox-news-3.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
@@ -10,17 +43,6 @@
    "time": "Dec 20, 6:03 PM ET",
    "publishedAt": "2026-12-20T23:03:48.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/carlie-irsay-gordon-shane-steichen-fist-bump.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
-   "summary": "A pickup truck explosion near Tehran killed two as Iran's Fars News Agency claims it was a targeted assassination, though a governor urged caution.",
-   "url": "https://www.foxnews.com/world/deadly-car-explosion-near-tehran-sparks-assassination-claims-iran-issues-defiant-warning",
-   "source": "Fox News",
-   "time": "Dec 20, 6:02 PM ET",
-   "publishedAt": "2026-12-20T23:02:03.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/iran-bombing.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -58,17 +80,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
-   "summary": "Four men face charges after Carey Vinson was shot while camping along Florida's Blackwater River, as the FDLE launches an independent investigation.",
-   "url": "https://www.foxnews.com/us/four-arrests-mark-sharp-turn-probe-florida-commissioners-son-shot-dead-inside-tent-while-camping",
-   "source": "Fox News",
-   "time": "Dec 20, 5:35 PM ET",
-   "publishedAt": "2026-12-20T22:35:32.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/carey-vinson-investigation-four-arrests-blackwater-river.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "‘Dunesday’ proves two blockbusters can be better than one at the box office",
    "summary": "The spectacle surrounding “Dunesday” extended well beyond the big screen over the weekend, with enthusiasm for the blockbuster double bill seemingly undimmed by the online buzz over some critical reviews.",
    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/dunesday-dune-part-three-avengers-doomsday-box-office-history-rcna614624",
@@ -80,6 +91,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "Greaves makes history with comeback & Littler wins",
+   "summary": "Beau Greaves produces an incredible comeback to become the second woman to reach the third round at the PDC World Championship as defending champion Luke Littler continues his quest for a third consecutive title.",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cwx22yn6jdzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 4:33 PM ET",
+   "publishedAt": "2026-12-20T21:33:46.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/28fa/live/1759eba0-fcc2-11f1-b63c-8d24fe593558.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "Arsenal eye winger Nusa as Arteta bids to boost attack",
    "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
    "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
@@ -87,17 +109,6 @@
    "time": "Dec 20, 4:30 PM ET",
    "publishedAt": "2026-12-20T21:30:14.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "UK warns Saudi Arabia that diplomats must obey law after report two fled country",
-   "summary": "The Sun on Sunday reports the two diplomats fled the UK after allegations of rape from two women in London.",
-   "url": "https://www.bbc.co.uk/news/articles/cw98859qnl0do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 4:06 PM ET",
-   "publishedAt": "2026-12-20T21:06:14.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6e26/live/c980a480-fcb4-11f1-a102-e1456c8aa0f1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -123,15 +134,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "This week on \"Sunday Morning\" (Dec. 20)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-20-2026/",
-   "source": "CBS News",
-   "time": "Dec 20, 2:40 PM ET",
-   "publishedAt": "2026-12-20T19:40:12.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/18/ba45da90-8d18-48eb-bf96-45e8314ee9e8/thumbnail/1200x630/0ab7c9ec0b24ffdb999331a9baff455f/longevity-sun.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "‘SNL’ host Timothee Chalamet calls for AI guardrails in closing segment",
+   "summary": "Actor Timothée Chalamet used what he called the “big platform” of “Saturday Night Live” to call for guardrails around rapidly improving AI models.",
+   "url": "https://www.wesh.com/article/timothee-chalamet-guardrails-ai-snl-speech/74754119",
+   "source": "WESH 2",
+   "time": "Dec 20, 6:46 PM ET",
+   "publishedAt": "2026-12-20T23:46:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/3da9f9c3-05b1-4d24-8975-dcd938952397.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "China confirms first MERS cases since 2015, with one death",
+   "summary": "China confirmed three cases of Middle East respiratory syndrome (MERS) on Friday, the nation's first since 2015.",
+   "url": "https://www.wesh.com/article/china-confirms-first-mers-cases-since-2015/74753968",
+   "source": "WESH 2",
+   "time": "Dec 20, 6:44 PM ET",
+   "publishedAt": "2026-12-20T23:44:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/b15c086b-1e3f-43f2-99d2-7b4ad7d21fc1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Big weather changes ahead for Central Florida as Christmas approaches",
+   "summary": "Warm weather continues through midweek before a cold front brings wind and lower temperatures on Christmas Day.",
+   "url": "https://www.wftv.com/news/local/big-weather-changes-ahead-central-florida-christmas-approaches/525MZX2C5VC57KW2PQ2CCLPC7E/",
+   "source": "WFTV 9",
+   "time": "Dec 20, 6:26 PM ET",
+   "publishedAt": "2026-12-20T23:26:13.000Z",
+   "image": "https://www.wftv.com/resizer/v2/DCGKX5OACVCTLKRXQOQPFIBPJI.PNG?auth=7cf74c51210eb3678a7eff7b99de80f29dbe4d704200a803de93ce2a7fdbbf99&smart=true&width=892&height=594",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -158,14 +191,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "Antti Niemi, first Finland-born goalie to win the Stanley Cup, dies at 43 in home accident",
-   "summary": "Antti Niemi, who was the first Finland-born goalie to win the Stanley Cup, has died. He was 43.",
-   "url": "https://www.wesh.com/article/antti-niemi-stanly-cup-goalie-dead-blackhawks/74754000",
-   "source": "WESH 2",
-   "time": "Dec 20, 6:03 PM ET",
-   "publishedAt": "2026-12-20T23:03:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/7c56211e-8d74-4ecd-bf85-dc1189d0c9e2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "headline": "Minimum wage increases set for 16 states on Jan. 1. Here’s how much workers will make",
+   "summary": "If you are one of more than 6.6 million minimum wage workers in one of 16 states, you will be getting a raise as of New Year’s Day.",
+   "url": "https://www.fox35orlando.com/news/minimum-wage-increases-set-16-states-jan-1-heres-how-much-workers-will-make",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 20, 6:05 PM ET",
+   "publishedAt": "2026-12-20T23:05:02.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1220_getty-cashier-minimum-wage-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -180,17 +213,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Saints rally for 33-20 win to stop 4-game skid and end Buccaneers' playoff hopes",
-   "summary": "Spencer Rattler threw a 65-yard touchdown pass to Chris Olave and Chase Young had three of New Orleans' five takeaways to help the Saints rally from 11 points down in the second half to beat Tampa Bay 32-20 on Sunday…",
-   "url": "https://www.wesh.com/article/saints-rally-for-33-20-win-end-bucs-playoff-hopes/74753987",
-   "source": "WESH 2",
-   "time": "Dec 20, 5:52 PM ET",
-   "publishedAt": "2026-12-20T22:52:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/73be2aab-cb65-41a5-8672-39269965405d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Volusia County to offer free tire disposal events in early 2027",
    "summary": "Residents can drop off up to 20 old tires for free during upcoming Volusia County disposal events on Jan. 30 and April 17.",
    "url": "https://www.wftv.com/news/local/volusia-county-offer-free-tire-disposal-events-early-2027/7YZF57QDPJFLNFHHCXHC5YM4DA/",
@@ -202,17 +224,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Winter Springs parks gain three new AEDs for cardiac emergencies",
-   "summary": "New AEDs were added to three Winter Springs parks following a partnership with the American Heart Association.",
-   "url": "https://www.wftv.com/news/local/winter-springs-parks-gain-three-new-aeds-cardiac-emergencies/DJNOMWCRMRDCDPYVH55PGZ73UI/",
-   "source": "WFTV 9",
-   "time": "Dec 20, 5:41 PM ET",
-   "publishedAt": "2026-12-20T22:41:20.000Z",
-   "image": "https://www.wftv.com/resizer/v2/SVT6AOTJQVGNBOVG7STFFOV7PI.jpeg?auth=ef20d2eea3880a88092a02d51f7f0f3afbb6368b9b5851f01c135b4081e6b89d&smart=true&width=2048&height=1365",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Florida woman arrested after police found copious amounts of drugs in her car",
    "summary": "A Florida woman was placed in cuffs after police say they found a large amount of drugs in her car. Officers initially pulled her over for an equipment violation.",
    "url": "https://www.fox35orlando.com/news/florida-woman-arrested-after-police-found-copious-amounts-drugs-her-car",
@@ -220,17 +231,6 @@
    "time": "Dec 20, 5:23 PM ET",
    "publishedAt": "2026-12-20T22:23:02.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/sara-keller.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season",
-   "summary": "Holiday visits can give families a chance to notice changes in aging parents’ mobility, memory and ability to manage daily tasks.",
-   "url": "https://www.fox35orlando.com/news/5-warning-signs-cognitive-decline-watch-when-visiting-aging-parents-holiday-season",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 20, 3:34 PM ET",
-   "publishedAt": "2026-12-20T20:34:54.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-1186659768.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
@@ -269,6 +269,40 @@
   },
   {
    "cat": "politics",
+   "headline": "Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales",
+   "summary": "New York City real estate is seeing its busiest quarter in five years, says attorney Pierre Debbas, as affluent buyers shift cash into condos and co-ops.",
+   "url": "https://www.foxnews.com/politics/mamdanis-anti-rich-push-backfires-wealthy-cash-nyc-home-sales",
+   "source": "Fox News",
+   "time": "Dec 20, 6:32 PM ET",
+   "publishedAt": "2026-12-20T23:32:12.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/zohran-mamdani-nyc-pied-a-terre-tax-luxury-homes.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
+   "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
+   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
+   "source": "CBS News",
+   "time": "Dec 20, 6:31 PM ET",
+   "publishedAt": "2026-12-20T23:31:58.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/088b0436-257e-4673-916e-5520ad07cc31/thumbnail/1200x630/51d0e8c72f29514f324d10cf08436581/gettyimages-2296670684.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+   "summary": "Turning Point USA confirmed it removed 19 adults from AmericaFest and paid hotel rooms after protesters disrupted JD Vance's speech in Phoenix.",
+   "url": "https://www.foxnews.com/politics/turning-point-usa-responds-after-vance-heckled-americafest-strips-19-adults-hotel-rooms",
+   "source": "Fox News",
+   "time": "Dec 20, 6:24 PM ET",
+   "publishedAt": "2026-12-20T23:24:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/vance-americafest-phoenix-convention-center-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
    "headline": "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
    "summary": "President Trump celebrated the ouster of the majority of Republican lawmakers who voted to impeach and convict him over allegations that he incited the Jan. 6, 2021, attacks on the Capitol, calling the group “THE TRUMP…",
    "url": "https://thehill.com/homenews/administration/6293790-trump-celebrates-impeachment-vote-ouster/",
@@ -288,17 +322,6 @@
    "publishedAt": "2026-12-20T22:52:55.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353724376527-e1797716585779.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Top U.S. posts at U.N. about to be vacant amid turmoil, harassment allegations",
-   "summary": "The ex-U.N. ambassador is about to be White House press secretary and his deputy has been fired. A third Trump administration official at the U.N. has been under scrutiny over complaints of harassment.",
-   "url": "https://www.cbsnews.com/news/us-posts-united-nations-vacant-turmoil-racist-sexist-harassment-diplomat/",
-   "source": "CBS News",
-   "time": "Dec 20, 5:51 PM ET",
-   "publishedAt": "2026-12-20T22:51:52.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/19/088b0436-257e-4673-916e-5520ad07cc31/thumbnail/1200x630/51d0e8c72f29514f324d10cf08436581/gettyimages-2296670684.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -378,26 +401,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Senate extends surveillance power without new safeguards for Americans",
-   "summary": "The Senate's 73–25 vote reauthorizes FISA Section 702 without FBI warrant protections, sending the surveillance extension to Donald Trump's desk.",
-   "url": "https://www.foxnews.com/politics/senate-extends-surveillance-power-without-new-safeguards-americans",
-   "source": "Fox News",
-   "time": "Dec 20, 12:46 PM ET",
-   "publishedAt": "2026-12-20T17:46:44.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/surveillance-camera-1.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Students narrowly escape university fire in Hama, Syria",
+   "summary": "Videos show the chaos as students escaped a fire at a university housing complex in Hama, Syria.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/students-narrowly-escape-university-fire-in-hama-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 6:46 PM ET",
+   "publishedAt": "2026-12-20T23:46:22.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797810023.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
-   "summary": "Radiologist Nicole Saphier cleared the Senate in a 50-47 vote as one of 103 Trump nominees confirmed in a rushed weekend slate before Congress expires.",
-   "url": "https://www.foxnews.com/politics/nicole-saphier-confirmed-us-surgeon-general-republicans-race-clear-trump-picks",
-   "source": "Fox News",
-   "time": "Dec 20, 12:21 PM ET",
-   "publishedAt": "2026-12-20T17:21:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/nicole-saphier-9-16-26.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Lebanon’s PM reacts after shooting death at Hezbollah protest",
+   "summary": "Lebanese Prime Minister Nawaf Salam called for national unity after shots were fired at Hezbollah supporters in Beirut.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/lebanons-pm-reacts-after-shooting-death-at-hezbollah-protest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 6:32 PM ET",
+   "publishedAt": "2026-12-20T23:32:15.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797809501.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Lula names close adviser Audo Faleiro as Brazil’s next foreign minister",
+   "summary": "Re-elected Brazilian president appoints three other cabinet members, all of whom are current ministers.",
+   "url": "https://www.aljazeera.com/news/2026/12/20/lula-names-close-adviser-audo-faleiro-as-brazils-next-foreign-minister?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 6:31 PM ET",
+   "publishedAt": "2026-12-20T23:31:06.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261204__D9JG4P8__v1__MidRes__UruguayBrazilMujicaAward-1797805007.jpg?resize=1200%2C630",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -431,39 +465,6 @@
    "publishedAt": "2026-12-20T22:19:15.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "What will the end of the UN mission in Lebanon mean?",
-   "summary": "United Nations peacekeepers are to leave Lebanon in a phased withdrawal, but the UN mission in Syria has been extended.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/20/what-will-the-end-of-the-un-mission-in-lebanon-mean?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 4:16 PM ET",
-   "publishedAt": "2026-12-20T21:16:55.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799997.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Jerusalem’s Latin Patriarch leads pre-Christmas Mass in Gaza amid war",
-   "summary": "Jerusalem's Latin Patriarch Cardinal Pizzaballa led Gaza's pre-Christmas Mass.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalems-latin-patriarch-leads-pre-christmas-mass-in-gaza-amid-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 3:47 PM ET",
-   "publishedAt": "2026-12-20T20:47:08.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797799606.jpg?resize=1620%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Local New York governments sue Trump over Lake Ontario name change",
-   "summary": "The lake lies along the US-Canada border and its Indigenous name predates both countries by more than a century.",
-   "url": "https://www.aljazeera.com/news/2026/12/20/local-new-york-governments-sue-trump-over-lake-ontario-name-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 3:40 PM ET",
-   "publishedAt": "2026-12-20T20:40:02.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-27T175305Z_46341437_RC257NAS5839_RTRMADP_3_USA-TRUMP-1787922176.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -534,6 +535,28 @@
   },
   {
    "cat": "money",
+   "headline": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "summary": "There are meaningless technical indicators, and there are meaningful ones.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+   "source": "CNBC",
+   "time": "Dec 20, 6:45 PM ET",
+   "publishedAt": "2026-12-20T23:45:53.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108549236-1794422029821-CNBC_INVSTNG_CLB_BB_110626_0338.JPG?v=1794423061&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Billionaire Ray Dalio Called Gold ‘Risk-Reducing and Return-Enhancing’ in 2019. $100,000 in Gold Then Is Now About $252,000, and It Barely Slipped in the 2020 Crash",
+   "summary": "In July 2019, Ray Dalio wrote that adding gold would be both risk-reducing and return-enhancing. $100,000 in gold that week grew to about $252,000 by the Dec. 17, 2026 close, and gold held up in the 2020 crash and in…",
+   "url": "https://247wallst.com/personal-finance/2026/12/20/billionaire-ray-dalio-called-gold-risk-reducing-and-return-enhancing-in-2019-100000-in-gold-then-is-now-about-252000-and-it-barely-slipped-in-the-2020-crash/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 6:44 PM ET",
+   "publishedAt": "2026-12-20T23:44:00.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2025/02/GettyImages-2154149180-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
    "summary": "Since 1950, even the weakest first year after a bottom lifted the index more than 20%.",
    "url": "https://www.fool.com/investing/2026/12/20/if-another-stock-market-crash-arrives-history-says-what-the-first-year-after-the-bottom-looks-like/?.tsrc=rss",
@@ -589,6 +612,17 @@
   },
   {
    "cat": "money",
+   "headline": "Larry Fink’s Father Owned a Shoe Store and His Mother Taught English. Their Savings Were ‘an Order of Magnitude Bigger’ Than Their Pay Suggested. A 65-Year-Old Who Retired With…",
+   "summary": "Larry Fink's father owned a shoe store and his mother taught English, and their savings were \"an order of magnitude bigger\" than their pay suggested. A 65-year-old who retired with $600,000 in 1990 and stayed in stocks…",
+   "url": "https://247wallst.com/investing/2026/12/20/larry-finks-father-owned-a-shoe-store-and-his-mother-taught-english-their-savings-were-an-order-of-magnitude-bigger-than-their-pay-suggested-a-65-year-old-who-retired-with-600000-in-1990-and/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 20, 3:17 PM ET",
+   "publishedAt": "2026-12-20T20:17:00.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2020/05/imageForEntry4-kkU.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
    "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
    "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
@@ -622,17 +656,6 @@
   },
   {
    "cat": "money",
-   "headline": "3 big things we're watching in the holiday-shortened trading week ahead",
-   "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
-   "source": "CNBC",
-   "time": "Dec 20, 1:18 PM ET",
-   "publishedAt": "2026-12-20T18:18:35.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108076687-1734391488382-gettyimages-2189787781-AFP_36QG7W3.jpeg?v=1734391610&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "For the first time ever, Congress may fail to pass a defense bill—stalling Hegseth’s $1 trillion budget, military pay hikes, and Trump’s battleship",
    "summary": "The NDAA includes a 5% basic pay raise for officers ranked O-4 and above and a 6% hike for all other service members. That will now have to wait.",
    "url": "https://fortune.com/2026/12/20/pete-hegseth-pentagon-budget-congress-ndaa-defense-authorization-act-military-pay-raises-trump-battleship/",
@@ -643,26 +666,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 20, 12:05 PM ET",
-   "publishedAt": "2026-12-20T17:05:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "26 Things From Chewy That Deserve To Be Nominated For Awards",
+   "summary": "For outstanding achievement in stink mitigation, fur management, and cuteness overload.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/daniellehealy/award-worthy-chewy-products-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 6:31 PM ET",
+   "publishedAt": "2026-12-20T23:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/21/thumb/TDpYfgG6q.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 20, 11:45 AM ET",
-   "publishedAt": "2026-12-20T16:45:00.000Z",
-   "image": "https://images.mktw.net/im-87755380",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "I'm Sorry, But If You Can't Name At Least 12 Of These Gen Z Celebs, You're Officially Old",
+   "summary": "I don't have prizes to hand out, but if you're over 30 and do well, you do get bragging rights.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/briangalindo/do-you-know-these-gen-z-celebs-are-fs2",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 6:31 PM ET",
+   "publishedAt": "2026-12-20T23:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-08/21/19/enhanced/7a95fdf2162e/original-935-1724269057-2.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -677,17 +700,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Answer 15 Questions And We'll Reveal How Skilled You Are In The Kitchen",
-   "summary": "But if I don't press down on my burgers with a metal spatula while I'm cooking them, how will I feel like a cartoon chef?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/audreyworboys/cooking-aptitude-quiz",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 5:31 PM ET",
-   "publishedAt": "2026-12-20T22:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/MWWiCgaGe.jpg?crop=2490%3A1660%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Life Is Expensive – These 33 Products Are Not",
    "summary": "If you're in a spending mood but don't wanna spend more than $25 on anything, this list is for you.View Entire Post ›",
    "url": "https://www.buzzfeed.com/jessicahall2/inexpensive-products-life-is-expensive-december-26-an",
@@ -695,17 +707,6 @@
    "time": "Dec 20, 5:31 PM ET",
    "publishedAt": "2026-12-20T22:31:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/12/19/thumb/NXzhqjb4s.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Only Vegans Have Tried At Least 21/31 Of These Classic Vegan Staples",
-   "summary": "I bet you've tried at least five of these foods!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/evaweigandwhittier/how-many-of-these-vegan-staples-have-you-tried",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 5:21 PM ET",
-   "publishedAt": "2026-12-20T22:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/15/thumb/G5CrtB90x.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -831,6 +832,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Tom Cruise Supports ‘Dunesday’ With Cinema Double Feature: “I Am All In”",
+   "summary": "As the cinematic event of the year hits the theaters, the box office king Tom Cruise is showing his support. The 3x Golden Globe winner participated in the Dunesday opening weekend madness, posing at the entrances of…",
+   "url": "https://deadline.com/2026/12/tom-cruise-supports-dunesday-cinema-double-feature-1237255364/",
+   "source": "Deadline",
+   "time": "Dec 20, 6:42 PM ET",
+   "publishedAt": "2026-12-20T23:42:14.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Dunesday-Tom-Cruise.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "New York Cinema Hilariously Re-Creates ‘Avengers: Doomsday’ Post-Credits Scene After Disney Draws Backlash From Moviegoers",
    "summary": "Fans were upset at the revelation that the official post-credits scene would be shown only at Infinity Vision screenings, so one theater came up with an alternative.",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/fake-avengers-doomsday-post-credits-scene-disney-backlash-1236781028/",
@@ -931,17 +943,6 @@
   },
   {
    "cat": "movies",
-   "headline": "U.S. Box Office Crossing $10B Within Next Two Days After Record Breaking $462M+ Weekend",
-   "summary": "The U.S./Canada box office will hit $10 billion either today or tomorrow, the first time since 2019 to cross that threshold and the biggest domestic annual haul post Covid. All of this is thanks to Disney/Marvel…",
-   "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-   "source": "Deadline",
-   "time": "Dec 20, 3:47 PM ET",
-   "publishedAt": "2026-12-20T20:47:16.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
    "summary": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart. The pop singer’s third album, which was released in June, rises from No. 3 to the…",
    "url": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
@@ -961,6 +962,17 @@
    "publishedAt": "2026-12-20T20:22:12.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_0c52dc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Wade Robson Surfaces on Social Media After Justin Timberlake Doc Details Britney Spears Fling",
+   "summary": "Wade Robson has posted on social media for the first time since Justin Timberlake claimed in his latest Apple TV docuseries that the choreographer was partly to blame for his split from Britney Spears. Taking to…",
+   "url": "https://www.tmz.com/2026/12/20/justin-timberlake-former-friend-wade-robson-posts-after-documentary/",
+   "source": "TMZ",
+   "time": "Dec 20, 6:20 PM ET",
+   "publishedAt": "2026-12-20T23:20:15.000Z",
+   "image": "https://imagez.tmz.com/image/e0/16by9/2026/12/20/e0df3097228d4c2599d915cafe3b6956_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1050,17 +1062,6 @@
    "publishedAt": "2026-12-20T21:30:49.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dw-152776911.jpg?w%3D768",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Kanye West & Bianca Censori’s Vow Renewal: Watch Celebration Prep From Above",
-   "summary": "It's Kanye West and Bianca Censori's vow renewal weekend ... and based on footage from above the rapper's Beverly Hills mansion of the preparations, a serious party is about to go down. In the overhead video taken…",
-   "url": "https://www.tmz.com/2026/12/20/kanye-west-and-bianca-censori-vow-renewal-set-up/",
-   "source": "TMZ",
-   "time": "Dec 20, 4:01 PM ET",
-   "publishedAt": "2026-12-20T21:01:16.000Z",
-   "image": "https://imagez.tmz.com/image/ae/16by9/2026/12/20/ae2bb2d65a3d483eb38b165fff59fbe2_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1230,47 +1231,124 @@
   },
   {
    "cat": "sports",
-   "headline": "NPOY Olivia Babcock has 23 kills, Pitt beats Louisville 3-1 to win 1st NCAA volleyball title",
-   "summary": "SAN ANTONIO (AP) — Olivia Babcock had 23 kills and 13 digs on Sunday and Pittsburgh beat Louisville 25-15, 25-23, 19-25, 25-18 to win the first NCAA women's volleyball championship in Atlantic Coast Conference history…",
-   "url": "https://sports.yahoo.com/college-sports/articles/npoy-olivia-babcock-23-kills-232019682.html",
+   "headline": "Dak Prescott scores third rushing TD to pull Cowboys within 23-20",
+   "summary": "Dak Prescott has tied a career best with his third rushing touchdown against the Rams.",
+   "url": "https://sports.yahoo.com/nfl/articles/dak-prescott-scores-third-rushing-235323749.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:20 PM ET",
-   "publishedAt": "2026-12-20T23:20:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fc979d329f41da36309533f6335c008c2648ab199c70de9c40e4ab2cae04406d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fcbe4a84fdfe65dfab076402b5b693f89.jpg",
+   "time": "Dec 20, 6:53 PM ET",
+   "publishedAt": "2026-12-20T23:53:23.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c74a6b7a807e31497b261a543ff44257cd0f63118cc0d6e49ec89c69896e3427/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa65afef5238db1d5b06e1d8a1271d71a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Travis Etienne picks up rushing TD in Week 15",
-   "summary": "Saints RB Travis Etienne led the team in carries this week and picked up his second rushing touchdown of season",
-   "url": "https://sports.yahoo.com/nfl/articles/travis-etienne-picks-rushing-td-231937345.html",
+   "headline": "Houston Texans key play: Josh Hines-Allen's strip sack leads to Jaguars' only TD",
+   "summary": "The Texans were poised to get points after a turnover only to see the Jaguars' star edge rusher come up with a huge play to flip the field.",
+   "url": "https://sports.yahoo.com/nfl/articles/houston-texans-key-play-josh-235312436.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:19 PM ET",
-   "publishedAt": "2026-12-20T23:19:37.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6d204fbdbca35733f61e42fca4689216ae408da60315731992af1e4491a17401/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F89c136598314599494f4480ded03544c.jpg",
+   "time": "Dec 20, 6:53 PM ET",
+   "publishedAt": "2026-12-20T23:53:12.000Z",
+   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/704ce1770636b25a1ce6fdd9b60e9a6d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "UTSA anticipates near-full roster, but Armed Forces Bowl playing time remains uncertain",
-   "summary": "Interim coach Jess Loepp said he anticipates most of UTSA's regulars being available against Air Force, but some may choose an early exit over a full opt-out.",
-   "url": "https://sports.yahoo.com/college-football/articles/utsa-anticipates-near-full-roster-231648968.html",
+   "headline": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
+   "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
+   "url": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 6:51 PM ET",
+   "publishedAt": "2026-12-20T23:51:57.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/86147d07-b75b-4281-8257-3d88df6d5d72/warren.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "'Sunday Night Football' prediction, odds, spread, time: Vikings vs. Lions picks by expert on 43-20 roll",
+   "summary": "R.J. White reveals his picks for the Detroit Lions vs. Minnesota Vikings in the 2026 Week 15 'Sunday Night Football' matchup",
+   "url": "https://www.cbssports.com/betting/news/sunday-night-football-prediction-odds-spread-time-vikings-lions-picks-snf-bets/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 6:51 PM ET",
+   "publishedAt": "2026-12-20T23:51:53.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/f19610a4-6e11-4062-85e6-d0a2a66aa9cf/kirk-cousins-minnesota-vikings-imagn.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Dylan Sampson leads Browns in rushing yards at Giants",
+   "summary": "Dylan Sampson leads Cleveland in rushing yards at New York.",
+   "url": "https://sports.yahoo.com/nfl/articles/dylan-sampson-leads-browns-rushing-235109453.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:16 PM ET",
-   "publishedAt": "2026-12-20T23:16:48.000Z",
-   "image": "https://media.zenfs.com/en/san_antonio_express_news_hearst_574/121632dce343d83017dc206cbf6e233d.jpg",
+   "time": "Dec 20, 6:51 PM ET",
+   "publishedAt": "2026-12-20T23:51:09.000Z",
+   "image": "https://media.zenfs.com/en/vols_wire_usa_today_articles_138/c79c5214fccf97c6e05d471f3c53bdf3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Steelers get concerning injury update on $72 million defender",
-   "summary": "The Pittsburgh Steelers received a potentially concerning injury update on Keeanu Benton following their Week 15 tie with the Baltimore Ravens.",
-   "url": "https://sports.yahoo.com/nfl/articles/steelers-concerning-injury-72-million-231521143.html",
+   "headline": "Jordyn Tyson finishes with four receptions",
+   "summary": "Saints WR Jordyn Tyson caught four of his five passes but was held to under 40 yards again",
+   "url": "https://sports.yahoo.com/nfl/articles/jordyn-tyson-finishes-four-receptions-235052997.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 6:15 PM ET",
-   "publishedAt": "2026-12-20T23:15:21.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/30e97c89fe88b961606337b9b3fc49f09fbcd3d67400ce4c31ea4f029b2380c4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2F3f1742e5fba74fb66d451ac451e1c71c.jpg",
+   "time": "Dec 20, 6:50 PM ET",
+   "publishedAt": "2026-12-20T23:50:52.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/023e077f0ac408c89d1ee60fe63cfcef58f5386f5001f0390b2eb58251a81534/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Faa2f3338925fe4f3fed1273175e79608.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Steelers secure NFL record with Ravens tie, but still have work to do",
+   "summary": "The Steelers will not finish with a losing season yet again. But if they want to fix the problem at the heart of the franchise, much work remains.",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-secure-nfl-record-ravens-235031833.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 20, 6:50 PM ET",
+   "publishedAt": "2026-12-20T23:50:31.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/d5848421906999a29da720148e69303f27f752a924cc0b1f594b688b32a0d225/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftouchdown_wire_usa_today_sports_articles_829%2Fda0f488e2dfc47480ccb5b0acd6868ec.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "'It Was Embarrassing': Steelers' Frustration Boils Over After 13-13 Tie With Ravens",
+   "summary": "After a 13-13 tie with the Ravens, the frustration in Pittsburgh continues to rise.",
+   "url": "https://www.foxsports.com/stories/nfl/jaylen-warren-points-game-planning-culture-steelers-offensive-woes",
+   "source": "FOX Sports",
+   "time": "Dec 20, 6:48 PM ET",
+   "publishedAt": "2026-12-20T23:48:02.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/mike-16x9-.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
+   "summary": "The Giants got a massive win, the Commanders suffered a massive loss, and other developments from the week",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 6:43 PM ET",
+   "publishedAt": "2026-12-20T23:43:18.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/d6ae9874-4f9b-4003-8aed-52d86fc21e41/joe-burrow-bengals-10.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for NFL Week 15, Lions vs. Vikings Sunday Night Football",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on the NFC North Lions vs. Vikings showdown on Sunday Night Football in NFL Week 15",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-lions-vikings-sunday-night-football/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 6:39 PM ET",
+   "publishedAt": "2026-12-20T23:39:19.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tomorrow's Top 25 Today: Virginia jumps after win over UConn, Kentucky set to enter AP poll",
+   "summary": "The Cavaliers are projected to move up after a huge win over the Huskies on Sunday",
+   "url": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 6:33 PM ET",
+   "publishedAt": "2026-12-20T23:33:39.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/51ee1fbb-a808-4ee8-bcae-5bfad3393f67/uva-top-25.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1283,84 +1361,6 @@
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/baker-mayfield.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "James Harrison rips Steelers for not playing young QBs following disastrous ending vs. Ravens",
-   "summary": "Pittsburgh's offense hasn't generated many points with Mason Rudolph under center",
-   "url": "https://www.cbssports.com/nfl/news/james-harrison-rips-steelers-not-playing-young-qbs-disastrous-ending-ravens/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 5:30 PM ET",
-   "publishedAt": "2026-12-20T22:30:07.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/362c131b-26e8-4072-95d1-00c690643247/masonravens.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Lions-Vikings, Sunday Night Football predictions",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades during Sunday's NFL games",
-   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-lions-vikings-sunday-night-football-predictions/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 5:24 PM ET",
-   "publishedAt": "2026-12-20T22:24:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Sunday Night Football, Lions-Vikings",
-   "summary": "Sign up with the latest FanDuel promo code and wager on Sunday NFL Week 15 games to get your bonus bets",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-bonus-bets-nfl-week-15-sunday-night-football-lions-vikings/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 5:14 PM ET",
-   "publishedAt": "2026-12-20T22:14:01.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Vikings-Lions, Sunday Night Football, NFL betting",
-   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for NFL betting on Sunday",
-   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-vikings-lions-sunday-night-football-nfl-betting/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 5:09 PM ET",
-   "publishedAt": "2026-12-20T22:09:27.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Playoff Picture: AFC & NFC Seeds As Week 15 Continues",
-   "summary": "Here's what the NFL playoff picture looks like after Week 15 of the regular season.",
-   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
-   "source": "FOX Sports",
-   "time": "Dec 20, 4:53 PM ET",
-   "publishedAt": "2026-12-20T21:53:55.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks from proven model",
-   "summary": "SportsLine's model reveals its Detroit vs. Minnesota picks for their 'Sunday Night Football' matchup",
-   "url": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-spread-time-nfl-week-15-sunday-night-football-picks-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 4:52 PM ET",
-   "publishedAt": "2026-12-20T21:52:15.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/17/801b8bb8-0935-4352-9d95-809444f84cae/sam-laporta-detroit-lions-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "bet365 Bonus Code FOX365 Unlocks $200 in Bonuses During NFL Week 15",
-   "summary": "bet365 Bonus Code FOX365 Unlocks $200 in Bonuses During NFL Week 15.",
-   "url": "https://www.foxsports.com/stories/betting/bet365-bonus-code-fox365-unlocks-200-bonuses-during-nfl-week-15",
-   "source": "FOX Sports",
-   "time": "Dec 20, 3:37 PM ET",
-   "publishedAt": "2026-12-20T20:37:46.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/058c2de3-058c2de3-matt-scaled-e1797798383953.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1387,38 +1387,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,338",
-   "change": "−1.48%",
+   "value": "$46,424",
+   "change": "−1.32%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,536",
-   "change": "−1.38%",
+   "value": "$1,540",
+   "change": "−1.47%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,685.40",
-   "change": "+0.20%",
+   "value": "$3,691.60",
+   "change": "+0.37%",
    "dir": "up",
    "note": "Dec 20"
   }
  ],
  "ticker": [
+  "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
   "Two 15-year-olds arrested for setting fire to vacant DeLand building",
   "Baker Mayfield Takes Shot At Browns After Bucs Are Eliminated From Playoff Race",
   "Prince William & Kate Middleton Share Family Christmas Card",
   "‘RHOBH’s Bozoma Saint John Suffers “Devastating & Severe Injuries” In 3-Story Fall On Honeymoon",
-  "Use FanDuel promo code to get $150 bonus bets for NFL Week 15 Sunday Night Football, Lions-Vikings",
   "Water service restored to more than 300 homes in Apopka, city leaders say",
   "Timothée Chalamet closes SNL with a plea for AI guardrails",
   "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-  "Trump celebrates political defeats of GOP critics: ‘THE TRUMP GRAVEYARD’",
-  "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
-  "If Another Stock Market Crash Arrives, History Says What the First Year After the Bottom Looks Like",
-  "Antti Niemi, first Finland-born goalie to win the Stanley Cup, dies at 43 in home accident"
+  "Stanford student uses AI to reconstruct and organize shredded documents",
+  "Students narrowly escape university fire in Hama, Syria",
+  "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+  "China confirms first MERS cases since 2015, with one death"
  ]
 }
