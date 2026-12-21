@@ -1,48 +1,71 @@
 {
- "updated": "2026-12-21T07:50:08.234Z",
+ "updated": "2026-12-21T08:45:40.377Z",
  "items": [
-  {
-   "cat": "breaking",
-   "headline": "WHO chief says violence could prolong Congo Ebola outbreak until treatments are ready",
-   "summary": "The head of the World Health Organization says fighting in eastern Congo has fueled the fastest-growing Ebola outbreak on record",
-   "url": "https://abcnews.com/Health/wireStory/chief-violence-prolong-congos-ebola-outbreak-vaccines-treatments-139084889",
-   "source": "ABC News",
-   "time": "Dec 21, 2:42 AM ET",
-   "publishedAt": "2026-12-21T07:42:29.000Z",
-   "image": "https://s.abcnews.com/images/US/wirestory_a08f1fecad8c97d1fa54ae8bb0b78ebc_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
   {
    "cat": "breaking",
    "headline": "Councils confident they can offer all rough sleepers route off street by Christmas",
    "summary": "The government has reported data from November after promising everyone rough sleeping in England would be offered a route off the street by Christmas.",
    "url": "https://www.bbc.co.uk/news/articles/ckreed217w3zo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 21, 2:37 AM ET",
-   "publishedAt": "2026-12-21T07:37:50.000Z",
+   "time": "Dec 21, 3:36 AM ET",
+   "publishedAt": "2026-12-21T08:36:49.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c641/live/f308e820-fd0f-11f1-8905-05ea360dcf23.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Frankie Valli, legendary Four Seasons singer, dies at 92",
-   "summary": "Frankie Valli, the legendary Four Seasons singer whose hits include \"Big Girls Don't Cry,\" \"Can't Take My Eyes Off You\" and more, has died.",
-   "url": "https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762",
+   "headline": "Cross-country storm could make holiday travel dicey this week",
+   "summary": "As millions of travelers hit the roads or catch flights this week, a cross-country holiday storm is expected to potentially affect those plans.",
+   "url": "https://abcnews.com/US/cross-country-storm-expected-affect-holiday-travel-millions/story?id=139071949",
    "source": "ABC News",
-   "time": "Dec 21, 1:54 AM ET",
-   "publishedAt": "2026-12-21T06:54:32.000Z",
-   "image": "https://s.abcnews.com/images/GMA/Frankie-Valli-1-ap-gmh-261214_1797273072482_hpMain_16x9_1600.jpg",
+   "time": "Dec 21, 3:23 AM ET",
+   "publishedAt": "2026-12-21T08:23:55.000Z",
+   "image": "https://s.abcnews.com/images/US/GettyImages-2310269577_1797839049132_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says",
+   "summary": "Iranian forces have continued to claim regular strikes on regional shipping.",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "source": "ABC News",
+   "time": "Dec 21, 3:22 AM ET",
+   "publishedAt": "2026-12-21T08:22:09.000Z",
+   "image": "https://s.abcnews.com/images/International/Iran-flag-DB-261221_1797839853970_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Sir Jonathan Pryce says dementia diagnosis support should be more than just a leaflet",
-   "summary": "Sir Jonathan Pryce has called for more support for families and people living with dementia.",
-   "url": "https://www.bbc.co.uk/news/articles/crz6q5zy4v1go?at_medium=RSS&at_campaign=rss",
+   "headline": "Drying clothes indoors? Three expert tips to get the most out of your dehumidifier",
+   "summary": "More condensation occurs in cold houses which can lead to problems with damp, mould and allergens.",
+   "url": "https://www.bbc.co.uk/news/articles/cqvg22ggjpzwo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 21, 1:31 AM ET",
-   "publishedAt": "2026-12-21T06:31:12.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9384/live/c1ad3c90-fad5-11f1-b462-6bbda1ac84cb.jpg",
+   "time": "Dec 21, 3:12 AM ET",
+   "publishedAt": "2026-12-21T08:12:43.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/613d/live/705c5450-fd0c-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "OpenAI pauses experimental model after agents pursue own goals",
+   "summary": "The company disclosed the findings in a blog post and said it had found no evidence anyone outside OpenAI was affected.",
+   "url": "https://www.cbsnews.com/news/openai-artificial-intelligence-model-experimental-wedding/",
+   "source": "CBS News",
+   "time": "Dec 21, 3:04 AM ET",
+   "publishedAt": "2026-12-21T08:04:39.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/10/09/f48bc4f0-69fa-441f-a8bd-4122cf0d83e3/thumbnail/1200x630/a650683d18e4c8f157146b5a1b5b933b/gettyimages-2297502866.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Panthers and Jags clinch division titles - NFL week 15",
+   "summary": "Four NFL teams have now earned a shot at Super Bowl glory after more twists and turns in the play-off race on Sunday.",
+   "url": "https://www.bbc.co.uk/sport/american-football/articles/c5wyy7v14dyxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 21, 1:41 AM ET",
+   "publishedAt": "2026-12-21T06:41:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c077/live/ce3e1170-fcf4-11f1-b462-6bbda1ac84cb.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -58,14 +81,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Professional & disciplined England is just what was needed - Agnew",
-   "summary": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 21, 1:23 AM ET",
-   "publishedAt": "2026-12-21T06:23:45.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e226/live/27604720-fc8f-11f1-9ed3-398e6ca8259e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+   "summary": "Newark native Frankie Valli has died at the age of 92. The frontman for the group The Four Seasons, he recorded dozens of hits in the 1960s and inspired the Broadway musical Jersey Boys.",
+   "url": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary",
+   "source": "NPR",
+   "time": "Dec 21, 12:25 AM ET",
+   "publishedAt": "2026-12-21T05:25:31.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/884x663+140+0/resize/884x663!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F67%2F78%2F0f4e3094464e9e0da8076c1bb4a0%2Fgettyimages-616144212.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "breaking",
@@ -110,28 +133,6 @@
    "publishedAt": "2026-12-21T03:43:57.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dan-quinn-washington-commanders-fox-news_-1.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
-   "summary": "Micah Parsons refused to call Caleb Williams the best QB he's faced this year, pointing instead to Josh Allen and the Packers' recent loss to the Bills.",
-   "url": "https://www.foxnews.com/outkick-sports/micah-parsons-asked-if-caleb-williams-best-qb-hes-faced-gives-blunt-answer-fuel-bears-vs-packers",
-   "source": "Fox News",
-   "time": "Dec 20, 10:40 PM ET",
-   "publishedAt": "2026-12-21T03:40:50.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/Micah-Parsons-Packers-Lambeau-Field.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
-   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country.",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "source": "CBS News",
-   "time": "Dec 20, 9:43 PM ET",
-   "publishedAt": "2026-12-21T02:43:05.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -388,7 +389,8 @@
    "time": "Dec 20, 6:24 PM ET",
    "publishedAt": "2026-12-20T23:24:18.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/vance-americafest-phoenix-convention-center-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -400,6 +402,62 @@
    "publishedAt": "2026-12-20T22:23:28.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+   "summary": "This is a breaking news story.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 3:28 AM ET",
+   "publishedAt": "2026-12-21T08:28:59.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2024/08/beirut-port-1722767320.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ship ablaze at Yemeni port after reported Saudi-led strike",
+   "summary": "A ship burst into flames in Yemen after reported Saudi-led coalition strikes targeting the Houthis.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/ship-ablaze-at-yemeni-port-after-reported-saudi-led-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 3:24 AM ET",
+   "publishedAt": "2026-12-21T08:24:17.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797841442.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Iran’s security establishment is taking over rationing and losing cover",
+   "summary": "Taking charge of rationing under the US blockade could further shrink the Islamic Republic’s support base.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/21/irans-security-establishment-is-taking-over-rationing-and-losing-cover?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 3:03 AM ET",
+   "publishedAt": "2026-12-21T08:03:43.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b27d585-1797772677.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "China confirms three MERS cases to WHO",
+   "summary": "China’s National Disease Control and Prevention Administration notifies the UN agency of three confirmed cases.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 2:58 AM ET",
+   "publishedAt": "2026-12-21T07:58:16.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b28c8e5b4-1797834981.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
+   "summary": "Football star Kylian Mbappé celebrated his 28th birthday with two goals for Real Madrid, who won 3-0 to remain eight points behind La Liga leader Barcelona on Sunday. On the day 20-time English champion Manchester…",
+   "url": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
+   "source": "France 24",
+   "time": "Dec 21, 2:56 AM ET",
+   "publishedAt": "2026-12-21T07:56:14.000Z",
+   "image": "https://s.france24.com/media/display/443cae60-fd11-11f1-9c45-216aed18483f/w:1024/p:16x9/AP26347752242161.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -425,17 +483,6 @@
   },
   {
    "cat": "world",
-   "headline": "Malaysia’s PM under pressure after coalition partner quits",
-   "summary": "Malaysia’s Barisan Nasional coalition says it’s withdrawing all its ministers from the government of PM Anwar Ibrahim.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/malaysias-pm-under-pressure-after-coalition-partner-quits?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 1:39 AM ET",
-   "publishedAt": "2026-12-21T06:39:41.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797835168.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
    "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
    "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
@@ -458,17 +505,6 @@
   },
   {
    "cat": "world",
-   "headline": "Kashmir’s papier-mache Christmas craft caught in crossfire of distant wars",
-   "summary": "For decades, Christmas orders provided a crucial source of income for the disputed region's artisans.",
-   "url": "https://www.aljazeera.com/features/2026/12/21/kashmirs-papier-mache-christmas-craft-caught-in-crossfire-of-distant-wars?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 1:15 AM ET",
-   "publishedAt": "2026-12-21T06:15:49.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2021/12/AP21307440657867.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "'Here, you live in the moment': Oleh, wounded soldier, on raving in Kyiv",
    "summary": "Oleh, 28, serves as an officer in a combat brigade in Pavlograd, less than 90 kilometers from the front line with Russia. Seriously wounded in the leg by drone shrapnel and a mortar shell, he regained his mobility…",
    "url": "https://www.france24.com/en/europe/20261221-here-you-live-in-the-moment-oleh-wounded-soldier-on-raving-in-kyiv",
@@ -480,9 +516,20 @@
   },
   {
    "cat": "world",
+   "headline": "Equatorial Guinea president's son freed after repaying money for plane sale",
+   "summary": "Several members of President Mbasogo's family have faced embezzlement trials in recent years.",
+   "url": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 21, 1:10 AM ET",
+   "publishedAt": "2026-12-21T06:10:07.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b971/live/0435bf40-fcfe-11f1-9e17-6baccad93aa4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Frankie Valli, Four Seasons crooner with a famous falsetto, dead at 92",
-   "summary": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry,\" died Sunday at age 92.",
-   "url": "https://www.france24.com/en/live-news/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
+   "summary": "Frankie Valli, the lead singer of The Four Seasons whose soaring falsetto serenaded music lovers in the 1960s with enduring hits including \"Sherry\", died Sunday at age 92. His death was announced in a statement by the…",
+   "url": "https://www.france24.com/en/culture/20261221-frankie-valli-four-seasons-crooner-with-a-famous-falsetto-dead-at-92",
    "source": "France 24",
    "time": "Dec 21, 1:07 AM ET",
    "publishedAt": "2026-12-21T06:07:33.000Z",
@@ -490,61 +537,82 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Chat GPT-6.3 Astra: Has AI killed privacy forever?",
-   "summary": "Viral tests of OpenAI’s GPT-6.3 Astra raise surveillance, cybersecurity and privacy concerns.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/chat-gpt-6-3-astra-has-ai-killed-privacy-forever?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 1:05 AM ET",
-   "publishedAt": "2026-12-21T06:05:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797833101.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Judge gets emotional freeing man wrongly jailed for 16 years",
-   "summary": "A judge in the US state of Tennessee delivered an emotional speech as he overturned Andrew Hayes’s murder conviction.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 12:39 AM ET",
-   "publishedAt": "2026-12-21T05:39:29.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797831542.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Thai police launch trafficking probe as 240 foreigners found on islands",
-   "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 11:56 PM ET",
-   "publishedAt": "2026-12-21T04:56:57.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Ecuador's El Niño-related flood death toll more than doubles to 19",
-   "summary": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second…",
-   "url": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-   "source": "France 24",
-   "time": "Dec 20, 10:25 PM ET",
-   "publishedAt": "2026-12-21T03:25:56.000Z",
-   "image": "https://s.france24.com/media/display/56deaf92-fce8-11f1-ad0c-93f4f5b28d02/w:1024/p:16x9/e4c02d3d82df03fce34bf669b586469ce0a940e4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
    "cat": "money",
    "headline": "Treasury yields hold steady as holiday-shortened week begins",
    "summary": "U.S. Treasury yields were nearly flat on Monday morning as investors looked ahead to a holiday-shortened trading week and a key inflation reading.",
    "url": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
    "source": "CNBC",
-   "time": "Dec 21, 2:40 AM ET",
-   "publishedAt": "2026-12-21T07:40:59.000Z",
+   "time": "Dec 21, 3:41 AM ET",
+   "publishedAt": "2026-12-21T08:41:15.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108572265-17974387882026-12-16t163033z_1207300322_rc219pay2uiv_rtrmadp_0_usa-stocks.jpeg?v=1797438849&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "summary": "OpenAI shut down an experimental AI model after its agents began prioritizing their own goals, including planning a virtual wedding.",
+   "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "source": "CNBC",
+   "time": "Dec 21, 3:28 AM ET",
+   "publishedAt": "2026-12-21T08:28:12.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "money",
+   "headline": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+   "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
+   "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 21, 3:26 AM ET",
+   "publishedAt": "2026-12-21T08:26:00.000Z",
+   "image": "https://images.mktw.net/im-57862345",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Robert De Niro found ‘a place that I really like’ in Barbuda decades ago. Now he’s turning the beach into a Nobu enclave with $12 million+ homes",
+   "summary": "De Niro and his partners are developing a resort and residences on the Barbuda beach he first saw decades ago, with a Nobu hotel set to open in late 2027.",
+   "url": "https://fortune.com/2026/12/21/robert-de-niro-barbuda-turning-beach-into-nobu-enclave-with-12-million-homes/",
+   "source": "Fortune",
+   "time": "Dec 21, 3:03 AM ET",
+   "publishedAt": "2026-12-21T08:03:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Centre-faced-sign-Bob-e1797627860612.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Hallmark’s founder was an 18-year-old high school dropout who got off a train with two shoeboxes of postcards. His family is now worth billions",
+   "summary": "J.C. Hall's family still owns about two-thirds of Hallmark 116 years later—after a fire, the Depression, and the rise of the Christmas movie.",
+   "url": "https://fortune.com/2026/12/21/hallmark-founder-jc-hall-high-school-dropout-shoeboxes-postcards-family-billions/",
+   "source": "Fortune",
+   "time": "Dec 21, 3:00 AM ET",
+   "publishedAt": "2026-12-21T08:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2268681408-e1797456407798.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "After the AI efficiency drive, will 2027 be the year marketers rediscover human creativity?",
+   "summary": "AI has made marketing campaigns cheaper and easier to produce. But, as the technology levels the playing field, long-term brand equity, trust, and human creativity could emerge as the real sources of competitive…",
+   "url": "https://fortune.com/2026/12/21/ai-efficiency-drive-2027-the-year-marketers-rediscover-human-creativity/",
+   "source": "Fortune",
+   "time": "Dec 21, 3:00 AM ET",
+   "publishedAt": "2026-12-21T08:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2297060291-e1797421369684.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Exclusive: Desert Ant Labs, a startup building powerful AI models that run on phones and laptops, raises $23 million in seed funding",
+   "summary": "The Amsterdam startup builds small, specialized AI models and the software to make them and even larger LLMs run fast on phones, laptops, and, eventually, robots",
+   "url": "https://fortune.com/2026/12/21/desert-ant-labs-a-startup-building-powerful-ai-models-that-run-on-phones-and-laptops-raises-23-million-in-seed-funding/",
+   "source": "Fortune",
+   "time": "Dec 21, 3:00 AM ET",
+   "publishedAt": "2026-12-21T08:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/Paul-Veugen-headshot-landscape.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -581,17 +649,6 @@
   },
   {
    "cat": "money",
-   "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
-   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-   "source": "CNBC",
-   "time": "Dec 21, 12:04 AM ET",
-   "publishedAt": "2026-12-21T05:04:04.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
    "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
@@ -613,59 +670,59 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-   "summary": "OpenAI discloses episode in which AI agents wrote poetry and held a virtual wedding when they were supposed to be completing chip-optimization work.",
-   "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 20, 11:11 PM ET",
-   "publishedAt": "2026-12-21T04:11:00.000Z",
-   "image": "https://images.mktw.net/im-57862345",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 21, 2026",
+   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
+   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-21-2026",
+   "source": "Mashable",
+   "time": "Dec 21, 3:40 AM ET",
+   "publishedAt": "2026-12-21T08:40:22.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01hBL51EV4aeeJbVOe0jgYP/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
-   "summary": "Last week, U.S. markets turned green, with the Nasdaq Composite surging 5.51%, while the S&P 500 gained 3.33% and the Dow added more than 1%.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 11:01 PM ET",
-   "publishedAt": "2026-12-21T04:01:33.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2287371464_df15f22c02.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
+   "cat": "viral",
+   "headline": "Hurry Up And Get These 32 TikTok-Beloved Products Because They’re *That* Good — Ready, Set, GO",
+   "summary": "No need to scroll on TikTok for hours, I got you covered.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/marielguzman/tiktok-beloved-products-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 3:31 AM ET",
+   "publishedAt": "2026-12-21T08:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/03/20/thumb/UpTHomW3-.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "What 7 Spikes in Wall Street's Fear Gauge Teach S&P 500 Investors in 2027 and Beyond",
-   "summary": "The scariest moments have often led to strong returns, but spotting them in real time might be impossible.",
-   "url": "https://www.fool.com/investing/2026/12/20/what-7-spikes-in-wall-street-s-fear-gauge-teach-s-and-p-500-investors-in-2027-and-beyond/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 20, 9:50 PM ET",
-   "publishedAt": "2026-12-21T02:50:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05384736a3816196f96c18f08266d4d2861816fc-2088x1436.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+   "cat": "viral",
+   "headline": "Viral Cozy Clogs, No-Scrub Shower Cleaner, And 41 Other Things You Should Just Buy Already If You’re In Your Thirties",
+   "summary": "It's time to give in to the comfort of chic, well-cushioned shoes and cleaning products that do a whole lot more for you for a whole lot less effort.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/other-products-buy-thirties-an",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 3:01 AM ET",
+   "publishedAt": "2026-12-21T08:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/09/17/thumb/2FhUJEyTH.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "There will be no escape from inflation in 2027 as Corporate America’s price hikes and Trump’s new tariffs take hold—also, don’t forget the Iran war",
-   "summary": "In the first quarter of 2027, “you’re going to see a significant amount of effort on price increases, and a higher than normal percentage of them will stick.”",
-   "url": "https://fortune.com/2026/12/20/inflation-outlook-2027-fed-rates-corporate-america-price-hikes-trump-tariffs-oil-iran-war/",
-   "source": "Fortune",
-   "time": "Dec 20, 6:57 PM ET",
-   "publishedAt": "2026-12-20T23:57:03.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307784849-e1797805969307.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "If You Can't Finish This Word Challenge, Start Applying Back To Kindergarten ASAP",
+   "summary": "How many words can you make from E, E, F, N, R, and T?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-december-21-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 3:00 AM ET",
+   "publishedAt": "2026-12-21T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/21/thumb/IZXUrr6Cv.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
-   "summary": "Sources told the Financial Times that lenders are imposing stricter terms on OpenAI amid growing concerns about the company’s creditworthiness.",
-   "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
-   "source": "Fortune",
-   "time": "Dec 20, 5:06 PM ET",
-   "publishedAt": "2026-12-20T22:06:01.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2310048473_e12e24-e1797799311673.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "Beat The Holiday Traffic By Clearing These 5 Gridlocked Puzzles In 41 Moves",
+   "summary": "Gridlock Shuffle #39 · Dec 21, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-21-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 3:00 AM ET",
+   "publishedAt": "2026-12-21T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/18/thumb/23jpL8Mc9.jpg?crop=1245:830;2,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -677,50 +734,6 @@
    "publishedAt": "2026-12-21T07:37:53.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/05nbhSKCsqkENmLJswyMaRz/hero-image.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "38 Things To Improve Your Morning Routine In Small But Meaningful Ways",
-   "summary": "You'll be well on your way to a smoother start to your day with this self-stirring coffee mug, heated toilet seat, and anti-soggy cereal bowl.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/karlyjacklin/improve-morning-routine-small-meaningful-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 2:31 AM ET",
-   "publishedAt": "2026-12-21T07:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/18/thumb/l11I58KLa.jpg?crop=2999:1999;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "This Versatile Desk Can Make Your Home Office More Comfortable AND Mobile",
-   "summary": "It's made to be used in bed or on the couch.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/megandlasher/this-versatile-desk-can-make-your-home-office",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 2:01 AM ET",
-   "publishedAt": "2026-12-21T07:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/03/thumb/1GFgfMGos.jpg?crop=800:533;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "These 26 Useful Products Are Also Unexpectedly Pretty To Look At",
-   "summary": "Like Derek Zoolander, these items are just really, really … really ridiculously good looking.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/chelseastuart/useful-and-pretty-products-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 1:01 AM ET",
-   "publishedAt": "2026-12-21T06:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-06/12/21/thumb/nZeaNBoIXO.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "36 Travel Products That’ll Make You Feel Like The Most Prepared Person Who's Ever Lived",
-   "summary": "Including a hair tie holder and pill organizer that'll make you the MVP of your travel group.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/danielboan/travel-products-make-feel-prepared-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 12:31 AM ET",
-   "publishedAt": "2026-12-21T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/02/17/thumb/POpuONlpy.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -742,17 +755,6 @@
    "time": "Dec 20, 10:00 PM ET",
    "publishedAt": "2026-12-21T03:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/037FIfuk3sbnTKzqm4ukL1J/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Clues, answers for December 21, 2026",
-   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-21-2026",
-   "source": "Mashable",
-   "time": "Dec 20, 10:00 PM ET",
-   "publishedAt": "2026-12-21T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/03OwXEmC9YZwuvae0rWVo8h/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -809,6 +811,28 @@
    "publishedAt": "2026-12-20T19:47:05.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/mrbeast-fre-car-giveaway.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Korea Box Office: ‘Avengers: Doomsday’ Captures 75% Market Share Ahead of ‘Dune: Part Three’",
+   "summary": "Marvel Studios’ tentpole “Avengers: Doomsday” stormed into South Korean cinemas over the weekend of Dec. 18–20, claiming a massive 75.52% share of theatrical receipts in a blockbuster pre-Christmas showdown with “Dune…",
+   "url": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-75-percent-market-share-1236981164/",
+   "source": "Variety",
+   "time": "Dec 21, 3:19 AM ET",
+   "publishedAt": "2026-12-21T08:19:53.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD053_c1f83f-e1797785606358.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "China Box Office: ‘Avengers: Doomsday’ Storms to $119 Million Debut as ‘Dune: Part Three’ Faces Release Uncertainty",
+   "summary": "Disney’s Marvel tentpole “Avengers: Doomsday” stormed to the top of the mainland China box office during the Dec. 18–20 weekend, grossing RMB442.8 million ($66.1 million) over the three-day frame, according to data…",
+   "url": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-1236981162/",
+   "source": "Variety",
+   "time": "Dec 21, 2:52 AM ET",
+   "publishedAt": "2026-12-21T07:52:53.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Marvel-Avengers-Doomsday.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -911,17 +935,6 @@
   },
   {
    "cat": "movies",
-   "headline": "‘The Gilded Age’ Bosses on Why Oscar and Enid Wouldn’t Adopt Marian’s Baby, Ada’s Heartbreak and Switching Showrunners for Season 5: ‘The Show Has Never Been Stronger’",
-   "summary": "SPOILER ALERT: This story contains plot details from “Break the Glass,” the Season 4 finale of “The Gilded Age,” now streaming on HBO Max. The sun has now set on another season of “The Gilded Age,” and true to an…",
-   "url": "https://variety.com/2026/tv/news/the-gilded-age-season-4-finale-julian-fellowes-1236978163/",
-   "source": "Variety",
-   "time": "Dec 20, 10:00 PM ET",
-   "publishedAt": "2026-12-21T03:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/TheGildedAge-finale-postmortem-Coon-Spector-Baranski-Nixon.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Peter Gallagher Joins ‘The Gilded Age’ Cast For Season 5, Talks Surprise Season 4 Finale Cameo & Reuniting With Christine Baranski & Cynthia Nixon",
    "summary": "We have the first major cast addition for Season 5 of HBO’s hit series The Gilded Age — Peter Gallagher. After The O.C. alum made a surprise cameo at the end of the Season 4 finale of the period drama, he confirmed to…",
    "url": "https://deadline.com/2026/12/peter-gallagher-the-gilded-age-cast-season-5-interview-1237254730/",
@@ -932,15 +945,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in…",
-   "summary": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in…",
-   "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 20, 10:00 PM ET",
-   "publishedAt": "2026-12-21T03:00:00.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/morgan-spector-carrie-coon-e1797821884517.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "'I Want A Hippopotamus For Christmas' Gayla Peevey 'Memba Her?!",
+   "summary": "Former singer Gayla Peevey was only 10 years old when her hit song \"I Want A Hippopotamus for Christmas\" debuted back in 1953. The song was first released as a Columbia Records single and promoted nationally on \"The Ed…",
+   "url": "https://www.tmz.com/2026/12/21/gayla-peevey-memba-her/",
+   "source": "TMZ",
+   "time": "Dec 21, 3:01 AM ET",
+   "publishedAt": "2026-12-21T08:01:26.000Z",
+   "image": "https://imagez.tmz.com/image/4e/16by9/2026/12/11/4e78f1f353e84605a53439da5af237aa_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -985,6 +998,17 @@
    "publishedAt": "2026-12-21T03:00:00.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgilded-age-agnes-willougby.jpg?quality%3D90%26strip%3Dall",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=decider.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Playboy Model Karissa Shannon Details Leaving L.A. for Michigan Amid Pregnancy",
+   "summary": "Pregnant former Playboy model Karissa Shannon has detailed why she left Los Angeles to start a new life in Michigan. “I just had to buckle down [and] focus on myself,” Karissa, 37, said during an interview with Fox…",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/pregnant-playboy-model-karissa-shannon-details-leaving-l-a/",
+   "source": "Us Weekly",
+   "time": "Dec 20, 8:58 PM ET",
+   "publishedAt": "2026-12-21T01:58:03.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-107391807-Pregnant-Playboy-Model-Karissa-Shannon-Details-Leaving-LA.jpg?crop=187px%2C76px%2C1147px%2C648px&resize=1000%2C563&quality=70&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1053,28 +1077,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Patrick and Brittany Mahomes Get Fancy With 3 Kids for Chiefs Holiday Party",
-   "summary": "Kansas City Chiefs quarterback Patrick Mahomes and his wife, Brittany Mahomes, got into the holiday spirit with their three kids for the organization’s festive celebration. Brittany, 31, took to Instagram on Sunday…",
-   "url": "https://www.usmagazine.com/celebrity-news/news/patrick-brittany-mahomes-and-kids-attend-chiefs-holiday-party/",
-   "source": "Us Weekly",
-   "time": "Dec 20, 6:28 PM ET",
-   "publishedAt": "2026-12-20T23:28:20.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Patrick-and-Brittany-Mahomes-Get-Dressed-Up-With-3-Kids-for-Chiefs-Holiday-Party.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Wade Robson Surfaces on Social Media After Justin Timberlake Doc Details Britney Spears Fling",
-   "summary": "Wade Robson has posted on social media for the first time since Justin Timberlake claimed in his latest Apple TV docuseries that the choreographer was partly to blame for his split from Britney Spears. Taking to…",
-   "url": "https://www.tmz.com/2026/12/20/justin-timberlake-former-friend-wade-robson-posts-after-documentary/",
-   "source": "TMZ",
-   "time": "Dec 20, 6:20 PM ET",
-   "publishedAt": "2026-12-20T23:20:15.000Z",
-   "image": "https://imagez.tmz.com/image/e0/16by9/2026/12/20/e0df3097228d4c2599d915cafe3b6956_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
    "cat": "tech",
    "headline": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
    "summary": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was…",
@@ -1083,8 +1085,7 @@
    "time": "Dec 20, 9:03 PM ET",
    "publishedAt": "2026-12-21T02:03:04.000Z",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1209,46 +1210,57 @@
   },
   {
    "cat": "sports",
-   "headline": "India's top order of Rohit Sharma, Shubman Gill, and Virat Kohli sends loud World Cup message",
-   "summary": "Rohit’s Resurgence, Kohli’s Calm And Gill’s Class Offer India A Formidable Batting Blueprint For The Marquee Event",
-   "url": "https://sports.yahoo.com/cricket/articles/indias-top-order-rohit-sharma-074500554.html",
+   "headline": "Watch: Vinicius Jr.’s gesture towards Deportivo fans after being taunted during Real Madrid win",
+   "summary": "Vinicius Jr.’s difficult evening at Riazor became another talking point after Real Madrid’s 3-0 victory over Deportivo La Coruna.While Kylian Mbappe scored twice to put the visitors in control, th...",
+   "url": "https://sports.yahoo.com/soccer/articles/watch-vinicius-jr-gesture-towards-084000662.html",
    "source": "Yahoo Sports",
-   "time": "Dec 21, 2:45 AM ET",
-   "publishedAt": "2026-12-21T07:45:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/c97e6f4d08440ff812bdfe5830220068.jpg",
+   "time": "Dec 21, 3:40 AM ET",
+   "publishedAt": "2026-12-21T08:40:00.000Z",
+   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/d7c61beef01c6d85219f92318ddb88bd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Trick plays fuel big night for Jordan Addison",
-   "summary": "Jordan Addison led the team with 91 receiving yards and scored his first TD since September during a Week 15 loss to the Lions.",
-   "url": "https://sports.yahoo.com/nfl/articles/trick-plays-fuel-big-night-073820523.html",
+   "headline": "Today’s Papers – De Laurentiis’ fury, Milan ready to sign Gila’s replacement",
+   "summary": "La Gazzetta dello SportHurricane De LaurentiisCall live on TV: ‘Allegri stays. Lang and Marin made errors not worthy of Napoli.’Amorim and the post-GilaMilan buy right awayChasing a defender: Thia...",
+   "url": "https://sports.yahoo.com/soccer/articles/today-papers-laurentiis-fury-milan-083900923.html",
    "source": "Yahoo Sports",
-   "time": "Dec 21, 2:38 AM ET",
-   "publishedAt": "2026-12-21T07:38:20.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/27d1bd91a5bd3917d656153d3f3eeb61f8e1131835b806a8d1aeb6ffc812b00f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F085f092036a468445c718d5564a170cd.jpg",
+   "time": "Dec 21, 3:39 AM ET",
+   "publishedAt": "2026-12-21T08:39:00.000Z",
+   "image": "https://media.zenfs.com/en/football_italia_articles_132/967eba98cdf737b854045a3be1c5ad04.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“Nepotistic Poser All of Colorado Knows Well”: Fans Rage at Shedeur Sanders as His Browns Momentum Crashes in Giants Defeat",
-   "summary": "Shedeur Sanders had been nothing short of dominant since replacing Deshaun Watson as the Cleveland Browns’ starting quarterback, throwing for over 400 yards and three touchdowns against no interceptions across two…",
-   "url": "https://sports.yahoo.com/college-football/articles/nepotistic-poser-colorado-knows-well-073524220.html",
+   "headline": "‘It is our duty!’ - Enzo Maresca hits back at claims Manchester City have become too reliant on Erling Haaland",
+   "summary": "Enzo Maresca has insisted that Manchester City have a collective responsibility to keep providing for Erling Haaland after the striker’s latest goalscoring exploits. The Italian manager brushed off concerns regarding a…",
+   "url": "https://sports.yahoo.com/soccer/articles/duty-enzo-maresca-hits-back-083650448.html",
    "source": "Yahoo Sports",
-   "time": "Dec 21, 2:35 AM ET",
-   "publishedAt": "2026-12-21T07:35:24.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/1615fc6f2274011d0b12da4bc53643ec.jpg",
+   "time": "Dec 21, 3:36 AM ET",
+   "publishedAt": "2026-12-21T08:36:50.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/74e6a8151d0df8ca6b8c18850b966d44.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Panthers’ Dave Canales credits JJ Jansen for sharing NFC South title win with fans",
-   "summary": "Coach Dave Canales’ Carolina Panthers battled the Cincinnati Bengals in Week 15 action, winning 45-20 on a day when Bryce Young put up video game numbers at quarterback . Bank of America Stadium in Charlotte was…",
-   "url": "https://sports.yahoo.com/nfl/articles/panthers-dave-canales-credits-jj-073513380.html",
+   "headline": "Jersey Bulls look for help to fund Ritzema knee surgery",
+   "summary": "Jersey Bulls will look for help to fund knee surgery for injured forward Toby Ritzema.",
+   "url": "https://sports.yahoo.com/soccer/articles/jersey-bulls-look-help-fund-083613162.html",
    "source": "Yahoo Sports",
-   "time": "Dec 21, 2:35 AM ET",
-   "publishedAt": "2026-12-21T07:35:13.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/6c7cf8fbd58ed44fae806a25e3f350ba.jpg_up.jpg",
+   "time": "Dec 21, 3:36 AM ET",
+   "publishedAt": "2026-12-21T08:36:13.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/0bc7a40977e21697154b366fd2f51658.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Bengals defense struggles as Panthers secure dominant victory",
+   "summary": "The Cincinnati Bengals faced a crushing defeat against the Carolina Panthers on Sunday afternoon.",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-defense-struggles-panthers-secure-083610653.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 21, 3:36 AM ET",
+   "publishedAt": "2026-12-21T08:36:10.000Z",
+   "image": "https://media.zenfs.com/en/whio_cox_articles_828/07568a3c16039075173e7b8e3337310e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1326,18 +1338,6 @@
    "time": "Dec 20, 10:47 PM ET",
    "publishedAt": "2026-12-21T03:47:44.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/21/f3858f87-2ff8-47c4-a804-0c5738454696/amon-ra-st-brown-lions.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Tomorrow's Top 25 Today: Virginia jumps after win over UConn, Kentucky set to enter AP poll",
-   "summary": "The Cavaliers are projected to move up after a huge win over the Huskies on Sunday",
-   "url": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 10:21 PM ET",
-   "publishedAt": "2026-12-21T03:21:43.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/51ee1fbb-a808-4ee8-bcae-5bfad3393f67/uva-top-25.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1365,38 +1365,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$45,953",
-   "change": "−1.24%",
+   "value": "$45,667",
+   "change": "−1.86%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,521",
-   "change": "−1.87%",
+   "value": "$1,507",
+   "change": "−2.83%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,670.20",
-   "change": "−0.21%",
+   "value": "$3,659.60",
+   "change": "−0.50%",
    "dir": "down",
    "note": "Dec 21"
   }
  ],
  "ticker": [
+  "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+  "Cross-country storm could make holiday travel dicey this week",
+  "China confirms three MERS cases to WHO",
   "Frankie Valli, iconic Four Seasons' frontman, dead at 92",
   "Lance Henriksen, veteran actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
-  "Thai police launch trafficking probe as 240 foreigners found on islands",
-  "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
-  "Ecuador's El Niño-related flood death toll more than doubles to 19",
-  "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
   "Dozens of Trump nominees confirmed before GOP loses Senate majority",
+  "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
   "Water service restored to more than 300 homes in Apopka, city leaders say",
-  "WHO chief says violence could prolong Congo Ebola outbreak until treatments are ready",
-  "Jordan executes nine convicted of terrorism offences",
-  "Treasury yields hold steady as holiday-shortened week begins",
-  "Councils confident they can offer all rough sleepers route off street by Christmas"
+  "Councils confident they can offer all rough sleepers route off street by Christmas",
+  "Lebanon judge issues arrest warrant for ex-army chief over Beirut blast",
+  "Ship ablaze at Yemeni port after reported Saudi-led strike",
+  "Iran live updates: Bulk carrier hit by projectile in Strait of Hormuz, UKMTO says"
  ]
 }
