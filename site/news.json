@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-21T04:23:36.435Z",
+ "updated": "2026-12-21T05:24:04.644Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Frankie Valli, legendary Four Seasons singer, dies at 92",
+   "summary": "Frankie Valli, the legendary Four Seasons singer whose hits include \"Big Girls Don't Cry,\" \"Can't Take My Eyes Off You\" and more, has died.",
+   "url": "https://abcnews.com/GMA/Culture/frankie-valli-legendary-seasons-singer-dies-92/story?id=138912762",
+   "source": "ABC News",
+   "time": "Dec 21, 12:07 AM ET",
+   "publishedAt": "2026-12-21T05:07:16.000Z",
+   "image": "https://s.abcnews.com/images/GMA/Frankie-Valli-1-ap-gmh-261214_1797273072482_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Frankie Valli, the Four Seasons singer who inspired Jersey Boys musical, dies aged 92",
+   "summary": "The Valli Family and The Four Seasons Organization announced the singer's death via a statement published to his website.",
+   "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 21, 12:02 AM ET",
+   "publishedAt": "2026-12-21T05:02:06.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6816/live/1a891ba0-fcfb-11f1-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
+   "summary": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
+   "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 11:50 PM ET",
+   "publishedAt": "2026-12-21T04:50:40.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bfbc/live/ffb27de0-fcf9-11f1-b61f-d373ce0bce68.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+   "summary": "Jahmyr Gibbs ran for 134 yards and a 53-yard touchdown as the Detroit Lions cracked Brian Flores' defense, with seven sacks harassing Kirk Cousins.",
+   "url": "https://www.foxnews.com/outkick-sports/detroit-lions-outlast-minnesota-vikings-battle-stay-alive-atop-competitive-nfc-north",
+   "source": "Fox News",
+   "time": "Dec 20, 11:33 PM ET",
+   "publishedAt": "2026-12-21T04:33:01.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kirk-cousins-dj-wonnum-vikings-lions-fox-news_-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Former Australian councillor acquitted of stepfather's murder",
+   "summary": "The case received international attention after Ryan Bayldon-Lumsden stood for re-election at the same time as fighting the murder charge.",
+   "url": "https://www.bbc.co.uk/news/articles/ckpqqj1857j3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 11:30 PM ET",
+   "publishedAt": "2026-12-21T04:30:47.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7b29/live/15ec70c0-fcf5-11f1-ab88-6f67d407c509.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
@@ -14,17 +69,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'",
-   "summary": "Anonymous criticism of the King by anonymous government figures features heavily in Monday's papers.",
-   "url": "https://www.bbc.co.uk/news/articles/c699904zmj8vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 11:01 PM ET",
-   "publishedAt": "2026-12-21T04:01:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0e57/live/1049a050-fcca-11f1-9cd0-99378929f861.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Olivia Rodrigo on writing 250 songs for her new album and feeling pressure after \"SOUR\"",
    "summary": "In an extended interview with 60 Minutes correspondent Jon Wertheim, Olivia Rodrigo talks about why love songs are harder to write than breakup songs. Rodrigo discusses the reasons she founded Daisy Chain Fields, the…",
    "url": "https://www.cbsnews.com/video/olivia-rodrigo-extended-interview-60-minutes/",
@@ -33,18 +77,6 @@
    "publishedAt": "2026-12-21T04:00:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/9ffb2509-1554-475e-9510-2cba87fdd700/thumbnail/1200x630/42b7c8829c94126ec4f7fc853043fc4c/olivia-extended.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Doctor fired for allegedly giving meds to pregnant patients without disclosing risks",
-   "summary": "Dozens of pregnant women, most of them women of color, were allegedly prescribed medications at an NYC hospital, but were not informed of potential risks to their babies.",
-   "url": "https://abcnews.com/Health/new-york-doctor-fired-amid-allegations-prescribing-medications/story?id=139076452",
-   "source": "ABC News",
-   "time": "Dec 20, 10:49 PM ET",
-   "publishedAt": "2026-12-21T03:49:12.000Z",
-   "image": "https://s.abcnews.com/images/US/episcopal-hospital-hd-bh-one-122026_1797799252988_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
   },
   {
    "cat": "breaking",
@@ -66,17 +98,6 @@
    "time": "Dec 20, 10:40 PM ET",
    "publishedAt": "2026-12-21T03:40:50.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/Micah-Parsons-Packers-Lambeau-Field.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
-   "summary": "One man was killed and others wounded in a Beirut shooting as Hezbollah supporters dispersed from a mass anti-government protest in Lebanon.",
-   "url": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
-   "source": "Fox News",
-   "time": "Dec 20, 10:08 PM ET",
-   "publishedAt": "2026-12-21T03:08:48.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/hezbollah-beirut-protest.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -114,26 +135,16 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Family uses AI-powered Christmas decorations to \"tech the halls\"",
-   "summary": "A California family is using artificial intelligence to power their Christmas decorations. Itay Hod has the story.",
-   "url": "https://www.cbsnews.com/video/family-uses-ai-powered-christmas-decorations-tech-halls/",
-   "source": "CBS News",
-   "time": "Dec 20, 8:15 PM ET",
-   "publishedAt": "2026-12-21T01:15:03.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/efc8765b-c7de-4587-b01d-a76395177d57/thumbnail/1200x630/16267542e0f38e671fc61992460142f4/cbsn-fusion-family-uses-ai-powered-christmas-decorations-tech-halls-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 7:43 PM ET",
-   "publishedAt": "2026-12-21T00:43:14.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b008/live/c9581a80-f96a-11f1-bfa6-13e94cc62d08.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Lance Henriksen, veteran actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
+   "summary": "Lance Henriksen, a veteran actor whose career spanned more than six decades and hundreds of film and television roles, has died. He was 86.",
+   "url": "https://www.wesh.com/article/lance-henriksen-actor-alien-millennium-tarzan-dead/74755255",
+   "source": "WESH 2",
+   "time": "Dec 21, 12:15 AM ET",
+   "publishedAt": "2026-12-21T05:15:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/fee581cf-2def-4efc-b057-57f50b97c8d6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -141,8 +152,8 @@
    "summary": "Frankie Valli, the Four Seasons’ frontman known for his distinctive falsetto singing voice, has died. He was 92.",
    "url": "https://www.wesh.com/article/frankie-valli-iconic-four-seasons-frontman-dead-at-92/74754978",
    "source": "WESH 2",
-   "time": "Dec 20, 11:17 PM ET",
-   "publishedAt": "2026-12-21T04:17:00.000Z",
+   "time": "Dec 20, 11:47 PM ET",
+   "publishedAt": "2026-12-21T04:47:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/9ce6643d-8d3a-41c8-892f-97baa8aa13cf.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
@@ -167,17 +178,6 @@
    "time": "Dec 20, 10:45 PM ET",
    "publishedAt": "2026-12-21T03:45:57.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/0c2004a9-a443-444c-90b6-e13a91d0cb39.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Surfing Santas hit Cocoa Beach for 17th annual Christmas Eve tradition",
-   "summary": "Surfing Santas, presented by Orlando Health, takes over Cocoa Beach for the 17th year this Christmas Eve.",
-   "url": "https://www.wesh.com/article/surfing-santas-2026-christmas-eve-cocoa-beach/74753587",
-   "source": "WESH 2",
-   "time": "Dec 20, 10:42 PM ET",
-   "publishedAt": "2026-12-21T03:42:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/c46ce6a3-ba03-4b1a-bc6c-2ea7d15e7fe0.jpeg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -403,6 +403,40 @@
   },
   {
    "cat": "world",
+   "headline": "Thai police launch trafficking probe as 240 foreigners found on islands",
+   "summary": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 20, 11:56 PM ET",
+   "publishedAt": "2026-12-21T04:56:57.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Israel suspected in Iranian scientist assassination",
+   "summary": "Iranian officials are investigating what they call the ‘targeted assassination’ of two people outside Tehran.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 11:47 PM ET",
+   "publishedAt": "2026-12-21T04:47:03.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797828402.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+   "summary": "The Barisan Nasional coalition's leader says all its ministers will resign, a move that may trigger an early election.",
+   "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 20, 11:34 PM ET",
+   "publishedAt": "2026-12-21T04:34:18.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-09-04T051254Z_1416057861_RC2G13ADI4O2_RTRMADP_3_MALAYSIA-POLITICS-1797825081.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Iraq, Kurdish authorities reach border deal amid tensions",
    "summary": "Iraqi, Kurdish authorities to establish a joint command to coordinate security operations along international borders.",
    "url": "https://www.aljazeera.com/news/2026/12/21/iraq-kurdish-authorities-reach-border-deal-amid-tensions?traffic_source=rss",
@@ -459,40 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "Copper mine in Chile still spilling contaminated water into river",
-   "summary": "Mine operator, UK-based Anglo American, blames the spill on increased water flow from snowmelt in the Andes.",
-   "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 10:15 PM ET",
-   "publishedAt": "2026-12-21T03:15:23.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26353819951665-1797820192.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Over 120 migrants found on Thai island sparks trafficking investigation",
-   "summary": "The foreigners paid smugglers to go to Malaysia but they were taken to a Thai camp instead.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 20, 10:07 PM ET",
-   "publishedAt": "2026-12-21T03:07:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae69/live/3dafae70-fce5-11f1-8113-0d52b88a7e4f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "OpenAI says it paused use of model that trained ‘daughter’",
-   "summary": "ChatGPT creator says agents created by experimental model took steps to preserve 'self and collective identity'.",
-   "url": "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 20, 10:03 PM ET",
-   "publishedAt": "2026-12-21T03:03:25.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-17T234520Z_515101396_RC29LNAQ3R8L_RTRMADP_3_TECH-AI-1797812755_b09c73-1797813090.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Stanford student charged with rape is back in class - many on campus want to know why",
    "summary": "It comes after a case at another elite US university, Cornell, went viral and reignited a nationwide conversation about campus sexual assault.",
    "url": "https://www.bbc.co.uk/news/articles/cw1mdmrekrjeo?at_medium=RSS&at_campaign=rss",
@@ -534,6 +534,28 @@
    "publishedAt": "2026-12-20T22:28:46.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "summary": "Speaking in an interview to Fox News, Rubio said \"no\" when asked if the U.S. was any closer to a resolution of the conflict.",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "source": "CNBC",
+   "time": "Dec 21, 12:04 AM ET",
+   "publishedAt": "2026-12-21T05:04:04.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108567448-17968383262026-12-09t174350z_1464355583_rc2g4pabqaul_rtrmadp_0_usa-rubio.jpeg?v=1796838368&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 20, 11:30 PM ET",
+   "publishedAt": "2026-12-21T04:30:00.000Z",
+   "image": "https://images.mktw.net/im-88436405",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -599,7 +621,8 @@
    "time": "Dec 20, 8:35 PM ET",
    "publishedAt": "2026-12-21T01:35:58.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108360206-1788935108315-gettyimages-2271060387-boivin-notitle260416_npYv5.jpeg?v=1788935125&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -625,17 +648,6 @@
   },
   {
    "cat": "money",
-   "headline": "SpaceX aborts Starship test flight due to fuel leak",
-   "summary": "SpaceX aborted the launch attempt after finding a leak in the rocket's ground-side propellant system, a company representative said.",
-   "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "source": "CNBC",
-   "time": "Dec 20, 5:39 PM ET",
-   "publishedAt": "2026-12-20T22:39:30.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108551595-17946921552026-11-14t212643z_1486324575_rc2xnoaitehx_rtrmadp_0_space-spacex-starship.jpeg?v=1794692167&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "OpenAI delayed its IPO while Anthropic went public during a selloff. Now lenders are getting squeamish. ‘There’s been a divergence between the two’",
    "summary": "Sources told the Financial Times that lenders are imposing stricter terms on OpenAI amid growing concerns about the company’s creditworthiness.",
    "url": "https://fortune.com/2026/12/20/openai-lending-fundraising-private-capital-equity-issuance-anthropic-ipo/",
@@ -657,15 +669,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Top Wall Street strategist reveals a prediction that she admits sounds crazy: a new housing cycle. ‘People are sick of living in their houses’",
-   "summary": "\"OK, so here's my most contrarian call where people think I'm crazy: I think we could see a housing cycle over the next couple of years.\"",
-   "url": "https://fortune.com/2026/12/20/housing-market-outlook-contrarian-prediction-new-homebuying-cycle-mortgage-rates-pent-up-demand/",
-   "source": "Fortune",
-   "time": "Dec 20, 2:42 PM ET",
-   "publishedAt": "2026-12-20T19:42:18.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1715488697-e1797791961430.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "38 Products So Consistently Good At Their Jobs That People Might Fall Apart If They Stopped Getting Made",
+   "summary": "A river of tears would be shed if anything were to happen to this holy grail hand sanitizer or this magical stain treatment.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/products-consistent-people-fall-apart",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 12:01 AM ET",
+   "publishedAt": "2026-12-21T05:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/00/thumb/Ho7_4Wzou.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Hurdle hints and answers for December 21, 2026",
+   "summary": "Hints and answers to today's Hurdle all in one place.",
+   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-21-2026",
+   "source": "Mashable",
+   "time": "Dec 21, 12:00 AM ET",
+   "publishedAt": "2026-12-21T05:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/06LjNHI1by8SnIJQH8a1Kpt/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"Your Own Acid Would Digest You From The Inside\": 26 Little-Known Facts About Human Anatomy That Are Somehow More Horrifying The More You Think About Them",
+   "summary": "\"The bacteria that decompose your body when you die are already living inside your microbiome.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/gabriellelafrank/creepy-facts-about-the-human-body",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 11:31 PM ET",
+   "publishedAt": "2026-12-21T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/16/thumb/5FMC6NwR5.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Anyone Who Daydreams About A Clean And Clutter-Free Home Should Take A Look At These 47 Products",
+   "summary": "There's just no better feeling than neat drawers, dusted baseboards, and a well-deserved sit on a freshly vacuumed couch.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/maitlandquitmeyer/anyone-who-daydreams-about-a-clean-and-clutter-free-home-an",
+   "source": "BuzzFeed",
+   "time": "Dec 20, 11:31 PM ET",
+   "publishedAt": "2026-12-21T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/11/20/thumb/uZxjKB1WW.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -675,40 +720,7 @@
    "source": "BuzzFeed",
    "time": "Dec 20, 11:21 PM ET",
    "publishedAt": "2026-12-21T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/20/thumb/Vkt8O2iAE.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Tablet Strollers, AI Landlords, Ads In The Sky...Here Are 101 Photos That Show How Dystopian The US Became In 2026",
-   "summary": "You know we're a lost cause when the US government creates an online game about catching illegal immigrants.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hannahmarder/shocking-photos-of-america-in-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 11:16 PM ET",
-   "publishedAt": "2026-12-21T04:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/16/thumb/Q5PURDrQc.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Ate My Way Through 8 Panettones At Wildly Different Price Points, And Now I Have Strong Opinions About This Holiday Bread",
-   "summary": "Spoiler: Price really does show up in the crumb.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bypattylee/best-holiday-panettone-ranked",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 11:09 PM ET",
-   "publishedAt": "2026-12-21T04:09:22.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/03/thumb/Q9OpWJSRR.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "You Won’t Be Able To Go Without These 27 Beauty Products After Trying Them Once",
-   "summary": "Yeah, you heard me right, *one* try.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/marielguzman/you-wont-without-these-beauty-products-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 20, 11:01 PM ET",
-   "publishedAt": "2026-12-21T04:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/18/thumb/Tec362wWq.jpg?crop=2987:1991;6,0&resize=1250:830",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/07/20/thumb/KBeNJstO0.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -757,17 +769,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Hey, audiobook lovers: Gifting Audible to others earns you money back for more books",
-   "summary": "Audible is running a last-minute gifting promo for existing users. When you gift $45 in Audible credits, you'll get $10 back.",
-   "url": "https://mashable.com/entertainment/dec-20-best-amazon-super-sunday-audible-gift-deal",
-   "source": "Mashable",
-   "time": "Dec 20, 12:38 PM ET",
-   "publishedAt": "2026-12-20T17:38:42.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/036uwmB113GHw0TOwv5s7l7/hero-image.webp",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Man ordered to pay $7K for moving into 55+ condo building at age 53",
    "summary": "Thomas William Potter purchased a condo in Canada, in August 2024 and moved in that same month, prompting complaints from other residents.",
    "url": "https://www.dexerto.com/entertainment/man-ordered-to-pay-7k-for-moving-into-55-condo-building-at-age-53-3438346/",
@@ -812,8 +813,19 @@
   },
   {
    "cat": "movies",
+   "headline": "How a Comedian Scammed the Monarchy and Became Prince of Cambodia",
+   "summary": "In his HBO series “Scams for a Better Tomorrow,” comedian and gonzo journalist Oobah Butler exposes — and exploits — the bullshit clogging American industries. He develops a skin serum made from “ethically sourced”…",
+   "url": "https://variety.com/2026/tv/news/oobah-butler-prince-of-cambodia-1236980449/",
+   "source": "Variety",
+   "time": "Dec 20, 11:35 PM ET",
+   "publishedAt": "2026-12-21T04:35:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/prince-charles-henri-de-lobkowicz-oobah-butler.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Frankie Valli, Singer With The Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
-   "summary": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. People first confirmed the news…",
+   "summary": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey vocal group the Four Seasons, has died. He was 92. No cause of death was given…",
    "url": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/",
    "source": "Variety",
    "time": "Dec 20, 11:15 PM ET",
@@ -867,18 +879,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
-   "summary": "Lance Henriksen, the intense actor who often stole scenes from bigger stars in projects such as Aliens, Millennium and The X-Files, has died. The news of his passing on December 17 was announced in a post to the…",
-   "url": "https://deadline.com/2026/12/lance-henriksen-dead-millennium-actor-1237255414/",
-   "source": "Deadline",
-   "time": "Dec 20, 10:17 PM ET",
-   "publishedAt": "2026-12-21T03:17:35.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/henriksen.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "movies",
    "headline": "‘The Gilded Age’ Star Denée Benton on Peggy’s Boom Season, Making TV History and Saying Goodbye to One Showrunner After Season 4",
    "summary": "Following the season finale, Benton also speaks on behind the scenes developments, namely departing co-showrunner Sonja Warfield’s impact and what excites her about season five co-showrunner Davita Scarlett following…",
    "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-peggy-denee-benton-interview-1236781192/",
@@ -923,6 +923,17 @@
   },
   {
    "cat": "movies",
+   "headline": "‘The Gilded Age’ Co-Showrunners Break Down Season 4 Finale Episode From Couples’ Joy & Heartbreak To Season 5’s European Implications",
+   "summary": "SPOILER ALERT: This post spoils major plot points for The Gilded Age Season 4 finale episode. Another season of HBO’s The Gilded Age has come to a close with a packed finale episode. Several tense relationships have…",
+   "url": "https://deadline.com/2026/12/the-gilded-age-season-4-ending-explained-interview-season-5-1237255097/",
+   "source": "Deadline",
+   "time": "Dec 20, 10:00 PM ET",
+   "publishedAt": "2026-12-21T03:00:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/The-Gilded-Age-Season-4-Finale.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "‘The Gilded Age’ Finale: Showrunners Julian Fellowes and Sonja Warfield on Why They Chose to Tackle Racism and Unwed Pregnancy Amid Excitement of Statue of Liberty’s Arrival in…",
    "summary": "Fellowes and Warfield share why they chose to address unwed pregnancy with Marian and Larry, Agnes and Ada’s sibling dynamic, interracial dating, and the Statue of Liberty’s New York City arrival, among other topics in…",
    "url": "https://www.hollywoodreporter.com/tv/tv-features/the-gilded-age-season-4-finale-showrunners-interview-1236781169/",
@@ -933,20 +944,9 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Harry Potter’ Actor Janet McTeer Says She’s ‘Deeply Supportive’ of the Trans Community Ahead of the Show’s Premiere: ‘It’s a Very Emotional Issue’",
-   "summary": "Janet McTeer, who plays Professor Minerva McGonagall in HBO’s forthcoming “Harry Potter” series, is speaking about her “support” for the transgender community ahead of the show’s premiere. J.K. Rowling, author of the…",
-   "url": "https://variety.com/2026/tv/news/harry-potter-janet-mcteer-trans-community-support-1236980873/",
-   "source": "Variety",
-   "time": "Dec 20, 8:18 PM ET",
-   "publishedAt": "2026-12-21T01:18:27.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/janet-mcteer_0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
    "cat": "celebs",
    "headline": "Legendary Singer Frankie Valli Dead at 92",
-   "summary": "Frankie Valli -- the legendary crooner who led The Four Seasons to the heights of fame in the 1960s -- is dead. The Valli family and The Four Seasons Organization confirmed the news to People with a statement saying…",
+   "summary": "Frankie Valli -- the legendary crooner who led The Four Seasons to the heights of fame in the 1960s -- is dead. The Valli family confirmed the news to People with a statement saying, “It is with profound sadness and…",
    "url": "https://www.tmz.com/2026/12/20/frankie-valli-dead/",
    "source": "TMZ",
    "time": "Dec 20, 11:06 PM ET",
@@ -990,11 +990,11 @@
   {
    "cat": "celebs",
    "headline": "Nicole Richie Shares Rare Family Video With Daughter Kate Madden",
-   "summary": "Nicole Richie and Joel Madden are pulling back the curtain on a family night out. The couple shared a rare family video with their 18-year-old daughter Kate Madden from their fashionable group...",
+   "summary": "Nicole Richie and Joel Madden are pulling back the curtain on a family night out. The couple shared a rare family video with their 18-year-old daughter Kate Madden from a fashionable group outing...",
    "url": "https://www.eonline.com/news/1438976/nicole-richie-shares-rare-video-with-joel-madden-daughter-kate-madden?cmpid=rss-syndicate-genericrss-us-top_stories",
    "source": "E! News",
    "time": "Dec 20, 8:08 PM ET",
-   "publishedAt": "2026-12-21T01:08:41.000Z",
+   "publishedAt": "2026-12-21T01:08:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261220/ab975c91-a3a1-4a2c-8da2-b762adde5479_1797815006.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
@@ -1055,6 +1055,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Lynne Spears Shares Pic With Jamie Lynn After Britney's 'Past Issues’ Apology",
+   "summary": "Lynne Spears is ringing in the holidays with daughter Jamie Lynn Spears. “Teddy Bear Tea 2026🧸☕️❤️,” Lynne, 71, captioned a Saturday, December 19, Instagram post featuring photos from their festive outing. The…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/lynne-spears-shares-rare-pic-with-daughter-jamie-lynn/",
+   "source": "Us Weekly",
+   "time": "Dec 20, 5:43 PM ET",
+   "publishedAt": "2026-12-20T22:43:21.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Lynne-Spears-Shares-Pic-With-Jamie-Lynn-.jpeg?crop=0px%2C490px%2C1500px%2C848px&resize=1000%2C563&quality=70&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Former NHL Goalie Antti Niemi Dead at 43",
    "summary": "The hockey world is mourning the loss of one of its own. Antti Niemi—the first Finland-born goalie to win the Stanley Cup—died on Dec. 19, the NHL confirmed Dec. 20. He was 43. “The National...",
    "url": "https://www.eonline.com/news/1438974/antti-niemi-dead-former-nhl-goalie-was-43?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1063,17 +1074,6 @@
    "publishedAt": "2026-12-20T22:16:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261220/59a4afa9-2a58-4028-9594-001945b6cc3d_1797804734.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Former 'Bachelor' and 'Bachelorette' Leads: Where Are They Now?",
-   "summary": "While some roses stand the test of time, others wilt before the Neil Lane engagement ring can be resized. The Bachelor premiered on ABC in March 2002 with Alex Michel dubbed the world’s most eligible Bachelor. More…",
-   "url": "https://www.usmagazine.com/entertainment/pictures/former-bachelor-and-bachelorette-leads-where-are-they-now/",
-   "source": "Us Weekly",
-   "time": "Dec 20, 4:43 PM ET",
-   "publishedAt": "2026-12-20T21:43:55.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2019/01/bachelor-where-are-they-now.jpg?crop=71px%2C0px%2C1050px%2C593px&resize=1000%2C563&quality=70&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1209,58 +1209,125 @@
   },
   {
    "cat": "sports",
-   "headline": "Detroit Lions recapture NFC North lead with gutty win to sweep Vikings",
-   "summary": "The Detroit Lions beat the Minnesota Vikings, 27-24, in a massive primetime matchup on Sunday, Dec. 20.",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-recapture-nfc-north-041844450.html",
+   "headline": "Pitt wins its first NCAA volleyball championship at Alamodome",
+   "summary": "Pitt downed Louisville in four sets at the Alamodome to win the 2026 NCAA volleyball title.",
+   "url": "https://sports.yahoo.com/college-sports/articles/pitt-wins-first-ncaa-volleyball-051851221.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 11:18 PM ET",
-   "publishedAt": "2026-12-21T04:18:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2a2653f2478cc6999dda94adb81616165f4935032731d4b97a06bf4f2baaf9c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit-free-press%2Fdcc2d042f7a6352a8728512684100f88.jpg",
+   "time": "Dec 21, 12:18 AM ET",
+   "publishedAt": "2026-12-21T05:18:51.000Z",
+   "image": "https://media.zenfs.com/en/san_antonio_express_news_hearst_574/df61aa85def0030d6e1da50b67fed621.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Passengers berate LSU star MiLaysia Fulwiley on flight after UConn win | Exclusive",
-   "summary": "LSU star MiLaysia Fulwiley was berated by passengers over eating chicken wings on a flight hours after beating UConn in Nashville.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/passengers-berate-lsu-star-milaysia-041655639.html",
+   "headline": "Postgame Reaction: MacKinnon Scores Twice in Return Despite ‘Horrible’ Game",
+   "summary": "Not many players can have a bad game and critique their own play, but still score two of the biggest",
+   "url": "https://sports.yahoo.com/nhl/articles/postgame-reaction-mackinnon-scores-twice-051209181.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 11:16 PM ET",
-   "publishedAt": "2026-12-21T04:16:55.000Z",
-   "image": "https://media.zenfs.com/en/the-bulletin/bec649ffba626aea0a5f14e510eed8be.jpg",
+   "time": "Dec 21, 12:12 AM ET",
+   "publishedAt": "2026-12-21T05:12:09.000Z",
+   "image": "https://media.zenfs.com/en/colorado_hockey_now_articles_612/dc0f1fdcd4e5c08edf7dc6bc429a50b5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Mike Tomlin crushes Mike McCarthy’s handling of Steelers’ final possession in disheartening tie",
-   "summary": "Mike Tomlin had a few thoughts about his former team and the way its current coach Mike McCarthy handled a crucial point in what ended up being a 13-13 tie with the Ravens.",
-   "url": "https://sports.yahoo.com/nfl/articles/mike-tomlin-crushes-mike-mccarthy-041304615.html",
+   "headline": "Giants’ Malik Nabers makes sobering admission after reaching 1,000 yards",
+   "summary": "The New York Giants came away with a big win over the Cleveland Browns in Week 15. New York maintained its spot atop the NFC East with this win. And for Malik Nabers, this game saw him reach a very important milestone…",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-malik-nabers-makes-sobering-051104033.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 11:13 PM ET",
-   "publishedAt": "2026-12-21T04:13:04.000Z",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/adc74e9b3564ad255fe4c214f7d31431.jpg",
+   "time": "Dec 21, 12:11 AM ET",
+   "publishedAt": "2026-12-21T05:11:04.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/2ec7669a432f35e40e732b96f14bf37e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "WATCH: Vikings make it three-point game vs Lions with Hockenson’s TD",
-   "summary": "Just before the two-minute warning, the Minnesota Vikings scored a touchdown to cut the Lions' lead to 27-24. Minnesota still has a chance to win.",
-   "url": "https://sports.yahoo.com/nfl/articles/watch-vikings-three-point-game-041301736.html",
+   "headline": "Miami player hospitalized before CFP after allergic reaction to field paint",
+   "summary": "The Miami Hurricanes survived a double-overtime thriller against the Texas Tech Red Raiders on Saturday night, winning 35-33 to advance in the College Football Playoff. But for one Hurricanes player and his family, the…",
+   "url": "https://sports.yahoo.com/college-football/articles/miami-player-hospitalized-cfp-allergic-051025722.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 11:13 PM ET",
-   "publishedAt": "2026-12-21T04:13:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ad8e36ff508f4a3ba92967cca386175ea4bf15c6faf77b43f7cfc9a22bcc99c3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftouchdown_wire_usa_today_sports_articles_829%2F21845cf7ca9a9df0410ad697307a4d56.jpg",
+   "time": "Dec 21, 12:10 AM ET",
+   "publishedAt": "2026-12-21T05:10:25.000Z",
+   "image": "https://media.zenfs.com/en/the_comeback_288/420d3c274cd72262a2c412d4bc680d25.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Fernando Mendoza totals three touchdowns in Week 15",
-   "summary": "Las Vegas Raiders quarterback Fernando Mendoza passed for 224 yards, two touchdowns in Week 15, while adding a 56-yard rushing touchdown.",
-   "url": "https://sports.yahoo.com/nfl/articles/fernando-mendoza-totals-three-touchdowns-041300009.html",
+   "headline": "Unforgettable Boca Juniors farewell! Lionel Messi shines as Carlos Tevez honours Diego Maradona in star-studded 7-5 clash",
+   "summary": "Carlos Tevez enjoyed an unforgettable Boca Juniors farewell at La Bombonera as Lionel Messi stole the show in a star-studded 7-5 victory for Tevez's Friends. The former Argentina striker paid an emotional tribute to…",
+   "url": "https://sports.yahoo.com/soccer/articles/unforgettable-boca-juniors-farewell-lionel-051019257.html",
    "source": "Yahoo Sports",
-   "time": "Dec 20, 11:13 PM ET",
-   "publishedAt": "2026-12-21T04:13:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6c9ee417c0f2cbe5d4171f87274a119f841f167362c525f135cbb191e18f19fb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Ff58d3093dea9e92cc4e7bdc495a61e4d.jpg",
+   "time": "Dec 21, 12:10 AM ET",
+   "publishedAt": "2026-12-21T05:10:19.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/816e1f2109e74233b17d70f2d2e81791.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Overreaction Monday: Bo Nix Is The NFL's Most Clutch QB? Josh Allen Is The Best QB?",
+   "summary": "Did Josh Allen show he's the NFL's best QB? Is Bo Nix the most clutch QB? We react to Week 15's top storylines.",
+   "url": "https://www.foxsports.com/stories/nfl/overreaction-monday-bo-nix-josh-allen-broncos-bills-lions-seahawks",
+   "source": "FOX Sports",
+   "time": "Dec 21, 12:07 AM ET",
+   "publishedAt": "2026-12-21T05:07:55.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-60.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Detroit's Defense Bests Kirk Cousins: 3 Takeaways From The Lions' Win Over The Vikings",
+   "summary": "The Lions made a statement on Sunday night with a win over the Vikings. Here are Steven Ruiz's takeaways.",
+   "url": "https://www.foxsports.com/stories/nfl/detroit-lions-vs-minnesota-vikings-nfl-takeaways-december-20-2026",
+   "source": "FOX Sports",
+   "time": "Dec 20, 11:54 PM ET",
+   "publishedAt": "2026-12-21T04:54:26.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/934f2db3-nfl-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
+   "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
+   "source": "CBS Sports",
+   "time": "Dec 20, 11:38 PM ET",
+   "publishedAt": "2026-12-21T04:38:24.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/panthers-bengals.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 Super Bowl Odds: Is The Lombardi Trophy San Francisco's To Lose?",
+   "summary": "San Francisco is a juggernaut. At this point, who can defeat it? See the latest SBLXI odds in the midst of Week 15.",
+   "url": "https://www.foxsports.com/stories/nfl/2026-super-bowl-odds",
+   "source": "FOX Sports",
+   "time": "Dec 20, 11:35 PM ET",
+   "publishedAt": "2026-12-21T04:35:34.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/artboard_12_960-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Playoff Picture: AFC & NFC Seeds After Sunday's Slate",
+   "summary": "Here's what the NFL playoff picture looks like after Week 15 of the regular season.",
+   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
+   "source": "FOX Sports",
+   "time": "Dec 20, 11:32 PM ET",
+   "publishedAt": "2026-12-21T04:32:26.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026 NFL Odds Week 16: Lines, Spreads, Results For All 16 Games",
+   "summary": "Check out the odds for every NFL Week 16 contest, including a few Christmas Day showdowns.",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
+   "source": "FOX Sports",
+   "time": "Dec 20, 11:31 PM ET",
+   "publishedAt": "2026-12-21T04:31:49.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/3d412c5d-artboard-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1271,74 +1338,7 @@
    "time": "Dec 20, 10:47 PM ET",
    "publishedAt": "2026-12-21T03:47:44.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/21/f3858f87-2ff8-47c4-a804-0c5738454696/amon-ra-st-brown-lions.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Tomorrow's Top 25 Today: Virginia jumps after win over UConn, Kentucky set to enter AP poll",
-   "summary": "The Cavaliers are projected to move up after a huge win over the Huskies on Sunday",
-   "url": "https://www.cbssports.com/college-basketball/news/ap-top-25-poll-prediction-ncaa-rankings-virginia-uconn-kentucky/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 10:21 PM ET",
-   "publishedAt": "2026-12-21T03:21:43.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/51ee1fbb-a808-4ee8-bcae-5bfad3393f67/uva-top-25.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Western Michigan vs. Texas State CFB picks: Could be run-heavy Potato Bowl matinee with two stellar tailbacks",
-   "summary": "Perhaps expect two ground-heavy attacks when Western Michigan faces Texas State on Monday afternoon in the Famous Idaho Potato Bowl",
-   "url": "https://www.cbssports.com/betting/news/western-michigan-vs-texas-state-cfb-picks-could-be-run-heavy-potato-bowl-matinee-with-two-stellar-tailbacks/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 10:12 PM ET",
-   "publishedAt": "2026-12-21T03:12:55.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/6f169047-eb65-473d-a4a2-b17f7f671cec/2026-09-06t001159z-1705606169-mt1usatoday29752031-rtrmadp-3-ncaa-football-western-michigan-at-michigan-jpg.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Shakeout Week 15: Captain Comeback Bo Nix Could Lead Broncos On A Super Ride",
-   "summary": "Bo Nix knows winning. Don't sleep on the Panthers. J.J. McCarthy is no Jaxson Dart. Here are Ralph Vacchiano's top takeaways from Week 15.",
-   "url": "https://www.foxsports.com/stories/nfl/nfl-shakeout-week-15-captain-comeback-bo-nix-could-lead-broncos-super-ride",
-   "source": "FOX Sports",
-   "time": "Dec 20, 10:05 PM ET",
-   "publishedAt": "2026-12-21T03:05:55.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9so15.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Week 15 overreactions: Aaron Rodgers was right? Bears, Bengals aren't Super Bowl caliber team?",
-   "summary": "The Giants got a massive win, the Commanders suffered a massive loss, and other developments from the week",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-overreactions-nfc-east-commanders-giants-bengals-bears/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 9:10 PM ET",
-   "publishedAt": "2026-12-21T02:10:46.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/d6ae9874-4f9b-4003-8aed-52d86fc21e41/joe-burrow-bengals-10.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 15 grades for every team: Bengals fail badly against Panthers, Steelers struggle in ugly tie with",
-   "summary": "The Panthers clinched the NFC South with a stunning blowout of the Bengals, while the Jaguars and Bills also secured division titles in Week 15",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-15-grades-2026-bengals-panthers-steelers/",
-   "source": "CBS Sports",
-   "time": "Dec 20, 8:35 PM ET",
-   "publishedAt": "2026-12-21T01:35:34.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/35cda02c-514e-49a0-916e-e75966e7d367/panthers-bengals.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Playoff Picture: AFC & NFC Seeds As Week 15 Continues",
-   "summary": "Here's what the NFL playoff picture looks like after Week 15 of the regular season.",
-   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
-   "source": "FOX Sports",
-   "time": "Dec 20, 7:41 PM ET",
-   "publishedAt": "2026-12-21T00:41:47.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1365,38 +1365,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$45,485",
-   "change": "−1.98%",
+   "value": "$45,554",
+   "change": "−1.56%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,506",
-   "change": "−2.63%",
+   "value": "$1,505",
+   "change": "−2.23%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,672.60",
-   "change": "−0.14%",
-   "dir": "down",
-   "note": "Dec 20"
+   "value": "$3,681.10",
+   "change": "+0.09%",
+   "dir": "up",
+   "note": "Dec 21"
   }
  ],
  "ticker": [
+  "Lance Henriksen, veteran actor in ‘Aliens’ and ‘Millennium,’ dies at 86",
+  "Thai police launch trafficking probe as 240 foreigners found on islands",
+  "Detroit's Defense Bests Kirk Cousins: 3 Takeaways From The Lions' Win Over The Vikings",
   "Frankie Valli, iconic Four Seasons' frontman, dead at 92",
-  "Doctor fired for allegedly giving meds to pregnant patients without disclosing risks",
-  "Amon-Ra St. Brown injury: Lions star wide receiver ruled out with rib injury vs. Vikings",
   "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-  "Lance Henriksen Dies: ‘Millennium,’ ‘Aliens’ & ‘Right Stuff’ Actor Was 86",
-  "OpenAI says it paused use of model that trained ‘daughter’",
   "Democrats praise Timothée Chalamet’s plea for AI guardrails on ‘SNL’",
+  "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
   "Water service restored to more than 300 homes in Apopka, city leaders say",
-  "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-  "OpenAI agents go rogue in bizarre incident that raises the question: What if AI puts its goals ahead of ours?",
-  "Singapore launches new probe into Megaspeed, company at center of Nvidia scandal",
-  "The Papers: 'PM orders briefing inquiry' and 'Dementia jab offers major hope'"
+  "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+  "Israel suspected in Iranian scientist assassination",
+  "Key political coalition pulls support for Malaysia PM Anwar Ibrahim",
+  "Former Australian councillor acquitted of stepfather's murder"
  ]
 }
