@@ -1,17 +1,94 @@
 {
- "updated": "2026-12-22T23:13:38.694Z",
+ "updated": "2026-12-22T23:45:08.821Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
-   "summary": "A ballistic missile attack in Kyiv has resulted in damage across the Ukrainian capital, according to the city's mayor.",
-   "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+   "headline": "'We'll see': Trump noncommittal on signing chip export control bill",
+   "summary": "The bill will create two tiers of chips based on metrics established by Congress",
+   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
    "source": "ABC News",
-   "time": "Dec 22, 6:01 PM ET",
-   "publishedAt": "2026-12-22T23:01:24.000Z",
-   "image": "https://s.abcnews.com/images/US/kyiv-1-epa-gmh-261222_1797976810569_hpMain_16x9_1600.jpg",
+   "time": "Dec 22, 6:40 PM ET",
+   "publishedAt": "2026-12-22T23:40:33.000Z",
+   "image": "https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Consumer Confidence Index sees biggest 1-month drop since April 2020",
+   "summary": "The U.S. Consumer Confidence Index dropped by more than 10 points this month, the largest decline since the start of COVID lockdowns in April 2020. Michael Brown, principal U.S. economist for Visa, joins CBS News to…",
+   "url": "https://www.cbsnews.com/video/consumer-confidence-index-sees-biggest-1-month-drop-since-april-2020/",
+   "source": "CBS News",
+   "time": "Dec 22, 6:37 PM ET",
+   "publishedAt": "2026-12-22T23:37:38.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/ff7d1294-8814-46e8-b853-a683f102bd5f/thumbnail/1200x630/6d27bb9637f32d9e05d13c32908b1ba1/cbsn-fusion-consumer-confidence-index-sees-biggest-1-month-drop-since-april-2020-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Ro Khanna allegedly pressed Democratic strategist about an X post as his wife gave birth",
+   "summary": "Rep. Ro Khanna, D-Calif., reportedly pressed a Democratic strategist over an X post leaving him off a presidential candidates list as the man's wife went into labor.",
+   "url": "https://www.foxnews.com/media/ro-khanna-allegedly-pressed-democratic-strategist-x-post-wife-gave-birth",
+   "source": "Fox News",
+   "time": "Dec 22, 6:21 PM ET",
+   "publishedAt": "2026-12-22T23:21:40.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/ro-khanna-whats-next.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+   "summary": "Kennedy is known for such novels as \"Ironweed,\" \"Roscoe\" and \"Legs.\"",
+   "url": "https://abcnews.com/Entertainment/wireStory/pulitzer-winning-novelist-william-kennedy-master-albany-tales-139132074",
+   "source": "ABC News",
+   "time": "Dec 22, 6:19 PM ET",
+   "publishedAt": "2026-12-22T23:19:59.000Z",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Inside Trump's $25m deal to buy American Red Cross building",
+   "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is…",
+   "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 6:17 PM ET",
+   "publishedAt": "2026-12-22T23:17:10.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/63f8/live/ef5f5f40-fe5b-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Chinese doctors warn of MERS reemergence",
+   "summary": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr. Janette Nesheiwat, a board certified M.D., joins CBS News to discuss.",
+   "url": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/",
+   "source": "CBS News",
+   "time": "Dec 22, 6:12 PM ET",
+   "publishedAt": "2026-12-22T23:12:55.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/7eb8eb25-5164-46cf-82c8-84e079876f1e/thumbnail/1200x630/2df4ef41ba4fa4e1ccd0d70333833c76/cbsn-fusion-what-to-know-about-the-mers-virus-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
+   "summary": "Stefan Pildes admitted SantaCon proceeds funded luxury vacations, a lakefront renovation and a car, leaving over $210,000 in unpaid taxes for the IRS.",
+   "url": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips",
+   "source": "Fox News",
+   "time": "Dec 22, 6:11 PM ET",
+   "publishedAt": "2026-12-22T23:11:59.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/santacon-bar-crawl-new-york-city-fox-news_.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Anderson celebrates birthday with win over Smith",
+   "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 5:59 PM ET",
+   "publishedAt": "2026-12-22T22:59:36.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -22,28 +99,6 @@
    "time": "Dec 22, 5:58 PM ET",
    "publishedAt": "2026-12-22T22:58:58.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/NYPD-LIZARDI.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
-   "summary": "NASA's \"Christmas Tree Cluster,\" or NGC 2264, sits 2,500 light-years from Earth, with young stars glowing like holiday lights in the Milky Way.",
-   "url": "https://www.foxnews.com/us/nasas-cosmic-christmas-tree-sparks-grinch-comparisons-after-agency-shares-holiday-themed-image",
-   "source": "Fox News",
-   "time": "Dec 22, 5:57 PM ET",
-   "publishedAt": "2026-12-22T22:57:20.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/nasa-tree-5.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
-   "summary": "On Monday, two tickets to the Eagles' Christmas Eve game cost $4 less than parking at the Linc, and a day later, NBC got an even better deal from the NFL.",
-   "url": "https://www.foxnews.com/outkick-sports/nfl-gives-nbc-early-christmas-present-flexing-eagles-out-sunday-night-football",
-   "source": "Fox News",
-   "time": "Dec 22, 5:46 PM ET",
-   "publishedAt": "2026-12-22T22:46:12.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nick-sirianni-eagles-cardinals-warmups.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -60,6 +115,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
+   "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
+   "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 5:37 PM ET",
+   "publishedAt": "2026-12-22T22:37:13.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "Trump welcomes new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago for meeting",
    "summary": "President Trump welcomed new Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort on Tuesday for talks centered on Iran, Gaza and the rest of the Middle East. CBS News' Jonah Kaplan, Dov Lieber and Courtney…",
    "url": "https://www.cbsnews.com/video/trump-welcomes-new-israeli-prime-minister-eisenkot-to-mar-a-lago-for-meeting/",
@@ -70,82 +136,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "NBA votes to add Las Vegas expansion team for 2029-30 season",
-   "summary": "The foothold the NBA has long held in Las Vegas is about to become permanent.",
-   "url": "https://www.nbcnews.com/sports/nba/nba-votes-las-vegas-expansion-team-rcna615076",
-   "source": "NBC News",
-   "time": "Dec 22, 5:18 PM ET",
-   "publishedAt": "2026-12-22T22:18:45.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/170726-las-vegas-ac-1120p-597dcd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
+   "cat": "orlando",
+   "headline": "More humid for Central Florida as storms slowly roll in for Christmas Eve",
+   "summary": "Track the changing conditions that you can expect this week",
+   "url": "https://www.wesh.com/article/more-humid-for-central-florida-as-storms-slowly-roll-in-for-christmas-eve/74775734",
+   "source": "WESH 2",
+   "time": "Dec 22, 6:43 PM ET",
+   "publishedAt": "2026-12-22T23:43:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/cc699ab4-db03-4ff9-a130-926e1b7967ba/d3a7354f-564c-4fec-9ddb-ff4dc3bb3287.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "From Hollywood to Silicon Valley, calls to rein in AI are growing louder",
-   "summary": "The voices calling for AI regulation are growing louder.",
-   "url": "https://www.nbcnews.com/tech/tech-news/hollywood-silicon-valley-calls-rein-ai-are-growing-louder-rcna615768",
-   "source": "NBC News",
-   "time": "Dec 22, 5:00 PM ET",
-   "publishedAt": "2026-12-22T22:00:00.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-02/250206-sam-altman-mn-1605-604b29.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "What awaits the Democratic-led Congress in the new year: From the Politics Desk",
-   "summary": "In today’s edition, Sahil Kapur previews the deadlines and priorities the Democrats will inherit when they take control of Congress in 2027.",
-   "url": "https://www.nbcnews.com/politics/politics-news/awaits-democratic-led-congress-new-year-politics-desk-rcna616049",
-   "source": "NBC News",
-   "time": "Dec 22, 5:00 PM ET",
-   "publishedAt": "2026-12-22T22:00:00.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-Hakeem-Jeffries-Chuck-Schumer-vsb-1643-66c52f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
-   "summary": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 4:55 PM ET",
-   "publishedAt": "2026-12-22T21:55:49.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Why are tensions high between the US and Cuba right now?",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 4:44 PM ET",
-   "publishedAt": "2026-12-22T21:44:53.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/01fa/live/5b35a180-fe56-11f1-a925-bf6d27287e0d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Ford sued by families of students who died due to carbon monoxide leak",
-   "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-   "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
-   "source": "CBS News",
-   "time": "Dec 22, 4:31 PM ET",
-   "publishedAt": "2026-12-22T21:31:42.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/9dad0538-e825-4fa1-8b7e-c14f92c7b5c9/thumbnail/1200x630/2528ae4417d07e90cbb92e3b278d5a89/gettyimages-2298707728.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
+   "summary": "Outgoing Kansas Gov. Laura Kelly on Tuesday pardoned a former mayor who acknowledged voting despite not being a U.S. citizen.",
+   "url": "https://www.wesh.com/article/former-kansas-mayor-illegally-voted-noncitizen-pardoned-governor/74775638",
+   "source": "WESH 2",
+   "time": "Dec 22, 6:43 PM ET",
+   "publishedAt": "2026-12-22T23:43:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/f749a43e-4d71-4e25-9878-a3dfc2e9ee76.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Attorneys for Dale Smith Jr. claim witness was misquoted in Michelle Parker murder case",
-   "summary": "A new filing from attorneys for Dale Smith Jr. claims prosecutors misquoted a witness in the ongoing Michelle Parker case and questions whether they can prove a murder even occurred.",
-   "url": "https://www.wesh.com/article/dale-smith-jr-michelle-parker-case-witness-misquote/74774421",
+   "headline": "Here’s a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026",
+   "summary": "A Christmas miracle! No, not that virgin birth, but TLU’s annual Undie Awards for the year’s finest in the Orlando music scene!",
+   "url": "https://www.orlandoweekly.com/music/this-little-underground/heres-a-festive-batch-of-undie-awards-recognizing-great-moments-in-orlando-music-from-2026/",
+   "source": "Orlando Weekly",
+   "time": "Dec 22, 6:42 PM ET",
+   "publishedAt": "2026-12-22T23:42:08.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/12/TLU-Born-to-Lous-shirt-1.jpeg?fit=1000%2C750&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Man found dead after being reported missing out of Leesburg, police say",
+   "summary": "A man who was reported missing last week out of Leesburg has been found dead, according to police.",
+   "url": "https://www.wesh.com/article/leesburg-man-found-dead-after-missing-report/74775630",
    "source": "WESH 2",
-   "time": "Dec 22, 6:10 PM ET",
-   "publishedAt": "2026-12-22T23:10:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/7f577447-9588-4b18-b94e-072d2be3e622/57bf0606-20ca-4030-a15c-2b76559d48c3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "time": "Dec 22, 6:40 PM ET",
+   "publishedAt": "2026-12-22T23:40:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/b4792a92-bd35-452e-92ce-8081f40574c7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -160,17 +194,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Brevard County residents begin rebuilding after weeks underwater",
-   "summary": "Dozens of neighborhoods in Brevard County were underwater for weeks after historic rainfall in November and are beginning to rebuild.",
-   "url": "https://www.wesh.com/article/brevard-county-residents-rebuilding-weeks-underwater/74774443",
-   "source": "WESH 2",
-   "time": "Dec 22, 6:06 PM ET",
-   "publishedAt": "2026-12-22T23:06:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/ba5cf3f8-07fd-4d2f-b6d3-857f84a48781/b96850cf-2675-495d-b2e3-bc24293cd15d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Orlando Health patients face delays, paperwork after ‘cyber event’ disrupts systems",
    "summary": "Patients at Orlando Health are dealing with delays, paper forms and limited access to digital records after the hospital system experienced what it is calling a “cyber event,” leaving MyChart unavailable and forcing…",
    "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-patients-face-delays-paperwork-after-cyber-event-disrupts-systems/",
@@ -179,17 +202,6 @@
    "publishedAt": "2026-12-22T23:01:08.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/94443c42-2a8d-48b3-ad2e-3591b06b1741/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "2026 was a year of record-breaking heat. What's ahead next year is no better",
-   "summary": "Though we won’t officially know until the new year, 2026 is projected to be the second-hottest year on record. What's ahead next year likely won't surprise you.",
-   "url": "https://www.wesh.com/article/heat-records-broken-2026-2027/74775107",
-   "source": "WESH 2",
-   "time": "Dec 22, 5:56 PM ET",
-   "publishedAt": "2026-12-22T22:56:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/5bd8b9d5-df33-47ab-989f-eb5930461edf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -258,16 +270,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "2 dead in crash on I-4 eastbound near Maitland, FHP says",
-   "summary": "Two people are dead after a crash on eastbound Interstate 4 near Maitland, according to the Florida Highway Patrol.",
-   "url": "https://www.fox35orlando.com/news/2-dead-crash-i-4-eastbound-near-maitland",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 1:34 PM ET",
-   "publishedAt": "2026-12-22T18:34:47.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-deadly-crash-i4-near-maitland.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
+   "cat": "politics",
+   "headline": "Senate to grill Hegseth over Iran war",
+   "summary": "{beacon} Defense &National Security Defense &National Security The Big Story Senate to grill Hegseth over Iran war Sen. Jack Reed (D-R.I.), the incoming chair of the Senate Armed Services Committee, has asked Defense…",
+   "url": "https://thehill.com/newsletters/defense-national-security/6298433-senate-to-grill-hegseth-over-iran-war/",
+   "source": "The Hill",
+   "time": "Dec 22, 6:26 PM ET",
+   "publishedAt": "2026-12-22T23:26:12.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/01/reedjack_012726gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "Chip legislation gets international criticism",
+   "summary": "{beacon} Technology Technology The Big Story China, EU push back on new US chip export legislation Leaders from China and the European Union are pushing back against the package of bills passed by the House on Monday…",
+   "url": "https://thehill.com/newsletters/technology/6298427-chip-legislation-gets-international-criticism/",
+   "source": "The Hill",
+   "time": "Dec 22, 6:19 PM ET",
+   "publishedAt": "2026-12-22T23:19:42.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP22091126158255-e1797949067421.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump confirms deal to sell Red Cross headquarters to his library",
+   "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
+   "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
+   "source": "CBS News",
+   "time": "Dec 22, 6:16 PM ET",
+   "publishedAt": "2026-12-22T23:16:05.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/5ead47a1-19b5-43a1-9003-29513c3b4467/thumbnail/1200x630g8/f5331f8a6a713d929482d3c308f30e44/gettyimages-2310385280.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
+   "summary": "A group of Democratic senators said Tuesday that the Trump administration is redirecting millions of dollars that would have supported water infrastructure in their states and instead putting them toward a single…",
+   "url": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/",
+   "source": "The Hill",
+   "time": "Dec 22, 6:15 PM ET",
+   "publishedAt": "2026-12-22T23:15:02.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24354116455289-e1797980844596.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -293,17 +339,6 @@
   },
   {
    "cat": "politics",
-   "headline": "US disables commercial cargo vessel in Gulf of Oman",
-   "summary": "U.S. forces positioned in the Middle East disabled a commercial cargo vessel in the Gulf of Oman on Tuesday after the ship's crew allegedly attempted to violate the U.S. naval blockade on Iranian ports. U.S. Central…",
-   "url": "https://thehill.com/policy/defense/6298248-us-disables-cargo-vessel-oman/",
-   "source": "The Hill",
-   "time": "Dec 22, 5:38 PM ET",
-   "publishedAt": "2026-12-22T22:38:55.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26167495341638-e1784238938760.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
    "summary": "Eisenkot will also ask Mr. Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
    "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
@@ -312,41 +347,6 @@
    "publishedAt": "2026-12-22T22:37:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Schumer prods Vance to take on corporate America",
-   "summary": "{beacon} Business & Economy Business & Economy The Big Story Schumer prods Vance to take on corporate America Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) held Vice President Vance's feet to the fire on…",
-   "url": "https://thehill.com/newsletters/business-economy/6298327-schumer-prods-vance-corporate-america/",
-   "source": "The Hill",
-   "time": "Dec 22, 5:29 PM ET",
-   "publishedAt": "2026-12-22T22:29:19.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MixCollage-22-Dec-2026-05-11-PM-3071-e1797977673910.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump confirms deal to sell Red Cross headquarters to his library",
-   "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-   "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
-   "source": "CBS News",
-   "time": "Dec 22, 5:25 PM ET",
-   "publishedAt": "2026-12-22T22:25:01.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/5ead47a1-19b5-43a1-9003-29513c3b4467/thumbnail/1200x630g8/f5331f8a6a713d929482d3c308f30e44/gettyimages-2310385280.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "politics",
-   "headline": "CDC has a plan to eliminate measles again",
-   "summary": "{beacon} Healthcare Healthcare The Big Story CDC rolls out plan to regain measles elimination status The U.S. lost its measles elimination status last month. The Centers for Disease Control and Prevention (CDC) on…",
-   "url": "https://thehill.com/newsletters/healthcare/6298288-cdc-has-a-plan-to-eliminate-measles-again/",
-   "source": "The Hill",
-   "time": "Dec 22, 5:14 PM ET",
-   "publishedAt": "2026-12-22T22:14:26.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/05/69e15ade64a6e8.17350787-e1778711170228.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
   },
   {
    "cat": "politics",
@@ -405,6 +405,17 @@
   },
   {
    "cat": "world",
+   "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 6:41 PM ET",
+   "publishedAt": "2026-12-22T23:41:27.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
    "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
@@ -444,7 +455,7 @@
    "source": "BBC News",
    "time": "Dec 22, 5:17 PM ET",
    "publishedAt": "2026-12-22T22:17:03.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -478,17 +489,6 @@
    "time": "Dec 22, 4:32 PM ET",
    "publishedAt": "2026-12-22T21:32:03.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Trump confirms deal to sell historic building near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 4:08 PM ET",
-   "publishedAt": "2026-12-22T21:08:21.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1efe/live/892d88d0-fe44-11f1-a1c3-f32b9e31c188.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -537,6 +537,50 @@
   },
   {
    "cat": "money",
+   "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
+   "url": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "source": "CNBC",
+   "time": "Dec 22, 6:24 PM ET",
+   "publishedAt": "2026-12-22T23:24:32.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108561747-1796152380599-108561747-1796152324907-gettyimages-2307232391-AFP_D97T7NU.jpg?v=1796152391&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Stock Market Today, Dec. 22: SpaceX Falls as Tech Stocks Sell Off Amid Starship's Historic Return",
+   "summary": "On Dec. 22, 2026, shares of the space giant slipped alongside a broader tech sell-off as it completed a landmark Starship mission.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-spacex-falls-as-tech-stocks-sell-off-amid-starship-s-historic-return/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 6:17 PM ET",
+   "publishedAt": "2026-12-22T23:17:14.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b417004f6f88493a9efe0aaabf03a1d914ee525-1290x860.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+   "summary": "A sweeping crackdown on semiconductor exports to China is rattling Wall Street, raising fresh concerns about the growth outlook for some of the market's biggest technology companies.",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 6:14 PM ET",
+   "publishedAt": "2026-12-22T23:14:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6bed94039085ab0e598f1900dcfa3ba0c2291f3d-3590x2680.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "summary": "CNBC’s Jim Cramer identified five stock market “no-fly zones”: athleisure, gambling, discount retailers, data center builders and packaged food.",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "source": "CNBC",
+   "time": "Dec 22, 6:12 PM ET",
+   "publishedAt": "2026-12-22T23:12:44.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/107113455-NUP_198430_00728r.jpg?v=1697496177&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
    "summary": "China may wait to see how strictly the rule is implemented by the U.S. and its allies before retaliating, analysts say.",
    "url": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
@@ -567,28 +611,6 @@
    "publishedAt": "2026-12-22T22:38:03.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108575705-1797883188287-gettyimages-2311077043-jr_12620_4fd5ygjl.jpeg?v=1797883234&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Stock Market Today, Dec. 22: Anthropic Falls Amid Tighter AI Chip Export Limits",
-   "summary": "Shares slid with AI and chip names on lighter-than-usual volume, today, Dec. 22, 2026.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 5:28 PM ET",
-   "publishedAt": "2026-12-22T22:28:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fab523b40f3535bf7431546cc0466bbf791f86fd6-1439x725.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Here's Why I'm Not Worried About a Bear Market in 2027",
-   "summary": "With a bit of patience and plenty of preparation, most bear markets aren't a cause for major worry for most investors.",
-   "url": "https://www.fool.com/investing/2026/12/22/here-s-why-i-m-not-worried-about-a-bear-market-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 5:20 PM ET",
-   "publishedAt": "2026-12-22T22:20:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd366b7886a52a8b97fd8502e49f392b0b529b47a-6706x4473.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -636,29 +658,6 @@
   },
   {
    "cat": "money",
-   "headline": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "summary": "SpaceX concluded its latest test flight by successfully catching the upper stage of the Starship rocket after previously catching the booster.",
-   "url": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "source": "CNBC",
-   "time": "Dec 22, 4:20 PM ET",
-   "publishedAt": "2026-12-22T21:20:44.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108576416-1797968803874-Screenshot_2026-12-22_at_24532_PM.png?v=1797968941&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "money",
-   "headline": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "summary": "Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company.",
-   "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "source": "CNBC",
-   "time": "Dec 22, 4:19 PM ET",
-   "publishedAt": "2026-12-22T21:19:22.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/105442210-1536596406700_95a4143.jpg?v=1571919091&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
    "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
    "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
@@ -670,46 +669,68 @@
   },
   {
    "cat": "viral",
+   "headline": "‘I Was So Mortified’: TikToker Recalls the Water Balloon Incident That Made Her an Outcast Among Her Freshman Class",
+   "summary": "TikTok user @sophiaamari posted a video sharing an experience from her freshman year of high school that ultimately led to her being “canceled” by her entire freshman class. At the time of publication, the video had…",
+   "url": "https://dailydot.com/i-was-so-mortified-tiktoker-recalls-the-water-balloon-incident-that-made-her-an-outcast-among-her-freshman-class/",
+   "source": "The Daily Dot",
+   "time": "Dec 22, 6:42 PM ET",
+   "publishedAt": "2026-12-22T23:42:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD365.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "32 Pairs Of Comfy Boots You’ll Basically Live In Until The Thaw",
+   "summary": "The comfort factor is so high with these babies, you miiiight not even want to take them off when spring rolls around.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jamiesanders/comfy-boots-wear-all-winter",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 6:31 PM ET",
+   "publishedAt": "2026-12-22T23:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/plZ2h8O0H.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You Can Identify Literally Just Half Of These Pictures, Congratulations! You're Officially Old As Dirt",
+   "summary": "I'm so sorry to be the one to tell you.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/daves4/millennial-quiz-trivia-1-fs2",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 6:31 PM ET",
+   "publishedAt": "2026-12-22T23:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-05/9/13/enhanced/22c5714ac073/original-1601-1715261505-3.jpg?crop=2999:1999;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "TikToker Discovers Her Best Friend Was Having an Affair With Her Ex-Boyfriend While Engaged to Her Brother, but That’s Not the Worst Part",
+   "summary": "A TikTok video posted by @spicy.bells describes how the creator discovered that her best friend was cheating on her fiancé, who also happened to be the creator’s brother, with her ex-boyfriend. The dramatic part of the…",
+   "url": "https://dailydot.com/tiktoker-discovers-her-best-friend-was-having-an-affair-with-her-ex-boyfriend-while-engaged-to-her-brother-but-thats-not-the-worst-part/",
+   "source": "The Daily Dot",
+   "time": "Dec 22, 6:15 PM ET",
+   "publishedAt": "2026-12-22T23:15:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-22T161216.321.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "36 Products That’ll Make You Look Forward To Going Home After A Long Day",
    "summary": "There's no way you're staying to answer one more email when you've got this heated foot massager waiting for you at home.View Entire Post ›",
    "url": "https://www.buzzfeed.com/dayshavedewi/products-to-make-you-look-forward-to-going-home",
    "source": "BuzzFeed",
    "time": "Dec 22, 6:01 PM ET",
    "publishedAt": "2026-12-22T23:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/29/06/thumb/GyHdusSrB.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/29/06/thumb/lwaE7Xh7q.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "This Mother's “Tennis Racket Test” Has The Internet In Shambles, And It’s Sparking A Major Discussion About Body Shaming And “Almond Moms”",
+   "headline": "\"Mothers Are Their Daughters' First Bully\": This Mom's \"Test\" For Her Daughters Is Going To Make Steam Come Out Of Your Ears",
    "summary": "\"In honor of tennis racket mom, I had a bowl of Chex mix for dinner. And an ice cream bar.\"View Entire Post ›",
    "url": "https://www.buzzfeed.com/zoerobotin/viral-tennis-racket-test-mom",
    "source": "BuzzFeed",
    "time": "Dec 22, 6:00 PM ET",
    "publishedAt": "2026-12-22T23:00:37.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/21/thumb/w8DlZReQi.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Justin Timberlake's Ex Co-Star Seemingly Dragged Him For Making A Docuseries \"Instead Of Going To Therapy\"",
-   "summary": "Christina Ricci appeared to shade the pop star after he disclosed his childhood trauma in his new four-part docuseries, “Timberlake.”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jazmintolliver/christina-ricci-slams-justin-timberlake-memoir-no-therapy",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 5:31 PM ET",
-   "publishedAt": "2026-12-22T22:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/bEt0JDrHh.jpg?crop=3000%3A2000%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You Feel Torn Between A Deep Desire For A Clean House And Deep Laziness, Get These 27 Products",
-   "summary": "When it comes to cleaning, your motto is \"work smarter, not harder.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/kathleensheaporter/clean-house-deep-laziness-an",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 5:31 PM ET",
-   "publishedAt": "2026-12-22T22:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/03/02/thumb/4KQ_ghzCe.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/21/thumb/EEKQJ4bG0.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -769,17 +790,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Woman With a Master’s Degree Says Every Man She’s Dated Expected Her to Take Care of Him, So She’s Considering Giving Up on Dating",
-   "summary": "A TikTok user, @sweeet_carolline, shared what she has noticed in the dating pool. The woman said she was extremely self-sufficient but had often encountered men who expected her to do things for them. These experiences…",
-   "url": "https://dailydot.com/woman-with-a-masters-degree-says-every-man-shes-dated-expected-her-to-take-care-of-him-so-shes-considering-giving-up-on-dating/",
-   "source": "The Daily Dot",
-   "time": "Dec 22, 3:59 PM ET",
-   "publishedAt": "2026-12-22T20:59:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Woman-Says-Shes-Bettering-Every-Man-She-Dates-But-Questions-What-They-Bring-to-Her-Life.jpg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "McDonald’s reportedly testing late-night hours with “simplified” menu",
    "summary": "McDonald’s is reportedly preparing to test a new late-night strategy in the US that would see select restaurants operate with a simplified menu.",
    "url": "https://www.dexerto.com/food/mcdonalds-reportedly-testing-late-night-hours-with-simplified-menu-3438914/",
@@ -790,15 +800,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Man fined $160 after neighbors call police over his 5am alarm clock",
-   "summary": "An Austrian man has been fined $160 for having an alarm clock so loud that his neighbors called the police, and he could even spend two days behind bars.",
-   "url": "https://www.dexerto.com/entertainment/man-fined-160-after-neighbors-call-police-over-his-5am-alarm-clock-3438915/",
-   "source": "Dexerto",
-   "time": "Dec 22, 3:44 PM ET",
-   "publishedAt": "2026-12-22T20:44:06.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/alarm-clock-fine.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+   "cat": "youtube",
+   "headline": "Gen Z visits to movie theaters are up 35% since 2022, and TikTok is a big reason why",
+   "summary": "The increasing accessibility, scale, and youth appeal of digital entertainment experiences have spawned widespread claims that the theatrical moviegoing experience is in decline. Cinema United has other ideas. The…",
+   "url": "https://www.tubefilter.com/2026/12/22/gen-z-movie-habits-tiktok-cinema-united/",
+   "source": "Tubefilter",
+   "time": "Dec 22, 6:22 PM ET",
+   "publishedAt": "2026-12-22T23:22:00.000Z",
+   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/the-odyssey.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -868,6 +878,28 @@
   },
   {
    "cat": "movies",
+   "headline": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
+   "summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to…",
+   "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
+   "source": "Variety",
+   "time": "Dec 22, 6:32 PM ET",
+   "publishedAt": "2026-12-22T23:32:46.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Prime Video’s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
+   "summary": "Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.",
+   "url": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 22, 6:25 PM ET",
+   "publishedAt": "2026-12-22T23:25:28.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Prime-Videos-Digital-Deals-Week-Drops-Prices-on-Dozens-of-Streaming-Subscriptions-MAIN.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Everything We Know About ‘The Pitt’ Season 3 So Far",
    "summary": "The Pitt will be back for more medical mysteries and emergencies to solve. HBO renewed the drama series for a third season ahead of the premiere of season 2, which ran from January to April over 15 episodes. Season 3…",
    "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
@@ -934,17 +966,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Indie Producers In Canada Find YouTube a Better Bet Than Hoping to Sell to TV Networks",
-   "summary": "The decades when creators looked only to domestic pay TV networks to build audiences and businesses has given way to a new economy.",
-   "url": "https://www.hollywoodreporter.com/business/business-news/youtube-canadian-content-makers-1236782222/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 4:41 PM ET",
-   "publishedAt": "2026-12-22T21:41:35.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Unknown.jpg?crop=0px%2C1339px%2C3072px%2C1721px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
    "summary": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially coming to an end. That means…",
    "url": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
@@ -988,15 +1009,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-   "summary": "One of Hollywood’s biggest hitmakers would rather not step foot in Hollywood. Taylor Sheridan, the writer-producer-director behind “Yellowstone,” “Landman,” “Lioness” and a dozen other shows, said he refuses to attend…",
-   "url": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/",
-   "source": "Variety",
-   "time": "Dec 22, 3:11 PM ET",
-   "publishedAt": "2026-12-22T20:11:21.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/1358519550-e1797968590255.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Pete Davidson and ex Elsie Hewitt team up on new project after Thanksgiving reunion",
+   "summary": "The exes are doing more than just co-parenting their daughter.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/pete-davidson-and-ex-elsie-hewitt-team-up-on-new-project-after-thanksgiving-reunion/",
+   "source": "Page Six",
+   "time": "Dec 22, 6:40 PM ET",
+   "publishedAt": "2026-12-22T23:40:45.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Felsie-hewitt-pete-davidson-attend-150188054.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "JonBenét Ramsey’s dad slams police department, Netflix series 30 years after daughter’s brutal murder",
+   "summary": "John Ramsey is revisiting the long-standing controversy surrounding the investigation into his daughter’s murder as the 30th anniversary approaches.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/jonbenet-ramseys-dad-slams-police-department-netflix-series-years-after-daughters-murder/",
+   "source": "Page Six",
+   "time": "Dec 22, 6:23 PM ET",
+   "publishedAt": "2026-12-22T23:23:16.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FBLU_A3323484_08b080.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video",
+   "summary": "Monica says her ex-husband -- former NBA player Shannon Brown -- has a serious mental health issue ... and she's raising alarms after a selfie video captured a deeply concerning rant. Here's the deal ... Shannon, who…",
+   "url": "https://www.tmz.com/2026/12/22/singer-monica-says-ex-husband-shannon-brown-is-missing/",
+   "source": "TMZ",
+   "time": "Dec 22, 6:15 PM ET",
+   "publishedAt": "2026-12-22T23:15:00.000Z",
+   "image": "https://imagez.tmz.com/image/6f/16by9/2026/12/22/6f18e86939d84ade81497b782bd92635_xl.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "What Khloe Kardashian, Kris Jenner Gifted Their Neighbor for Christmas",
+   "summary": "Khloe Kardashian and Kris Jenner are raising a glass to the holiday season. Well, six glasses. After all, that's what the mother-daughter duo gave to their neighbor, former OneRepublic bassist Tim...",
+   "url": "https://www.eonline.com/news/1439033/khloe-kardashian-kris-jenner-give-neighbor-crystal-glasses-for-christmas?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 22, 6:09 PM ET",
+   "publishedAt": "2026-12-22T23:09:12.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/891a0e74-cccb-4e4e-a22e-62c548350430_1797977179.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1078,39 +1132,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Jordyn Taylor Braff weighs in on ‘Selling Sunset’ star’s ‘torrid affair’ with Jason Oppenheim’s ex-girlfriend",
-   "summary": "The \"Selling Sunset\" star shared her thoughts on the drama that took over Season 10.",
-   "url": "https://pagesix.com/2026/12/22/entertainment/jordyn-taylor-braff-weighs-in-on-selling-sunset-stars-torrid-affair-with-jason-oppenheims-ex-girlfriend/",
-   "source": "Page Six",
-   "time": "Dec 22, 5:26 PM ET",
-   "publishedAt": "2026-12-22T22:26:00.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F12-14-26-jordyn-taylor-152147999.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Carlos Alcaraz’s relationship with Brooks Nader is ‘heating up’: source",
-   "summary": "The pair were first rumored to be \"hooking up\" during the 2025 US Open.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/carlos-alcarazs-relationship-with-brooks-nader-is-heating-up-source/",
-   "source": "Page Six",
-   "time": "Dec 22, 5:08 PM ET",
-   "publishedAt": "2026-12-22T22:08:58.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fspains-carlos-alcaraz-poses-trophy-149760433.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "TMZ Streaming Live, Come Into Our Newsroom and Watch Things Happen!",
-   "summary": "Special holiday episode on \"TMZ Live!\" You never know what you're gonna get ... a big story that breaks, an argument erupts in the room, or someone's just joking around. Your comments are a big part of the stream, and…",
-   "url": "https://www.tmz.com/2026/12/22/watch-tmz-live/",
-   "source": "TMZ",
-   "time": "Dec 22, 5:03 PM ET",
-   "publishedAt": "2026-12-22T22:03:27.000Z",
-   "image": "https://imagez.tmz.com/image/fb/16by9/2026/12/22/fb85eab6656c4f7697b7a55219ddf7cf_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Dylan Sprouse Reveals How He Almost Ruined Barbara Palvin Relationship",
    "summary": "Barbara Palvin almost threw husband Dylan Sprouse overboard. When the Victoria's Secret angel and the Suite Life of Zack & Cody star began dating—before tying the knot in 2023 and welcoming their...",
    "url": "https://www.eonline.com/news/1439024/dylan-sprouse-wife-barbara-palvins-relationship-almost-ended-over-food?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1121,15 +1142,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Nick Cannon Reveals Staggering Monthly Expenses of Raising His 12 Kids",
-   "summary": "Nick Cannon isn’t masking his financials. The Wild 'n Out host revealed just how much he spends as a father of 12, admitting that he has to make several million dollars a month in order to cover...",
-   "url": "https://www.eonline.com/news/1439022/nick-cannon-reveals-he-spends-s500-000-on-expenses-for-12-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 3:23 PM ET",
-   "publishedAt": "2026-12-22T20:23:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261110/ae33cc7a-c9af-493f-a754-6d8071482154_1794317206.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "cat": "tech",
+   "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
+   "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+   "url": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+   "source": "Ars Technica",
+   "time": "Dec 22, 6:14 PM ET",
+   "publishedAt": "2026-12-22T23:14:44.000Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1206,7 +1227,8 @@
    "time": "Dec 22, 3:30 PM ET",
    "publishedAt": "2026-12-22T20:30:12.000Z",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-11.45.42-AM.png?w=477",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+   "top": true
   },
   {
    "cat": "tech",
@@ -1243,17 +1265,6 @@
   },
   {
    "cat": "tech",
-   "headline": "Live-action Legend of Zelda gets first trailer",
-   "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-   "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-   "source": "Ars Technica",
-   "time": "Dec 22, 2:30 PM ET",
-   "publishedAt": "2026-12-22T19:30:18.000Z",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/zeldaTOP-1152x648-1797955688.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
-  },
-  {
-   "cat": "tech",
    "headline": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
    "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great…",
    "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
@@ -1265,36 +1276,80 @@
   },
   {
    "cat": "sports",
-   "headline": "Milwaukee Bucks fire GM Jon Horst after NBA penalties",
-   "summary": "The Milwaukee Bucks fired GM Jon Horst after the NBA issued penalties against him and the team for violating the collective bargaining agreement.",
-   "url": "https://sports.yahoo.com/nba/articles/milwaukee-bucks-fire-gm-jon-230630421.html",
+   "headline": "Corey Stephenson scores 19 points and No. 19 Mississippi shuts down Southern Miss, 85-56",
+   "summary": "(AP) — Corey Stephenson scored 19 points, Patton Pinkins added 17 and No. 19 Mississippi beat Southern Miss 85-56 on Tuesday.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/corey-stephenson-scores-19-points-233910665.html",
    "source": "Yahoo Sports",
-   "time": "Dec 22, 6:06 PM ET",
-   "publishedAt": "2026-12-22T23:06:30.000Z",
-   "image": "https://media.zenfs.com/en/milwaukee_journal_sentinel_natl_articles_362/83bcc1f3a91b5d15625ec0933680216a.jpg",
+   "time": "Dec 22, 6:39 PM ET",
+   "publishedAt": "2026-12-22T23:39:10.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/04985b696b4916a789b9d811dc307e323f1f66476bd738a158aa04e6527717eb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fa6de096d82751b0ba0edee483543bdd7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Cowboys poach Falcons defensive lineman off practice squad",
-   "summary": "Falcons defensive lineman poached off practice squad by Dallas Cowboys",
-   "url": "https://sports.yahoo.com/nfl/articles/cowboys-poach-falcons-defensive-lineman-230542915.html",
+   "headline": "Colorado OT Bo Hughley plans to enter transfer portal",
+   "summary": "Colorado OT Bo Hughley plans to enter the transfer portal after starting six games without allowing a sack in his lone season in Boulder.",
+   "url": "https://sports.yahoo.com/college-football/articles/colorado-ot-bo-hughley-plans-233834054.html",
    "source": "Yahoo Sports",
-   "time": "Dec 22, 6:05 PM ET",
-   "publishedAt": "2026-12-22T23:05:42.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/01be219ab1ed60405f1f409717fee2adb2c77c8a09ddbdb459a25ab420c4fbb5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fatlanta_falcon_wire_usa_today_sports_articles_463%2Feb9faa11f08f9bbb8a6791bb5ab8b666.jpg",
+   "time": "Dec 22, 6:38 PM ET",
+   "publishedAt": "2026-12-22T23:38:34.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6dff9de3a846f9c4c10adbff7c77315772ef53c0ada9c2fdb4af56f497c4d69f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuffaloes_wire_usa_today_articles_968%2F90efdf70de96399df5df992a65168b72.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "What does NBA expansion look like, including what are the team names, when and where they will play",
-   "summary": "NBA owners have awarded Las Vegas an expansion franchise, putting the city in position to become the 13th with teams from the four biggest U.The new Vegas team will begin play in the 2029-30 season, after the $13…",
-   "url": "https://sports.yahoo.com/nba/articles/does-nba-expansion-look-including-230426643.html",
+   "headline": "NBA arrival seals Las Vegas as new sports capital",
+   "summary": "The arrival of a $13 billion new NBA team has sealed Las Vegas' transformation into a US sports capital, barely a decade after the first major team ventured to a \"Sin City\" long shunned by leagues for its gambling…",
+   "url": "https://sports.yahoo.com/sports-business/articles/nba-arrival-seals-las-vegas-233821397.html",
    "source": "Yahoo Sports",
-   "time": "Dec 22, 6:04 PM ET",
-   "publishedAt": "2026-12-22T23:04:26.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/360b0c3dabe371238c33fa651f79b0fb3000fc31f3e9ac4a1dc22753438291ad/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F6af3a4e2f68aa17a5bc632e6bf30ef9a.jpg",
+   "time": "Dec 22, 6:38 PM ET",
+   "publishedAt": "2026-12-22T23:38:21.000Z",
+   "image": "https://media.zenfs.com/en/afp.com/888ea6001b96142212ed99b2da4eea13.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Buccaneers bring back preseason standout Jack Pyburn",
+   "summary": "The Buccaneers are reportedly signing rookie outside linebacker Jack Pyburn from Kansas City's practice squad after he impressed during Tampa Bay's preseason.",
+   "url": "https://sports.yahoo.com/nfl/articles/buccaneers-bring-back-preseason-standout-233537595.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 6:35 PM ET",
+   "publishedAt": "2026-12-22T23:35:37.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e24881bbedb14f7ab679073520139fdb0ed02780ea36f4bc5715b1d6d4e87fa9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftampa_bay_buccaneers_wire_usa_today_sports_articles_162%2F350b4f2553975497373a28946089a50c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Annabel Bowlen, wife of former Broncos owner Pat Bowlen, dies at 74",
+   "summary": "The Bowlens purchased the Broncos in 1984, and oversaw three Super Bowl titles in their time leading the franchise.",
+   "url": "https://sports.yahoo.com/nfl/article/annabel-bowlen-wife-of-former-broncos-owner-pat-bowlen-dies-at-74-233443888.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 6:34 PM ET",
+   "publishedAt": "2026-12-22T23:34:43.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/5de2f6329d2df6f48bec5e648a8c5ce1bd154fce883c71127d583380ff5c3e93/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F26df4a65-3cb3-4903-937e-58db2a8e0385",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tommy DeVito Has The Patriots Thinking Playoffs, But Should He Start Over Drake Maye?",
+   "summary": "Tommy DeVito has the Patriots in playoff contention, but does he go straight back to the bench if Drake Maye returns?",
+   "url": "https://www.foxsports.com/stories/nfl/nfl-week-15-quarterback-notebook-tommy-devito-drake-maye-patrick-mahomes",
+   "source": "FOX Sports",
+   "time": "Dec 22, 6:32 PM ET",
+   "publishedAt": "2026-12-22T23:32:28.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-21.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
+   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
+   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 6:18 PM ET",
+   "publishedAt": "2026-12-22T23:18:55.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/e0c8861b-de94-4306-9944-f612dcd4b54e/horst-getty.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1305,17 +1360,6 @@
    "time": "Dec 22, 6:01 PM ET",
    "publishedAt": "2026-12-22T23:01:07.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 5:57 PM ET",
-   "publishedAt": "2026-12-22T22:57:24.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/e0c8861b-de94-4306-9944-f612dcd4b54e/horst-getty.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1361,39 +1405,6 @@
    "publishedAt": "2026-12-22T22:38:35.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/20/d0893521-d40c-493e-a6af-15c3aa6c8d87/wolves-grizzlies-getty.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026 NFL Christmas Odds: Lines, Spreads, What To Know For All 4 Games",
-   "summary": "The NFL's holiday slate features four games, from Texans-Eagles on Christmas Eve to a Christmas Day tripleheader. Here are the odds and what to know.",
-   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games",
-   "source": "FOX Sports",
-   "time": "Dec 22, 5:34 PM ET",
-   "publishedAt": "2026-12-22T22:34:20.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/01/rams-116.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Pistons vs. Thunder, Mavericks vs. Warriors",
-   "summary": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for NBA Action Tonight.",
-   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-55-bonus-pistons-vs-thunder-mavericks-vs-warriors",
-   "source": "FOX Sports",
-   "time": "Dec 22, 5:30 PM ET",
-   "publishedAt": "2026-12-22T22:30:32.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/coop-scaled-e1797978195494.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NEW Polymarket Promo Code FOX: Get a $25 Bonus When You Trade on Pistons vs. Thunder or Any Other NBA Game",
-   "summary": "NEW Polymarket Promo Code FOX: Get a $25 Bonus When You Trade on Any Other NBA Game.",
-   "url": "https://www.foxsports.com/stories/predictions/new-polymarket-promo-code-fox-get-25-bonus-when-you-trade-pistons-vs-thunder-any-other-nba-game",
-   "source": "FOX Sports",
-   "time": "Dec 22, 5:30 PM ET",
-   "publishedAt": "2026-12-22T22:30:20.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/sga-scaled-e1797977916603.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1420,38 +1431,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,434",
-   "change": "+7.67%",
+   "value": "$47,935",
+   "change": "+6.65%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,561",
-   "change": "+5.54%",
+   "value": "$1,545",
+   "change": "+4.13%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,617.40",
-   "change": "−0.51%",
+   "value": "$3,619.30",
+   "change": "−0.46%",
    "dir": "down",
    "note": "Dec 22"
   }
  ],
  "ticker": [
-  "Ukraine hit with strikes in Kyiv and Zaporizhzhia ahead of Christmas ceasefire",
+  "More humid for Central Florida as storms slowly roll in for Christmas Eve",
+  "'We'll see': Trump noncommittal on signing chip export control bill",
+  "Man found dead after being reported missing out of Leesburg, police say",
+  "Senate to grill Hegseth over Iran war",
+  "Trump confirms deal to sell Red Cross headquarters to his library",
   "Trump has first face-to-face meeting with new Israeli PM Eisenkot",
   "Troubled ‘Jackass’ star Bam Margera arrested in Florida",
-  "Trump confirms deal to sell Red Cross headquarters to his library",
-  "NBA votes to add Las Vegas expansion team for 2029-30 season",
-  "CDC has a plan to eliminate measles again",
-  "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-  "2 dead in crash on I-4 eastbound near Maitland, FHP says",
-  "Attorneys for Dale Smith Jr. claim witness was misquoted in Michelle Parker murder case",
-  "Brevard County residents begin rebuilding after weeks underwater",
-  "Orlando Health patients face delays, paperwork after ‘cyber event’ disrupts systems",
-  "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old"
+  "SpaceX recovered Starship and its booster together for the first time",
+  "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
+  "Here’s a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026",
+  "Consumer Confidence Index sees biggest 1-month drop since April 2020",
+  "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in"
  ]
 }
