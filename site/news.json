@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:14:29.991Z",
+ "updated": "2026-12-22T04:59:13.025Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,10 +7,21 @@
    "summary": "Eyewitness video shows a suspected smuggling panga speeding through surfers before slamming sideways onto the sand at Cardiff-by-the-Sea, California.",
    "url": "https://www.foxnews.com/us/suspected-illegal-aliens-storm-wealthy-beach-town-amid-wave-smuggling-busts-coast",
    "source": "Fox News",
-   "time": "Dec 21, 11:14 PM ET",
-   "publishedAt": "2026-12-22T04:14:27.194Z",
+   "time": "Dec 21, 11:59 PM ET",
+   "publishedAt": "2026-12-22T04:59:08.851Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cbp-ca-smuggling-boat-bust.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas",
+   "summary": "Last month, ICE agents in plainclothes and masks detained the father and daughter who were boarding a flight from Seattle to Los Angeles.",
+   "url": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258",
+   "source": "ABC News",
+   "time": "Dec 21, 11:28 PM ET",
+   "publishedAt": "2026-12-22T04:28:46.000Z",
+   "image": "https://s.abcnews.com/images/US/seattle_1797912635928_hpMain_16x9_1600.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -59,17 +70,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Mom of 3-year-old not seen in nearly a year faces charges in girl's suspected death",
-   "summary": "Isla Walsh has not been heard from since her 3rd birthday in January, according to prosecutors with the Essex County District Attorney's Office.",
-   "url": "https://abcnews.com/US/mom-3-year-year-faces-charges-girls-suspected/story?id=139109581",
-   "source": "ABC News",
-   "time": "Dec 21, 10:19 PM ET",
-   "publishedAt": "2026-12-22T03:19:43.000Z",
-   "image": "https://s.abcnews.com/images/US/mom-court_1797905457588_hpMain_16x9_1600.jpeg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
    "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
    "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
@@ -92,14 +92,25 @@
   },
   {
    "cat": "breaking",
-   "headline": "Man sentenced to jail in Japan after killing hamsters for 'crush videos'",
-   "summary": "The 36-year-old school employee was convicted of conspiring with two women to kill 55 hamsters in hotel rooms.",
-   "url": "https://www.bbc.co.uk/news/articles/c6kggmmjzrkdo?at_medium=RSS&at_campaign=rss",
+   "headline": "US passes bill to ban prediction market bets on death and war",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 21, 9:57 PM ET",
-   "publishedAt": "2026-12-22T02:57:03.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f6b/live/ccfb9560-fdaf-11f1-ab39-9f464ff9aaaa.jpg",
+   "time": "Dec 21, 9:55 PM ET",
+   "publishedAt": "2026-12-22T02:55:57.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/79de/live/99b92610-fdb2-11f1-be4f-9f71e6ccfbe5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Heavy snow brings Seattle airport to a standstill",
+   "summary": "Passengers were stranded for hours on planes and inside terminals as a powerful winter storm disrupted holiday travel across the Pacific Northwest, with ripple effects at airports nationwide. NBC News’ Tom Costello…",
+   "url": "https://www.nbcnews.com/nightly-news/video/heavy-snow-brings-seattle-airport-to-a-standstill-275696709844",
+   "source": "NBC News",
+   "time": "Dec 21, 9:26 PM ET",
+   "publishedAt": "2026-12-22T02:26:08.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/nn_cln_costello_weather_261221.00_00_08_28.Still001-wuuy5z.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -124,15 +135,71 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Iran live updates: US carries out deadly airstrike in Iraq, US official confirms",
-   "summary": "A drone struck a vehicle in southern Iraq, according to Iraqi officials.",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "source": "ABC News",
-   "time": "Dec 21, 8:12 PM ET",
-   "publishedAt": "2026-12-22T01:12:53.000Z",
-   "image": "https://s.abcnews.com/images/International/iraq-strike_1797901582009_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Buying your first home at 40? The American Dream is taking longer to achieve",
+   "summary": "For generations, buying a first home was considered one of the defining milestones of early adulthood.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/22/buying-your-first-home-at-40-the-american-dream-is-taking-longer-to-achieve/",
+   "source": "WKMG News 6",
+   "time": "Dec 21, 11:36 PM ET",
+   "publishedAt": "2026-12-22T04:36:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/7c0fa5e1-4f71-4dee-ab4e-8e42c9267f7c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Attorney disputes new state attorney’s criticism of murder case cited in Worrell suspension",
+   "summary": "An Orlando defense attorney is pushing back against the new state attorney's criticism of a murder case cited in Gov. Ron DeSantis' decision to suspend Monique Worrell, arguing evidence of self-defense played a role in…",
+   "url": "https://www.clickorlando.com/news/local/2026/12/22/attorney-disputes-new-state-attorneys-criticism-of-murder-case-cited-in-worrell-suspension/",
+   "source": "WKMG News 6",
+   "time": "Dec 21, 11:30 PM ET",
+   "publishedAt": "2026-12-22T04:30:50.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/58a72db5-523f-4533-b9d6-5be7ebea534b/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "NASA's moon landing goals move closer",
+   "summary": "SpaceX has reached another major milestone in its effort to develop a fully reusable rocket, successfully catching Starship's first-stage booster with the launch tower's mechanical arms in Texas. The achievement brings…",
+   "url": "https://www.fox35orlando.com/video/fmc-xu0wcrg5tz6j6atc",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 21, 11:30 PM ET",
+   "publishedAt": "2026-12-22T04:30:24.000Z",
+   "image": "https://static-media.fox.com/fmcv3/prod/fts/2g91g8snj0l9zy9u/8bm0x5felrebdv7s.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Universal Orlando annual passes with Epic Universe access now on sale",
+   "summary": "The new Universal Orlando Resort annual passes were made available after current pass members got the first chance to buy them.",
+   "url": "https://www.wesh.com/article/universal-orlando-annual-passes-epic-universe-on-sale/74765023",
+   "source": "WESH 2",
+   "time": "Dec 21, 11:27 PM ET",
+   "publishedAt": "2026-12-22T04:27:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/3656caed-f200-4d2d-baf5-54b33b295d02.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
+   "summary": "Gov. DeSantis has suspended Orange-Osceola State Attorney Monique Worrell from office.",
+   "url": "https://www.wesh.com/article/orange-osceola-state-attorney-monique-worrell-suspended/74759183",
+   "source": "WESH 2",
+   "time": "Dec 21, 11:21 PM ET",
+   "publishedAt": "2026-12-22T04:21:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/2464c70f-6144-4df6-9483-c6c5f3c9152b.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Amazon delivery driver arrested on DUI and cocaine charges in Daytona Beach",
+   "summary": "A holiday delivery route took an unexpected turn after Daytona Beach police arrested an Amazon delivery driver accused of driving under the influence and possessing cocaine.",
+   "url": "https://www.fox35orlando.com/news/amazon-delivery-driver-arrested-dui-cocaine-charges-daytona-beach",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 21, 11:20 PM ET",
+   "publishedAt": "2026-12-22T04:20:44.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-amazon-delivery-driver-arrested-on-dui-and-cocaine-charges.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -147,28 +214,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Longwood youth baseball league gets temporary relief from proposed fee increases",
-   "summary": "Longwood commissioners extended the youth baseball league’s current field and concession agreements through July 2027, delaying proposed fee increases while city officials and league leaders review costs and negotiate…",
-   "url": "https://www.clickorlando.com/news/local/2026/12/22/longwood-youth-baseball-league-gets-temporary-relief-from-proposed-fee-increases/",
-   "source": "WKMG News 6",
-   "time": "Dec 21, 11:05 PM ET",
-   "publishedAt": "2026-12-22T04:05:35.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/8e567bf7-e155-4609-aeb5-1b82b1bc609e/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Actor Richard Portnow, who played Junior Soprano’s attorney, dies at 79, reports say",
-   "summary": "Richard Portnow, who played Harold “Mel” Melvoin on “The Sopranos,” has died at 79, his niece confirmed to multiple outlets.",
-   "url": "https://www.wesh.com/article/richard-portnow-sopranos-actor-dies/74765711",
-   "source": "WESH 2",
-   "time": "Dec 21, 11:00 PM ET",
-   "publishedAt": "2026-12-22T04:00:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/37993920-f2f7-4651-b428-362ce7c93c55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "NASA expands Mission Control plans to prepare for permanent moon base",
    "summary": "NASA is taking another major step toward establishing a sustained human presence on the moon, focusing on how astronauts, spacecraft and lunar infrastructure will operate together.",
    "url": "https://www.fox35orlando.com/news/nasa-expands-mission-control-plans-prepare-permanent-moon-base",
@@ -177,52 +222,6 @@
    "publishedAt": "2026-12-22T03:59:51.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2019/09/moon-landers_1559347359272_7340231_ver1.0.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Apopka declares emergency over weeks-long mulch fire as smoke continues to impact residents",
-   "summary": "An underground mulch fire burning for weeks along Haas Road in Apopka is continuing to send smoke and ash into nearby neighborhoods, leaving residents struggling to breathe and questioning when they can safely return…",
-   "url": "https://www.fox35orlando.com/news/apopka-declares-emergency-over-weeks-long-mulch-fire-smoke-continues-impact-residents",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 21, 10:46 PM ET",
-   "publishedAt": "2026-12-22T03:46:10.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-apopka-mulch-fire.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
-   "summary": "Gov. DeSantis has suspended Orange-Osceola State Attorney Monique Worrell from office.",
-   "url": "https://www.wesh.com/article/orange-osceola-state-attorney-monique-worrell-suspended/74759183",
-   "source": "WESH 2",
-   "time": "Dec 21, 10:41 PM ET",
-   "publishedAt": "2026-12-22T03:41:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/2464c70f-6144-4df6-9483-c6c5f3c9152b.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "5 hospitalized after 2-car crash shuts down Edgewater Drive in Fairview Shores",
-   "summary": "Five people were hospitalized Monday night following a serious two-vehicle crash in the Fairview Shores area of Orange County. The collision left a heavily damaged vehicle, scattered debris and a major stretch of…",
-   "url": "https://www.fox35orlando.com/news/5-hospitalized-after-2-car-crash-shuts-down-edgewater-drive-fairview-shores",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 21, 10:21 PM ET",
-   "publishedAt": "2026-12-22T03:21:30.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-maitland-crash-on-edgewaer.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Five hospitalized in Orange County car crash",
-   "summary": "Five people were taken to the hospital after a car crash broke out in Orange County on Monday night, according to the Orange County Fire Rescue.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/22/five-hospitalized-in-orange-county-car-crash/",
-   "source": "WKMG News 6",
-   "time": "Dec 21, 9:08 PM ET",
-   "publishedAt": "2026-12-22T02:08:04.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b4bdc821-0895-436e-8756-1100adae77f6/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -248,17 +247,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Ex-deputy caught running illicit drug scheme in Marion County, sheriff says",
-   "summary": "A Marion County deputy has been arrested after investigators accused him of running an illicit drug scheme, according to the sheriff’s office.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/22/ex-deputy-caught-running-illicit-drug-scheme-in-marion-county-sheriff-says/",
-   "source": "WKMG News 6",
-   "time": "Dec 21, 8:14 PM ET",
-   "publishedAt": "2026-12-22T01:14:38.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/Y5JFWRSYYNBJXOBEDCAWR3AG24.png?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "2 teens accused of setting fire inside vacant DeLand building, bodycam video released",
    "summary": "Two 15-year-olds are accused of setting a fire inside a vacant DeLand building. Channel 9 obtained bodycam footage of their arrests",
    "url": "https://www.wftv.com/news/local/2-teens-accused-setting-fire-inside-vacant-deland-building-bodycam-video-released/PBR3BV4JMZFNLKG77RQ4YAH53I/",
@@ -267,6 +255,39 @@
    "publishedAt": "2026-12-22T01:04:03.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-22-2026%2Ft_d6c821dc81e8404688c45a682b35ca3d_name_DLND_TEENS_ARRESTED_FIRE_frame_2666.jpeg?auth=1b442c0a6a6561bd36735fb77f6cbabfab03a26cf2a64f8dd0de46d3183d5ac2&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "DeSantis directs Florida agencies to search for ‘noxious’ designated terrorist groups",
+   "summary": "State agencies were directed Friday by DeSantis to scour contracts for “noxious groups” that have been designated as terrorist organizations.",
+   "url": "https://www.orlandoweekly.com/news/florida-news/desantis-directs-florida-agencies-to-search-for-noxious-designated-terrorist-groups/",
+   "source": "Orlando Weekly",
+   "time": "Dec 21, 6:58 PM ET",
+   "publishedAt": "2026-12-21T23:58:16.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/04/HFPR8MTacAA9pac.jpg?fit=1024%2C576&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Pro-life group sets 'modest' bar on abortion for 2028 GOP field with Iowa pledge",
+   "summary": "Susan B. Anthony Pro-Life America launched an Iowa voter pledge demanding 2028 GOP hopefuls back abortion restrictions to reach the White House.",
+   "url": "https://www.foxnews.com/politics/pro-life-group-sets-modest-bar-abortion-2028-gop-field-iowa-pledge",
+   "source": "Fox News",
+   "time": "Dec 21, 11:20 PM ET",
+   "publishedAt": "2026-12-22T04:20:55.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/marjorie-dannenfelser.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Abdul El-Sayed will take oath in January using Michigan's oldest known Quran",
+   "summary": "Sen.-elect Abdul El-Sayed, 42, will take the oath in January on a Quran held at the University of Michigan's Bentley Historical Library. Its director says that, as far as is known, it has the oldest provenance in the…",
+   "url": "https://www.cbsnews.com/news/el-sayed-senate-oath-michigan-oldest-known-quran/",
+   "source": "CBS News",
+   "time": "Dec 21, 11:18 PM ET",
+   "publishedAt": "2026-12-22T04:18:24.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/21/716513e9-64b8-4d67-87c4-87f3aabe8dfb/thumbnail/1200x630/d439032d50406993af9196ab680cfc06/first-page-landscape.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -358,17 +379,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Elon Musk, SpaceX begin gifting shares of stock into Trump Accounts for American children",
-   "summary": "President Trump touted his administration's investment program for children under 18, known as Trump Accounts, in Palm Beach on Monday. Jonah Kaplan has more on this and Vice President JD Vance's rough weekend at a…",
-   "url": "https://www.cbsnews.com/video/elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children/",
-   "source": "CBS News",
-   "time": "Dec 21, 7:39 PM ET",
-   "publishedAt": "2026-12-22T00:39:09.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/80d40f29-2a5b-4c0a-8410-06fe23c7d085/thumbnail/1200x630/18664b2dedf114a73fd7932ef848cb35/cbsn-fusion-elon-musk-spacex-begin-gifting-shares-stock-trump-accounts-american-children-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "US revokes the visas of 9 individuals over alleged Chinese influence",
    "summary": "Secretary of State Marco Rubio on Monday announced that the U.S. revoked the visas of nine individuals from the Caribbean and Central America over alleged Chinese influence. In a Monday statement, Rubio said that the…",
    "url": "https://thehill.com/policy/international/6296054-rubio-revokes-chinese-influence-visas/",
@@ -390,15 +400,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
-   "summary": "Rep. Lauren Boebert of Colorado announced she would be leaving Congress immediately, stepping down days before her term was sent to end.",
-   "url": "https://www.foxnews.com/politics/lauren-boebert-makes-surprise-exit-from-congress-after-losing-one-colorados-reddest-districts",
-   "source": "Fox News",
-   "time": "Dec 21, 5:22 PM ET",
-   "publishedAt": "2026-12-21T22:22:03.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/lauren-boebert.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Australia’s spy agency blames ‘opportunistic’ criminals for cyberattacks",
+   "summary": "Prime Minister Anthony Albanese vows to protect consumers and businesses, keep supply chains running.",
+   "url": "https://www.aljazeera.com/news/2026/12/22/australias-spy-agency-blames-opportunistic-criminals-for-cyberattacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 11:15 PM ET",
+   "publishedAt": "2026-12-22T04:15:33.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261222__E37P4CQ__v1__HighRes__AustraliaCybercrimePolitics-1797908903.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "UN Security Council backs interim secretary-general",
+   "summary": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+   "url": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+   "source": "NPR",
+   "time": "Dec 21, 11:12 PM ET",
+   "publishedAt": "2026-12-22T04:12:42.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Palestinian man saves puppy after Israeli demolition",
+   "summary": "A Palestinian man rescued a puppy trapped under the rubble of a home demolished by Israel in the Occupied West Bank.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/palestinian-man-saves-puppy-after-israeli-demolition?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 21, 10:58 PM ET",
+   "publishedAt": "2026-12-22T03:58:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797911912.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -446,29 +479,6 @@
   },
   {
    "cat": "world",
-   "headline": "UN Security Council recommends Catherine Pollard as interim chief",
-   "summary": "Deep divisions stall UNSC search for successor to outgoing Secretary-General Antonio Guterres.",
-   "url": "https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 10:03 PM ET",
-   "publishedAt": "2026-12-22T03:03:14.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T215152Z_1077104380_RC2ICPALJ0S6_RTRMADP_3_UN-SECRETARYGENERAL-1797902718.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "SpaceX catches Starship booster, part one of double catch",
-   "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 21, 9:33 PM ET",
-   "publishedAt": "2026-12-22T02:33:04.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797906770.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
    "summary": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time. The upper stage…",
    "url": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
@@ -476,7 +486,8 @@
    "time": "Dec 21, 9:16 PM ET",
    "publishedAt": "2026-12-22T02:16:08.000Z",
    "image": "https://s.france24.com/media/display/8e20b4da-fdad-11f1-b069-c96e65c7c051/w:1024/p:16x9/AP26356020324753.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -524,17 +535,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
-   "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
-   "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 21, 6:06 PM ET",
-   "publishedAt": "2026-12-21T23:06:49.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
    "cat": "money",
    "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
    "summary": "The senate fell four votes short of advancing the annual defense bill as Democrats sought limits on Trump's authority to launch further strikes on Iran.",
@@ -547,15 +547,14 @@
   },
   {
    "cat": "money",
-   "headline": "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-   "summary": "Nike said it has terminated its lifetime endorsement deal with Houston Rockets star Kevin Durant, ending a partnership of nearly two decades.",
-   "url": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "source": "CNBC",
-   "time": "Dec 21, 10:10 PM ET",
-   "publishedAt": "2026-12-22T03:10:35.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108575804-1797890285749-gettyimages-2309979451-kdr_2307_knk4eblg.jpeg?v=1797890321&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
-   "top": true
+   "headline": "Dow, S&P 500 Futures Climb, Nasdaq Futures Slip Overnight As Markets Hope For Santa Claus Rally — SPCX, PLTR, GLD, SKHY In Focus",
+   "summary": "Technology stocks led Wall Street on Monday, extending gains from last week after steep losses and tax-related selloffs earlier in the month.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-futures-climb-nasdaq-futures-slip-overnight-as-markets-hope-for-santa-claus-rally-spcx-pltr-gld-skhy-in-focus/cNdhRTCRaEH?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 21, 10:39 PM ET",
+   "publishedAt": "2026-12-22T03:39:42.000Z",
+   "image": "https://news.stocktwits-cdn.com/gettyimages_2267701500_594x594_1cfbb8b517.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -603,28 +602,6 @@
   },
   {
    "cat": "money",
-   "headline": "Here's What I'm Doing to Prepare for the Next Bear Market",
-   "summary": "Identifying my mistakes in the last bear market is helping me to prepare to do better in the next one.",
-   "url": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 21, 8:43 PM ET",
-   "publishedAt": "2026-12-22T01:43:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F609a570d90a8ed1ca30824ddc1ce47a2137a32de-4500x3000.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Why Roblox Stock Crushed the Market on Monday",
-   "summary": "An analyst raised his price target on the online games purveyor.",
-   "url": "https://www.fool.com/investing/2026/12/21/why-roblox-stock-crushed-the-market-on-monday/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 21, 8:36 PM ET",
-   "publishedAt": "2026-12-22T01:36:22.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2c722befe6cf055f39ecb4eea4fce2ded11218f0-1422x800.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Is it fair to ask a family member for a loan right before Christmas?",
    "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
    "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
@@ -633,6 +610,17 @@
    "publishedAt": "2026-12-22T01:35:00.000Z",
    "image": "https://images.mktw.net/im-83833120",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "url": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC",
+   "time": "Dec 21, 8:14 PM ET",
+   "publishedAt": "2026-12-22T01:14:14.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575209-1797770073987-gettyimages-2296852658-AA_27092026_2969624.jpeg?v=1797770094&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -668,26 +656,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "If You Haven’t Treated Yourself In A Hot Second — Might I Persuade You To Try These 27 Self-Care Items From Target?",
-   "summary": "Your self-care era starts now.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jamiesanders/if-you-havent-treated-yourself-in-a-hot-second-might-i",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 11:01 PM ET",
-   "publishedAt": "2026-12-22T04:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/21/thumb/_0yWeULYo.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"It Wasn't Stopped Or Disciplined\": People Are Sharing The Things That Were Perfectly Normal In The '70s, And Some Are Absolutely Unhinged",
-   "summary": "If McDonald's having ashtrays at every table doesn't tell you how much times have changed, nothing will.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/aronawriting/growing-up-in-the-70s",
-   "source": "BuzzFeed",
-   "time": "Dec 21, 10:31 PM ET",
-   "publishedAt": "2026-12-22T03:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/15/thumb/b1luVYI9e.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "cat": "money",
+   "headline": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
+   "summary": "More than 70 million children have a Trump account in their name, and more than 30 million accounts have funds waiting to be claimed",
+   "url": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 21, 6:25 PM ET",
+   "publishedAt": "2026-12-21T23:25:00.000Z",
+   "image": "https://images.mktw.net/im-77770215",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "viral",
@@ -695,20 +672,42 @@
    "summary": "Your living room is about to enter its ✨cozy era✨.View Entire Post ›",
    "url": "https://www.buzzfeed.com/dayshavedewi/things-to-make-your-living-room-cozy",
    "source": "BuzzFeed",
-   "time": "Dec 21, 10:31 PM ET",
-   "publishedAt": "2026-12-22T03:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/30/06/thumb/vVcGX9cJD.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 21, 11:38 PM ET",
+   "publishedAt": "2026-12-22T04:38:56.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/30/06/thumb/4YPwVl_Sx.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"It's Terrifying\": Doctors And Nurses Exposed “Disturbing” Secrets About The Medical Field That The Public Has No Clue About",
-   "summary": "\"Sometimes, when people die, we just put an oxygen mask on them and wheel them through the corridors. It's less distressing for other patients and visitors to think they are asleep rather than to see a body with a…",
-   "url": "https://www.buzzfeed.com/lizmrichardson/doctors-nurses-dark-medical-secrets-2026",
+   "headline": "Just 27 Hair Products That Reviewers Say They Buy On Repeat",
+   "summary": "No fear of commitment here (well, when it comes to your hair, anyway).View Entire Post ›",
+   "url": "https://www.buzzfeed.com/gabriellermoss/hair-products-that-reviewers-say-they-buy-on-repeat",
    "source": "BuzzFeed",
-   "time": "Dec 21, 10:30 PM ET",
-   "publishedAt": "2026-12-22T03:30:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/20/thumb/ptmS-gLyn.jpg?crop=2490%3A1660%3B5%2C0",
+   "time": "Dec 21, 11:31 PM ET",
+   "publishedAt": "2026-12-22T04:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/01/thumb/kZrEz4p7f.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You Can't Get 13/15 On This Cartoon Quiz, You're Uncultured",
+   "summary": "Ruh-roh!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/morganmcfadden/cartoon-catchphrases-trivia-quiz",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 11:31 PM ET",
+   "publishedAt": "2026-12-22T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/12/02/thumb/mlydM-3sR.jpg?crop=2999%3A1999%3B0%2C1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Take This Quiz To Find Out Your Navel's Fate On \"The Belly Button Reality Show\"",
+   "summary": "Every belly button has a story. Some have a scandal, some have a fanbase, and some really need to explain the lint situation.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/chicaahana/the-belly-button-reality-show-is-here-and-your-navel-has-som",
+   "source": "BuzzFeed",
+   "time": "Dec 21, 11:21 PM ET",
+   "publishedAt": "2026-12-22T04:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/22/thumb/lKPI7meMVV.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -834,6 +833,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Jamie Dornan Says Ian McKellen Whispered ‘You Are Aragorn’ to Him on the First Day of ‘Lord of the Rings: The Hunt for Gollum’ Filming: ‘He’s Got a Beautiful Way About Him’",
+   "summary": "Jamie Dornan, who is set to star as Aragorn in “Lord of the Rings: The Hunt for Gollum,” recently opened up about his experience filming the eighth film in the Middle-earth franchise — and what it was like to see Ian…",
+   "url": "https://variety.com/2026/film/news/jamie-dornan-ian-mckellen-aragorn-lord-of-the-rings-gollum-1236982248/",
+   "source": "Variety",
+   "time": "Dec 21, 11:33 PM ET",
+   "publishedAt": "2026-12-22T04:33:43.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-Christophers-London-Premiere-Arrivals-12-12-12-Special-Screening-Arrivals-1000.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Apple Music Teases Jay-Z’s Super Bowl LXI Halftime Show",
    "summary": "Apple Music released a teaser for Jay-Z’s Super Bowl LXI Halftime Show, set for Sunday, February 14. ESPN and ABC will air the big game, and during the network’s Monday Night Football, a preview aired that ended with a…",
    "url": "https://deadline.com/2026/12/apple-music-jay-z-super-bowl-lxi-halftime-show-teaser-1237256322/",
@@ -907,7 +917,8 @@
    "time": "Dec 21, 9:00 PM ET",
    "publishedAt": "2026-12-22T02:00:10.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/Larry-Herbert.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -954,16 +965,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
-   "summary": "Spears took to Instagram to defend Timberlake, whom she famously dated from 1999 to 2002, as his docuseries revisiting their relationship, among other things, is rolling out on Apple.",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/britney-spears-justin-timberlake-doc-response-1236781762/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 21, 7:05 PM ET",
-   "publishedAt": "2026-12-22T00:05:21.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2018/01/gettyimages-76235990_-_embed_2018.jpg?w=928&h=619&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "cat": "celebs",
+   "headline": "Why Harry Potter's Daniel Radcliffe Won't Star in Cursed Child",
+   "summary": "The Hogwarts Express has left the station for Daniel Radcliffe. The Harry Potter alum—who first brought the titular young wizard to life on the big screen 25 years ago—divulged that he has no...",
+   "url": "https://www.eonline.com/news/1439006/harry-potters-daniel-radcliffe-says-he-wont-redo-role-see-cursed-child?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 21, 11:15 PM ET",
+   "publishedAt": "2026-12-22T04:15:52.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261221/3f999e62-7121-4403-8945-b5d56e272de5_1797911465.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1029,17 +1039,6 @@
    "time": "Dec 21, 9:36 PM ET",
    "publishedAt": "2026-12-22T02:36:53.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261210/de19d3bc-e36a-40bb-ac6a-f76afe4af0c3_1796927947.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Hoda Kotb Reveals Daughters Haley & Hope's \"Beyond\" Christmas List",
-   "summary": "Hoda Kotb's daughters are collecting cuteness. The Today show alum shared that despite her kids Haley, 9, and Hope, 7, already owning ample squishies—the squeezable toy that comes in a variety of...",
-   "url": "https://www.eonline.com/news/1439003/hoda-kotb-says-kids-haley-hopes-squishy-obsession-rules-christmas-list?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 21, 9:32 PM ET",
-   "publishedAt": "2026-12-22T02:32:55.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261221/077315bc-3ba0-4fd6-8157-12fa7282f644_1797905112.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
@@ -1231,6 +1230,85 @@
   },
   {
    "cat": "sports",
+   "headline": "Here’s where the Broncos stand in the AFC playoff picture after Week 15",
+   "summary": "How did the Chiefs and Patriots change the AFC playoff picture on Monday night?",
+   "url": "https://sports.yahoo.com/nfl/articles/where-broncos-stand-afc-playoff-005354768.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 21, 11:49 PM ET",
+   "publishedAt": "2026-12-22T04:49:45.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/ec106520933f5505ea26724428437bf8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Durant 'shocked' after Nike terminates lifetime deal",
+   "summary": "Basketball star Kevin Durant said he was \"shocked and saddened\" after Nike ended his lifetime deal with the company on Monday. Nike's decision was due to Durant's investment in a youth basketball league, he said in a…",
+   "url": "https://sports.yahoo.com/sports-business/articles/durant-shocked-nike-terminates-lifetime-044839449.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 21, 11:48 PM ET",
+   "publishedAt": "2026-12-22T04:48:39.000Z",
+   "image": "https://media.zenfs.com/en/dpa_international_526/09fb00c10126f377a4951d402ca9fc82.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Takeaways as Cheboygan girls basketball tops Inland Lakes at home",
+   "summary": "Behind an excellent defensive performance and numerous contributors, Cheboygan girls basketball had a strong night against Inland Lakes on Monday.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/takeaways-cheboygan-girls-basketball-tops-044614730.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 21, 11:46 PM ET",
+   "publishedAt": "2026-12-22T04:46:14.000Z",
+   "image": "https://media.zenfs.com/en/cheboygan-daily-tribune/fd6de467f737b019007346ecd8e2f32a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Power Rankings entering Week 16: Can anyone knock off the 49ers or Bills before Super Bowl LXI?",
+   "summary": "The top two teams in the NFL seem pretty obvious with three weeks to go.",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-16-can-anyone-knock-off-the-49ers-or-bills-before-super-bowl-lxi-044343166.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 21, 11:43 PM ET",
+   "publishedAt": "2026-12-22T04:43:43.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/7c2d1a10-782c-43c7-9c92-1d9adad59d17",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Playoff Picture: AFC & NFC Seeds After Week 15",
+   "summary": "Here's what the NFL playoff picture looks like after Week 15 of the regular season.",
+   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-afc-nfc-seeds-week-15-begins",
+   "source": "FOX Sports",
+   "time": "Dec 21, 11:37 PM ET",
+   "publishedAt": "2026-12-22T04:37:46.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Best & Worst: From Bo Nix’s Late Magic To Mike McCarthy’s Late Meltdown",
+   "summary": "Week 15 superlatives: The Broncos, Bills and Lions show how to close out games — and the Steelers and Cowboys show how not to.",
+   "url": "https://www.foxsports.com/stories/nfl/bills-lions-broncos-up-steelers-bengals-cowboys-down-bo-nix-mike-mccarthy",
+   "source": "FOX Sports",
+   "time": "Dec 21, 11:31 PM ET",
+   "publishedAt": "2026-12-22T04:31:11.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-20.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL playoff picture, standings: Four divisions clinched, Patriots climb back into No. 7 spot in AFC",
+   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 21, 11:30 PM ET",
+   "publishedAt": "2026-12-22T04:30:47.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/21/3ecd3af7-93d2-42d8-8416-a2bf34d89361/gettyimages-2310779580-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "Bo Nix Has The Clutch Gene: Why The Broncos QB Is So Much Better In Crunch Time",
    "summary": "We find out why Bo Nix is much better in clutch moments than any other point of the game, and give Aaron Rodgers kudos in his beef with Mike McCarthy.",
    "url": "https://www.foxsports.com/stories/nfl/week-15-plays-stood-out-bo-nix-broncos-bengals-panthers-mike-mccarthy-steelers",
@@ -1239,62 +1317,6 @@
    "publishedAt": "2026-12-22T04:07:45.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-63.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Chiefs DE Felix Anudike-Uzomah leaves with elbow injury",
-   "summary": "Chiefs defensive end Felix Anudike-Uzomah left the game in the fourth quarter in obvious pain.",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-felix-anudike-uzomah-leaves-040324086.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 21, 11:03 PM ET",
-   "publishedAt": "2026-12-22T04:03:24.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b67e1b31a0ab8277ff241dd9277ec17c49fa5b9f02fa2be4c947f09b3fdb1b26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F853a51485a7e611cd73f6a668700898a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How Shedeur Sanders, Harold Fannin Jr., and the rest of the Browns offense graded vs. the Giants",
-   "summary": "How the Browns offense graded according to Pro Football Focus.",
-   "url": "https://sports.yahoo.com/nfl/articles/shedeur-sanders-harold-fannin-jr-174803362.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 21, 11:01 PM ET",
-   "publishedAt": "2026-12-22T04:01:06.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/3bcbb5bb12a2f5245a17eab52cbff944.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How Jared Verse, Mason Graham, and the rest of the Browns defense graded vs. the Giants",
-   "summary": "How the Browns defense graded according to Pro Football Focus.",
-   "url": "https://sports.yahoo.com/nfl/articles/jared-verse-mason-graham-rest-181543512.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 21, 11:01 PM ET",
-   "publishedAt": "2026-12-22T04:01:06.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/a2e280cce4897e47ddd1890b86a65f55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Patriots vs. Chiefs live updates: Score, news, discussion for Monday Night Football",
-   "summary": "The Patriots are looking to improve to 8-6 in Week 15.",
-   "url": "https://sports.yahoo.com/nfl/articles/patriots-vs-chiefs-live-updates-010248322.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 21, 11:00 PM ET",
-   "publishedAt": "2026-12-22T04:00:59.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/199a85921c542ccc4b144e2cf84e09a7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Live Coverage: Chiefs keep inching away from Patriots",
-   "summary": "The Patriots defense has limited Patrick Mahomes, but not enough to keep the Chiefs out of field goal range.",
-   "url": "https://sports.yahoo.com/nfl/articles/live-coverage-patriots-face-chiefs-001918448.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 21, 11:00 PM ET",
-   "publishedAt": "2026-12-22T04:00:32.000Z",
-   "image": "https://media.zenfs.com/en/masslive_articles_390/61664bb2084d77736b6069cc89490438.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1316,28 +1338,6 @@
    "time": "Dec 21, 8:05 PM ET",
    "publishedAt": "2026-12-22T01:05:37.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/10/91cb7d19-16x9-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "DraftKings Predictions Promo Code: Spend $5, Get $150 In Predictions Dollars (Paid Over 14 Days)",
-   "summary": "DraftKings Predictions review and promo code details. Trade $5 or more on CFTC-regulated event contracts and receive $150 in Predictions Dollars. See eligibility and terms.",
-   "url": "https://www.foxsports.com/stories/predictions/draftkings-predictions-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 21, 7:58 PM ET",
-   "publishedAt": "2026-12-22T00:58:58.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/08/artboard-1-4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Novig Promo Code FOXSPORTS Unlocks Deposit $10, Get $50 in Trade Credits",
-   "summary": "Use Novig promo code FOXSPORTS to deposit $10 and get $50 in Trade Credits. See how Novig works, where it is legal and how it compares to a sportsbook.",
-   "url": "https://www.foxsports.com/stories/predictions/novig-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 21, 7:56 PM ET",
-   "publishedAt": "2026-12-22T00:56:26.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/09/betting-promo16x9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
@@ -1387,38 +1387,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$45,802",
-   "change": "+0.62%",
+   "value": "$45,606",
+   "change": "+0.05%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,505",
-   "change": "+0.03%",
-   "dir": "up",
+   "value": "$1,492",
+   "change": "−0.94%",
+   "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,627.30",
-   "change": "−0.24%",
+   "value": "$3,616.10",
+   "change": "−0.54%",
    "dir": "down",
    "note": "Dec 21"
   }
  ],
  "ticker": [
-  "Patriots vs. Chiefs live updates: Score, news, discussion for Monday Night Football",
+  "Here’s where the Broncos stand in the AFC playoff picture after Week 15",
+  "Durant 'shocked' after Nike terminates lifetime deal",
   "Gov. DeSantis suspends Monique Worrell as Orange-Osceola state attorney for 2nd time",
+  "UN Security Council backs interim secretary-general",
   "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-  "Kevin Durant 'shocked and saddened' after Nike terminates lifetime deal",
-  "SpaceX catches Starship booster, part one of double catch",
-  "Five hospitalized in Orange County car crash",
+  "SpaceX launches Starship rocket, attempts first double catch of booster and spacecraft",
+  "Gene Jankowski Dies: Former CBS President Was 92",
   "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-  "Britney Spears Responds to ‘Timberlake’ Docuseries, Asks for People to “Leave Justin Alone”",
   "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
-  "Appeals court dismisses Trump administration lawsuit to block Peltola win in Alaska Senate race",
-  "Longwood youth baseball league gets temporary relief from proposed fee increases",
-  "Actor Richard Portnow, who played Junior Soprano’s attorney, dies at 79, reports say"
+  "Buying your first home at 40? The American Dream is taking longer to achieve",
+  "NASA's moon landing goals move closer",
+  "Father, daughter arrested by ICE at Seattle airport will reunite for Christmas"
  ]
 }
