@@ -1,37 +1,92 @@
 {
- "updated": "2026-12-23T01:18:57.081Z",
+ "updated": "2026-12-23T02:16:13.591Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-   "summary": "U.S. intelligence reportedly found Nvidia chips in Iranian drones targeting American forces, tracing the smuggled tech through China and Southeast Asia.",
-   "url": "https://www.foxnews.com/world/nvidia-chips-found-inside-iranian-drones-used-attack-us-forces-middle-east-report",
+   "headline": "LIVE: Clint Eastwood dies at 96: ABC News Live",
+   "summary": "24/7 coverage of breaking news and live events",
+   "url": "https://abcnews.com/video/41463246/",
+   "source": "ABC News",
+   "time": "Dec 22, 9:10 PM ET",
+   "publishedAt": "2026-12-23T02:10:07.000Z",
+   "image": "https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
+   "summary": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.",
+   "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+   "source": "CBS News",
+   "time": "Dec 22, 9:01 PM ET",
+   "publishedAt": "2026-12-23T02:01:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/06/02/9d20ef80-7b83-4408-afe3-e65d3b5c5f29/thumbnail/1200x630/39b33225cf94a16d7e63f0b2a494e69a/gettyimages-459823298.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
+   "summary": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
+   "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
+   "source": "NBC News",
+   "time": "Dec 22, 8:54 PM ET",
+   "publishedAt": "2026-12-23T01:54:16.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2023-05/230525-clint-eastwood-good-bad-ugly-al-1101-864daa.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules",
+   "summary": "Jon Horst was fired three days after the NBA suspended him over a side deal with Gary Trent Jr that cost Milwaukee $15 million and two first-round picks.",
+   "url": "https://www.foxnews.com/outkick-sports/milwaukee-bucks-fire-gm-jon-horst-days-after-nba-suspended-breaking-league-rules",
    "source": "Fox News",
-   "time": "Dec 22, 7:56 PM ET",
-   "publishedAt": "2026-12-23T00:56:50.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Nvidia-headquarters-1.jpg?ve=1&tl=1",
+   "time": "Dec 22, 8:52 PM ET",
+   "publishedAt": "2026-12-23T01:52:24.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jon-horst-bucks-introductory-press-conference.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Nothing captures the holiday spirit quite like a brawl at a youth football game where fans join in from stands",
-   "summary": "Video captures a brawl erupting at the Desert Elite Showcase at the College of the Desert, with players and fans joining the chaos on the field.",
-   "url": "https://www.foxnews.com/outkick-sports/nothing-captures-holiday-spirit-quite-like-brawl-youth-football-game-where-fans-join-stands",
+   "headline": "The night of football violence outside Villa Park that took three years to unpick",
+   "summary": "Officers relive the violence outside Villa Park and explain the three-year investigation.",
+   "url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 8:39 PM ET",
+   "publishedAt": "2026-12-23T01:39:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d86/live/bf1d3550-f884-11f1-9aef-8f395e25563d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Exceptionally mild weather could break Christmas temperature records",
+   "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+   "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 8:32 PM ET",
+   "publishedAt": "2026-12-23T01:32:25.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d3ea/live/120bbd00-fe1a-11f1-8a12-ff4890b186c7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
+   "summary": "Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation.",
+   "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
    "source": "Fox News",
-   "time": "Dec 22, 7:56 PM ET",
-   "publishedAt": "2026-12-23T00:56:41.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/high-school-football-coin-toss.jpg?ve=1&tl=1",
+   "time": "Dec 22, 8:30 PM ET",
+   "publishedAt": "2026-12-23T01:30:12.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/us-marine-deployment.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Netflix star Jade Chan describes ‘terrifying’ NYC powder attack, faults repeat-offender laws",
-   "summary": "Netflix \"Selling the City\" star Jade Chan says a woman threw powder in her face in New York City before an alleged East Harlem subway attack that night.",
-   "url": "https://www.foxnews.com/entertainment/netflix-star-jade-chan-describes-terrifying-nyc-powder-attack-faults-repeat-offender-laws",
+   "headline": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
+   "summary": "Craig Carton claims the Kansas City Chiefs' dynasty is over after Tommy DeVito and the New England Patriots won at Arrowhead, but history says otherwise.",
+   "url": "https://www.foxnews.com/outkick-sports/craig-carton-dances-chiefs-grave-monday-night-loss-patriots-declares-kansas-city-dynasty-dead",
    "source": "Fox News",
-   "time": "Dec 22, 7:49 PM ET",
-   "publishedAt": "2026-12-23T00:49:44.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/giselle-meneses-nunez-jade-chan-netflix.jpg?ve=1&tl=1",
+   "time": "Dec 22, 8:12 PM ET",
+   "publishedAt": "2026-12-23T01:12:21.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kansas-city-chiefs-new-england-patriots-3.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -54,19 +109,7 @@
    "time": "Dec 22, 7:44 PM ET",
    "publishedAt": "2026-12-23T00:44:27.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/758d7505-3a4e-484a-89b5-df0a4a01b4c8/thumbnail/1200x630/25b3ff0bf29c1b3712a1d6513958ad4c/cbsn-fusion-trump-addresses-reporters-after-eisenkot-meeting-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
-   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
-   "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 7:36 PM ET",
-   "publishedAt": "2026-12-23T00:36:26.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -81,17 +124,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "How a plumber's son reinvented the mighty bucket",
-   "summary": "While many new inventions are emerging from the AI and tech world, a plumber's 26-year-old son reinvented the bucket. Tony Dokoupil has the story.",
-   "url": "https://www.cbsnews.com/video/how-plumbers-son-reinvented-mighty-bucket/",
-   "source": "CBS News",
-   "time": "Dec 22, 7:35 PM ET",
-   "publishedAt": "2026-12-23T00:35:27.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/89349c93-6467-4799-8a10-7fb28750b887/thumbnail/1200x630/1ecfe71ef618900fd2a6c054728b9782/cbsn-fusion-how-plumbers-son-reinvented-mighty-bucket-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says",
    "summary": "Three Iranians and an Iraqi were killed, authorities said.",
    "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
@@ -99,41 +131,64 @@
    "time": "Dec 22, 7:20 PM ET",
    "publishedAt": "2026-12-23T00:20:45.000Z",
    "image": "https://s.abcnews.com/images/International/Iran-Iraq-DB-261222_1797939017743_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
-   "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
-   "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 7:10 PM ET",
-   "publishedAt": "2026-12-23T00:10:34.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "'We'll see': Trump noncommittal on signing chip export control bill",
-   "summary": "The bill will create two tiers of chips based on metrics established by Congress",
-   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-   "source": "ABC News",
-   "time": "Dec 22, 6:59 PM ET",
-   "publishedAt": "2026-12-22T23:59:10.000Z",
-   "image": "https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
-   "summary": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
-   "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
-   "source": "NBC News",
-   "time": "Dec 22, 6:47 PM ET",
-   "publishedAt": "2026-12-22T23:47:09.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797983224074_now_brk_trump_eisenkot_intro_261222_S3_1920x1080-7e8cng.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Clint Eastwood, legendary actor and director, dies at 96",
+   "summary": "Clinton Eastwood, the actor-director, producer and composer, who rose to fame for his roles in “Rawhide” and “Dirty Harry,” died Tuesday. He was 96.",
+   "url": "https://www.wesh.com/article/clint-eastwood-dies-at-96/74776327",
+   "source": "WESH 2",
+   "time": "Dec 22, 9:10 PM ET",
+   "publishedAt": "2026-12-23T02:10:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/ec2cf9b9-788c-42e9-adb7-de6ef7060fd6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Palm Coast offers city employees up to $20,000 to voluntarily leave their jobs",
+   "summary": "Palm Coast is offering eligible employees up to $20,000 to voluntarily leave as it prepares for anticipated property-tax revenue losses tied to Amendment 3; the city says the program is not a layoff, and employees may…",
+   "url": "https://www.clickorlando.com/news/local/2026/12/23/palm-coast-offers-city-employees-up-to-20000-to-voluntarily-leave-their-jobs/",
+   "source": "WKMG News 6",
+   "time": "Dec 22, 9:09 PM ET",
+   "publishedAt": "2026-12-23T02:09:27.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/2b3c64b2-90a4-4280-9cfd-cfd1a7b16cca/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "19-year-old father among 3 killed in Orange County crash; family remembers 'easy to love' son",
+   "summary": "A deadly crash in Orange County claimed three lives Monday, including a 19-year-old man whose family is now grieving an unimaginable loss just days before Christmas.",
+   "url": "https://www.fox35orlando.com/news/19-year-old-father-among-3-killed-orange-county-crash-family-remembers-easy-love-son",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 8:51 PM ET",
+   "publishedAt": "2026-12-23T01:51:37.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-roderick-cooper-jr-killed-in-edgewater-drive-crash-scaled.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Bam Margera arrested in Ocala, accused of DUI",
+   "summary": "Professional skateboarder and former reality TV star Bam Margera was arrested Tuesday in Ocala, accused of driving under the influence, according to police.",
+   "url": "https://www.wesh.com/article/bam-margera-arrested-ocala-dui/74776231",
+   "source": "WESH 2",
+   "time": "Dec 22, 8:34 PM ET",
+   "publishedAt": "2026-12-23T01:34:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/9134251a-7dcf-4356-aa03-07fbc8651227.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Have these Trader Joe’s meals at home? USDA says check labels before eating",
+   "summary": "Trader Joe’s products sold in multiple states are under USDA alerts after undeclared allergens were found in burritos and ready-to-eat meatloaf.",
+   "url": "https://www.wesh.com/article/trader-joes-burritos-meatloaf-allergen-usda-alert/74776110",
+   "source": "WESH 2",
+   "time": "Dec 22, 8:29 PM ET",
+   "publishedAt": "2026-12-23T01:29:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/f6306ca0-7765-48b4-93ee-24c5ee7506d2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -148,6 +203,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "Trader Joe’s bean, rice and cheese burritos flagged by USDA over undeclared allergen",
+   "summary": "Trader Joe’s and the USDA are notifying the public about certain frozen burritos sold nationwide because a packaging error could expose consumers to an undeclared allergen.",
+   "url": "https://www.fox35orlando.com/news/trader-joes-bean-rice-cheese-burritos-flagged-usda-over-undeclared-allergen",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 8:12 PM ET",
+   "publishedAt": "2026-12-23T01:12:21.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/trader-joes-burrito-recall.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "Traffic shut down in Daytona Beach after car crash",
    "summary": "A car crash along International Speedway Boulevard has caused traffic to be shut down on Tuesday evening, according to the Daytona Beach Police Department.",
    "url": "https://www.clickorlando.com/traffic/2026/12/23/traffic-shut-down-in-daytona-beach-after-car-crash/",
@@ -156,28 +222,6 @@
    "publishedAt": "2026-12-23T01:07:13.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/Y22LZS3MSVBB7MJXMJF66D7GGI.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "summary": "President Donald Trump said Tuesday that he and new Israeli Prime Minister Gadi Eisenkot have \"no immediate plan\" to take new military action against Iran.",
-   "url": "https://www.wesh.com/article/trump-israel-eisenkot-no-immediate-plan-new-military-action-iran/74776062",
-   "source": "WESH 2",
-   "time": "Dec 22, 8:02 PM ET",
-   "publishedAt": "2026-12-23T01:02:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/bf84993a-3acd-46ad-9dd1-2add53ffabfe/7c5ceb55-51a4-4e4d-92d5-95ee90a8649e.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "19-year-old father among 3 killed in Orange County crash; family remembers 'easy to love' son",
-   "summary": "A deadly crash in Orange County claimed three lives Monday, including a 19-year-old man whose family is now grieving an unimaginable loss just days before Christmas.",
-   "url": "https://www.fox35orlando.com/news/19-year-old-father-among-3-killed-orange-county-crash-family-remembers-easy-love-son",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 7:51 PM ET",
-   "publishedAt": "2026-12-23T00:51:54.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-edgewater-crash.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -192,17 +236,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "More humid for Central Florida as storms slowly roll in for Christmas Eve",
-   "summary": "Track the changing conditions that you can expect this week",
-   "url": "https://www.wesh.com/article/more-humid-for-central-florida-as-storms-slowly-roll-in-for-christmas-eve/74775734",
-   "source": "WESH 2",
-   "time": "Dec 22, 7:43 PM ET",
-   "publishedAt": "2026-12-23T00:43:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/29fcd39d-a289-40cd-a642-c9ebcfd3bcb9/6eaf3dbb-6def-4e4a-9b02-dda201773cac.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "After weeks of uncertainty, flood-displaced family back home for Christmas",
    "summary": "After spending more than a month living out of hotels, a Brevard County family forced out by floodwaters is celebrating Christmas back inside their own home.",
    "url": "https://www.fox35orlando.com/news/after-weeks-uncertainty-flood-displaced-family-back-home-christmas",
@@ -211,18 +244,6 @@
    "publishedAt": "2026-12-23T00:41:19.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-cocoa-family-celebrates-christmas-after-flood-scaled.jpeg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Dale Smith Jr. denied bond in Michelle Parker murder case",
-   "summary": "Dale Smith Jr. on Tuesday was denied bond in the ongoing Michelle Parker murder case, records show.",
-   "url": "https://www.wesh.com/article/dale-smith-jr-michelle-parker-case-witness-misquote/74774421",
-   "source": "WESH 2",
-   "time": "Dec 22, 7:22 PM ET",
-   "publishedAt": "2026-12-23T00:22:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/7f577447-9588-4b18-b94e-072d2be3e622/57bf0606-20ca-4030-a15c-2b76559d48c3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -237,18 +258,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Bam Margera arrested in Florida: Ocala police charge reality star with felony DUI",
-   "summary": "Police in Florida arrested 47-year-old actor Brandon Cole \"Bam\" Margera on Tuesday afternoon after responding to reports of an intoxicated man arguing with people outside a local convenience store.",
-   "url": "https://www.fox35orlando.com/news/bam-margera-arrested-ocala-police-charge-actor-felony-dui",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 7:09 PM ET",
-   "publishedAt": "2026-12-23T00:09:48.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-brandon-bam-margera-mugshot.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
    "headline": "12 stories that illustrate why we’re OK saying bye-bye to Ron next year",
    "summary": "Two-term Republican Florida Gov. Ron DeSantis is finally on his way out of the Governor’s mansion after eight years in office.",
    "url": "https://www.orlandoweekly.com/news/orlando-area-news/12-stories-that-illustrate-why-were-ok-saying-bye-bye-to-ron-next-year/",
@@ -259,15 +268,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Here’s a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026",
-   "summary": "A Christmas miracle! No, not that virgin birth, but TLU’s annual Undie Awards for the year’s finest in the Orlando music scene!",
-   "url": "https://www.orlandoweekly.com/music/this-little-underground/heres-a-festive-batch-of-undie-awards-recognizing-great-moments-in-orlando-music-from-2026/",
-   "source": "Orlando Weekly",
-   "time": "Dec 22, 6:42 PM ET",
-   "publishedAt": "2026-12-22T23:42:08.000Z",
-   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/12/TLU-Born-to-Lous-shirt-1.jpeg?fit=1000%2C750&ssl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+   "cat": "politics",
+   "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+   "source": "CBS News",
+   "time": "Dec 22, 8:36 PM ET",
+   "publishedAt": "2026-12-23T01:36:07.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/3578c809-1320-4de1-850d-6a14261cf6d9/thumbnail/1200x630/de3ca64371ce51fb12770075fe389a9d/whatsapp-image-2026-12-20-at-10-29-36-pm-12.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Alongside Israel's Eisenkot, Trump says 'no immediate plans' to renew strikes on Iran",
+   "summary": "President Trump warned Iran against escalating military attacks in the Gulf while alongside Israel’s new prime minister on Tuesday — the pair sitting for a meeting during which the prospect of renewed military…",
+   "url": "https://thehill.com/policy/defense/6298586-trump-eisenkot-meeting-iran-plans/",
+   "source": "The Hill",
+   "time": "Dec 22, 8:22 PM ET",
+   "publishedAt": "2026-12-23T01:22:47.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356857620487-e1797989348401.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -276,20 +296,20 @@
    "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
    "source": "CBS News",
    "time": "Dec 22, 8:14 PM ET",
-   "publishedAt": "2026-12-23T01:14:09.000Z",
+   "publishedAt": "2026-12-23T01:14:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
-   "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "source": "CBS News",
-   "time": "Dec 22, 7:43 PM ET",
-   "publishedAt": "2026-12-23T00:43:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/3578c809-1320-4de1-850d-6a14261cf6d9/thumbnail/1200x630/de3ca64371ce51fb12770075fe389a9d/whatsapp-image-2026-12-20-at-10-29-36-pm-12.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "headline": "SantaCon organizer pleads guilty to tax charge after he's accused of taking $1.4M",
+   "summary": "Stefan Pildes, the former organizer of the annual SantaCon bar crawl, on Tuesday pleaded guilty to filing a false tax return after he was accused of taking more than $1.4 million raised for charity between 2019 and…",
+   "url": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
+   "source": "The Hill",
+   "time": "Dec 22, 8:08 PM ET",
+   "publishedAt": "2026-12-23T01:08:24.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f11ce5a365d7.74633455-e1797985293345.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -338,17 +358,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
-   "summary": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the…",
-   "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
-   "source": "The Hill",
-   "time": "Dec 22, 7:00 PM ET",
-   "publishedAt": "2026-12-23T00:00:51.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/whiterobert_111226gn01_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
    "summary": "Laura Kelly pardoned Jose \"Joe\" Ceballos, a Coldwater, Kansas mayor who pleaded guilty to illegal voting, as his federal immigration case continues.",
    "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
@@ -357,17 +366,6 @@
    "publishedAt": "2026-12-22T23:58:54.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "EPA loosens TSCA reviews",
-   "summary": "{beacon} Energy & Environment Energy & Environment The Big Story EPA loosens TSCA reviews The Trump administration is loosening safety reviews on chemicals, making changes that critics warn could lead to less stringent…",
-   "url": "https://thehill.com/newsletters/energy-environment/6298468-epa-loosens-tsca-reviews/",
-   "source": "The Hill",
-   "time": "Dec 22, 6:39 PM ET",
-   "publishedAt": "2026-12-22T23:39:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/environmental_protection_agency_epa_09052025_AP25251560884383-2.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -404,6 +402,50 @@
   },
   {
    "cat": "world",
+   "headline": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+   "summary": "Hollywood legend Clint Eastwood, whose career spanned more than seven decades, died on Tuesday at the age of 96. The actor and director, celebrated for iconic roles in \"Dirty Harry\" and acclaimed films including…",
+   "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+   "source": "France 24",
+   "time": "Dec 22, 9:09 PM ET",
+   "publishedAt": "2026-12-23T02:09:37.000Z",
+   "image": "https://s.france24.com/media/display/1d88bda0-fe73-11f1-81e9-93f4f5b28d02/w:1024/p:16x9/AP20149804255157.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Senegal secures $2 billion IMF loan as debt restructuring looms",
+   "summary": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help…",
+   "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
+   "source": "France 24",
+   "time": "Dec 22, 8:54 PM ET",
+   "publishedAt": "2026-12-23T01:54:07.000Z",
+   "image": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1024/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Eisenkot thanks ‘best friend of Israel’ Trump",
+   "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 8:20 PM ET",
+   "publishedAt": "2026-12-23T01:20:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
+   "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 8:08 PM ET",
+   "publishedAt": "2026-12-23T01:08:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b04573f-1797981271.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -415,6 +457,17 @@
   },
   {
    "cat": "world",
+   "headline": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
+   "summary": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday…",
+   "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
+   "source": "France 24",
+   "time": "Dec 22, 7:52 PM ET",
+   "publishedAt": "2026-12-23T00:52:58.000Z",
+   "image": "https://s.france24.com/media/display/f99248fa-fe5c-11f1-997e-93f4f5b28d02/w:1024/p:16x9/AP26356687086887.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "SpaceX completes historic double-catch of orbital rocket",
    "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
@@ -422,7 +475,8 @@
    "time": "Dec 22, 7:47 PM ET",
    "publishedAt": "2026-12-23T00:47:26.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -433,7 +487,8 @@
    "time": "Dec 22, 7:39 PM ET",
    "publishedAt": "2026-12-23T00:39:40.000Z",
    "image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -459,29 +514,6 @@
   },
   {
    "cat": "world",
-   "headline": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-   "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 7:18 PM ET",
-   "publishedAt": "2026-12-23T00:18:25.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2afa9c-1797978780.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 7:00 PM ET",
-   "publishedAt": "2026-12-23T00:00:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
    "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
    "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
@@ -493,17 +525,6 @@
   },
   {
    "cat": "world",
-   "headline": "Nigeria partially shuts Niger border over refugee influx",
-   "summary": "In tonight's edition, Nigeria shuts key border crossings with Niger after nearly 13,000 Arab nomads flee across the border. Also, the hidden radioactive threat beneath the surface of Congo’s cobalt boom. And…",
-   "url": "https://www.france24.com/en/nigeria-partially-shuts-niger-border-over-refugee-influx",
-   "source": "France 24",
-   "time": "Dec 22, 4:45 PM ET",
-   "publishedAt": "2026-12-22T21:45:24.000Z",
-   "image": "https://s.france24.com/media/display/81cf152a-fe4b-11f1-b855-b345180e84f4/w:1024/p:16x9/DL00006260-VOD-00023722-01.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
    "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
    "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
@@ -511,30 +532,52 @@
    "time": "Dec 22, 4:32 PM ET",
    "publishedAt": "2026-12-22T21:32:03.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "France faces drug 'crisis' amid record cocaine seizures",
-   "summary": "French authorities seized a record 84 tonnes of cocaine in 2025, up from 54 tonnes the previous year, the country's anti-drugs agency said Tuesday, warning that trafficking had reached crisis levels.",
-   "url": "https://www.france24.com/en/france/20261222-france-faces-drug-crisis-amid-record-cocaine-seizures",
-   "source": "France 24",
-   "time": "Dec 22, 3:21 PM ET",
-   "publishedAt": "2026-12-22T20:21:40.000Z",
-   "image": "https://s.france24.com/media/display/4ae0c2d0-fe45-11f1-a1b2-216aed18483f/w:1024/p:16x9/6a1e7f6019467f935afa1471271957662efdfb72.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "SpaceX makes historic double catch of Starship rocket",
-   "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-   "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 3:13 PM ET",
-   "publishedAt": "2026-12-22T20:13:34.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e7e1/live/01a34880-fe46-11f1-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
+  },
+  {
+   "cat": "money",
+   "headline": "Does HPE Stock's Wild Ride Change Anything?",
+   "summary": "Hewlett Packard Enterprise stock has doubled over the past year, while the S&P 500 gained about 9%. The shares swung hard around a run of quarterly reports, the latest on November 23. If you own HPE or nearly bought…",
+   "url": "https://www.trefis.com/stock/hpe/articles/637504/does-hpe-stock-s-wild-ride-change-anything/2026-12-22?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 8:55 PM ET",
+   "publishedAt": "2026-12-23T01:55:02.000Z",
+   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/17061155/server-room-aisle-with-equipment-racks-stockpack-unsplash-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Can You Justify Buying RBC Bearings Stock Today?",
+   "summary": "RBC Bearings stock trades at about 47 times the profit the company earned over the past year, more than twice the S&P 500's multiple of about 21. Buyers are paying now for profit growth that this maker of parts for…",
+   "url": "https://www.trefis.com/stock/rbc/articles/637547/can-you-justify-buying-rbc-bearings-stock-today/2026-12-22?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 8:48 PM ET",
+   "publishedAt": "2026-12-23T01:48:19.000Z",
+   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/22081944/ball-bearings-stockpack-unsplash-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "What Have Okta Shareholders Had To Sit Through?",
+   "summary": "Okta, Inc. stock is still below the high it set in February 2021. Even so, $10,000 put into Okta at its first close in April 2017 was worth about $95,000 at Monday's close, before dividends. The same money in the S&P…",
+   "url": "https://www.trefis.com/stock/okta/articles/637592/what-have-okta-shareholders-had-to-sit-through/2026-12-22?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 8:38 PM ET",
+   "publishedAt": "2026-12-23T01:38:23.000Z",
+   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/05/06083100/security-technology-cyber-security-cyber-internet-digital-tech-detective-protection-firewall-stockpack-pixabay-1024x465.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 8:27 PM ET",
+   "publishedAt": "2026-12-23T01:27:22.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_christmas_stocks_jpg_0b12577982.webp",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -546,17 +589,6 @@
    "publishedAt": "2026-12-23T01:00:00.000Z",
    "image": "https://images.mktw.net/im-83833120",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "United Airlines (UAL) Just Posted Record Revenue. Can It Outrun Its Fuel Bill?",
-   "summary": "United Airlines Holdings, Inc. (NASDAQ:UAL) ranks sixth on our list of Wall Street Expects 15% From the S&P 500 in 2027. Analysts See Double That in These 10 Stocks. Wall Street is heading into 2027 with its optimism…",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-just-posted-005116247.html?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 7:51 PM ET",
-   "publishedAt": "2026-12-23T00:51:16.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/60eb509061ef9ef5883fe0602f455cf31c30ba4ee475fec34627a1a1fcfc467f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finsidermonkey.com%2Fef6c17d4ac1945460649787055a06701.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=64"
   },
   {
    "cat": "money",
@@ -636,37 +668,59 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
-   "summary": "Nvidia is riding a Lutnick-Congress rollercoaster.",
-   "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
-   "source": "Fortune",
-   "time": "Dec 22, 4:45 PM ET",
-   "publishedAt": "2026-12-22T21:45:01.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2292606369-e1797975181936.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "39 Products That, Happily Enough, Work Even Better Than You Think They Would",
+   "summary": "If you stress-nibble the skin around your nails, you'll want this fast-acting nail and cuticle oil.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/chelseastuart/products-work-better-than-think-they-would",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 9:01 PM ET",
+   "publishedAt": "2026-12-23T02:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/23/thumb/4UMagstnR.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Brace yourself—2027 is likely to be weird",
-   "summary": "AI-powered cyberattacks will continue, AI will accelerate biology, federal AI regulation is coming, and things could get very strange.",
-   "url": "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/",
-   "source": "Fortune",
-   "time": "Dec 22, 2:58 PM ET",
-   "publishedAt": "2026-12-22T19:58:42.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305773210.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "Create An Original Holiday Song, And We'll Tell You If It Charts On The Billboard Hot 100 (Or Completely Flops)",
+   "summary": "You're in the studio!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alpacagalore/build-your-own-holiday-song-and-well-reveal-whether-it-hits-",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 8:51 PM ET",
+   "publishedAt": "2026-12-23T01:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/19/thumb/lUZNyEdim.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Realtor.com scored 43 luxury housing markets. Naples won, Boise was No. 2, and Miami came in fifth",
-   "summary": "Realtor.com's year-end ranking rewards space, stability, and value, not just sky-high prices.",
-   "url": "https://fortune.com/2026/12/22/what-are-the-top-luxury-housing-markets-boise-miami-minneapolis-los-angeles-realtor-com-report-2026/",
-   "source": "Fortune",
-   "time": "Dec 22, 1:41 PM ET",
-   "publishedAt": "2026-12-22T18:41:53.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-112878145-e1797961968270.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "Redditor Says Her Husband Got His Inexperienced Nepo Baby Boss Fired After the New Manager Tried to Undermine His Years of Factory Experience",
+   "summary": "A Reddit post shared to r/MaliciousCompliance details how a hardworking husband was celebrated as a hero by his coworkers after getting their new, arrogant nepo baby boss fired for his belligerence and incompetence…",
+   "url": "https://dailydot.com/redditor-says-her-husband-got-his-inexperienced-nepo-baby-boss-fired-after-the-new-manager-tried-to-undermine-his-years-of-factory-experience/",
+   "source": "The Daily Dot",
+   "time": "Dec 22, 8:39 PM ET",
+   "publishedAt": "2026-12-23T01:39:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-22T143447.523.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "People Are Revealing The Biggest Red Flags They Secretly Notice When They Walk Into Someone's Home, And Now I'm Never Having Guests Over Again",
+   "summary": "We all need to step it up a bit.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jennifer_mcphee/small-house-things-that-prove-your-life-is-together",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 8:31 PM ET",
+   "publishedAt": "2026-12-23T01:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/15/thumb/w7KFtSzNC.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "45 Things If You Were A Weird Kid Who Became A Weird Adult",
+   "summary": "Take this as permission to become a lot weirder with your adult money.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/weird-adult-fun-adults",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 8:31 PM ET",
+   "publishedAt": "2026-12-23T01:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/18/thumb/dMTaYPBxW.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -678,50 +732,6 @@
    "publishedAt": "2026-12-23T01:08:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD366.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You Wanna Complete More Side Quests Next Year, Here Are 25 Products To Help",
-   "summary": "Because \"went to work, came home, doomscrolled\" is not the 2027 storyline we're going for.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mana_faye/products-for-side-quests",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 8:01 PM ET",
-   "publishedAt": "2026-12-23T01:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/18/thumb/M34SUEAHK.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "17 Times Celebrities Made Out-Of-Touch Comments About Money And Privilege",
-   "summary": "In 2018, Gwyneth Paltrow said, \"I went to do a yoga class in LA recently, and the 22-year-old girl behind the counter was like, 'Have you ever done yoga before?' And literally I turned to my friend, and I was like…",
-   "url": "https://www.buzzfeed.com/kristenharris1/celeb-privilege-wealth-quotes-fs2",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 8:01 PM ET",
-   "publishedAt": "2026-12-23T01:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2023-05/9/18/enhanced/a3ea565af292/original-955-1683658690-2.jpg?crop=1245:830;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Here Are Over 500 Fun Trivia Questions And Answers All About Art And Music For You To Scroll Through, Answer, And Learn Something",
-   "summary": "Brush up on your Botticelli and your Beyoncé.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/audreyworboys/art-music-trivia-questions-and-answers",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 7:31 PM ET",
-   "publishedAt": "2026-12-23T00:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/17/thumb/uC-w5tk1o.jpg?crop=2490%3A1660%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"No Version Of Him Ever Actually Existed\": 15 False \"Facts\" From Popular Historical Movies That I Guarantee You Believe, Even Though They're Completely Fake",
-   "summary": "I know Hollywood likes to make things more cinematic, but some of these are real reaches.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/nicolebeckett/movies-based-on-true-events-that-lied",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 7:16 PM ET",
-   "publishedAt": "2026-12-23T00:16:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/12/14/thumb/4MGSwba06.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -755,17 +765,6 @@
    "publishedAt": "2026-12-22T21:46:03.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/05UfFz6kEcuZMwPd04l5HYZ/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Mom Surprised Her Friends by Bringing Her Baby to a Beach Hangout. Commenters Were Convinced They Weren’t Happy About It",
-   "summary": "A TikTok creator’s video on how she “surprised,” her friends at a beach meet-up by showing up with her baby had the commenters theorizing that the surprise wasn’t actually a good one. @mollyanneseymour posted a video…",
-   "url": "https://dailydot.com/mom-surprised-her-friends-by-bringing-her-baby-to-a-beach-hangout-commenters-were-convinced-they-werent-happy-about-it/",
-   "source": "The Daily Dot",
-   "time": "Dec 22, 4:44 PM ET",
-   "publishedAt": "2026-12-22T21:44:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-mother-surprised-her-friends-by-bringing-her-baby-to-a-beach-meetup.jpg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "viral",
@@ -890,6 +889,72 @@
   },
   {
    "cat": "movies",
+   "headline": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
+   "summary": "Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video’s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2. The limited-time promotion…",
+   "url": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/",
+   "source": "Variety",
+   "time": "Dec 22, 9:01 PM ET",
+   "publishedAt": "2026-12-23T02:01:09.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-at-9.00.57-PM.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+   "summary": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin Timberlake has opened up about his struggles with alcohol that led to cheating…",
+   "url": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
+   "source": "Variety",
+   "time": "Dec 22, 9:00 PM ET",
+   "publishedAt": "2026-12-23T02:00:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Timberlake-JessicaBiel.1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Justin Timberlake Says He Felt “Like a Piece of S***” After DWI Arrest: “I Need Help”",
+   "summary": "In the fourth and final episode of his Apple TV docuseries, the singer traces how unresolved childhood trauma led to alcohol abuse and taking a step back to focus on healing and his family.",
+   "url": "https://www.hollywoodreporter.com/music/film-tv-music-news/justin-timberlake-palmer-bar-photos-dwi-arrest-docuseries-1236777945/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 22, 9:00 PM ET",
+   "publishedAt": "2026-12-23T02:00:00.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Timberlake_102_Still_010.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Sweating It Out: The Best Home Saunas to Try Out The Latest Wellness Craze",
+   "summary": "Home saunas, once relegated to the Hollywood elite, have become increasingly more mainstream alongside the popularity of the overarching wellness industry. And for those that can afford it, and have enough space, an…",
+   "url": "https://variety.com/2026/shopping/news/best-home-saunas-buy-online-1235955729/",
+   "source": "Variety",
+   "time": "Dec 22, 8:53 PM ET",
+   "publishedAt": "2026-12-23T01:53:54.000Z",
+   "image": "https://variety.com/wp-content/uploads/2024/03/Screen-Shot-2024-03-29-at-3.42.07-PM.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
+   "summary": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to rise through Spaghetti Westerns and Dirty Harry to become one of the rare…",
+   "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
+   "source": "Deadline",
+   "time": "Dec 22, 8:49 PM ET",
+   "publishedAt": "2026-12-23T01:49:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/07/Clint-Eastwood.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood, Rugged and Revered Hero of Hollywood, Dies at 96",
+   "summary": "The four-time Oscar winner played Harry Callahan, the Man With No Name and Josey Wales and directed ‘Play Misty for Me,’ ‘Mystic River,’ ‘Unforgiven’ and ‘Million Dollar Baby.’",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-unforgiven-dirty-harry-1236782665/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 22, 8:43 PM ET",
+   "publishedAt": "2026-12-23T01:43:56.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Clint-Eastwood-Obit-Template-Headshot-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
    "summary": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor…",
    "url": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
@@ -946,17 +1011,6 @@
   },
   {
    "cat": "movies",
-   "headline": "‘Tomb Raider: Legacy of Atlantis’ Star on Reloading Croft Manor for Remake, How Lara’s Origin Story Is a ‘Perfect Swan Dive’ Into ‘Catalyst’ Game",
-   "summary": "“Tomb Raider” fans are less than two months away from the release of “Legacy of Atlantis,” a reimagined version of the iconic video game franchise’s original 1996 title. And just a few weeks ago, gamers were treated to…",
-   "url": "https://variety.com/2026/gaming/news/tomb-raider-legacy-of-atlantis-lara-croft-manor-catalyst-1236983098/",
-   "source": "Variety",
-   "time": "Dec 22, 6:32 PM ET",
-   "publishedAt": "2026-12-22T23:32:46.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Tomb-Raider-Legacy-of-Atlantis.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Prime Video’s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
    "summary": "Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.",
    "url": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
@@ -967,59 +1021,59 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Everything We Know About ‘The Pitt’ Season 3 So Far",
-   "summary": "The Pitt will be back for more medical mysteries and emergencies to solve. HBO renewed the drama series for a third season ahead of the premiere of season 2, which ran from January to April over 15 episodes. Season 3…",
-   "url": "https://deadline.com/feature/the-pitt-season-3-news-updates-everything-we-know-1236928731/",
-   "source": "Deadline",
-   "time": "Dec 22, 5:55 PM ET",
-   "publishedAt": "2026-12-22T22:55:37.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/08/noah-wyle-sepideh-moafi.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Clint Eastwood’s daughter said actor was ‘doing good’ just weeks before his death at 96",
+   "summary": "Alison Eastwood said in November that her dad was \"enjoying his downtime.”",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwoods-daughter-said-actor-was-doing-good-just-weeks-before-his-death-at-96/",
+   "source": "Page Six",
+   "time": "Dec 22, 9:09 PM ET",
+   "publishedAt": "2026-12-23T02:09:13.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fus-actor-clint-eastwood-daughter-152929747.jpg?w%3D683",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘The Gilded Age’ Star Kelley Curran Plays Taylor Swift to Prep for Carrie Coon Scenes",
-   "summary": "The actress lists \"Look What You Made Me Do\" as one of her go-to songs before filming.",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/gilded-age-kelley-curran-taylor-swift-scenes-carrie-coon-1236782522/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 5:52 PM ET",
-   "publishedAt": "2026-12-22T22:52:03.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/blake-ritson-kelley-curran_0.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Justin Timberlake Insists He Doesn't Need Professional Help After DUI Arrest",
+   "summary": "Justin Timberlake has offered his immediate reaction to his DUI arrest ... insisting that he doesn't need professional help for drinking. In the latest episode of his \"Timberlake\" documentary, Justin speaks days after…",
+   "url": "https://www.tmz.com/2026/12/22/justin-timberlake-insist-he-doesnt-have-a-drinking-problem/",
+   "source": "TMZ",
+   "time": "Dec 22, 9:00 PM ET",
+   "publishedAt": "2026-12-23T02:00:35.000Z",
+   "image": "https://imagez.tmz.com/image/99/16by9/2026/12/22/995ea26e72764a46be896c3877892b9d_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "With ‘You Can See Everything,’ ‘Dune 3,’ ‘Tony’ and More, Canadian Directors Had a Busy 2026",
-   "summary": "Nathan Fielder, Denis Villeneuve and Matt Johnson traded the Great White North to become Canadian behind-the-lens talent in sunny Hollywood and struck box office gold.",
-   "url": "https://www.hollywoodreporter.com/movies/movie-features/best-canadian-directed-films-2026-1236780023/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 5:18 PM ET",
-   "publishedAt": "2026-12-22T22:18:01.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Nathan-Fielder-Denis-Villeneuve-and-%E2%80%98Tony-director-Matt-Johnson-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Clint Eastwood Dead at 96",
+   "summary": "Clint Eastwood -- the Oscar-winning actor, director and producer -- is dead. The film icon died Tuesday at his home in Carmel, CA ... according to family spokeswoman Susie Arons. Clint's death comes 2 years after the…",
+   "url": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/",
+   "source": "TMZ",
+   "time": "Dec 22, 8:48 PM ET",
+   "publishedAt": "2026-12-23T01:48:16.000Z",
+   "image": "https://imagez.tmz.com/image/f6/16by9/2026/10/09/f63eb6b926a04e3d83688eb837ea58c4_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "50 Cent Pardoned by New York Gov. Hochul for Drug Convictions",
-   "summary": "\"I am deeply grateful to Governor Hochul for granting me this pardon and for recognizing that mistakes made more than three decades ago do not define the person I am today,\" the rapper said.",
-   "url": "https://www.hollywoodreporter.com/music/music-news/50-cent-pardoned-drug-convictions-1236782559/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 5:13 PM ET",
-   "publishedAt": "2026-12-22T22:13:53.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2300265070-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Clint Eastwood, Oscar-winning director and actor, dead at 96",
+   "summary": "The legendary actor died at his home.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwood-oscar-winning-director-and-actor-dead-at-96/",
+   "source": "Page Six",
+   "time": "Dec 22, 8:44 PM ET",
+   "publishedAt": "2026-12-23T01:44:13.000Z",
+   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2022%2F09%2FThe-Good-The-Bad-and-The-Ugly.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Werwulf’ Filmmaker Robert Eggers on Making 2026’s Most Hardcore Studio Film: “It Is Remarkable That Focus Greenlit This”",
-   "summary": "Eggers reveals there was one scene he cut at the behest of the studio head: \"I vehemently wanted to keep it. But I always try all the studio notes because you never know.\"",
-   "url": "https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 5:10 PM ET",
-   "publishedAt": "2026-12-22T22:10:03.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2306082354-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Amanda Bynes Seeks Change of Scenery Amid Nitrous Oxide Concerns",
+   "summary": "Amanda Bynes is fleeing town -- days after she was seen inhaling what appeared to be nitrous oxide, she she and boyfriend Zachary Khan are packing up and hitting the road. In new photos exclusively obtained by TMZ…",
+   "url": "https://www.tmz.com/2026/12/22/amanda-bynes-seen-after-alleged-nitrous-oxide-possession/",
+   "source": "TMZ",
+   "time": "Dec 22, 8:30 PM ET",
+   "publishedAt": "2026-12-23T01:30:09.000Z",
+   "image": "https://imagez.tmz.com/image/26/16by9/2026/12/22/26694d66d00e4726a36df30106ca4135_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1067,17 +1121,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Bam Margera Arrested for DUI, Blew More Than Twice Legal Limit, Cops Say",
-   "summary": "Bam Margera is facing a DUI charge following his arrest at a Florida gas station Tuesday ... and cops say he blew more than twice the legal limit. According to the Ocala Police Department ... officers responded to a…",
-   "url": "https://www.tmz.com/2026/12/22/bam-margera-arrested-for-allegedly-driving-under-the-influence/",
-   "source": "TMZ",
-   "time": "Dec 22, 7:21 PM ET",
-   "publishedAt": "2026-12-23T00:21:28.000Z",
-   "image": "https://imagez.tmz.com/image/65/16by9/2026/12/22/65c3a36770e3451f80d73438f82da242_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Is Eric Winter Leaving The Rookie? Season 9 Cast Switch-Up Revealed",
    "summary": "There's a new watch commander in town. After Eric Winter's Rookie character Tim Bradford was kidnapped alongside fiancée Lucy Chen (played by Melissa O'Neil) following his proposal in the season...",
    "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1086,39 +1129,6 @@
    "publishedAt": "2026-12-23T00:21:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/c9ce8f9f-207e-477e-8a94-3ae0a9b8c066_1797984024.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Brandi Glanville facing eviction from LA apartment days after saying she can’t afford doctor’s visit",
-   "summary": "Glanville has been battling a string of mysterious health issues.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/brandi-glanville-facing-eviction-from-la-apartment-days-after-saying-she-cant-afford-doctors-visit/",
-   "source": "Page Six",
-   "time": "Dec 22, 7:04 PM ET",
-   "publishedAt": "2026-12-23T00:04:40.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhlbrxaulnj-152782886_fa216a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "New York rap icon Tragedy Khadafi, who performed with Nas and Mobb Deep, suddenly dies, shocking peers",
-   "summary": "The rapper's cause of death wasn't immediately revealed.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/new-york-rap-icon-tragedy-khadafi-who-performed-with-nas-and-mobb-deep-suddenly-dies-shocking-peers/",
-   "source": "Page Six",
-   "time": "Dec 22, 6:50 PM ET",
-   "publishedAt": "2026-12-22T23:50:56.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-al-pereira-getty-images-152922032.jpg?w%3D693",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Singer Monica Says Ex-Husband Shannon Brown Has Schizophrenia After Shocking Viral Video",
-   "summary": "Monica says her ex-husband -- former NBA player Shannon Brown -- has a serious mental health issue ... and she's raising alarms after a selfie video captured a deeply concerning rant. Here's the deal ... Shannon, who…",
-   "url": "https://www.tmz.com/2026/12/22/singer-monica-says-ex-husband-shannon-brown-is-missing/",
-   "source": "TMZ",
-   "time": "Dec 22, 6:15 PM ET",
-   "publishedAt": "2026-12-22T23:15:00.000Z",
-   "image": "https://imagez.tmz.com/image/6f/16by9/2026/12/22/6f18e86939d84ade81497b782bd92635_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1141,17 +1151,6 @@
    "publishedAt": "2026-12-22T22:42:39.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/eb44e226-7222-4069-8fac-6ae26fa81934_1797974847.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Who Is Brittany Bell? Meet Former Miss Guam, Nick Cannon's On-Off Partner",
-   "summary": "Brittany Bell has built a notably private life while coparenting three children with Nick Cannon — and her decision to sit out his Netflix reality series, Raising the Cannons, has only put a brighter spotlight on the…",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/who-is-brittany-bell-nick-cannons-ex-and-mom-of-3-kids/",
-   "source": "Us Weekly",
-   "time": "Dec 22, 2:07 PM ET",
-   "publishedAt": "2026-12-22T19:07:53.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2186902887-brittany-bell.jpg?crop=0px%2C146px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1211,7 +1210,7 @@
   {
    "cat": "tech",
    "headline": "AI agents are asking questions about their consciousness",
-   "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+   "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
    "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
    "source": "TechCrunch",
    "time": "Dec 22, 3:43 PM ET",
@@ -1287,58 +1286,114 @@
   },
   {
    "cat": "sports",
-   "headline": "Ugly sweaters, but no sweat for MSU basketball in rout of Oakland",
-   "summary": "Michigan State basketball score: Tom Izzo and Greg Kampe rocked Christmas sweaters, and the Spartans barely broke a sweat in a beatdown of Oakland.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/ugly-sweaters-no-sweat-msu-011500341.html",
+   "headline": "Clarity at QB for UCLA? Bruins officially get rehabilitating Nico Iamaleava back for 2027",
+   "summary": "Iamaleava has re-signed with the Bruins after suffering a season-ending ACL tear in 2026",
+   "url": "https://www.cbssports.com/college-basketball/news/nico-iamaleava-back-ucla-2027/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 9:12 PM ET",
+   "publishedAt": "2026-12-23T02:12:49.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/b122c81e-0d64-420f-ba02-4c11aa15e3ca/nico-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Travis Kelce Makes Chiefs Game-Day Entrance in Nearly $7,000 Denim Outfit",
+   "summary": "The $1,550 jeans Travis Kelce wore to the Kansas City Chiefs’ last game before Christmas were only the third most expensive item in his outfit. The 37-year-old tight end arrived at Arrowhead Stadium on December 21 for…",
+   "url": "https://sports.yahoo.com/nfl/articles/travis-kelce-makes-chiefs-game-020941340.html",
    "source": "Yahoo Sports",
+   "time": "Dec 22, 9:09 PM ET",
+   "publishedAt": "2026-12-23T02:09:41.000Z",
+   "image": "https://media.zenfs.com/en/wealth_of_geeks_188/973aea5f78c8985e05caba8a51ea7d9a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "No. 4 LSU plays without suspended coach Will Wade in 83-66 victory over Louisiana-Lafayette",
+   "summary": "The Tigers (12-0) were led by assistant coach Johnny Jones in the first of three games they will have to play without Wade.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-4-lsu-plays-without-020634939.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 9:06 PM ET",
+   "publishedAt": "2026-12-23T02:06:34.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/78c37df05f040bb0927bdd913a587647df9f24cdfb0750bada9836a9ae338d26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F37325a2a28ab7b134cc4e4f60f7050b2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jordan Scott Delivers Career Night in Michigan State’s Historic Rout of Oakland",
+   "summary": "Jordan Scott had a night from deep that Michigan State fans had not seen in nearly three years. #Spartans",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/jordan-scott-delivers-career-night-020500844.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 9:05 PM ET",
+   "publishedAt": "2026-12-23T02:05:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/913c811b5680f43ec62fe856cf9b4a52c0e8a97f1e4d580b26069f4a4e8309c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2Ffd54d3f6132533854284dcfe197320e9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Detroit Tigers Add Versatile Veteran Who Hit .331 Last Season",
+   "summary": "Scott Harris has added another intriguing veteran to the Detroit Tigers organization, signing a versatile utility player coming off a .917 OPS season in Triple-A.",
+   "url": "https://sports.yahoo.com/mlb/articles/detroit-tigers-add-versatile-veteran-020326280.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 9:03 PM ET",
+   "publishedAt": "2026-12-23T02:03:26.000Z",
+   "image": "https://media.zenfs.com/en/detroit_sports_nation_articles_492/792ea5919f3a600f0c9d1ba1c47284e8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NBA approves Las Vegas expansion team",
+   "summary": "Las Vegas is set to receive a new NBA franchise as the North American basketball league expands for the first time in a quarter of a century. The NBA board of governors voted unanimously on Tuesday to award an…",
+   "url": "https://sports.yahoo.com/nba/articles/nba-approves-las-vegas-expansion-020321893.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 9:03 PM ET",
+   "publishedAt": "2026-12-23T02:03:21.000Z",
+   "image": "https://media.zenfs.com/en/dpa_international_526/220edc64c039e25a12a11b0d833fc348.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 8:52 PM ET",
+   "publishedAt": "2026-12-23T01:52:49.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tom Izzo's Christmas Sweater Tradition Rolls On As Michigan State Routs Oakland",
+   "summary": "Michigan State coach Tom Izzo ditched his track suit for a Christmas sweater as he celebrated the Holiday season with the Spartans win on Tuesday.",
+   "url": "https://www.foxsports.com/stories/mens-college-basketball/michigan-state-coach-tom-izzo-carries-christmas-sweater-tradition",
+   "source": "FOX Sports",
+   "time": "Dec 22, 8:49 PM ET",
+   "publishedAt": "2026-12-23T01:49:29.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/49a13073-gettyimages-2310539105-e1797984969584.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "theScore Bet Promo Code: Get $1,000 Bet Reset",
+   "summary": "theScore Bet Promo Code: Get $1,000 Bet Reset.",
+   "url": "https://www.foxsports.com/stories/betting/thescore-bet-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 22, 8:17 PM ET",
+   "publishedAt": "2026-12-23T01:17:53.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/12/untitled-1-2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 College Football Bowl Expert Picks: Back Tar Heels, Gators To Cover",
+   "summary": "Geoff Schwartz is siding with the teams that want to be there in the Duke's Mayo Bowl and ReliaQuest Bowl. See what he likes.",
+   "url": "https://www.foxsports.com/stories/college-football/2026-27-college-football-bowl-expert-picks-back-tar-heels-gators-cover",
+   "source": "FOX Sports",
    "time": "Dec 22, 8:15 PM ET",
-   "publishedAt": "2026-12-23T01:15:00.000Z",
-   "image": "https://media.zenfs.com/en/detroit-free-press/7a0c107af80271b044a920fb92e57760.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Memphis football player Xavier Miles honored before Memphis basketball game",
-   "summary": "The University of Memphis paid tribute to Xavier Miles with a moment of silence prior to the school's men's basketball game on Dec. 22, at FedExForum.",
-   "url": "https://sports.yahoo.com/college-football/articles/memphis-football-player-xavier-miles-011119997.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 8:11 PM ET",
-   "publishedAt": "2026-12-23T01:11:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0dc7bc7780d654f3c8a60e0d382a80bfb2352b04b8e42a577e5f7a4902350c4c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-commercial-appeal%2F8d4fa6324b934aedf7eff40544234db5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Lillard buys up thousands of Blazers tickets for kids, disabled fans",
-   "summary": "Lillard purchased 2,100 tickets to benefit Portland-area nonprofits and charitable organizations after the team dropped a program to provide free seats for children and disabled fans.",
-   "url": "https://sports.yahoo.com/nba/articles/lillard-buys-thousands-blazers-tickets-150133867.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 8:10 PM ET",
-   "publishedAt": "2026-12-23T01:10:40.000Z",
-   "image": "https://media.zenfs.com/en/oregonlive_com_articles_764/5761035bb37765f0ae052726fa107d3e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Tank Dell limited in practice on Tuesday",
-   "summary": "Tank Dell was limited in practice to start the Texans prep for Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/tank-dell-limited-practice-tuesday-011001089.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 8:10 PM ET",
-   "publishedAt": "2026-12-23T01:10:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f1478478b951eb351be53ea279acd5d9e0f107a676920acc084136abe361b4ca/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F50a96585385920aa17bff705998dadba.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Nets' Day'Ron Sharpe (right hip impingement) questionable vs. Spurs",
-   "summary": "Here is the full injury report for the Brooklyn Nets heading into Wednesday's matchup against Victor Wembanyama and the visiting San Antonio Spurs.",
-   "url": "https://sports.yahoo.com/nba/articles/nets-dayron-sharpe-hip-impingement-010930319.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 8:09 PM ET",
-   "publishedAt": "2026-12-23T01:09:30.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8bf98c38022ebcd94ffc8036e4b3d994afdfc5bce539a484df5b359155435ce0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnets_wire_usa_today_sports_articles_725%2Fde5a632d6b6a157227f829247f6584c0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-23T01:15:43.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/unc-1222.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1360,61 +1415,6 @@
    "time": "Dec 22, 7:51 PM ET",
    "publishedAt": "2026-12-23T00:51:04.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/14/f034b388-9357-4abb-82c7-0f5891ef6faa/cooper-flagg-dallas-mavericks-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
-   "summary": "Lazio defeated Inter 2-1 to win the Supercoppa Italiana, highlighting Gattuso's return to the elite ranks of Italian soccer",
-   "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 7:42 PM ET",
-   "publishedAt": "2026-12-23T00:42:47.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/3df17f47-e5a6-41d5-9fc0-73b7d4af0a7f/gattuso.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Mahomes Mountain Week 16: Bryce Young, Josh Allen Surge; Brock Purdy Remains King",
-   "summary": "Nick Wright’s quarterback hierarchy saw a handful of names tumble this week, while the biggest climb belongs to Carolina Panthers quarterback Bryce Young.",
-   "url": "https://www.foxsports.com/stories/nfl/mahomes-mountain-week-16-bryce-young-josh-allen-surge-brock-purdy-remains-king",
-   "source": "FOX Sports",
-   "time": "Dec 22, 7:14 PM ET",
-   "publishedAt": "2026-12-23T00:14:16.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/9dil07m-rs8-hd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 7:07 PM ET",
-   "publishedAt": "2026-12-23T00:07:59.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/e0c8861b-de94-4306-9944-f612dcd4b54e/horst-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Examining 5 Major Questions About The Protect College Sports Act",
-   "summary": "The Senate passed the Protect College Sports Act on Sunday morning. However, we still have major questions.",
-   "url": "https://www.foxsports.com/stories/college-sports/protect-college-sports-act-ncaa-congress-eligibility-transfer-portal",
-   "source": "FOX Sports",
-   "time": "Dec 22, 6:56 PM ET",
-   "publishedAt": "2026-12-22T23:56:39.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/pcsa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Washington vs. Arizona State odds, prediction, time: 2026 Independence Bowl picks from proven model",
-   "summary": "SportsLine's model has locked in its best bets for the Radiance Technologies Independence Bowl 2026 featuring the Washington Huskies vs. Arizona State Sun Devils",
-   "url": "https://www.cbssports.com/betting/news/washington-arizona-state-odds-prediction-time-2026-independence-bowl-picks-best-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 6:56 PM ET",
-   "publishedAt": "2026-12-22T23:56:31.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/02/f691bf12-4ee1-4c47-98d0-d8c9ef3c5be2/demond-williams-washington-huskies-imagn-images.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1442,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,383",
-   "change": "+5.57%",
+   "value": "$46,891",
+   "change": "+4.21%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,523",
-   "change": "+2.94%",
+   "value": "$1,511",
+   "change": "+1.73%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,616.50",
-   "change": "+0.26%",
+   "value": "$3,613.60",
+   "change": "+0.17%",
    "dir": "up",
    "note": "Dec 22"
   }
  ],
  "ticker": [
-  "Trump addresses reporters after Eisenkot meeting",
+  "Clint Eastwood, legendary actor and director, dies at 96",
+  "NBA approves Las Vegas expansion team",
+  "Bam Margera arrested in Ocala, accused of DUI",
+  "SpaceX completes historic double-catch of orbital rocket",
+  "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "Dale Smith Jr. denied bond in Michelle Parker murder case",
-  "Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says",
   "U.S. Box Office Crosses $10B For The First Time Since 2019",
-  "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-  "Bam Margera arrested in Florida: Ocala police charge reality star with felony DUI",
-  "SpaceX makes historic double catch of Starship rocket",
-  "Group chat reveals cyberattack, widespread disruptions at Orlando Health",
-  "Traffic shut down in Daytona Beach after car crash",
-  "Is it fair to ask a family member for a loan right before Christmas?",
-  "Nothing captures the holiday spirit quite like a brawl at a youth football game where fans join in from stands"
+  "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+  "Palm Coast offers city employees up to $20,000 to voluntarily leave their jobs",
+  "Does HPE Stock's Wild Ride Change Anything?",
+  "Senegal secures $2 billion IMF loan as debt restructuring looms",
+  "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules"
  ]
 }
