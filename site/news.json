@@ -1,17 +1,94 @@
 {
- "updated": "2026-12-22T23:45:08.821Z",
+ "updated": "2026-12-23T00:15:16.470Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "summary": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+   "url": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 7:10 PM ET",
+   "publishedAt": "2026-12-23T00:10:34.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2c4a/live/db051d00-f87a-11f1-8602-43a0ec90194e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds",
+   "summary": "Wayfair's end-of-year clearance sale slashes furniture, rugs and bedding by up to 86%, with Eddie Bauer flannel sheets 61% off, a Sealy mattress at 60% off and more.",
+   "url": "https://www.foxnews.com/deals/wayfair-end-of-year-clearance-sale",
+   "source": "Fox News",
+   "time": "Dec 22, 7:08 PM ET",
+   "publishedAt": "2026-12-23T00:08:31.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/beige-sofa-living-room-interior.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Severe weather threatens busy US holiday travel",
+   "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+   "url": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 7:07 PM ET",
+   "publishedAt": "2026-12-23T00:07:08.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/611b/live/91704330-fe48-11f1-8cef-45f1626873d5.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming",
+   "summary": "LeBron James is staying with Nike and is expected to dissolve his Futures Basketball League stake, a day after Kevin Durant's lifetime deal was ended.",
+   "url": "https://www.foxnews.com/outkick-sports/lebron-james-stays-nike-kevin-durant-firing-jaylen-brown-fuming",
+   "source": "Fox News",
+   "time": "Dec 22, 6:59 PM ET",
+   "publishedAt": "2026-12-22T23:59:31.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/lebron-james-76ers-locker-room-media-day.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "'We'll see': Trump noncommittal on signing chip export control bill",
    "summary": "The bill will create two tiers of chips based on metrics established by Congress",
    "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
    "source": "ABC News",
-   "time": "Dec 22, 6:40 PM ET",
-   "publishedAt": "2026-12-22T23:40:33.000Z",
+   "time": "Dec 22, 6:59 PM ET",
+   "publishedAt": "2026-12-22T23:59:10.000Z",
    "image": "https://s.abcnews.com/images/US/donald-trump-4-gty-gmh-261222_1797979108221_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "One 9-hour window is the absolute worst time to drive for Christmas this week",
+   "summary": "Christmas traffic could be twice as bad in major metros like New York City and Houston, says AAA this year, as 108.4 million drivers hit the roads over 12 days.",
+   "url": "https://www.foxnews.com/travel/one-9-hour-window-absolute-worst-time-drive-christmas-week",
+   "source": "Fox News",
+   "time": "Dec 22, 6:52 PM ET",
+   "publishedAt": "2026-12-22T23:52:55.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/MEMORIAL-DAY-TRAFFIC-BEST-TIMES-TO-TRAVEL-WHAT-TO-KNOW-1.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
+   "summary": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
+   "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
+   "source": "NBC News",
+   "time": "Dec 22, 6:47 PM ET",
+   "publishedAt": "2026-12-22T23:47:09.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797983224074_now_brk_trump_eisenkot_intro_261222_S3_1920x1080-7e8cng.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "NASA astronauts gear up for unexpected Christmas Eve spacewalk",
+   "summary": "A minimum of two spacewalks will be needed to replace a failed ammonia pump and restore the system to normal operation.",
+   "url": "https://www.cbsnews.com/news/christmas-eve-spacewalk-space-station-cooling-system-repair/",
+   "source": "CBS News",
+   "time": "Dec 22, 6:46 PM ET",
+   "publishedAt": "2026-12-22T23:46:36.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/dd3b0aa6-e60a-4b14-99ec-f9d0ee5a5679/thumbnail/1200x630/6fae04e7f0e7394c802d99873020b449/111521-iss-spectacular.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -23,17 +100,6 @@
    "publishedAt": "2026-12-22T23:37:38.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/ff7d1294-8814-46e8-b853-a683f102bd5f/thumbnail/1200x630/6d27bb9637f32d9e05d13c32908b1ba1/cbsn-fusion-consumer-confidence-index-sees-biggest-1-month-drop-since-april-2020-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Ro Khanna allegedly pressed Democratic strategist about an X post as his wife gave birth",
-   "summary": "Rep. Ro Khanna, D-Calif., reportedly pressed a Democratic strategist over an X post leaving him off a presidential candidates list as the man's wife went into labor.",
-   "url": "https://www.foxnews.com/media/ro-khanna-allegedly-pressed-democratic-strategist-x-post-wife-gave-birth",
-   "source": "Fox News",
-   "time": "Dec 22, 6:21 PM ET",
-   "publishedAt": "2026-12-22T23:21:40.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/ro-khanna-whats-next.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -69,71 +135,49 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
-   "summary": "Stefan Pildes admitted SantaCon proceeds funded luxury vacations, a lakefront renovation and a car, leaving over $210,000 in unpaid taxes for the IRS.",
-   "url": "https://www.foxnews.com/us/santacon-organizer-admits-790k-tax-fraud-after-spending-charity-funds-lakefront-upgrades-trips",
-   "source": "Fox News",
-   "time": "Dec 22, 6:11 PM ET",
-   "publishedAt": "2026-12-22T23:11:59.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/santacon-bar-crawl-new-york-city-fox-news_.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "10 ways Orlando un-Florida’ed itself in 2026",
+   "summary": "Here are some of the ways Orlando managed to un-Florida itself this year, bucking the stereotypes that are mistakenly attributed to communities in our state by people who don’t live here.",
+   "url": "https://www.orlandoweekly.com/news/orlando-area-news/10-ways-orlando-un-floridaed-itself-in-2026/",
+   "source": "Orlando Weekly",
+   "time": "Dec 22, 7:13 PM ET",
+   "publishedAt": "2026-12-23T00:13:51.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/03/JWS_8634-2.jpg?fit=1000%2C679&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Anderson celebrates birthday with win over Smith",
-   "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-   "url": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 5:59 PM ET",
-   "publishedAt": "2026-12-22T22:59:36.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d4cb/live/de0635e0-fe4a-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
-   "summary": "New York City Detective Victor Lizardi went into \"dad mode\" during the icy Harlem River water rescue, bodycam footage showing him leap into frigid waters.",
-   "url": "https://www.foxnews.com/us/nypd-officer-recalls-going-dad-mode-during-frigid-harlem-river-rescue-6-year-old",
-   "source": "Fox News",
-   "time": "Dec 22, 5:58 PM ET",
-   "publishedAt": "2026-12-22T22:58:58.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/NYPD-LIZARDI.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump has first face-to-face meeting with new Israeli PM Eisenkot",
-   "summary": "This will be the first in-person meeting between the leaders.",
-   "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
-   "source": "ABC News",
-   "time": "Dec 22, 5:38 PM ET",
-   "publishedAt": "2026-12-22T22:38:30.000Z",
-   "image": "https://s.abcnews.com/images/US/donald-trump-2-gty-gmh-261222_1797977508680_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "cat": "orlando",
+   "headline": "Dale Smith Jr. denied bond in Michelle Parker murder case",
+   "summary": "Dale Smith Jr. on Tuesday was denied bond in the ongoing Michelle Parker murder case, records show.",
+   "url": "https://www.wesh.com/article/dale-smith-jr-michelle-parker-case-witness-misquote/74774421",
+   "source": "WESH 2",
+   "time": "Dec 22, 7:13 PM ET",
+   "publishedAt": "2026-12-23T00:13:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/7f577447-9588-4b18-b94e-072d2be3e622/57bf0606-20ca-4030-a15c-2b76559d48c3.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Rapper 50 Cent pardoned of drug-related crimes he committed at 19",
-   "summary": "The Grammy Award winner, 51, says the non-violent offences still posed \"very real barriers\" in his life and career.",
-   "url": "https://www.bbc.co.uk/news/articles/cm700wj5n2n1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 5:37 PM ET",
-   "publishedAt": "2026-12-22T22:37:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d8aa/live/f40d58f0-fe45-11f1-a1c3-f32b9e31c188.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "12 stories that illustrate why we’re OK saying bye-bye to Ron next year",
+   "summary": "Two-term Republican Florida Gov. Ron DeSantis is finally on his way out of the Governor’s mansion after eight years in office.",
+   "url": "https://www.orlandoweekly.com/news/orlando-area-news/12-stories-that-illustrate-why-were-ok-saying-bye-bye-to-ron-next-year/",
+   "source": "Orlando Weekly",
+   "time": "Dec 22, 7:06 PM ET",
+   "publishedAt": "2026-12-23T00:06:56.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2025/07/screenshot-2023-05-22-103009.png.png?fit=1024%2C674&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Trump welcomes new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago for meeting",
-   "summary": "President Trump welcomed new Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort on Tuesday for talks centered on Iran, Gaza and the rest of the Middle East. CBS News' Jonah Kaplan, Dov Lieber and Courtney…",
-   "url": "https://www.cbsnews.com/video/trump-welcomes-new-israeli-prime-minister-eisenkot-to-mar-a-lago-for-meeting/",
-   "source": "CBS News",
-   "time": "Dec 22, 5:21 PM ET",
-   "publishedAt": "2026-12-22T22:21:12.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/c147e290-e1cc-4c46-acd7-aa8c289fb02f/thumbnail/1200x630/fd9371e2365e49da13da084e9155d6b8/cbsn-fusion-trump-welcomes-new-israeli-prime-minister-eisenkot-to-mar-a-lago-for-meeting-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Father mourns son killed in Orlando crash",
+   "summary": "After a multi-vehicle crash on Edgewater Drive in Orlando, Roderick Cooper got the call no parent should ever receive. “They told me he didn't make it,” Cooper said of his son. “It was an accident. He didn't make it.\"",
+   "url": "https://www.wesh.com/article/father-mourns-son-killed-in-orlando-crash/74775072",
+   "source": "WESH 2",
+   "time": "Dec 22, 6:59 PM ET",
+   "publishedAt": "2026-12-22T23:59:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/a7fccb69-6be8-43c4-abc5-8e4446ac4fa5/4ecfd7bb-4a45-4dd8-a314-ed0f7bc56c9c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -141,22 +185,11 @@
    "summary": "Track the changing conditions that you can expect this week",
    "url": "https://www.wesh.com/article/more-humid-for-central-florida-as-storms-slowly-roll-in-for-christmas-eve/74775734",
    "source": "WESH 2",
-   "time": "Dec 22, 6:43 PM ET",
-   "publishedAt": "2026-12-22T23:43:00.000Z",
+   "time": "Dec 22, 6:58 PM ET",
+   "publishedAt": "2026-12-22T23:58:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/cc699ab4-db03-4ff9-a130-926e1b7967ba/d3a7354f-564c-4fec-9ddb-ff4dc3bb3287.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
-   "summary": "Outgoing Kansas Gov. Laura Kelly on Tuesday pardoned a former mayor who acknowledged voting despite not being a U.S. citizen.",
-   "url": "https://www.wesh.com/article/former-kansas-mayor-illegally-voted-noncitizen-pardoned-governor/74775638",
-   "source": "WESH 2",
-   "time": "Dec 22, 6:43 PM ET",
-   "publishedAt": "2026-12-22T23:43:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/f749a43e-4d71-4e25-9878-a3dfc2e9ee76.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -171,15 +204,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "Man found dead after being reported missing out of Leesburg, police say",
-   "summary": "A man who was reported missing last week out of Leesburg has been found dead, according to police.",
-   "url": "https://www.wesh.com/article/leesburg-man-found-dead-after-missing-report/74775630",
-   "source": "WESH 2",
-   "time": "Dec 22, 6:40 PM ET",
-   "publishedAt": "2026-12-22T23:40:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/b4792a92-bd35-452e-92ce-8081f40574c7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
+   "headline": "Changing last names is getting easier for newlyweds",
+   "summary": "One of the biggest hassles for newlyweds may become less burdensome with an update to the federal government’s america.gov website that will make it easier for spouses to change their name after getting married.",
+   "url": "https://www.fox35orlando.com/news/changing-last-names-is-getting-easier-newlyweds",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 6:24 PM ET",
+   "publishedAt": "2026-12-22T23:24:06.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-1200848240-wedding-rings.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -205,6 +237,28 @@
   },
   {
    "cat": "orlando",
+   "headline": "Unexpected Seattle snowstorm strands travelers for hours at Sea-Tac Airport",
+   "summary": "A winter storm disrupted holiday travel at Sea-Tac, leaving passengers stranded amid cancellations and crowded terminals.",
+   "url": "https://www.fox35orlando.com/news/unexpected-seattle-snowstorm-strands-travelers-hours-sea-tac-airport",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 5:53 PM ET",
+   "publishedAt": "2026-12-22T22:53:03.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/seatac-snowstorm.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "SantaCon boss pleads guilty to tax charge after being accused of taking $1.4M",
+   "summary": "The man who founded SantaCon pleaded guilty to a tax charge after prosecutors alleged he used proceeds from the organization as a personal slush fund to buy luxury items.",
+   "url": "https://www.fox35orlando.com/news/santacon-boss-pleads-guilty-tax-charge",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 5:38 PM ET",
+   "publishedAt": "2026-12-22T22:38:02.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/santacon-boss-pleads-guilty-.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "Orlando Health cyber event disrupts phones, electronic systems; cause remains unknown",
    "summary": "More than 40 hours after a “cyber event” hit Orlando Health, the hospital system still hasn’t said what caused it, whether patient information was exposed or when its systems will be fully restored.",
    "url": "https://www.clickorlando.com/news/local/2026/12/22/orlando-health-cyber-event-disrupts-phones-electronic-systems-cause-remains-unknown/",
@@ -215,59 +269,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Porch-pirating spree in St. Cloud blamed on local man, police announce",
-   "summary": "A local man has been arrested after a porch-pirating spree came to light in St. Cloud, according to the police department.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/22/porch-pirating-spree-in-st-cloud-blamed-on-local-man-police-announce/",
-   "source": "WKMG News 6",
-   "time": "Dec 22, 4:51 PM ET",
-   "publishedAt": "2026-12-22T21:51:36.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/a17f0480-8312-40d6-8136-0c607740af27/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
+   "summary": "Incoming Washington, D.C., Delegate Robert White criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the…",
+   "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+   "source": "The Hill",
+   "time": "Dec 22, 7:00 PM ET",
+   "publishedAt": "2026-12-23T00:00:51.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/whiterobert_111226gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Ocala police surprise drivers with $100 instead of tickets for Christmas",
-   "summary": "Ocala police are surprising drivers with $100 instead of traffic tickets through Operation Secret Santa, thanks to an anonymous donor",
-   "url": "https://www.wftv.com/news/local/ocala-police-surprise-drivers-with-100-instead-tickets-christmas/5DHN7BR4KVHK3CPCRTD3VMZPBA/",
-   "source": "WFTV 9",
-   "time": "Dec 22, 4:26 PM ET",
-   "publishedAt": "2026-12-22T21:26:32.000Z",
-   "image": "https://www.wftv.com/resizer/v2/6ISYSNLB7AGVL5I5P34NG53AE4.jpg?auth=6d679086e87599c12f4aee5f2617f5f37ed4366388a17980b1869e66aa0e9809&smart=true&width=1200&height=600",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "cat": "politics",
+   "headline": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+   "summary": "Laura Kelly pardoned Jose \"Joe\" Ceballos, a Coldwater, Kansas mayor who pleaded guilty to illegal voting, as his federal immigration case continues.",
+   "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
+   "source": "Fox News",
+   "time": "Dec 22, 6:58 PM ET",
+   "publishedAt": "2026-12-22T23:58:54.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
   },
   {
-   "cat": "orlando",
-   "headline": "Mount Dora Synagogue crash suspect faces new mental health evaluation",
-   "summary": "A Volusia County murder case delayed for years faces a new setback. Jonny Santiago, who crashed into a Mount Dora synagogue, needs another evaluation.",
-   "url": "https://www.wftv.com/news/local/mount-dora-synagogue-crash-suspect-faces-new-mental-health-evaluation/LU3XXW2SJVBLPGPXSBUNU3AYJI/",
-   "source": "WFTV 9",
-   "time": "Dec 22, 4:00 PM ET",
-   "publishedAt": "2026-12-22T21:00:59.000Z",
-   "image": "https://www.wftv.com/resizer/v2/H7UMITHELBGORL2EPTWSBIDG5U.jpg?auth=0b16c05a7921120832c73cb581484d6bc2cefc76cf6a3eb5d5f33b12cb4f6dcb&smart=true&width=2000&height=1000",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Avon Park raccoon attack: Couple charged in baby's death granted bond",
-   "summary": "A Highlands County judge decided Tuesday that an Avon Park couple accused in the death of an infant mauled by their pet raccoon will be granted bond.",
-   "url": "https://www.fox35orlando.com/news/avon-park-raccoon-attack-judge-weigh-bond-couple-charged-babys-death",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 3:46 PM ET",
-   "publishedAt": "2026-12-22T20:46:11.000Z",
-   "image": "https://static.fox13news.com/www.fox13news.com/content/uploads/2026/12/roes-mug-12.15.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "The 17 biggest things that happened at Orlando theme parks in 2026",
-   "summary": "A lot of magic comes out of Orlando’s theme park industry, but so does plenty of mystery. The local entertainment and amusement hub includes Disney World, SeaWorld, Legoland, Universal, the brand-new Epic Universe, and…",
-   "url": "https://www.orlandoweekly.com/arts/orlando-theme-parks/the-17-biggest-things-that-happened-at-orlando-theme-parks-in-2026/",
-   "source": "Orlando Weekly",
-   "time": "Dec 22, 2:49 PM ET",
-   "publishedAt": "2026-12-22T19:49:26.000Z",
-   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/12/shutterstock_2291334491.jpg?fit=1024%2C768&ssl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+   "cat": "politics",
+   "headline": "EPA loosens TSCA reviews",
+   "summary": "{beacon} Energy & Environment Energy & Environment The Big Story EPA loosens TSCA reviews The Trump administration is loosening safety reviews on chemicals, making changes that critics warn could lead to less stringent…",
+   "url": "https://thehill.com/newsletters/energy-environment/6298468-epa-loosens-tsca-reviews/",
+   "source": "The Hill",
+   "time": "Dec 22, 6:39 PM ET",
+   "publishedAt": "2026-12-22T23:39:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/environmental_protection_agency_epa_09052025_AP25251560884383-2.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -306,17 +339,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump admin redirects millions for water infrastructure from blue states toward Florida, Democrats say",
-   "summary": "A group of Democratic senators said Tuesday that the Trump administration is redirecting millions of dollars that would have supported water infrastructure in their states and instead putting them toward a single…",
-   "url": "https://thehill.com/policy/energy-environment/6298409-trump-redirects-water-funds/",
-   "source": "The Hill",
-   "time": "Dec 22, 6:15 PM ET",
-   "publishedAt": "2026-12-22T23:15:02.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24354116455289-e1797980844596.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
    "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
    "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
@@ -325,17 +347,6 @@
    "publishedAt": "2026-12-22T22:49:47.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump administration loosens chemical safety reviews",
-   "summary": "The Trump administration is loosening safety reviews on chemicals, making changes that critics warn could lead to less stringent regulations of toxic substances. The Environmental Protection Agency (EPA) announced…",
-   "url": "https://thehill.com/policy/energy-environment/6298373-epa-loosens-chemical-safety-reviews/",
-   "source": "The Hill",
-   "time": "Dec 22, 5:47 PM ET",
-   "publishedAt": "2026-12-22T22:47:37.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/05/zeldinlee_042826gn10_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -393,15 +404,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
-   "summary": "Department of Homeland Security Secretary Markwayne Mullin gave Somali nationals with refugee status until Feb. 15 to leave the U.S. voluntarily using the CBP Home app or face immediate deportation and removal.",
-   "url": "https://www.foxnews.com/politics/dhs-secretary-mullin-sets-self-deportation-deadline-somali-refugees",
-   "source": "Fox News",
-   "time": "Dec 22, 3:48 PM ET",
-   "publishedAt": "2026-12-22T20:48:42.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/markwayne-mullin-october-9-scaled.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
+   "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 7:00 PM ET",
+   "publishedAt": "2026-12-23T00:00:00.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T064455Z_580292385_RC2TCPAAK8WK_RTRMADP_3_IRAQ-SECURITY-1797925013.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -423,7 +434,8 @@
    "time": "Dec 22, 5:55 PM ET",
    "publishedAt": "2026-12-22T22:55:17.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797980106.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -457,17 +469,6 @@
    "publishedAt": "2026-12-22T22:17:03.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Mexico’s president condemns death of another Mexican in US ICE custody",
-   "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 5:13 PM ET",
-   "publishedAt": "2026-12-22T22:13:39.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1797977567.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -534,6 +535,39 @@
    "publishedAt": "2026-12-22T17:59:16.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/20e35cba-9293-4045-b746-ffa5245a78d1/thumbnail/1200x630g2/b06be8e916fdfe83126126520c584eb6/gettyimages-2309750070.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 22, 7:10 PM ET",
+   "publishedAt": "2026-12-23T00:10:00.000Z",
+   "image": "https://images.mktw.net/im-45176413",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 22, 7:01 PM ET",
+   "publishedAt": "2026-12-23T00:01:00.000Z",
+   "image": "https://images.mktw.net/im-85577589",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+   "summary": "Switzerland’s stability, low borrowing costs and the appeal of the Swiss franc are drawing wealthy Asian buyers to Andermatt.",
+   "url": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "source": "CNBC",
+   "time": "Dec 22, 6:45 PM ET",
+   "publishedAt": "2026-12-22T23:45:21.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108571545-1797397509362-gettyimages-2207175516-img_0713.jpeg?v=1797914056&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -635,37 +669,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 22, 4:30 PM ET",
-   "publishedAt": "2026-12-22T21:30:00.000Z",
-   "image": "https://images.mktw.net/im-83833120",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "summary": "New Israeli Prime Minister Gadi Eisenkot will talk Iran, Gaza in his first face-to-face with President Trump.",
-   "url": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "source": "CNBC",
-   "time": "Dec 22, 4:22 PM ET",
-   "publishedAt": "2026-12-22T21:22:48.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108576301-1797958083262-Israel_Trump.jpg?v=1797958182&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "summary": "Nvidia is “pressure testing” its succession planning and creating an “interim chief operating team,” according to Huang’s first podcast appearance since his scandal broke.",
-   "url": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 22, 4:18 PM ET",
-   "publishedAt": "2026-12-22T21:18:00.000Z",
-   "image": "https://images.mktw.net/im-02343593",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "Your Body Has All Sorts Of Random Needs And These 34 Things Are Here To Help",
+   "summary": "It's a full-time job maintaining this flesh sack. Time to call in some support.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/daniellehealy/things-here-to-help-with-random-body-needs",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 7:01 PM ET",
+   "publishedAt": "2026-12-23T00:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/18/thumb/bf2zA2UyE.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -686,7 +698,7 @@
    "source": "BuzzFeed",
    "time": "Dec 22, 6:31 PM ET",
    "publishedAt": "2026-12-22T23:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/plZ2h8O0H.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/PRYMLxUVk.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -720,17 +732,6 @@
    "time": "Dec 22, 6:01 PM ET",
    "publishedAt": "2026-12-22T23:01:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/29/06/thumb/lwaE7Xh7q.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"Mothers Are Their Daughters' First Bully\": This Mom's \"Test\" For Her Daughters Is Going To Make Steam Come Out Of Your Ears",
-   "summary": "\"In honor of tennis racket mom, I had a bowl of Chex mix for dinner. And an ice cream bar.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/zoerobotin/viral-tennis-racket-test-mom",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 6:00 PM ET",
-   "publishedAt": "2026-12-22T23:00:37.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/21/thumb/EEKQJ4bG0.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -798,6 +799,17 @@
    "publishedAt": "2026-12-22T20:45:18.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/10/mcdonalds.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "youtube",
+   "headline": "Roblox is facing 200+ lawsuits. The FTC just filed another one.",
+   "summary": "The controversy surrounding Roblox’s child safety practices has hit a boiling point. Today, the Federal Trade Commission announced that it is joining forces with Pennsylvania and Utah to sue Roblox and CEO David…",
+   "url": "https://www.tubefilter.com/2026/12/22/roblox-ftc-lawsuit-child-safety/",
+   "source": "Tubefilter",
+   "time": "Dec 22, 7:02 PM ET",
+   "publishedAt": "2026-12-23T00:02:20.000Z",
+   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/GettyImages-2268594177-1920x1131-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -875,6 +887,28 @@
    "publishedAt": "2026-12-21T09:37:20.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/lebron-james.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Doc Talk Podcast At IDFA: Encounters With ‘A Fox Under A Pink Moon’ & Artistic Director Isabel Arrate Fernandez",
+   "summary": "For young artist Soraya Akhlaghi, drawing and sculpting became a way to process extremely painful experiences. Married at 14 and beaten by her husband, she could escape into an inner world populated by creatures of her…",
+   "url": "https://deadline.com/2026/12/doc-talk-podcast-idfa-fox-under-a-pink-moon-1237256955/",
+   "source": "Deadline",
+   "time": "Dec 22, 7:14 PM ET",
+   "publishedAt": "2026-12-23T00:14:27.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/A-Fox-Under-a-Pink-Moon-Isabel-Arrate-Fernandez-split-image-1500.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
+   "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday”…",
+   "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
+   "source": "Variety",
+   "time": "Dec 22, 7:05 PM ET",
+   "publishedAt": "2026-12-23T00:05:25.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/doomsday-odyssey-spiderman.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -987,26 +1021,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-   "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse allegations. So it brought in…",
-   "url": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-   "source": "Variety",
-   "time": "Dec 22, 3:52 PM ET",
-   "publishedAt": "2026-12-22T20:52:04.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Michael-Movie.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Brandi Glanville facing eviction from LA apartment days after saying she can’t afford doctor’s visit",
+   "summary": "Glanville has been battling a string of mysterious health issues.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/brandi-glanville-facing-eviction-from-la-apartment-days-after-saying-she-cant-afford-doctors-visit/",
+   "source": "Page Six",
+   "time": "Dec 22, 7:04 PM ET",
+   "publishedAt": "2026-12-23T00:04:40.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhlbrxaulnj-152782886_fa216a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Broadway Jumps 10% With Holiday Visitors, Grossing $50M; ‘Hamilton’ Nears $4M",
-   "summary": "Broadway had an early Christmas last week, with box office jumping a full 10% over the previous week for a total take of $50,093,581 for the 38 productions. Attendance of 335,517 was up 5% for the week ending December…",
-   "url": "https://deadline.com/2026/12/broadway-box-office-december-20-2026-1237256802/",
-   "source": "Deadline",
-   "time": "Dec 22, 3:43 PM ET",
-   "publishedAt": "2026-12-22T20:43:13.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/David-Guzman-Marcus-John-Simon-Longnight-Wallace-Smith-Matthew-Murphy-and-Evan-Zimmerman.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "New York rap icon Tragedy Khadafi, who performed with Nas and Mobb Deep, suddenly dies, shocking peers",
+   "summary": "The rapper's cause of death wasn't immediately revealed.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/new-york-rap-icon-tragedy-khadafi-who-performed-with-nas-and-mobb-deep-suddenly-dies-shocking-peers/",
+   "source": "Page Six",
+   "time": "Dec 22, 6:50 PM ET",
+   "publishedAt": "2026-12-22T23:50:56.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-al-pereira-getty-images-152922032.jpg?w%3D693",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1076,28 +1110,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Bunnie Xo ‘completely silenced’ in Jelly Roll divorce: ‘I signed a gag order’",
-   "summary": "She revealed more about the divorce during a new episode of her podcast.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/bunnie-xo-completely-silenced-in-jelly-roll-divorce/",
-   "source": "Page Six",
-   "time": "Dec 22, 5:56 PM ET",
-   "publishedAt": "2026-12-22T22:56:55.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjelly-roll-bunnie-xo-feb-131148670_37923b.jpg?w%3D768",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Justin Timberlake's Inner Circle Knew About Alleged Childhood Sexual Assault",
-   "summary": "Justin Timberlake's inner circle has known for years about the alleged sexual abuse he suffered when he was a child ... and they're upset about social media's flippant reaction to him divulging his trauma. Sources with…",
-   "url": "https://www.tmz.com/2026/12/22/justin-timberlake-inner-circle-knew-alleged-sexual-abuse/",
-   "source": "TMZ",
-   "time": "Dec 22, 5:42 PM ET",
-   "publishedAt": "2026-12-22T22:42:51.000Z",
-   "image": "https://imagez.tmz.com/image/4b/16by9/2026/12/22/4b56135c68c24342b0ad8627ed71fbe2_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Jacob Elordi, Kendall Jenner Have Date Night With Dakota Johnson, MGK",
    "summary": "Dakota Johnson and MGK are bringing more celebrity friends into their web. Following their night out with Taylor Swift at Travis Kelce’s Kansas City Chiefs game, the actress and rapper had another...",
    "url": "https://www.eonline.com/news/1439034/jacob-elordi-kendall-jenner-have-aspen-date-night-with-dakota-johnson-mgk?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1106,18 +1118,6 @@
    "publishedAt": "2026-12-22T22:42:39.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/eb44e226-7222-4069-8fac-6ae26fa81934_1797974847.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Troubled ‘Jackass’ star Bam Margera arrested in Florida",
-   "summary": "The former MTV star got arrested outside of a gas station.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/troubled-jackass-star-bam-margera-arrested-in-florida/",
-   "source": "Page Six",
-   "time": "Dec 22, 5:32 PM ET",
-   "publishedAt": "2026-12-22T22:32:49.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-circle-k-gas-station-152917281.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64",
-   "top": true
   },
   {
    "cat": "celebs",
@@ -1142,6 +1142,17 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
+   "cat": "celebs",
+   "headline": "Nick Cannon Recalls Chat With Kim Kardashian About Having Kids Together",
+   "summary": "Long before welcoming 12 children with six different women, Nick Cannon considered starting a family with his now-ex-girlfriend Kim Kardashian. “I go to dinner with Kris Jenner and Kim, and this was before they had the…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-recalls-chat-with-kim-kardashian-about-having-kids/",
+   "source": "Us Weekly",
+   "time": "Dec 22, 12:54 PM ET",
+   "publishedAt": "2026-12-22T17:54:42.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-72623669-nick-cannon-kim-kardashian.jpg?crop=0px%2C52px%2C1200px%2C677px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
    "cat": "tech",
    "headline": "NASA schedules emergency spacewalks for space station due to thermal issue",
    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
@@ -1151,17 +1162,6 @@
    "publishedAt": "2026-12-22T23:14:44.000Z",
    "image": "https://cdn.arstechnica.net/wp-content/uploads/2013/07/s133e010447-1152x648.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
-  },
-  {
-   "cat": "tech",
-   "headline": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-   "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-   "source": "The Verge",
-   "time": "Dec 22, 5:54 PM ET",
-   "publishedAt": "2026-12-22T22:54:35.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1275,59 +1275,125 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
+   "cat": "tech",
+   "headline": "Uber and WeRide expand self-driving vehicle partnership to London",
+   "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
+   "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+   "source": "TechCrunch",
+   "time": "Dec 22, 12:21 PM ET",
+   "publishedAt": "2026-12-22T17:21:13.000Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2024/12/Image-1.jpg?resize=1200,700",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
+  },
+  {
    "cat": "sports",
-   "headline": "Corey Stephenson scores 19 points and No. 19 Mississippi shuts down Southern Miss, 85-56",
-   "summary": "(AP) — Corey Stephenson scored 19 points, Patton Pinkins added 17 and No. 19 Mississippi beat Southern Miss 85-56 on Tuesday.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/corey-stephenson-scores-19-points-233910665.html",
+   "headline": "Sherdog’s 2026 Female Fighter of the Year",
+   "summary": "Natalia Silva made 2026 a championship year, capturing Ultimate Fighting Championship gold and Sherdog.com’s Female Fighter of the Year award.",
+   "url": "https://sports.yahoo.com/mma/articles/sherdog-2026-female-fighter-001008159.html",
    "source": "Yahoo Sports",
-   "time": "Dec 22, 6:39 PM ET",
-   "publishedAt": "2026-12-22T23:39:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/04985b696b4916a789b9d811dc307e323f1f66476bd738a158aa04e6527717eb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fa6de096d82751b0ba0edee483543bdd7.jpg",
+   "time": "Dec 22, 7:10 PM ET",
+   "publishedAt": "2026-12-23T00:10:08.000Z",
+   "image": "https://media.zenfs.com/en/sherdog_sports_556/884e7789fa7a76c6cbee7461a46fc260.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Colorado OT Bo Hughley plans to enter transfer portal",
-   "summary": "Colorado OT Bo Hughley plans to enter the transfer portal after starting six games without allowing a sack in his lone season in Boulder.",
-   "url": "https://sports.yahoo.com/college-football/articles/colorado-ot-bo-hughley-plans-233834054.html",
+   "headline": "Christmas holiday games preview show: START + SIT these players",
+   "summary": "The fantasy semifinals are approaching as fast as Santa on his sleigh. Ray Garvin joins Matt Harmon to preview the six games between Thursday and Saturday and determine which players you can start and sit in your…",
+   "url": "https://sports.yahoo.com/fantasy/article/christmas-holiday-games-preview-show-start--sit-these-players-000800595.html",
    "source": "Yahoo Sports",
+   "time": "Dec 22, 7:08 PM ET",
+   "publishedAt": "2026-12-23T00:08:00.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/youtubetemplate-yff-122226-site_6194.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Spurs hire broadcaster Nate Ryan as full-time host and reporter",
+   "summary": "Nate Ryan, who has been part of Spurs television broadcasts since 2023, is joining the organization full time as a host and reporter.",
+   "url": "https://sports.yahoo.com/nba/articles/spurs-hire-broadcaster-nate-ryan-000525787.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 7:05 PM ET",
+   "publishedAt": "2026-12-23T00:05:25.000Z",
+   "image": "https://media.zenfs.com/en/san_antonio_express_news_hearst_574/99c09e322956da8f565075f1d7a34866.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Adam Fantilli to miss Columbus Blue Jackets' game against Montreal Canadiens",
+   "summary": "Adam Fantilli is out of the Columbus Blue Jackets' lineup against the Montreal Canadiens on Dec. 22 due to an illness he's battled for a week.",
+   "url": "https://sports.yahoo.com/nhl/articles/adam-fantilli-miss-columbus-blue-000444925.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 7:04 PM ET",
+   "publishedAt": "2026-12-23T00:04:44.000Z",
+   "image": "https://media.zenfs.com/en/the-columbus-dispatch/0cae7117a10334dbe3f81c9173783771.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Pistons vs. Thunder prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
+   "summary": "SportsLine's model reveals its Detroit Pistons vs. Oklahoma City Thunder NBA best bets on Tuesday",
+   "url": "https://www.cbssports.com/betting/news/pistons-thunder-prediction-odds-start-time-2026-nba-picks-best-bets-tuesday-december-22/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 6:59 PM ET",
+   "publishedAt": "2026-12-22T23:59:46.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/05/31/314a6bf3-975b-4d45-97ca-0e3c998bfcf3/imagn-shai-gilgeous-alexander-thunder.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Examining 5 Major Questions About The Protect College Sports Act",
+   "summary": "The Senate passed the Protect College Sports Act on Sunday morning. However, we still have major questions.",
+   "url": "https://www.foxsports.com/stories/college-sports/protect-college-sports-act-ncaa-congress-eligibility-transfer-portal",
+   "source": "FOX Sports",
+   "time": "Dec 22, 6:56 PM ET",
+   "publishedAt": "2026-12-22T23:56:39.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/pcsa.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Washington vs. Arizona State odds, prediction, time: 2026 Independence Bowl picks from proven model",
+   "summary": "SportsLine's model has locked in its best bets for the Radiance Technologies Independence Bowl 2026 featuring the Washington Huskies vs. Arizona State Sun Devils",
+   "url": "https://www.cbssports.com/betting/news/washington-arizona-state-odds-prediction-time-2026-independence-bowl-picks-best-bets/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 6:56 PM ET",
+   "publishedAt": "2026-12-22T23:56:31.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/02/f691bf12-4ee1-4c47-98d0-d8c9ef3c5be2/demond-williams-washington-huskies-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Pistons vs. Thunder picks, odds, best bets, prediction, start time: 2026 NBA betting preview for Dec. 22",
+   "summary": "Here's everything bettors need to know for Thunder vs. Pistons on Tuesday",
+   "url": "https://www.cbssports.com/betting/news/pistons-vs-thunder-picks-odds-best-bets-prediction-start-time-2026-nba-betting-preview-for-dec-22/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 6:50 PM ET",
+   "publishedAt": "2026-12-22T23:50:19.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/2a5185ce-de13-436d-a9f6-9381b5eb0355/sga.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Arizona State-Washington, Thunder-Pistons",
+   "summary": "Use the latest MGM promo code CBSSPORTS to get $1,500 in bonus bets if your first bet loses for college football, NBA, NFL betting on Tuesday",
+   "url": "https://www.cbssports.com/betting/news/use-betmgm-bonus-code-cbssports-to-get-1500-bonus-bets-arizona-state-washington-thunder-pistons/",
+   "source": "CBS Sports",
    "time": "Dec 22, 6:38 PM ET",
-   "publishedAt": "2026-12-22T23:38:34.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/6dff9de3a846f9c4c10adbff7c77315772ef53c0ada9c2fdb4af56f497c4d69f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuffaloes_wire_usa_today_articles_968%2F90efdf70de96399df5df992a65168b72.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-22T23:38:13.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NBA arrival seals Las Vegas as new sports capital",
-   "summary": "The arrival of a $13 billion new NBA team has sealed Las Vegas' transformation into a US sports capital, barely a decade after the first major team ventured to a \"Sin City\" long shunned by leagues for its gambling…",
-   "url": "https://sports.yahoo.com/sports-business/articles/nba-arrival-seals-las-vegas-233821397.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 6:38 PM ET",
-   "publishedAt": "2026-12-22T23:38:21.000Z",
-   "image": "https://media.zenfs.com/en/afp.com/888ea6001b96142212ed99b2da4eea13.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Buccaneers bring back preseason standout Jack Pyburn",
-   "summary": "The Buccaneers are reportedly signing rookie outside linebacker Jack Pyburn from Kansas City's practice squad after he impressed during Tampa Bay's preseason.",
-   "url": "https://sports.yahoo.com/nfl/articles/buccaneers-bring-back-preseason-standout-233537595.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 6:35 PM ET",
-   "publishedAt": "2026-12-22T23:35:37.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e24881bbedb14f7ab679073520139fdb0ed02780ea36f4bc5715b1d6d4e87fa9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftampa_bay_buccaneers_wire_usa_today_sports_articles_162%2F350b4f2553975497373a28946089a50c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Annabel Bowlen, wife of former Broncos owner Pat Bowlen, dies at 74",
-   "summary": "The Bowlens purchased the Broncos in 1984, and oversaw three Super Bowl titles in their time leading the franchise.",
-   "url": "https://sports.yahoo.com/nfl/article/annabel-bowlen-wife-of-former-broncos-owner-pat-bowlen-dies-at-74-233443888.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 6:34 PM ET",
-   "publishedAt": "2026-12-22T23:34:43.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5de2f6329d2df6f48bec5e648a8c5ce1bd154fce883c71127d583380ff5c3e93/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F26df4a65-3cb3-4903-937e-58db2a8e0385",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "Arizona State vs. Washington picks, odds, prediction, time: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "summary": "Use the latest Polymarket promo code to make predictions for Tuesday's college football bowl games",
+   "url": "https://www.cbssports.com/prediction/news/arizona-state-vs-washington-picks-odds-prediction-time-use-polymarket-promo-code-cbssports-for-25-bonus/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 6:36 PM ET",
+   "publishedAt": "2026-12-22T23:36:17.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/91b651b7-02e1-4a94-b0f3-0c58195fe72e/washington-huskies.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1342,28 +1408,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-   "url": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 6:18 PM ET",
-   "publishedAt": "2026-12-22T23:18:55.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/e0c8861b-de94-4306-9944-f612dcd4b54e/horst-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Washington-Arizona State, Pistons-Thunder on Tuesday",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-washington-arizona-state-pistons-thunder-tuesday/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 6:01 PM ET",
-   "publishedAt": "2026-12-22T23:01:07.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Favorite 'Dogs: Back Clutch Broncos Over Bills On Christmas Day",
    "summary": "Here's how Will Hill is wagering on the underdogs in the Alamo Bowl and a Christmas barnburner in the NFL.",
    "url": "https://www.foxsports.com/stories/nfl/favorite-dogs-back-clutch-broncos-over-bills-christmas-day",
@@ -1372,55 +1416,22 @@
    "publishedAt": "2026-12-22T22:49:38.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/848febc7-artboard-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Colts Place DT Grover Stewart, LB CJ Allen On Season-Ending Injured Reserve",
-   "summary": "The Indianapolis Colts have put veteran defensive tackle Grover Stewart and rookie linebacker CJ Allen on injured reserve",
-   "url": "https://www.foxsports.com/stories/nfl/colts-will-finish-the-season-with-two-more-defensive-starters-on-seasonending-injured-reserve",
-   "source": "FOX Sports",
-   "time": "Dec 22, 5:45 PM ET",
-   "publishedAt": "2026-12-22T22:45:27.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/colts.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NBA approves Las Vegas expansion team: What to know about 31st team, from expansion draft to where fees go",
-   "summary": "Las Vegas is getting a team and Seattle is still on the clock, so what does that mean for everyone else?",
-   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-draft-roster-fees/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 5:40 PM ET",
-   "publishedAt": "2026-12-22T22:40:14.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/16/d49612f9-5e15-48ae-9b99-1cce637614f9/sign-getty-1.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
-   "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
-   "url": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 5:38 PM ET",
-   "publishedAt": "2026-12-22T22:38:35.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/d0893521-d40c-493e-a6af-15c3aa6c8d87/wolves-grizzlies-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7,318.07",
-   "change": "−0.42%",
-   "dir": "down",
-   "note": "Dec 22"
+   "value": "7,349.16",
+   "change": "+0.66%",
+   "dir": "up",
+   "note": "Dec 21"
   },
   {
    "name": "Dow",
-   "value": "49,781.23",
-   "change": "−0.04%",
-   "dir": "down",
-   "note": "Dec 22"
+   "value": "49,799.80",
+   "change": "+0.45%",
+   "dir": "up",
+   "note": "Dec 21"
   },
   {
    "name": "Nasdaq",
@@ -1431,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,935",
-   "change": "+6.65%",
+   "value": "$47,791",
+   "change": "+6.32%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,545",
-   "change": "+4.13%",
+   "value": "$1,539",
+   "change": "+3.77%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,619.30",
-   "change": "−0.46%",
+   "value": "$3,619.90",
+   "change": "−0.44%",
    "dir": "down",
    "note": "Dec 22"
   }
  ],
  "ticker": [
-  "More humid for Central Florida as storms slowly roll in for Christmas Eve",
+  "Dale Smith Jr. denied bond in Michelle Parker murder case",
   "'We'll see': Trump noncommittal on signing chip export control bill",
-  "Man found dead after being reported missing out of Leesburg, police say",
+  "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+  "More humid for Central Florida as storms slowly roll in for Christmas Eve",
   "Senate to grill Hegseth over Iran war",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "Trump has first face-to-face meeting with new Israeli PM Eisenkot",
-  "Troubled ‘Jackass’ star Bam Margera arrested in Florida",
+  "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
   "SpaceX recovered Starship and its booster together for the first time",
-  "Former Kansas mayor who illegally voted as a noncitizen is pardoned by the governor",
-  "Here’s a festive batch of Undie Awards, recognizing great moments in Orlando music from 2026",
-  "Consumer Confidence Index sees biggest 1-month drop since April 2020",
-  "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in"
+  "10 ways Orlando un-Florida’ed itself in 2026",
+  "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+  "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+  "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds"
  ]
 }
