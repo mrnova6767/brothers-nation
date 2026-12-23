@@ -1,6 +1,84 @@
 {
- "updated": "2026-12-23T09:13:02.538Z",
+ "updated": "2026-12-23T09:56:41.680Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+   "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
+   "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
+   "source": "ABC News",
+   "time": "Dec 23, 4:46 AM ET",
+   "publishedAt": "2026-12-23T09:46:13.000Z",
+   "image": "https://s.abcnews.com/images/International/wirestory_29daca18d9ffca2a9829b2743cac7e1d_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Morning news brief",
+   "summary": "Israel's new prime minister meets with Trump, Trump's plan to sell Red Cross HQ to his foundation raises concerns, winter storms threaten holiday travel.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief",
+   "source": "NPR",
+   "time": "Dec 23, 4:42 AM ET",
+   "publishedAt": "2026-12-23T09:42:10.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+   "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+   "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+   "source": "CBS News",
+   "time": "Dec 23, 4:38 AM ET",
+   "publishedAt": "2026-12-23T09:38:46.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/8b050107-7547-4181-a481-bdc47e1a49a7/thumbnail/1200x630/cbbd57c5dafc4e548731d2c568776405/screenshot-2026-12-23-at-09-28-28.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Joanne Young praised for 'remarkable' volunteering during court case",
+   "summary": "Wiltshire Search and Rescue says it \"could not be prouder\" of her strength, courage and determination.",
+   "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 4:28 AM ET",
+   "publishedAt": "2026-12-23T09:28:19.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3197/live/43895950-feb0-11f1-9254-ef00a0bb8b1e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+   "summary": "ICE officer David Brouillette faced an incomplete background check and a database probe before the fatal Biddeford traffic stop shooting, sources told Fox News.",
+   "url": "https://www.foxnews.com/us/dhs-fires-ice-officer-who-shot-killed-colombian-national-during-maine-traffic-stop",
+   "source": "Fox News",
+   "time": "Dec 23, 4:13 AM ET",
+   "publishedAt": "2026-12-23T09:13:22.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/scene-Maine-ICE_shooting.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+   "summary": "A ballistic missile attack in Kyiv resulted in damage across the Ukrainian capital, according to the city's mayor.",
+   "url": "https://abcnews.com/International/damage-ballistic-missile-attack-reported-kyiv-mayor/story?id=139130856",
+   "source": "ABC News",
+   "time": "Dec 23, 4:09 AM ET",
+   "publishedAt": "2026-12-23T09:09:28.000Z",
+   "image": "https://s.abcnews.com/images/International/Kyiv-fire-DB-261223_1798015759813_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "England retain Pope for final South Africa Tests",
+   "summary": "England retain Ollie Pope in their squad for the final two Tests in South Africa, a day after he was due to travel home with the Lions.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 3:45 AM ET",
+   "publishedAt": "2026-12-23T08:45:50.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e7fe/live/3b63a760-fead-11f1-9254-ef00a0bb8b1e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Cross-country storm threatens holiday travel ahead of Christmas",
@@ -10,19 +88,7 @@
    "time": "Dec 23, 3:33 AM ET",
    "publishedAt": "2026-12-23T08:33:19.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
-   "summary": "A Japanese rail operator says a commuter train derailment in eastern Tokyo has injured at least five passengers, including one seriously",
-   "url": "https://abcnews.com/International/wireStory/commuter-train-derails-tokyos-morning-rush-hour-injures-139139129",
-   "source": "ABC News",
-   "time": "Dec 23, 3:13 AM ET",
-   "publishedAt": "2026-12-23T08:13:05.000Z",
-   "image": "https://s.abcnews.com/images/International/wirestory_29daca18d9ffca2a9829b2743cac7e1d_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -33,28 +99,6 @@
    "time": "Dec 23, 2:28 AM ET",
    "publishedAt": "2026-12-23T07:28:17.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f44e/live/dc2b4730-fa1f-11f1-a380-ff5aea4ad335.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
-   "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 1:57 AM ET",
-   "publishedAt": "2026-12-23T06:57:24.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-   "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
-   "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 1:49 AM ET",
-   "publishedAt": "2026-12-23T06:49:31.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5b81/live/ac614c20-fe5c-11f1-b3a8-a1d1a335625f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -81,17 +125,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "ICE officer involved in Maine shooting terminated",
-   "summary": "The Immigration and Customs Enforcement officer who shot and killed a Colombian man in Maine in July was terminated.",
-   "url": "https://abcnews.com/US/ice-officer-involved-maine-shooting-terminated/story?id=139138703",
-   "source": "ABC News",
-   "time": "Dec 22, 11:02 PM ET",
-   "publishedAt": "2026-12-23T04:02:33.000Z",
-   "image": "https://s.abcnews.com/images/US/maine-1-ht-gmh-260713_1783959027769_hpMain_2_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
    "summary": "Johnny Jones filled in for suspended coach Will Wade as No. 4 LSU stayed unbeaten at 12-0 with an 83-66 win over Louisiana-Lafayette in college basketball.",
    "url": "https://www.foxnews.com/outkick-sports/lsu-mens-basketball-keeps-winning-going-first-game-without-suspended-coach-will-wade",
@@ -102,37 +135,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
-   "summary": "Nick Saban says winning titles doesn't prove a league's strength, yet the SEC has earned 11 playoff bids in the 12-team era, more than any rival.",
-   "url": "https://www.foxnews.com/outkick-sports/sec-preferential-treatment-needs-end-ian-miller",
-   "source": "Fox News",
-   "time": "Dec 22, 10:09 PM ET",
-   "publishedAt": "2026-12-23T03:09:05.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/hank-brown-iowa-hawkeyes-tennessee_001.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Traffic delayed near Moss Park Road following major crash on State Road 417",
+   "summary": "Emergency crews responded to a serious accident on southbound State Road 417; motorists urged to use Narcoossee Road.",
+   "url": "https://www.wftv.com/news/local/traffic-delayed-near-moss-park-road-following-major-crash-state-road-417/XFVAUY26GJBAJLAAI4VYIVNK7A/",
+   "source": "WFTV 9",
+   "time": "Dec 23, 4:38 AM ET",
+   "publishedAt": "2026-12-23T09:38:53.000Z",
+   "image": "https://www.wftv.com/resizer/v2/6GDS72EGJJDLXJVRNBLWCJIEM4.jpg?auth=2aaaa8ec314e0b2bb3fbda3bf6c365771fd81dfdfc04a2c6b2fc1b9bec69a46b&smart=true&width=2048&height=1152",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Clint Eastwood, Hollywood icon turned political leading man, dies at 96",
-   "summary": "Clint Eastwood, leading man turned Oscar winning director of 'The Unforgiven' and 'Million Dollar Baby,' has died.",
-   "url": "https://www.nbcnews.com/news/obituaries/clint-eastwood-dies-96-rcna42300",
-   "source": "NBC News",
-   "time": "Dec 22, 8:54 PM ET",
-   "publishedAt": "2026-12-23T01:54:16.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-clint-eastwood-mb-0726-2a86b5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump addresses reporters after Eisenkot meeting",
-   "summary": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
-   "url": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
-   "source": "CBS News",
-   "time": "Dec 22, 7:44 PM ET",
-   "publishedAt": "2026-12-23T00:44:27.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/758d7505-3a4e-484a-89b5-df0a4a01b4c8/thumbnail/1200x630/25b3ff0bf29c1b3712a1d6513958ad4c/cbsn-fusion-trump-addresses-reporters-after-eisenkot-meeting-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Stormy Christmas Eve ahead for Central Florida, with colder weather on Christmas Day",
+   "summary": "Central Florida faces strong winds and heavy rain this Christmas Eve, with severe storms moving into Orlando overnight.",
+   "url": "https://www.wftv.com/news/local/stormy-christmas-eve-ahead-central-florida-with-colder-weather-christmas-day/JVWYDC35CFBM3G6A2JIASC3USI/",
+   "source": "WFTV 9",
+   "time": "Dec 23, 4:26 AM ET",
+   "publishedAt": "2026-12-23T09:26:08.000Z",
+   "image": "https://www.wftv.com/resizer/v2/FMLK2JEPFJD2LE2SGES7WTXQ7U.png?auth=22c36b50df985feed48eed3b21112a5891adb7a427bee84c29f20bf3f6ac91e8&smart=true&width=1280&height=720",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -166,8 +189,7 @@
    "time": "Dec 22, 11:34 PM ET",
    "publishedAt": "2026-12-23T04:34:46.000Z",
    "image": "https://static-media.fox.com/fmcv3/prod/fts/81kkjtgws2pq4wux/qmqwhxsan085uuwt.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -248,26 +270,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "HostDime CEO Manny Vivar jailed amid ongoing Eatonville data center controversy",
-   "summary": "HostDime CEO Manny Vivar is in the Orange County Jail. His company's 120,000-square-foot Eatonville data center has faced delays and controversy.",
-   "url": "https://www.wftv.com/news/local/hostdime-ceo-manny-vivar-jailed-amid-ongoing-eatonville-data-center-controversy/KWMSYPJY3VGNLOAUVG4GMZXFZ4/",
-   "source": "WFTV 9",
-   "time": "Dec 22, 11:04 PM ET",
-   "publishedAt": "2026-12-23T04:04:28.000Z",
-   "image": "https://www.wftv.com/resizer/v2/VNWQBXPMCZGGLCU7653LQZNOYU.jpeg?auth=c645ac478ade11bb33c6291721bad415710dfc43bd1f32b5d202202d5378e989&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Orlando Health cyber event disrupts patient portal as system outage continues",
-   "summary": "Orlando Health's ongoing cyber event has disrupted its MyChart patient portal and electronic systems, leaving patients concerned about accessing medical information.",
-   "url": "https://www.wftv.com/news/local/orlando-health-cyber-event-disrupts-patient-portal-system-outage-continues/762JTQRUMFGBHMPYZSAXSIUIGQ/",
-   "source": "WFTV 9",
-   "time": "Dec 22, 10:38 PM ET",
-   "publishedAt": "2026-12-23T03:38:32.000Z",
-   "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-23-2026%2Ft_c9134c74ed9b4cf5b926cc7fb7e7ff31_name_Image__2_.jpeg?auth=9db423d73d4b8dd2560ee54e49b455303fbe0d9120d575a0003f28a947c3b9cc&smart=true&width=1179&height=663",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "cat": "politics",
+   "headline": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+   "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
+   "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
+   "source": "CBS News",
+   "time": "Dec 23, 4:46 AM ET",
+   "publishedAt": "2026-12-23T09:46:16.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/2fb80980-8b62-46fc-9c57-b6bea95d6c41/thumbnail/1200x630/8228226bf7c69d56b7f621bda0e679a4/gettyimages-2280259194.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -382,18 +393,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump confirms deal to sell Red Cross headquarters to his library",
-   "summary": "President Trump confirmed that the federal government has signed an agreement to sell the historic headquarters of the Red Cross to his own presidential library foundation.",
-   "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/",
-   "source": "CBS News",
-   "time": "Dec 22, 7:33 PM ET",
-   "publishedAt": "2026-12-23T00:33:38.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/5ead47a1-19b5-43a1-9003-29513c3b4467/thumbnail/1200x630g8/f5331f8a6a713d929482d3c308f30e44/gettyimages-2310385280.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "politics",
    "headline": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
    "summary": "Laura Kelly pardoned Jose \"Joe\" Ceballos, a Coldwater, Kansas mayor who pleaded guilty to illegal voting, as his federal immigration case continues.",
    "url": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
@@ -402,6 +401,40 @@
    "publishedAt": "2026-12-22T23:58:54.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "summary": "Those killed include a mother and two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 4:23 AM ET",
+   "publishedAt": "2026-12-23T09:23:59.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Russia strikes Ukraine ahead of truce",
+   "summary": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening. Russian strikes have hit both Kyiv and the southern city of Zaporizhzhia over the past…",
+   "url": "https://www.france24.com/en/russia-strikes-ukraine-ahead-of-truce",
+   "source": "France 24",
+   "time": "Dec 23, 4:22 AM ET",
+   "publishedAt": "2026-12-23T09:22:55.000Z",
+   "image": "https://s.france24.com/media/display/79c935d4-feb1-11f1-9311-93f4f5b28d02/w:1024/p:16x9/EN-20261223-090741-091012-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Clint Eastwood dies at 96",
+   "summary": "Whether on horseback or on foot, playing a cowboy, a lone cop or an ordinary citizen, Clint Eastwood became a Hollywood icon through a series of unforgettable roles. His acting career first took off in the 1950s, when…",
+   "url": "https://www.france24.com/en/clint-eastwood-dies-at-96",
+   "source": "France 24",
+   "time": "Dec 23, 4:18 AM ET",
+   "publishedAt": "2026-12-23T09:18:26.000Z",
+   "image": "https://s.france24.com/media/display/2e0bdb28-feb2-11f1-8438-216aed18483f/w:1024/p:16x9/AP26357151378409.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -482,17 +515,6 @@
   },
   {
    "cat": "world",
-   "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 2:21 AM ET",
-   "publishedAt": "2026-12-23T07:21:26.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
    "summary": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps…",
    "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
@@ -500,17 +522,6 @@
    "time": "Dec 23, 1:21 AM ET",
    "publishedAt": "2026-12-23T06:21:32.000Z",
    "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
-   "summary": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
-   "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
-   "source": "France 24",
-   "time": "Dec 23, 1:18 AM ET",
-   "publishedAt": "2026-12-23T06:18:28.000Z",
-   "image": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -526,15 +537,37 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Clint Eastwood, a compassionate conservative who ditched Trump",
-   "summary": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
-   "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
-   "source": "France 24",
-   "time": "Dec 22, 9:41 PM ET",
-   "publishedAt": "2026-12-23T02:41:34.000Z",
-   "image": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "summary": "The IMF approved $1.6 billion for Ukraine and warned that its debt remains unsustainable without further restructuring as Russian attacks strain the economy.",
+   "url": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
+   "source": "CNBC",
+   "time": "Dec 23, 4:44 AM ET",
+   "publishedAt": "2026-12-23T09:44:20.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108576651-1798014472838-gettyimages-2309151809-img_2526.jpeg?v=1798014487&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
+   "summary": "Warren Buffett successfully weathered many stock market downturns over his 60-year career at Berkshire Hathaway.",
+   "url": "https://www.fool.com/investing/2026/12/23/if-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 4:35 AM ET",
+   "publishedAt": "2026-12-23T09:35:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc61320ac7f318efde407129fa98d81ebe4033f64-2560x1707.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
+   "summary": "Memory demand is surging thanks to the AI infrastructure build-out, and this ETF gives you pure exposure to the opportunity.",
+   "url": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 4:29 AM ET",
+   "publishedAt": "2026-12-23T09:29:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b40c1523f2278c08dd38b94dcbc3e4c131288c1-2000x1200.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -593,17 +626,6 @@
   },
   {
    "cat": "money",
-   "headline": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
-   "summary": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 1:17 AM ET",
-   "publishedAt": "2026-12-23T06:17:25.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2251310812_298ead049b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Japan’s megabanks are betting billions on India’s credit boom",
    "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
    "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
@@ -611,17 +633,6 @@
    "time": "Dec 23, 12:07 AM ET",
    "publishedAt": "2026-12-23T05:07:39.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-   "summary": "Experts say humanizing AI can shape how much people trust it and obscure who sets its limits, oversees its use and answers when things go wrong.",
-   "url": "https://www.cnbc.com/2026/12/23/openai-wedding-ai-language-trust.html",
-   "source": "CNBC",
-   "time": "Dec 22, 11:45 PM ET",
-   "publishedAt": "2026-12-23T04:45:19.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
@@ -658,15 +669,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
-   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 22, 7:10 PM ET",
-   "publishedAt": "2026-12-23T00:10:00.000Z",
-   "image": "https://images.mktw.net/im-45176413",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "37 Products You’ll Use Once And Say, “Can This Seriously Be This Good?” (Spoiler: It Can)",
+   "summary": "I'm thisclose to buying myself a Mordoku puzzle book before our family road trip.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hbraga/seriously-good-products-12-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 4:31 AM ET",
+   "publishedAt": "2026-12-23T09:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/08/14/thumb/tRyLa62MoM.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 23, 2026",
+   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
+   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-23-2026",
+   "source": "Mashable",
+   "time": "Dec 23, 4:17 AM ET",
+   "publishedAt": "2026-12-23T09:17:29.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01LnKpGAQKt2gQDS65c3yvo/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -703,17 +725,6 @@
   },
   {
    "cat": "viral",
-   "headline": "If You Can Finish Today's Expert Jigsaw Sudoku, You Deserve An Extra Holiday Cookie",
-   "summary": "Jigsaw Sudoku #23 · Dec 23, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-23-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 23, 3:00 AM ET",
-   "publishedAt": "2026-12-23T08:00:07.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/13/thumb/lOP4i6h_K.jpg?crop=1245:830;2,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Nocturnes twisty ending, explained",
    "summary": "Apple TV's \"Nocturne\" ends with a tense showdown between Jurek (Stephen Graham), Saga (Zazie Beets) and Jonah (Liev Schrieber). So what happens, and what's next for the characters?",
    "url": "https://mashable.com/entertainment/nocturne-ending-explained",
@@ -743,17 +754,6 @@
    "time": "Dec 23, 12:00 AM ET",
    "publishedAt": "2026-12-23T05:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/048Jc9JCcZQFz1JoVMmMbpr/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Moon phase today: What the Moon will look like on December 23, 2026",
-   "summary": "See the Moon phase expected for December 23, 2026 as well as when the next Full Moon is expected.",
-   "url": "https://mashable.com/science/moon-phase-today-dec-23-2026",
-   "source": "Mashable",
-   "time": "Dec 23, 12:00 AM ET",
-   "publishedAt": "2026-12-23T05:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/0085Y78b8Zf08u4e38co1J7/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -876,17 +876,6 @@
    "publishedAt": "2026-12-21T20:02:26.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/youtube-collaborations.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
-  },
-  {
-   "cat": "youtube",
-   "headline": "LeBron James has officially outlasted the infamous 2015 ‘f**kery’ tweet",
-   "summary": "LeBron James has now spent more time playing in the NBA after the infamous 2015 ‘fuckery’ tweet than he spent in the league before the X user (@urkle91) posted it.",
-   "url": "https://www.dexerto.com/sports/lebron-james-has-officially-outlasted-the-infamous-2015-fkery-tweet-3438294/",
-   "source": "Dexerto",
-   "time": "Dec 21, 4:37 AM ET",
-   "publishedAt": "2026-12-21T09:37:20.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/lebron-james.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1088,6 +1077,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "It's Clogs Season! Kate Hudson Put a Comfy-Chic Spin on the Shoe Trend",
+   "summary": "If it seems like fashion girls are ditching clunky boots for sleek winter clogs, that’s because they are! Kate Hudson is the latest celeb to confirm our suspicion, wearing one of the easiest slip-on shoe looks we’ve…",
+   "url": "https://www.usmagazine.com/shopping/news/kate-hudson-black-clogs-look-for-less/",
+   "source": "Us Weekly",
+   "time": "Dec 22, 10:30 PM ET",
+   "publishedAt": "2026-12-23T03:30:25.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309274939.jpg?crop=0px%2C62px%2C3000px%2C1696px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Clint Eastwood’s son Kyle revealed how Hollywood legend spent his final days in interview weeks before death",
    "summary": "Kyle Eastwood gave an update on his famous father in an interview less than a month ago.",
    "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwoods-son-kyle-revealed-how-hollywood-legend-spent-final-days-before-death/",
@@ -1141,17 +1141,6 @@
    "image": "https://imagez.tmz.com/image/93/16by9/2026/12/22/93645bf82ed7402499d5229ce6e6a043_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "celebs",
-   "headline": "Alix Earle Reacts to Rumors She Had Cadaver Fat Injected Into Her Butt",
-   "summary": "Alix Earle is meeting this rumor head-on. The Earle Meets World star shut down speculation that she had undergone an alloClae procedure, a controversial body-sculpting treatment in which fat...",
-   "url": "https://www.eonline.com/news/1439037/alix-earle-slams-cadaver-fat-injection-procedure-rumors?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 9:49 PM ET",
-   "publishedAt": "2026-12-23T02:49:57.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/09716b73-0168-4fb4-a582-1ef3447da3c5_1797986936.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1287,57 +1276,57 @@
   },
   {
    "cat": "sports",
-   "headline": "'World-class spinner': Varun Chakravarthy hails Axar Patel after India's win over Sri Lanka",
-   "summary": "Axar Patel claimed career-best T20I figures of 4/26 as India beat Sri Lanka by five wickets, with Varun Chakravarthy taking 1/20. Their spin restricted Sri Lanka to 168/8 on a helpful surface. Axar highlighted Kusal…",
-   "url": "https://sports.yahoo.com/general/articles/world-class-spinner-varun-chakravarthy-091000717.html",
+   "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
+   "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
+   "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 4:10 AM ET",
-   "publishedAt": "2026-12-23T09:10:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/096c0a29893d908cff0624d1f77673ad.jpg",
+   "time": "Dec 23, 4:50 AM ET",
+   "publishedAt": "2026-12-23T09:50:54.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Shreyas Iyer to lead India against Zimbabwe; Ishan Kishan named vice-captain, no Vaibhav Sooryavanshi in ODI squad",
-   "summary": "Shreyas Iyer will captain India in the three-match ODI series against Zimbabwe in January 2027, with Ishan Kishan named vice-captain. Virat Kohli and Rohit Sharma are also part of the 15-member squad. Kuldeep Yadav and…",
-   "url": "https://sports.yahoo.com/general/articles/shreyas-iyer-lead-india-against-090600269.html",
+   "headline": "The Browns are entering the final sprint to the finish line: 10 Tuesday Takes",
+   "summary": "At 8-6, the Browns control their playoff destiny with three games left despite a rough loss to the Giants.",
+   "url": "https://sports.yahoo.com/nfl/articles/browns-entering-final-sprint-finish-100114029.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 4:06 AM ET",
-   "publishedAt": "2026-12-23T09:06:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/a9cc6efadde3dce10f9d0d29ba820911.jpg",
+   "time": "Dec 23, 4:50 AM ET",
+   "publishedAt": "2026-12-23T09:50:53.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“Gonna Have to Do It a Bit Differently”: Jake Dickert Admits His Kid Faced “DNA” Setback in Early Years Playing Sports",
-   "summary": "Michigan head coach Jake Dickert discussed his son Jett’s early struggles in youth sports, pointing out how his physical development affected his ability to compete. During a friendly discussion on Bussin’ With the…",
-   "url": "https://sports.yahoo.com/college-football/articles/gonna-bit-differently-jake-dickert-090451036.html",
+   "headline": "Where does Anthony Richardson's signature TD celebration come from? Colts QB explains",
+   "summary": "Colts QB Anthony Richardson has a signature touchdown celebration he picked up out of happenstance in his NFL debut. He explains why he decided to keep it",
+   "url": "https://sports.yahoo.com/nfl/articles/where-does-anthony-richardsons-signature-095051334.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 4:04 AM ET",
-   "publishedAt": "2026-12-23T09:04:51.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/dbd3690f94894063af53ec5430c64231.png",
+   "time": "Dec 23, 4:50 AM ET",
+   "publishedAt": "2026-12-23T09:50:51.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a991ce36006b43d28b8ad32a031811ea5725b5f31a16b4c22b866fb6763cdbae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findianapolis_star_natl_articles_522%2F1763fde1b6ae756b28fdae8389184505.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Vote | Who had Big Country's best high school marching band in 2026?",
-   "summary": "Vote for the Big Country and greater Abilene area's best high school marching band of 2026! Poll closes at 5 p.m. on Wednesday, Dec. 30.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/vote-had-big-countrys-best-090345967.html",
+   "headline": "Brewers’ Jackson Chourio involved in wild bench-clearing moment in Venezuela",
+   "summary": "Jackson Chourio lives and breathes baseball, that much is clear. Chourio just won the World Series title with the Milwaukee Brewers in 2026, playing an instrumental role in bringing them their first World Series, and…",
+   "url": "https://sports.yahoo.com/mlb/articles/brewers-jackson-chourio-involved-wild-094922465.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 4:03 AM ET",
-   "publishedAt": "2026-12-23T09:03:45.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f135f3a8b83456f962851dad42f65da04194e2e4024fd19d49e9118ffe736c0b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-abilene-reporter-news%2Fa29d0b25851fc4220365dd16cd7c4537.jpg",
+   "time": "Dec 23, 4:49 AM ET",
+   "publishedAt": "2026-12-23T09:49:22.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/cf331236d0fe32af275c8f61f499678c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "QB TJ Lateef to enter transfer portal after two seasons with Huskers",
-   "summary": "Nebraska sophomore quarterback TJ Lateef has announced his plans to enter the transfer portal.",
-   "url": "https://sports.yahoo.com/college-football/articles/qb-tj-lateef-enter-transfer-090310581.html",
+   "headline": "Celtic's Trusty attracting MLS interest - gossip",
+   "summary": "Celtic defender attracting American interest as wait for new Dundee manager goes on.",
+   "url": "https://sports.yahoo.com/soccer/articles/celtics-trusty-attracting-mls-interest-091512105.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 4:03 AM ET",
-   "publishedAt": "2026-12-23T09:03:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ddb0780b60848bfd188addb65b096378d54c11c2822c5d71cf34f9f59b606dda/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcornhuskers_wire_usa_today_articles_194%2Ff5a64e400575683aa3de81c16cee1f03.jpg",
+   "time": "Dec 23, 4:49 AM ET",
+   "publishedAt": "2026-12-23T09:49:02.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1442,38 +1431,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,304",
-   "change": "+3.91%",
+   "value": "$47,106",
+   "change": "+3.83%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,521",
-   "change": "+3.21%",
+   "value": "$1,518",
+   "change": "+3.61%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,627.40",
-   "change": "+0.56%",
+   "value": "$3,619.20",
+   "change": "+0.33%",
    "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
-  "Cross-country storm threatens holiday travel ahead of Christmas",
+  "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+  "Stormy Christmas Eve ahead for Central Florida, with colder weather on Christmas Day",
+  "Russia strikes Ukraine ahead of truce",
   "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
   "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "Clint Eastwood, legendary actor and director, dies at 96",
-  "SpaceX makes history with first-ever Starship double catch",
   "‘Jackass’ star Bam Margera arrested outside Ocala Circle K gas station",
   "Jessica Biel Breaks Silence on Justin Timberlake's Hand-Holding Incident",
-  "Trump confirms deal to sell Red Cross headquarters to his library",
-  "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
-  "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-  "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
-  "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza"
+  "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
+  "Commuter train derails during Tokyo's morning rush hour and injures at least 5",
+  "Morning news brief",
+  "Traffic delayed near Moss Park Road following major crash on State Road 417"
  ]
 }
