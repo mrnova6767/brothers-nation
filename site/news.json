@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T07:18:04.366Z",
+ "updated": "2026-12-23T08:26:13.927Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "'What happened to us can happen today' - Man Utd's relegation warning",
+   "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 1:57 AM ET",
+   "publishedAt": "2026-12-23T06:57:24.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e22a/live/5aa29bd0-fdff-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
@@ -21,17 +32,6 @@
    "time": "Dec 23, 1:08 AM ET",
    "publishedAt": "2026-12-23T06:08:17.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/00ef/live/7a0ba450-fb1e-11f1-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Mistletoe claims world record for its super-sized genome",
-   "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
-   "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 1:00 AM ET",
-   "publishedAt": "2026-12-23T06:00:05.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -119,7 +119,7 @@
    "source": "NBC News",
    "time": "Dec 22, 8:54 PM ET",
    "publishedAt": "2026-12-23T01:54:16.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2023-05/230525-clint-eastwood-good-bad-ugly-al-1101-864daa.jpg",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261223-clint-eastwood-mb-0726-2a86b5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
@@ -270,6 +270,18 @@
   },
   {
    "cat": "politics",
+   "headline": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+   "summary": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role.",
+   "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
+   "source": "Fox News",
+   "time": "Dec 23, 2:39 AM ET",
+   "publishedAt": "2026-12-23T07:39:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cheung-air-force-one.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
    "headline": "U.S. ramps up military activity near Cuba amid tensions with Havana",
    "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
    "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
@@ -277,8 +289,7 @@
    "time": "Dec 22, 11:34 PM ET",
    "publishedAt": "2026-12-23T04:34:00.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -392,36 +403,92 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Rep. Jamie Raskin talks about Democrats' plan to stop Red Cross headquarters sale",
-   "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088834/rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cross-headquarters-sale",
-   "source": "NPR",
-   "time": "Dec 22, 5:49 PM ET",
-   "publishedAt": "2026-12-22T22:49:47.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "world",
+   "headline": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+   "summary": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement. Roads were closed in and around the…",
+   "url": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+   "source": "France 24",
+   "time": "Dec 23, 3:10 AM ET",
+   "publishedAt": "2026-12-23T08:10:13.000Z",
+   "image": "https://s.france24.com/media/display/4f29029c-fea6-11f1-9843-b345180e84f4/w:1024/p:16x9/AP26357253778719.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
-   "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
-   "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+   "headline": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 3:04 AM ET",
+   "publishedAt": "2026-12-23T08:04:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 3:03 AM ET",
+   "publishedAt": "2026-12-23T08:03:46.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+   "summary": "The Christmas tree in Beirut’s Martyrs’ Square was set ablaze amid ongoing protests, prompting an emergency response",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 23, 1:49 AM ET",
-   "publishedAt": "2026-12-23T06:49:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/screengrab-1798005352.png?resize=1920%2C1440",
+   "time": "Dec 23, 2:55 AM ET",
+   "publishedAt": "2026-12-23T07:55:34.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798012524.jpg?resize=1632%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Mexican fisherman says SpaceX is hurting his catch",
-   "summary": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+   "headline": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+   "summary": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 23, 1:43 AM ET",
-   "publishedAt": "2026-12-23T06:43:04.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798008107.jpg?resize=1920%2C1080&quality=80",
+   "time": "Dec 23, 2:55 AM ET",
+   "publishedAt": "2026-12-23T07:55:25.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-trump-eisenkot-2312-1798012441.png?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Qatar’s hedge against Hormuz, and the opportunity beyond it",
+   "summary": "Buying US LNG can help Qatar diversify supplies, but long-term economic resilience requires investing beyond gas.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/23/qatars-hedge-against-hormuz-and-the-opportunity-beyond-it?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 2:23 AM ET",
+   "publishedAt": "2026-12-23T07:23:19.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b76a3bf-1798010531.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 2:21 AM ET",
+   "publishedAt": "2026-12-23T07:21:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Pakistan launches deadly air raids on Afghanistan",
+   "summary": "Pakistan says military hit two sites in Afghanistan’s Paktika province, killing 19 members of armed groups.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 2:05 AM ET",
+   "publishedAt": "2026-12-23T07:05:53.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/02/AFP__20260227__996M9W9__v1__HighRes__AfghanistanPakistanConflict-1772188583.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -448,17 +515,6 @@
   },
   {
    "cat": "world",
-   "headline": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
-   "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 1:18 AM ET",
-   "publishedAt": "2026-12-23T06:18:09.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20241225__36RF84L__v2__HighRes__SyriaConflict-1765092018.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
    "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
@@ -468,39 +524,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Why ancient Greece and Rome still matter to the European far right",
-   "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
-   "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 1:14 AM ET",
-   "publishedAt": "2026-12-23T06:14:47.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b06d9f3-1797981914.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
-   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 10:54 PM ET",
-   "publishedAt": "2026-12-23T03:54:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 10:03 PM ET",
-   "publishedAt": "2026-12-23T03:03:02.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -514,26 +537,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
-   "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban…",
-   "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
-   "source": "France 24",
-   "time": "Dec 22, 9:22 PM ET",
-   "publishedAt": "2026-12-23T02:22:24.000Z",
-   "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "America's relationships and global order will be tested in 2027's electoral supercycle",
+   "summary": "From the U.S. midterms to the ousting of Spain's longstanding government, 2026 was a pivotal year in global politics.",
+   "url": "https://www.cnbc.com/2026/12/23/2027-elections-france-nato-ukraine.html",
+   "source": "CNBC",
+   "time": "Dec 23, 2:17 AM ET",
+   "publishedAt": "2026-12-23T07:17:30.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108566194-1796727676948-gettyimages-2308116910-Gargano_Atre12062026_0414JPG.jpeg?v=1796727844&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
-   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
-   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 8:18 PM ET",
-   "publishedAt": "2026-12-23T01:18:57.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "The skilled trades had a breakout year in 2026—and six-figure opportunities for electricians and plumbers are only growing",
+   "summary": "As AI fears reshaped the jobs market, the skilled trades gained momentum—with 1.7 million annual openings projected through 2034.",
+   "url": "https://fortune.com/2026/12/23/skilled-trades-2026-recap-growing-demand-weak-supply-six-figure-job-opportunities-fortune-500-investment-electricans-plumbers/",
+   "source": "Fortune",
+   "time": "Dec 23, 2:00 AM ET",
+   "publishedAt": "2026-12-23T07:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2285179314-e1797613225294.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -636,17 +659,6 @@
   },
   {
    "cat": "money",
-   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
-   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
-   "source": "CNBC",
-   "time": "Dec 22, 6:56 PM ET",
-   "publishedAt": "2026-12-22T23:56:51.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
    "summary": "Nvidia is riding a Lutnick-Congress rollercoaster.",
    "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
@@ -657,15 +669,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Brace yourself—2027 is likely to be weird",
-   "summary": "AI-powered cyberattacks will continue, AI will accelerate biology, federal AI regulation is coming, and things could get very strange.",
-   "url": "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/",
-   "source": "Fortune",
-   "time": "Dec 22, 2:58 PM ET",
-   "publishedAt": "2026-12-22T19:58:42.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305773210.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "27 Totally Responsible Purchases That’ll Make You Feel Exceptionally “Adult”",
+   "summary": "Just because your birth year starts with \"19\" doesn't mean you're an adult...yet.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/melanie_aman/responsible-exceptionally-adult-purchases-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 3:01 AM ET",
+   "publishedAt": "2026-12-23T08:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/21/thumb/wR5QvWDxG.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You Can Finish Today's Expert Jigsaw Sudoku, You Deserve An Extra Holiday Cookie",
+   "summary": "Jigsaw Sudoku #23 · Dec 23, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-23-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/13/thumb/lOP4i6h_K.jpg?crop=1245:830;2,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The Holiday Rush Is Real, But Can You Get These 5 Vehicles Out In 39 Moves?",
+   "summary": "Gridlock Shuffle #41 · Dec 23, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-23-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/13/thumb/7tGXYEfnI.jpg?crop=1245:830;2,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The Soup Of The Day Is \"INNOSW\" — How Many Words (Out Of 26) Can You Find?",
+   "summary": "How many words can you make from I, N, N, O, S, and W?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-december-23-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/15/thumb/pvt-Eusie.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Nocturnes twisty ending, explained",
+   "summary": "Apple TV's \"Nocturne\" ends with a tense showdown between Jurek (Stephen Graham), Saga (Zazie Beets) and Jonah (Liev Schrieber). So what happens, and what's next for the characters?",
+   "url": "https://mashable.com/entertainment/nocturne-ending-explained",
+   "source": "Mashable",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01BJrHIUqjidZPG3cNrbaED/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Trump hesitates to sign AI chip export bill: Well see.",
+   "summary": "President Donald Trump expressed reluctance to sign the Export Controls Modernization Act into law due to stock market concerns.",
+   "url": "https://mashable.com/tech/trump-ai-chip-export-restriction-bill-sign-law",
+   "source": "Mashable",
+   "time": "Dec 23, 2:57 AM ET",
+   "publishedAt": "2026-12-23T07:57:08.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01PdF71kdrZSZBDdZeVYgkk/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -687,28 +754,6 @@
    "time": "Dec 23, 12:00 AM ET",
    "publishedAt": "2026-12-23T05:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/0085Y78b8Zf08u4e38co1J7/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Meanings for each word for Dec. 23, 2026",
-   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1291.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-23-2026",
-   "source": "Mashable",
-   "time": "Dec 22, 10:00 PM ET",
-   "publishedAt": "2026-12-23T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/05xrCFpRm6pbZU3DY67Rvhx/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Clues, answers for December 23, 2026",
-   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-23-2026",
-   "source": "Mashable",
-   "time": "Dec 22, 10:00 PM ET",
-   "publishedAt": "2026-12-23T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/02dGvjDaHUORmzo6IkHa7HW/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -754,50 +799,6 @@
    "publishedAt": "2026-12-22T23:15:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-22T161216.321.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Roblox YouTuber “deeply unsettled” by creator accused of copying her looks and videos",
-   "summary": "Roblox YouTuber AshleyBunni has spoken out after side-by-side images accused fellow creator Royale Dior of copying her videos and looks.",
-   "url": "https://www.dexerto.com/youtube/roblox-youtuber-deeply-unsettled-by-creator-accused-of-copying-her-looks-and-videos-3438925/",
-   "source": "Dexerto",
-   "time": "Dec 22, 4:30 PM ET",
-   "publishedAt": "2026-12-22T21:30:20.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/Ashleybunni-Royale-Dior-copycat-allegations-1.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "School employee jailed for 18 months after killing 55 hamsters in ‘crush’ videos",
-   "summary": "A man has been sentenced to 18 months for arranging the deaths of 55 hamsters as part of a disturbing video business that earned him $62,000.",
-   "url": "https://www.dexerto.com/entertainment/school-employee-jailed-for-18-months-after-killing-55-hamsters-in-crush-videos-3438923/",
-   "source": "Dexerto",
-   "time": "Dec 22, 4:23 PM ET",
-   "publishedAt": "2026-12-22T21:23:47.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/hamster-crushing-creator-prison.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "McDonald’s reportedly testing late-night hours with “simplified” menu",
-   "summary": "McDonald’s is reportedly preparing to test a new late-night strategy in the US that would see select restaurants operate with a simplified menu.",
-   "url": "https://www.dexerto.com/food/mcdonalds-reportedly-testing-late-night-hours-with-simplified-menu-3438914/",
-   "source": "Dexerto",
-   "time": "Dec 22, 3:45 PM ET",
-   "publishedAt": "2026-12-22T20:45:18.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/10/mcdonalds.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Man fined $160 after neighbors call police over his 5am alarm clock",
-   "summary": "An Austrian man has been fined $160 for having an alarm clock so loud that his neighbors called the police, and he could even spend two days behind bars.",
-   "url": "https://www.dexerto.com/entertainment/man-fined-160-after-neighbors-call-police-over-his-5am-alarm-clock-3438915/",
-   "source": "Dexerto",
-   "time": "Dec 22, 3:44 PM ET",
-   "publishedAt": "2026-12-22T20:44:06.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/alarm-clock-fine.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -889,6 +890,28 @@
   },
   {
    "cat": "movies",
+   "headline": "Bollywood Star Govinda Confirmed for ‘Alliance’ Season 2 as Prime Video Unveils First Look (EXCLUSIVE)",
+   "summary": "Prime Video has confirmed Bollywood star Govinda for the second season of its daily Indian reality series “Alliance” and unveiled a first look at the actor in the show ahead of its Jan. 14 premiere. Govinda is the…",
+   "url": "https://variety.com/2026/tv/news/govinda-alliance-season-2-first-look-1236983512/",
+   "source": "Variety",
+   "time": "Dec 23, 3:16 AM ET",
+   "publishedAt": "2026-12-23T08:16:59.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Govinda-Alliance.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood Was the Rare Hollywood Bipartisan — Until He Wasn’t",
+   "summary": "It can be easy to forget, but Eastwood managed to win the favor of Republicans and Democrats for decades. Then something changed.",
+   "url": "https://www.hollywoodreporter.com/news/general-news/clint-eastwood-political-views-movies-democrat-republican-1236782999/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:21.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eastwoodbipartisan.jpg?w=1440&h=810&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
    "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of…",
    "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
@@ -951,8 +974,7 @@
    "time": "Dec 22, 11:38 PM ET",
    "publishedAt": "2026-12-23T04:38:09.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/charli-sky.png?crop=0px%2C0px%2C1798px%2C1007px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -999,26 +1021,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Clint Eastwood’s 15 Most Memorable Films",
-   "summary": "'The Good, the Bad and the Ugly,' 'Unforgiven' and 'Million Dollar Baby' are among the best films of the actor-director-producer's career.",
-   "url": "https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 10:06 PM ET",
-   "publishedAt": "2026-12-23T03:06:46.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The-Good-The-Bad-and-The-Ugly-Unforgiven-and-Million-Dollar-Baby-Split-Everett-SPLASH-2026.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
-   "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I…",
-   "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
-   "source": "Variety",
-   "time": "Dec 22, 9:56 PM ET",
-   "publishedAt": "2026-12-23T02:56:45.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/11/Clint-Eastwood-The-Good-The-Bad-and-the-Ugly.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Reporter Sam Coleman in 'Die Hard 2' 'Memba Her?!",
+   "summary": "Canadian actress and singer Sheila McCarthy was in her mid 30s when she played opposite Bruce Willis as the pushy and opportunistic Reporter Sam Coleman in the 1990 action/thriller Christmas film \"Die Hard 2.\" Guess…",
+   "url": "https://www.tmz.com/2026/12/23/sheila-mccarthy-as-sam-coleman-in-die-hard-2/",
+   "source": "TMZ",
+   "time": "Dec 23, 3:01 AM ET",
+   "publishedAt": "2026-12-23T08:01:39.000Z",
+   "image": "https://imagez.tmz.com/image/30/16by9/2026/12/02/300aadcb48b74188b5cb192386044779_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1140,18 +1151,6 @@
    "publishedAt": "2026-12-23T02:45:41.000Z",
    "image": "https://imagez.tmz.com/image/00/16by9/2026/12/23/00e10c5c171f459095b719ae920cc5bf_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Justin Timberlake Insists He Doesn't Need Professional Help After DUI Arrest",
-   "summary": "Justin Timberlake has offered his immediate reaction to his DUI arrest ... insisting that he doesn't need professional help for drinking. In the latest episode of his \"Timberlake\" documentary, Justin speaks days after…",
-   "url": "https://www.tmz.com/2026/12/22/justin-timberlake-insist-he-doesnt-have-a-drinking-problem/",
-   "source": "TMZ",
-   "time": "Dec 22, 9:00 PM ET",
-   "publishedAt": "2026-12-23T02:00:35.000Z",
-   "image": "https://imagez.tmz.com/image/99/16by9/2026/12/22/995ea26e72764a46be896c3877892b9d_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64",
-   "top": true
   },
   {
    "cat": "tech",
@@ -1287,35 +1286,36 @@
   },
   {
    "cat": "sports",
-   "headline": "Joan Laporta visits injured Barcelona star in hospital following nose fracture",
-   "summary": "Barcelona president Joan Laporta personally checked on Joan Garcia after the goalkeeper suffered a fractured nose during the 3-0 victory over Real Sociedad, according to Mundo Deportivo.The visit was ...",
-   "url": "https://sports.yahoo.com/soccer/articles/joan-laporta-visits-injured-barcelona-071000212.html",
+   "headline": "Sam Kerr's shock return to Chelsea flips the WSL's hierarchy of star power",
+   "summary": "To be the biggest transfer of the window before said window has even opened — this is somehow the Sam Kerr way. Her 2019 arrival for her first spell in the Women’s Super League saw photographers greet a…",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/sam-kerrs-shock-return-chelsea-081606218.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 2:10 AM ET",
-   "publishedAt": "2026-12-23T07:10:00.000Z",
-   "image": "https://media.zenfs.com/en/barca_universal_articles_732/8e12a70b84f2405368f2333ff8552ce4.jpg",
+   "time": "Dec 23, 3:16 AM ET",
+   "publishedAt": "2026-12-23T08:16:06.000Z",
+   "image": "https://media.zenfs.com/en/the_athletic_articles_169/8a3cb8139774c8ffc7ca3659f31826ac.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jake Peacock Re-Signs With ONE Championship",
-   "summary": "After rattling off four consecutive stoppage wins, the Canadian-British knockout artist returns to the global stage.",
-   "url": "https://sports.yahoo.com/mma/articles/jake-peacock-signs-one-championship-070159689.html",
+   "headline": "Open Thread: December 23, 2026",
+   "summary": "The Open Thread/Daily Merengue is a place where you can discuss anything and everything related to football. Feel free to discuss the topics presented here, or start your very own discussions! The Open thread will be…",
+   "url": "https://sports.yahoo.com/soccer/articles/open-thread-december-23-2026-081318281.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 2:01 AM ET",
-   "publishedAt": "2026-12-23T07:01:59.000Z",
-   "image": "https://media.zenfs.com/en/one_championship_articles_385/ba761180f6e3719b584567b7d3a7cc49.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "time": "Dec 23, 3:13 AM ET",
+   "publishedAt": "2026-12-23T08:13:18.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/2e953293bff1ee6c5b5989498f4a0bb2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
-   "headline": "Jaguars make expected injury move after losing another offensive lineman",
-   "summary": "The Jacksonville Jaguars recently made franchise history by recording back-to-back seasons with at least 10 victories for the first time since 1997-99 after defeating the Houston Texans. However, amid the celebrations…",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-expected-injury-move-losing-070123158.html",
+   "headline": "OPINION | Bayern Munich end 2026 with questions to answer and reasons for optimism",
+   "summary": "The end of 2026 has been far from ideal for Bayern Munich. Having suffered consecutive defeats in the UEFA Champions League against Lille and Slavia Prague, and surrendered their position at the top o...",
+   "url": "https://sports.yahoo.com/soccer/articles/opinion-bayern-munich-end-2026-081100723.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 2:01 AM ET",
-   "publishedAt": "2026-12-23T07:01:23.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/7af590e42788970214af43b5ccf8e74c.jpg_up.jpg",
+   "time": "Dec 23, 3:11 AM ET",
+   "publishedAt": "2026-12-23T08:11:00.000Z",
+   "image": "https://media.zenfs.com/en/get_german_football_news_articles_128/5df970e66b7983df0263a606d2c79159.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1324,8 +1324,8 @@
    "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
    "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 2:01 AM ET",
-   "publishedAt": "2026-12-23T07:01:03.000Z",
+   "time": "Dec 23, 3:10 AM ET",
+   "publishedAt": "2026-12-23T08:10:45.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
@@ -1335,10 +1335,21 @@
    "summary": "At 8-6, the Browns control their playoff destiny with three games left despite a rough loss to the Giants.",
    "url": "https://sports.yahoo.com/nfl/articles/browns-entering-final-sprint-finish-100114029.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 2:00 AM ET",
-   "publishedAt": "2026-12-23T07:00:59.000Z",
+   "time": "Dec 23, 3:10 AM ET",
+   "publishedAt": "2026-12-23T08:10:43.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX: Deposit $10, Earn Up to $70",
+   "summary": "Use Polymarket promo code FOX to deposit $10 and earn up to $70: $10 per day for seven days when you meet the daily trading requirement. New users only. 18+.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 23, 3:00 AM ET",
+   "publishedAt": "2026-12-23T08:00:48.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1405,33 +1416,22 @@
    "publishedAt": "2026-12-23T01:15:43.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/unc-1222.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "ProphetX Promo: Trade $40, Get $40 with Code ‘FOXSPORTS’",
-   "summary": "Use the ProphetX promo code FOXSPORTS to get $75 in Incentive Funds after $50 in qualifying trades. See how the offer works, terms, and where ProphetX is legal.",
-   "url": "https://www.foxsports.com/stories/predictions/prophetx-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 22, 7:55 PM ET",
-   "publishedAt": "2026-12-23T00:55:39.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/09/0bfdb667-artboard-1-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7,318.07",
-   "change": "+0.23%",
+   "value": "7,349.16",
+   "change": "+0.66%",
    "dir": "up",
-   "note": "Dec 22"
+   "note": "Dec 21"
   },
   {
    "name": "Dow",
-   "value": "49,781.23",
-   "change": "+0.42%",
+   "value": "49,799.80",
+   "change": "+0.45%",
    "dir": "up",
-   "note": "Dec 22"
+   "note": "Dec 21"
   },
   {
    "name": "Nasdaq",
@@ -1442,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,319",
-   "change": "+5.70%",
+   "value": "$47,259",
+   "change": "+4.98%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,522",
-   "change": "+5.05%",
+   "value": "$1,521",
+   "change": "+4.65%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,610.50",
-   "change": "+0.09%",
+   "value": "$3,623.10",
+   "change": "+0.44%",
    "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
+  "Open Thread: December 23, 2026",
+  "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+  "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
   "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "Clint Eastwood, legendary actor and director, dies at 96",
-  "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
   "SpaceX makes history with first-ever Starship double catch",
-  "U.S. ramps up military activity near Cuba amid tensions with Havana",
   "‘Jackass’ star Bam Margera arrested outside Ocala Circle K gas station",
-  "Justin Timberlake Insists He Doesn't Need Professional Help After DUI Arrest",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "US military kills two people in strike on alleged drug boat in Caribbean",
-  "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
-  "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
-  "Argentina: Heavy sentences handed down in Diego Maradona death trial"
+  "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
+  "Serbia's student movement finally agrees PM choice two months after Vučić ousted",
+  "Christmas tree in Beirut’s Martyrs’ Square set ablaze",
+  "Qatar’s hedge against Hormuz, and the opportunity beyond it"
  ]
 }
