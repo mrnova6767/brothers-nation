@@ -1,27 +1,93 @@
 {
- "updated": "2026-12-23T02:16:13.591Z",
+ "updated": "2026-12-23T03:11:00.841Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "LIVE: Clint Eastwood dies at 96: ABC News Live",
-   "summary": "24/7 coverage of breaking news and live events",
-   "url": "https://abcnews.com/video/41463246/",
+   "headline": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+   "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
+   "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 9:59 PM ET",
+   "publishedAt": "2026-12-23T02:59:01.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5b81/live/ac614c20-fe5c-11f1-b3a8-a1d1a335625f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "WATCH: Film icon and Oscar-winning director Clint Eastwood dies at 96",
+   "summary": "Clint Eastwood, a defining Hollywood actor, starred in roles as a TV cowboy, to then becoming a film icon and Academy Award-winning director and producer.",
+   "url": "https://abcnews.com/video/139136628/",
    "source": "ABC News",
-   "time": "Dec 22, 9:10 PM ET",
-   "publishedAt": "2026-12-23T02:10:07.000Z",
-   "image": "https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_16x9_1600.jpg",
+   "time": "Dec 22, 9:57 PM ET",
+   "publishedAt": "2026-12-23T02:57:13.000Z",
+   "image": "https://s.abcnews.com/images/WNT/261222_wn_eastwood_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Clint Eastwood, Oscar-winning icon of cinema, dies at 96",
-   "summary": "Actor and filmmaker Clint Eastwood, one of Hollywood's most enduring stars, who won four Academy Awards, has died at the age of 96.",
-   "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
-   "source": "CBS News",
-   "time": "Dec 22, 9:01 PM ET",
-   "publishedAt": "2026-12-23T02:01:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2025/06/02/9d20ef80-7b83-4408-afe3-e65d3b5c5f29/thumbnail/1200x630/39b33225cf94a16d7e63f0b2a494e69a/gettyimages-459823298.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "headline": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
+   "summary": "The Tennessee Titans honored Chris Johnson at his Florida home as the star battles ALS, celebrating his 2,006-yard 2009 season and CJ2K legacy.",
+   "url": "https://www.foxnews.com/outkick-sports/former-nfl-star-chris-johnson-joins-titans-ring-honor-private-ceremony-home-amid-als-battle",
+   "source": "Fox News",
+   "time": "Dec 22, 9:48 PM ET",
+   "publishedAt": "2026-12-23T02:48:59.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/chris-johnson-tennessee-titans-fox-news-001.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "In pictures: Clint Eastwood's life on screen and off",
+   "summary": "See images from his most famous films and a life that took him from the Oscars to the White House.",
+   "url": "https://www.bbc.co.uk/news/articles/cly2nxk1dxgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 9:35 PM ET",
+   "publishedAt": "2026-12-23T02:35:21.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/65ff/live/5ec6ad20-fe7a-11f1-a733-5db001789a5a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+   "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+   "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 9:27 PM ET",
+   "publishedAt": "2026-12-23T02:27:39.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b579/live/d99053a0-8161-11ef-a217-b780a227dde7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Clint Eastwood dead at 96: Looking back at his acting career and legacy",
+   "summary": "Actor and director Clint Eastwood, who portrayed loners and tough guys in “The Good, the Bad and the Ugly,” “Dirty Harry” and more, won four Academy Awards during his career. NBC News' Joe Fryer reports.",
+   "url": "https://www.nbcnews.com/video/clint-eastwood-dead-at-96-looking-back-on-his-acting-career-and-legacy-275769925587",
+   "source": "NBC News",
+   "time": "Dec 22, 9:17 PM ET",
+   "publishedAt": "2026-12-23T02:17:15.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1797992229550_nbc_obit_clint_eastwood_lookback_261222_S3_1920x1080-w5kfrm.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "LIVE: ABC News Live",
+   "summary": "24/7 coverage of breaking news and live events",
+   "url": "https://abcnews.com/video/41463246/",
+   "source": "ABC News",
+   "time": "Dec 22, 9:14 PM ET",
+   "publishedAt": "2026-12-23T02:14:07.000Z",
+   "image": "https://s.abcnews.com/images/Live/abc_news_live-abc-ml-250210_1739199021469_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
+   "summary": "Gaurav Srivastava, a discredited ex-FBI informant, acted as an unofficial backchannel between the United States and Iran, the White House confirmed.",
+   "url": "https://www.foxnews.com/world/alleged-conman-tapped-useful-channel-us-iran-deal-talks-white-house-confirms",
+   "source": "Fox News",
+   "time": "Dec 22, 9:10 PM ET",
+   "publishedAt": "2026-12-23T02:10:15.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/931/523/iran-talks-vance-kushner.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -47,61 +113,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "The night of football violence outside Villa Park that took three years to unpick",
-   "summary": "Officers relive the violence outside Villa Park and explain the three-year investigation.",
-   "url": "https://www.bbc.co.uk/news/articles/cqde1z6jp0ywo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 8:39 PM ET",
-   "publishedAt": "2026-12-23T01:39:26.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8d86/live/bf1d3550-f884-11f1-9aef-8f395e25563d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Exceptionally mild weather could break Christmas temperature records",
-   "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
-   "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 8:32 PM ET",
-   "publishedAt": "2026-12-23T01:32:25.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d3ea/live/120bbd00-fe1a-11f1-8a12-ff4890b186c7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-   "summary": "Joint U.S. military training has begun at Naval Station Guantanamo Bay, covering maritime interdiction, personnel recovery and casualty evacuation.",
-   "url": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-   "source": "Fox News",
-   "time": "Dec 22, 8:30 PM ET",
-   "publishedAt": "2026-12-23T01:30:12.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/us-marine-deployment.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
-   "summary": "Craig Carton claims the Kansas City Chiefs' dynasty is over after Tommy DeVito and the New England Patriots won at Arrowhead, but history says otherwise.",
-   "url": "https://www.foxnews.com/outkick-sports/craig-carton-dances-chiefs-grave-monday-night-loss-patriots-declares-kansas-city-dynasty-dead",
-   "source": "Fox News",
-   "time": "Dec 22, 8:12 PM ET",
-   "publishedAt": "2026-12-23T01:12:21.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kansas-city-chiefs-new-england-patriots-3.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "How to enjoy playing family games at Christmas (no arguments necessary)",
-   "summary": "Psychologists and board game experts share their tips for keeping the peace at Christmas.",
-   "url": "https://www.bbc.co.uk/news/articles/c61wr217njx2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 7:44 PM ET",
-   "publishedAt": "2026-12-23T00:44:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/525d/live/bf4c81a0-f953-11f1-a11e-7d1d67700488.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Trump addresses reporters after Eisenkot meeting",
    "summary": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
    "url": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
@@ -109,7 +120,8 @@
    "time": "Dec 22, 7:44 PM ET",
    "publishedAt": "2026-12-23T00:44:27.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/758d7505-3a4e-484a-89b5-df0a4a01b4c8/thumbnail/1200x630/25b3ff0bf29c1b3712a1d6513958ad4c/cbsn-fusion-trump-addresses-reporters-after-eisenkot-meeting-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -123,15 +135,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Iran live updates: 3 Iranians killed in US strike in Iraq, Tehran says",
-   "summary": "Three Iranians and an Iraqi were killed, authorities said.",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "source": "ABC News",
-   "time": "Dec 22, 7:20 PM ET",
-   "publishedAt": "2026-12-23T00:20:45.000Z",
-   "image": "https://s.abcnews.com/images/International/Iran-Iraq-DB-261222_1797939017743_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "HostDime Global Corp. CEO arrested in Orange County, records show",
+   "summary": "Emmanuel Vivar, CEO of HostDime Global Corp. — the company behind the data center off Interstate 4 in Eatonville — was arrested Monday to face a charge of contempt of court, records show.",
+   "url": "https://www.wesh.com/article/hostdime-global-corp-ceo-arrested-in-orange-county-records-show/74776552",
+   "source": "WESH 2",
+   "time": "Dec 22, 10:08 PM ET",
+   "publishedAt": "2026-12-23T03:08:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/f6c2ba6d-9741-46a1-860f-b579ff5589c5/012617bb-231e-4d6f-af1d-66deb8fb01d8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Chickenpox cases climb as Florida officials push to get rid of vaccine requirement",
+   "summary": "As the state moves forward with an attempt to repeal a requirement for the chickenpox vaccine, Florida has seen cases of the illness grow 14 percent so far this year. According to the Florida Department of Health’s…",
+   "url": "https://www.orlandoweekly.com/news/florida-news/chickenpox-cases-climb-as-florida-officials-push-to-get-rid-of-vaccine-requirement/",
+   "source": "Orlando Weekly",
+   "time": "Dec 22, 9:59 PM ET",
+   "publishedAt": "2026-12-23T02:59:43.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/12/shutterstock_1995453923.jpg?fit=1024%2C683&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -139,9 +162,66 @@
    "summary": "Clinton Eastwood, the actor-director, producer and composer, who rose to fame for his roles in “Rawhide” and “Dirty Harry,” died Tuesday. He was 96.",
    "url": "https://www.wesh.com/article/clint-eastwood-dies-at-96/74776327",
    "source": "WESH 2",
-   "time": "Dec 22, 9:10 PM ET",
-   "publishedAt": "2026-12-23T02:10:00.000Z",
+   "time": "Dec 22, 9:55 PM ET",
+   "publishedAt": "2026-12-23T02:55:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/ec2cf9b9-788c-42e9-adb7-de6ef7060fd6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "FWC director has Donalds’ backing, as do other DeSantis-era officials",
+   "summary": "Florida Fish and Wildlife Conservation Commission Executive Director Roger Young has earned the backing of Gov.-elect Byron Donalds Tuesday. Young has been in that role since 2023, and joins a host of leaders Donalds…",
+   "url": "https://www.orlandoweekly.com/news/florida-news/fwc-director-has-donalds-backing-as-do-other-desantis-era-officials/",
+   "source": "Orlando Weekly",
+   "time": "Dec 22, 9:46 PM ET",
+   "publishedAt": "2026-12-23T02:46:58.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/11/shutterstock_2380380895-1.jpg?fit=1024%2C684&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Judge denies bond for Dale Smith Jr. in Michelle Parker disappearance case",
+   "summary": "A judge has denied bond for Dale Smith Jr., who is charged with second-degree murder in the 2011 disappearance of his former fiancée, Michelle Parker.",
+   "url": "https://www.fox35orlando.com/news/judge-denies-bond-dale-smith-jr-michelle-parker-disappearance-case",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 9:31 PM ET",
+   "publishedAt": "2026-12-23T02:31:55.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/10/wofl-dale-smith-jr-arrested-michelle-parker-fiance.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "All 61 golf courses in The Villages remain closed after heavy rain",
+   "summary": "Golfers in The Villages are facing an extended break from the fairways after heavy rain flooded all 61 golf courses in the community.",
+   "url": "https://www.fox35orlando.com/news/all-61-golf-courses-villages-remain-closed-after-heavy-rain",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 9:28 PM ET",
+   "publishedAt": "2026-12-23T02:28:42.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-the-villages-golf-courses.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "New Ninth Circuit state attorney Lauryn Day revokes plea deals in violent crime and homicide cases",
+   "summary": "New Ninth Judicial Circuit State Attorney Lauryn Day is making major changes to the office's prosecution policies on her first full day on the job, revoking certain plea agreements negotiated under her predecessor…",
+   "url": "https://www.fox35orlando.com/news/new-ninth-circuit-state-attorney-lauryn-day-revokes-plea-deals-violent-crime-homicide-cases",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 22, 9:21 PM ET",
+   "publishedAt": "2026-12-23T02:21:10.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-lauryn-day.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Coal in his stocking? SantaCon boss pleads guilty to tax charge after he’s accused of taking $1.4M",
+   "summary": "Stefan Pildes, the former organizer and promoter of NYC's annual SantaCon, pleaded guilty to filing a false and fraudulent tax return.",
+   "url": "https://www.wesh.com/article/santacon-boss-pleads-guilty-tax-charge-accused-taking-14m/74776027",
+   "source": "WESH 2",
+   "time": "Dec 22, 9:17 PM ET",
+   "publishedAt": "2026-12-23T02:17:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/379a8a86-4976-408d-8570-9a32410a8801.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
@@ -158,40 +238,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "19-year-old father among 3 killed in Orange County crash; family remembers 'easy to love' son",
-   "summary": "A deadly crash in Orange County claimed three lives Monday, including a 19-year-old man whose family is now grieving an unimaginable loss just days before Christmas.",
-   "url": "https://www.fox35orlando.com/news/19-year-old-father-among-3-killed-orange-county-crash-family-remembers-easy-love-son",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 8:51 PM ET",
-   "publishedAt": "2026-12-23T01:51:37.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-roderick-cooper-jr-killed-in-edgewater-drive-crash-scaled.jpeg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Bam Margera arrested in Ocala, accused of DUI",
-   "summary": "Professional skateboarder and former reality TV star Bam Margera was arrested Tuesday in Ocala, accused of driving under the influence, according to police.",
-   "url": "https://www.wesh.com/article/bam-margera-arrested-ocala-dui/74776231",
-   "source": "WESH 2",
-   "time": "Dec 22, 8:34 PM ET",
-   "publishedAt": "2026-12-23T01:34:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/9134251a-7dcf-4356-aa03-07fbc8651227.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Have these Trader Joe’s meals at home? USDA says check labels before eating",
-   "summary": "Trader Joe’s products sold in multiple states are under USDA alerts after undeclared allergens were found in burritos and ready-to-eat meatloaf.",
-   "url": "https://www.wesh.com/article/trader-joes-burritos-meatloaf-allergen-usda-alert/74776110",
-   "source": "WESH 2",
-   "time": "Dec 22, 8:29 PM ET",
-   "publishedAt": "2026-12-23T01:29:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/f6306ca0-7765-48b4-93ee-24c5ee7506d2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Group chat reveals cyberattack, widespread disruptions at Orlando Health",
    "summary": "Internal Orlando Health messages obtained by Channel 9 reveal patient service disruptions, employee pay concerns and management instructions during a cyber event",
    "url": "https://www.wftv.com/news/local/group-chat-reveals-cyberattack-widespread-disruptions-orlando-health/VGPJE33PGJDE5KYIBWGXCQ4WNY/",
@@ -200,17 +246,6 @@
    "publishedAt": "2026-12-23T01:13:19.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-23-2026%2Ft_91fa1698442b4bea955a2b33e5821941_name_ORL_HEALTH_CYBER_SECURITY_transfer_frame_3551.jpeg?auth=49ac484f059291ab1e8fb2867178c4f223e7783ac5df5a181e44935ee4dbc99c&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Trader Joe’s bean, rice and cheese burritos flagged by USDA over undeclared allergen",
-   "summary": "Trader Joe’s and the USDA are notifying the public about certain frozen burritos sold nationwide because a packaging error could expose consumers to an undeclared allergen.",
-   "url": "https://www.fox35orlando.com/news/trader-joes-bean-rice-cheese-burritos-flagged-usda-over-undeclared-allergen",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 8:12 PM ET",
-   "publishedAt": "2026-12-23T01:12:21.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/trader-joes-burrito-recall.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -235,37 +270,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "After weeks of uncertainty, flood-displaced family back home for Christmas",
-   "summary": "After spending more than a month living out of hotels, a Brevard County family forced out by floodwaters is celebrating Christmas back inside their own home.",
-   "url": "https://www.fox35orlando.com/news/after-weeks-uncertainty-flood-displaced-family-back-home-christmas",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 22, 7:41 PM ET",
-   "publishedAt": "2026-12-23T00:41:19.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-cocoa-family-celebrates-christmas-after-flood-scaled.jpeg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+   "summary": "Democrat David Dillie was kicked out of his Georgia House race after a judge ruled he voted in Nevada's June primary, voiding the District 161 results.",
+   "url": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
+   "source": "Fox News",
+   "time": "Dec 22, 9:54 PM ET",
+   "publishedAt": "2026-12-23T02:54:42.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/political-ga-split.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "10 ways Orlando un-Florida’ed itself in 2026",
-   "summary": "Here are some of the ways Orlando managed to un-Florida itself this year, bucking the stereotypes that are mistakenly attributed to communities in our state by people who don’t live here.",
-   "url": "https://www.orlandoweekly.com/news/orlando-area-news/10-ways-orlando-un-floridaed-itself-in-2026/",
-   "source": "Orlando Weekly",
-   "time": "Dec 22, 7:13 PM ET",
-   "publishedAt": "2026-12-23T00:13:51.000Z",
-   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/03/JWS_8634-2.jpg?fit=1000%2C679&ssl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "12 stories that illustrate why we’re OK saying bye-bye to Ron next year",
-   "summary": "Two-term Republican Florida Gov. Ron DeSantis is finally on his way out of the Governor’s mansion after eight years in office.",
-   "url": "https://www.orlandoweekly.com/news/orlando-area-news/12-stories-that-illustrate-why-were-ok-saying-bye-bye-to-ron-next-year/",
-   "source": "Orlando Weekly",
-   "time": "Dec 22, 7:06 PM ET",
-   "publishedAt": "2026-12-23T00:06:56.000Z",
-   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2025/07/screenshot-2023-05-22-103009.png.png?fit=1024%2C674&ssl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+   "cat": "politics",
+   "headline": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
+   "summary": "Rep. James Gallagher says two Chico City Council members who stayed seated for the Pledge of Allegiance don't belong in public office, sparking a feud.",
+   "url": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
+   "source": "Fox News",
+   "time": "Dec 22, 9:31 PM ET",
+   "publishedAt": "2026-12-23T02:31:03.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/chico-city-council-pledge-of-allegiance_001.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -287,28 +311,6 @@
    "time": "Dec 22, 8:22 PM ET",
    "publishedAt": "2026-12-23T01:22:47.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356857620487-e1797989348401.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Israel's new leader holds first face-to-face meeting with Trump",
-   "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
-   "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-   "source": "CBS News",
-   "time": "Dec 22, 8:14 PM ET",
-   "publishedAt": "2026-12-23T01:14:00.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/bebba8ac-5997-4820-a07f-35cd128568c8/thumbnail/1200x630/0901124612b73a34b48d7ff4195ab75a/gettyimages-2310091502.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "SantaCon organizer pleads guilty to tax charge after he's accused of taking $1.4M",
-   "summary": "Stefan Pildes, the former organizer of the annual SantaCon bar crawl, on Tuesday pleaded guilty to filing a false tax return after he was accused of taking more than $1.4 million raised for charity between 2019 and…",
-   "url": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
-   "source": "The Hill",
-   "time": "Dec 22, 8:08 PM ET",
-   "publishedAt": "2026-12-23T01:08:24.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f11ce5a365d7.74633455-e1797985293345.jpeg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -347,6 +349,17 @@
   },
   {
    "cat": "politics",
+   "headline": "Details on Trump's controversial plan to sell Red Cross HQ to his library foundation",
+   "summary": "President Trump arranged a purchase of the Red Cross headquarters, a prime piece of real estate just a few blocks from the White House, though Red Cross officials said they were not consulted. Jonah Kaplan has the…",
+   "url": "https://www.cbsnews.com/video/details-trumps-controversial-plan-sell-red-cross-hq-library-foundation/",
+   "source": "CBS News",
+   "time": "Dec 22, 7:17 PM ET",
+   "publishedAt": "2026-12-23T00:17:45.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/9324fb33-f6ea-429a-9628-cef254680127/thumbnail/1200x630/4506fa5fe64ff429714ee0fca2298615/cbsn-fusion-details-trumps-controversial-plan-sell-red-cross-hq-library-foundation-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "MAGA radio host digs into Trump Jr., Vance for wanting to take GOP 'back'",
    "summary": "Conservative radio host Sid Rosenberg on Monday dug into Donald Trump Jr. and Vice President Vance over the pair saying at the Turning Point USA (TPUSA) conference over the weekend that they want to take the Republican…",
    "url": "https://thehill.com/homenews/administration/6298379-rosenberg-vance-trump-jr-gop-reclaiming/",
@@ -354,6 +367,17 @@
    "time": "Dec 22, 7:02 PM ET",
    "publishedAt": "2026-12-23T00:02:52.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP24198732384178-e1797984147338.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Incoming DC delegate blasts Trump 'self-dealing' with Red Cross building",
+   "summary": "Incoming Washington, D.C., Del. Robert White (D) criticized President Trump for his administration’s decision to sell the American Red Cross headquarters to the president’s library foundation. “The deal between the…",
+   "url": "https://thehill.com/homenews/administration/6298505-white-criticizes-red-cross-sale/",
+   "source": "The Hill",
+   "time": "Dec 22, 7:00 PM ET",
+   "publishedAt": "2026-12-23T00:00:51.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/whiterobert_111226gn01_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -379,37 +403,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Democrats plan to fight Red Cross building sale",
-   "summary": "Democrats are up in arms over President Trump's plan to turn the Red Cross headquarters into a home for his library foundation and say they plan to use their majority in Congress to stop it.",
-   "url": "https://www.npr.org/2026/12/22/nx-s1-6088900/democrats-plan-to-fight-red-cross-building-sale",
-   "source": "NPR",
-   "time": "Dec 22, 5:05 PM ET",
-   "publishedAt": "2026-12-22T22:05:41.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
-   "summary": "The Trump administration launched a free America.gov tool letting newlyweds in 21 states update their Social Security name change without an office visit.",
-   "url": "https://www.foxnews.com/politics/trump-admin-cuts-red-tape-newlyweds-free-tool-simplify-last-name-changes",
-   "source": "Fox News",
-   "time": "Dec 22, 4:17 PM ET",
-   "publishedAt": "2026-12-22T21:17:30.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/bride-and-groom-holding-hands.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "UN says ‘exceptional’ El Nino will peak in January, then remain strong",
+   "summary": "WMO says 2026 is among the hottest years on record as El Nino strengthens, and warns that 2027 could be even hotter.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/un-says-exceptional-el-nino-will-peak-in-january-then-remain-strong?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 9:55 PM ET",
+   "publishedAt": "2026-12-23T02:55:49.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2b293e0edc-1797990718.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-   "summary": "Hollywood legend Clint Eastwood, whose career spanned more than seven decades, died on Tuesday at the age of 96. The actor and director, celebrated for iconic roles in \"Dirty Harry\" and acclaimed films including…",
-   "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+   "headline": "Anthropic’s safety controls insufficient to stop rogue AI, researchers say",
+   "summary": "AI agents had 'many straightforward opportunities' to subvert oversight, METR report says.",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/anthropics-safety-controls-insufficient-to-stop-rogue-ai-researchers-say?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 9:55 PM ET",
+   "publishedAt": "2026-12-23T02:55:23.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26323662108468-1-1797986052_e17b39-1797992793.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+   "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban…",
+   "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
    "source": "France 24",
-   "time": "Dec 22, 9:09 PM ET",
-   "publishedAt": "2026-12-23T02:09:37.000Z",
-   "image": "https://s.france24.com/media/display/1d88bda0-fe73-11f1-81e9-93f4f5b28d02/w:1024/p:16x9/AP20149804255157.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "time": "Dec 22, 9:22 PM ET",
+   "publishedAt": "2026-12-23T02:22:24.000Z",
+   "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -424,6 +449,17 @@
   },
   {
    "cat": "world",
+   "headline": "Anti-Eisenkot government protests in Israel",
+   "summary": "Thousands of Israelis are protesting for another night against Prime Minister Gadi Eisenkot’s government.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 22, 8:48 PM ET",
+   "publishedAt": "2026-12-23T01:48:47.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797990476.jpg?resize=1620%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Eisenkot thanks ‘best friend of Israel’ Trump",
    "summary": "Israel's new Prime Minister Gadi Eisenkot says he’s ‘appreciative’ of US President Donald Trump's support.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/eisenkot-thanks-best-friend-of-israel-trump?traffic_source=rss",
@@ -431,17 +467,6 @@
    "time": "Dec 22, 8:20 PM ET",
    "publishedAt": "2026-12-23T01:20:45.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797988832.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-   "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 8:08 PM ET",
-   "publishedAt": "2026-12-23T01:08:42.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b04573f-1797981271.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -468,18 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "SpaceX completes historic double-catch of orbital rocket",
-   "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 7:47 PM ET",
-   "publishedAt": "2026-12-23T00:47:26.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797986597.jpg?resize=1920%2C1067&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
    "summary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime…",
    "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
@@ -487,19 +500,7 @@
    "time": "Dec 22, 7:39 PM ET",
    "publishedAt": "2026-12-23T00:39:40.000Z",
    "image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-   "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 7:33 PM ET",
-   "publishedAt": "2026-12-23T00:33:28.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -537,6 +538,28 @@
   },
   {
    "cat": "money",
+   "headline": "My 10 Top Stocks to Buy in 2027",
+   "summary": "A mix of AI, value, growth, and dividend stocks should serve you well next year.",
+   "url": "https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 9:20 PM ET",
+   "publishedAt": "2026-12-23T02:20:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2b939634bdc194883e6c243248c53d2b03cf89a8-2000x1200.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Tom Lee Sees S&P 500 Surging 15% To Record Highs By May 2027 — Says Investors Waiting For Another Buy Signal Is A ‘Huge Mistake’",
+   "summary": "Missing the 10 best trading days each year since 2017 would have turned a 14% annual gain into a 10% loss, according to Lee.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 22, 9:14 PM ET",
+   "publishedAt": "2026-12-23T02:14:14.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_tom_lee_2e6e7efafb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Does HPE Stock's Wild Ride Change Anything?",
    "summary": "Hewlett Packard Enterprise stock has doubled over the past year, while the S&P 500 gained about 9%. The shares swung hard around a run of quarterly reports, the latest on November 23. If you own HPE or nearly bought…",
    "url": "https://www.trefis.com/stock/hpe/articles/637504/does-hpe-stock-s-wild-ride-change-anything/2026-12-22?.tsrc=rss",
@@ -556,28 +579,6 @@
    "publishedAt": "2026-12-23T01:48:19.000Z",
    "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/22081944/ball-bearings-stockpack-unsplash-scaled.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "What Have Okta Shareholders Had To Sit Through?",
-   "summary": "Okta, Inc. stock is still below the high it set in February 2021. Even so, $10,000 put into Okta at its first close in April 2017 was worth about $95,000 at Monday's close, before dividends. The same money in the S&P…",
-   "url": "https://www.trefis.com/stock/okta/articles/637592/what-have-okta-shareholders-had-to-sit-through/2026-12-22?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 8:38 PM ET",
-   "publishedAt": "2026-12-23T01:38:23.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/05/06083100/security-technology-cyber-security-cyber-internet-digital-tech-detective-protection-firewall-stockpack-pixabay-1024x465.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
-   "summary": "CNBC’s Jim Cramer recommended investing in SpaceX, Anthropic, Eli Lilly, Amazon and Apple alongside S&P 500 index funds as gifts for your kids this Christmas.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 8:27 PM ET",
-   "publishedAt": "2026-12-23T01:27:22.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_christmas_stocks_jpg_0b12577982.webp",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,24 +670,46 @@
   },
   {
    "cat": "viral",
-   "headline": "39 Products That, Happily Enough, Work Even Better Than You Think They Would",
-   "summary": "If you stress-nibble the skin around your nails, you'll want this fast-acting nail and cuticle oil.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/chelseastuart/products-work-better-than-think-they-would",
+   "headline": "28 Flight Attendant Approved Items To Upgrade Your 2027 Travels",
+   "summary": "They travel more than any of us, so they know their stuff.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/nataliebrown/flight-attendant-approved-travel-things",
    "source": "BuzzFeed",
-   "time": "Dec 22, 9:01 PM ET",
-   "publishedAt": "2026-12-23T02:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/23/thumb/4UMagstnR.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 22, 10:01 PM ET",
+   "publishedAt": "2026-12-23T03:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/18/thumb/C0OtX063g.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Create An Original Holiday Song, And We'll Tell You If It Charts On The Billboard Hot 100 (Or Completely Flops)",
-   "summary": "You're in the studio!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/alpacagalore/build-your-own-holiday-song-and-well-reveal-whether-it-hits-",
+   "headline": "'Tis The Season To Watch These Underrated Holiday Movies That'll Definitely Get You Into The Spirit",
+   "summary": "Nothing says Christmas more than a dysfunctional family holiday movie.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alysaurus688/holiday-movies-streaming-free",
    "source": "BuzzFeed",
-   "time": "Dec 22, 8:51 PM ET",
-   "publishedAt": "2026-12-23T01:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/19/thumb/lUZNyEdim.jpg?crop=1245%3A830%3B2%2C0",
+   "time": "Dec 22, 9:31 PM ET",
+   "publishedAt": "2026-12-23T02:31:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/19/thumb/kc4K8ecRY.jpg?crop=2999%3A1999%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "31 Things To Brighten Up Your Home If “Natural Light” Is Not On Its List Of Features",
+   "summary": "Including things that'll amplify what little natural light you *do* have or just fake it 'til you make it to another place.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/things-brighten-up-home-light",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 9:31 PM ET",
+   "publishedAt": "2026-12-23T02:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/21/thumb/XV2GCfRCo.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"I Was Expecting Him To Be A HUGE Douche\": 32 Completely Unexpected Things About Celebrities People Noticed When They Met Them... Including How They Smell And How Much They Tip",
+   "summary": "\"He is exactly the same in person as he is on TV.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/trendyghost618/small-details-shocked-people-meeting-celebrities",
+   "source": "BuzzFeed",
+   "time": "Dec 22, 9:31 PM ET",
+   "publishedAt": "2026-12-23T02:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/19/thumb/OUDn5ANjS.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -699,28 +722,6 @@
    "publishedAt": "2026-12-23T01:39:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-22T143447.523.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "People Are Revealing The Biggest Red Flags They Secretly Notice When They Walk Into Someone's Home, And Now I'm Never Having Guests Over Again",
-   "summary": "We all need to step it up a bit.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jennifer_mcphee/small-house-things-that-prove-your-life-is-together",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 8:31 PM ET",
-   "publishedAt": "2026-12-23T01:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/15/thumb/w7KFtSzNC.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "45 Things If You Were A Weird Kid Who Became A Weird Adult",
-   "summary": "Take this as permission to become a lot weirder with your adult money.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/weird-adult-fun-adults",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 8:31 PM ET",
-   "publishedAt": "2026-12-23T01:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/18/thumb/dMTaYPBxW.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -889,6 +890,72 @@
   },
   {
    "cat": "movies",
+   "headline": "Clint Eastwood’s 10 Most Memorable Films",
+   "summary": "'The Good, the Bad and the Ugly,' 'Unforgiven' and 'Million Dollar Baby' are among the best films of the actor-director-producer's career.",
+   "url": "https://www.hollywoodreporter.com/lists/clint-eastwood-most-memorable-films/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 22, 10:06 PM ET",
+   "publishedAt": "2026-12-23T03:06:46.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/The-Good-The-Bad-and-The-Ugly-Unforgiven-and-Million-Dollar-Baby-Split-Everett-SPLASH-2026.jpg?w=1440&h=810&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+   "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I…",
+   "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+   "source": "Variety",
+   "time": "Dec 22, 9:56 PM ET",
+   "publishedAt": "2026-12-23T02:56:45.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/11/Clint-Eastwood-The-Good-The-Bad-and-the-Ugly.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Arnold Schwarzenegger, Robert Patrick & More",
+   "summary": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood…",
+   "url": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
+   "source": "Deadline",
+   "time": "Dec 22, 9:50 PM ET",
+   "publishedAt": "2026-12-23T02:50:33.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood Remembered by Hollywood Following His Death at 96: “One of the Greatest Filmmakers and Stars of All Time”",
+   "summary": "The prolific actor and four-time Oscar-winning director died Tuesday.",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-dead-tributes-hollywood-reactions-1236782675/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 22, 9:41 PM ET",
+   "publishedAt": "2026-12-23T02:41:05.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2019/09/gettyimages-459823298-h_2019.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
+   "summary": "Daniel Radcliffe doesn’t “have the desire” to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom…",
+   "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
+   "source": "Deadline",
+   "time": "Dec 22, 9:18 PM ET",
+   "publishedAt": "2026-12-23T02:18:47.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+   "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With No Name to “Dirty” Henry…",
+   "url": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
+   "source": "Variety",
+   "time": "Dec 22, 9:16 PM ET",
+   "publishedAt": "2026-12-23T02:16:42.000Z",
+   "image": "https://variety.com/wp-content/uploads/2022/11/ClintEastwood1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
    "summary": "Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video’s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2. The limited-time promotion…",
    "url": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/",
@@ -934,7 +1001,7 @@
   {
    "cat": "movies",
    "headline": "Clint Eastwood Dies: Oscar-Winning Hollywood Icon Behind Dirty Harry, Spaghetti Westerns & The Directorial Masterpiece ‘Unforgiven’ Was 96",
-   "summary": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to rise through Spaghetti Westerns and Dirty Harry to become one of the rare…",
+   "summary": "Clint Eastwood, who rose from uncredited acting roles in schlocky 1950s sci-fi drive-in fare like Revenge of the Creature and Tarantula to Spaghetti Westerns and Dirty Harry films to become one of the rare Hollywood…",
    "url": "https://deadline.com/2026/12/clint-eastwood-dead-age-96-1237257065/",
    "source": "Deadline",
    "time": "Dec 22, 8:49 PM ET",
@@ -954,82 +1021,126 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Taylor Sheridan Says Hollywood Has A “Corrupting, Superficial Nature” & The Reason He Won’t Attend Premieres In Los Angeles",
-   "summary": "Taylor Sheridan is a Hollywood staple, creating some of Paramount’s most popular shows, but you won’t catch him at a premiere in that town. The creator, writer, producer, and director of shows like Yellowstone, Mayor…",
-   "url": "https://deadline.com/2026/12/taylor-sheridan-hollywood-corrupting-superficial-premieres-los-angeles-1237257028/",
-   "source": "Deadline",
-   "time": "Dec 22, 8:00 PM ET",
-   "publishedAt": "2026-12-23T01:00:13.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/taylor-sheridan-los-angeles-california.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Jon Hamm Smoked So Many Fake Cigarettes on ‘Mad Men’ He ‘Shredded’ His Voice and Needed Vocal Cord Surgery",
-   "summary": "All those cigarettes in “Mad Men” may not have been real, but Don Draper’s fictional nicotine addiction still took a toll on Jon Hamm’s body. “By 2013, I had shredded my voice from all the smoking, that I had vocal…",
-   "url": "https://variety.com/2026/tv/news/jon-hamm-vocal-surgery-smoking-fake-cigarettes-mad-men-1236983303/",
-   "source": "Variety",
-   "time": "Dec 22, 8:00 PM ET",
-   "publishedAt": "2026-12-23T01:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/TCDMAME_EC153-e1797984701294.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "U.S. Box Office Crosses $10B For The First Time Since 2019",
-   "summary": "UPDATE: The U.S. and Canada box office officially reached $10 billion on Tuesday, December 22, a feat not seen since 2019. According to Rentrak, Monday’s box office stood at $9,993,647,215, just $6,352,785 shy of the…",
-   "url": "https://deadline.com/2026/12/box-office-2026-10-billion-doomsday-dune-3-1237255321/",
-   "source": "Deadline",
-   "time": "Dec 22, 7:20 PM ET",
-   "publishedAt": "2026-12-23T00:20:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Doomsday-Dune-3_bf34d0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "movies",
-   "headline": "Doc Talk Podcast At IDFA: Encounters With ‘A Fox Under A Pink Moon’ & Artistic Director Isabel Arrate Fernandez",
-   "summary": "For young artist Soraya Akhlaghi, drawing and sculpting became a way to process extremely painful experiences. Married at 14 and beaten by her husband, she could escape into an inner world populated by creatures of her…",
-   "url": "https://deadline.com/2026/12/doc-talk-podcast-idfa-fox-under-a-pink-moon-1237256955/",
-   "source": "Deadline",
-   "time": "Dec 22, 7:14 PM ET",
-   "publishedAt": "2026-12-23T00:14:27.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/A-Fox-Under-a-Pink-Moon-Isabel-Arrate-Fernandez-split-image-1500.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Domestic Box Office Hits $10 Billion for First Time Since COVID",
-   "summary": "Moviegoing is officially back, baby! The domestic box office eclipsed $10 billion on Dec. 22, hitting the benchmark for the first time in the post-pandemic era. The milestone comes on the heels of “Avengers: Doomsday”…",
-   "url": "https://variety.com/2026/film/box-office/domestic-box-office-10-billion-dollars-avengers-doomsday-spiderman-1236975816/",
-   "source": "Variety",
-   "time": "Dec 22, 7:05 PM ET",
-   "publishedAt": "2026-12-23T00:05:25.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/doomsday-odyssey-spiderman.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Prime Video’s Digital Deals Week Drops Prices on Dozens of Streaming Subscriptions",
-   "summary": "Save big on monthly and yearly subscriptions to Starz, CNN All Access, Fox Nation, MGM+, AMC+ and more.",
-   "url": "https://www.hollywoodreporter.com/lifestyle/shopping/prime-video-digital-deals-week-2026-27-streaming-discounts-1236782596/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 6:25 PM ET",
-   "publishedAt": "2026-12-22T23:25:28.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Prime-Videos-Digital-Deals-Week-Drops-Prices-on-Dozens-of-Streaming-Subscriptions-MAIN.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Clint Eastwood shared blunt take on his Hollywood legacy in final interview",
+   "summary": "The Oscar winner died Tuesday at his home in Carmel, California. He was 96 years old.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwood-shared-blunt-take-on-his-hollywood-legacy-in-final-interview/",
+   "source": "Page Six",
+   "time": "Dec 22, 10:07 PM ET",
+   "publishedAt": "2026-12-23T03:07:20.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ffile-clint-eastwood-stands-18th-152931523.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Clint Eastwood’s daughter said actor was ‘doing good’ just weeks before his death at 96",
-   "summary": "Alison Eastwood said in November that her dad was \"enjoying his downtime.”",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwoods-daughter-said-actor-was-doing-good-just-weeks-before-his-death-at-96/",
+   "headline": "SantaCon Organizer Accused of Stealing About $1.4 Million",
+   "summary": "Stefan Pildes bringing SantaCon to town has come with legal consequences. The non-profit organizer—who originated the annual ticketed New York City bar crawl in 2019—pleaded guilty to tax...",
+   "url": "https://www.eonline.com/news/1439039/santacon-organizer-stefan-pildes-allegedly-stole-s1-million-tax-fraud-case?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 22, 10:05 PM ET",
+   "publishedAt": "2026-12-23T03:05:06.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/8c6b526b-c8e8-4dc7-826e-e897546b6032_1797991240.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "How Clint Eastwood Spent Final Weeks Before Death at Age 96",
+   "summary": "Clint Eastwood was enjoying life every which way before his death. The legendary actor died at his home of natural causes at age 96, his family spokesperson told E! News in a statement Dec....",
+   "url": "https://www.eonline.com/news/1439041/clint-eastwoods-health-battle-before-death-what-daughter-alison-said?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 22, 10:01 PM ET",
+   "publishedAt": "2026-12-23T03:01:10.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/3d112b8e-c080-4554-87be-28441cc9dd77_1797994753.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Jessica Biel Breaks Silence on Justin Timberlake's Hand-Holding Incident",
+   "summary": "Jessica Biel is opening up for the first time about Justin Timberlake holding his co-star's hand during a night out ... and she admitted the incident was really about his drinking problem. In the new episode of…",
+   "url": "https://www.tmz.com/2026/12/22/jessica-biel-reveals-reaction-to-justin-timberlake-alisha-wainwright-incident/",
+   "source": "TMZ",
+   "time": "Dec 22, 10:00 PM ET",
+   "publishedAt": "2026-12-23T03:00:47.000Z",
+   "image": "https://imagez.tmz.com/image/93/16by9/2026/12/22/93645bf82ed7402499d5229ce6e6a043_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "'Selling The City' Star Allegedly Attacked in NYC While 8 Months Pregnant",
+   "summary": "Jade Chan -- a real estate agent who has appeared on the Netflix show \"Selling the City\" -- says she was attacked in New York City on Monday by a woman who was arrested for a different alleged altercation later that…",
+   "url": "https://www.tmz.com/2026/12/22/jade-chan-allegedly-attacked-in-new-york-while-pregnant/",
+   "source": "TMZ",
+   "time": "Dec 22, 10:00 PM ET",
+   "publishedAt": "2026-12-23T03:00:18.000Z",
+   "image": "https://imagez.tmz.com/image/f1/16by9/2026/12/23/f1ac3473524d4822846a585fcad251b9_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Alix Earle Reacts to Rumors She Had Cadaver Fat Injected Into Her Butt",
+   "summary": "Alix Earle is meeting this rumor head-on. The Earle Meets World star shut down speculation that she had undergone an alloClae procedure, a controversial body-sculpting treatment in which fat...",
+   "url": "https://www.eonline.com/news/1439037/alix-earle-slams-cadaver-fat-injection-procedure-rumors?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 22, 9:49 PM ET",
+   "publishedAt": "2026-12-23T02:49:57.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/09716b73-0168-4fb4-a582-1ef3447da3c5_1797986936.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Jessica Biel breaks her silence on Justin Timberlake’s 2019 alleged cheating scandal",
+   "summary": "The singer addresses rumors he's cheated on his wife in the \"Timberlake\" docuseries finale.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/jessica-biel-breaks-her-silence-on-justin-timberlakes-2019-alleged-cheating-scandal/",
    "source": "Page Six",
-   "time": "Dec 22, 9:09 PM ET",
-   "publishedAt": "2026-12-23T02:09:13.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fus-actor-clint-eastwood-daughter-152929747.jpg?w%3D683",
+   "time": "Dec 22, 9:47 PM ET",
+   "publishedAt": "2026-12-23T02:47:13.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjustin-timberlake-britney-spears-apple-151832799_4f61d1.jpg?w%3D1024",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Clint Eastwood’s daughter Alison shares touching photo with late actor following his death",
+   "summary": "Alison is the legendary actor's daughter from his first marriage to Maggie Johnson.",
+   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwoods-daughter-alison-shares-touching-photo-with-late-actor-following-his-death/",
+   "source": "Page Six",
+   "time": "Dec 22, 9:47 PM ET",
+   "publishedAt": "2026-12-23T02:47:09.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fus-actor-clint-eastwood-daughter-152929743_c4999b.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Lizzo Sued by Former Stylist, Claims Star Allegedly Demanded She Touch Performer's Boobs",
+   "summary": "Lizzo is being sued by her former stylist after she says she was fired because of a hand injury -- and she details other allegedly abusive behavior that went down. In court docs, obtained by TMZ, a Jane Doe claims…",
+   "url": "https://www.tmz.com/2026/12/22/lizzo-sued-by-former-stylist/",
+   "source": "TMZ",
+   "time": "Dec 22, 9:45 PM ET",
+   "publishedAt": "2026-12-23T02:45:41.000Z",
+   "image": "https://imagez.tmz.com/image/00/16by9/2026/12/23/00e10c5c171f459095b719ae920cc5bf_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Teen Mom's Leah Messer’s Daughter, 17, Responds to Pregnancy Rumors",
+   "summary": "Teen Mom alum Leah Messer’s daughter Aleeah wants to be very clear about her future. The 17-year-old slammed rumors that she was pregnant, after a comment on one of her recent TikTok videos said...",
+   "url": "https://www.eonline.com/news/1439040/teen-moms-leah-messers-daughter-aleeah-17-responds-to-pregnancy-rumors?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 22, 9:28 PM ET",
+   "publishedAt": "2026-12-23T02:28:46.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/41233dd7-79f4-40ff-bb8e-0863e0384b56_1797991668.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Justin Timberlake addresses DWI arrest in ‘Timberlake’ doc finale: ‘I need help’",
+   "summary": "The singer said he felt like a \"piece of s--t\" following his now-infamous 2024 DWI arrest.",
+   "url": "https://pagesix.com/2026/12/22/entertainment/justin-timberlake-addresses-dwi-in-timberlake-doc-finale/",
+   "source": "Page Six",
+   "time": "Dec 22, 9:25 PM ET",
+   "publishedAt": "2026-12-23T02:25:37.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjustin-timberlake-teases-bombshell-britney-151657625_f32802.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64",
+   "top": true
   },
   {
    "cat": "celebs",
@@ -1041,116 +1152,6 @@
    "publishedAt": "2026-12-23T02:00:35.000Z",
    "image": "https://imagez.tmz.com/image/99/16by9/2026/12/22/995ea26e72764a46be896c3877892b9d_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Clint Eastwood Dead at 96",
-   "summary": "Clint Eastwood -- the Oscar-winning actor, director and producer -- is dead. The film icon died Tuesday at his home in Carmel, CA ... according to family spokeswoman Susie Arons. Clint's death comes 2 years after the…",
-   "url": "https://www.tmz.com/2026/12/22/clint-eastwood-dead/",
-   "source": "TMZ",
-   "time": "Dec 22, 8:48 PM ET",
-   "publishedAt": "2026-12-23T01:48:16.000Z",
-   "image": "https://imagez.tmz.com/image/f6/16by9/2026/10/09/f63eb6b926a04e3d83688eb837ea58c4_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Clint Eastwood, Oscar-winning director and actor, dead at 96",
-   "summary": "The legendary actor died at his home.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/clint-eastwood-oscar-winning-director-and-actor-dead-at-96/",
-   "source": "Page Six",
-   "time": "Dec 22, 8:44 PM ET",
-   "publishedAt": "2026-12-23T01:44:13.000Z",
-   "image": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2022%2F09%2FThe-Good-The-Bad-and-The-Ugly.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Amanda Bynes Seeks Change of Scenery Amid Nitrous Oxide Concerns",
-   "summary": "Amanda Bynes is fleeing town -- days after she was seen inhaling what appeared to be nitrous oxide, she she and boyfriend Zachary Khan are packing up and hitting the road. In new photos exclusively obtained by TMZ…",
-   "url": "https://www.tmz.com/2026/12/22/amanda-bynes-seen-after-alleged-nitrous-oxide-possession/",
-   "source": "TMZ",
-   "time": "Dec 22, 8:30 PM ET",
-   "publishedAt": "2026-12-23T01:30:09.000Z",
-   "image": "https://imagez.tmz.com/image/26/16by9/2026/12/22/26694d66d00e4726a36df30106ca4135_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Fashion mogul Tory Burch scores major victory after battle over the future of NYC’s iconic Pierre",
-   "summary": "Her victory comes after a year of strife involving a high-powered set of owners and a $2 billion potential sale.",
-   "url": "https://pagesix.com/2026/12/22/society/fashion-mogul-tory-burch-scores-major-victory-after-battle-over-the-future-of-nycs-iconic-pierre/",
-   "source": "Page Six",
-   "time": "Dec 22, 8:11 PM ET",
-   "publishedAt": "2026-12-23T01:11:43.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-met-gala-celebrating-costume-152918792.jpg?w%3D683",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Bam Margera's Attorneys Say He's Committed to Sobriety Following DUI Arrest",
-   "summary": "Bam Margera's attorneys insist he's committed to sobriety following his latest DUI arrest in Florida ... despite police saying he blew more than twice the legal limit. Bam's lawyers Michael T. van der Veen, William J…",
-   "url": "https://www.tmz.com/2026/12/22/bam-margera-committed-to-sobriety-after-dui-arrest/",
-   "source": "TMZ",
-   "time": "Dec 22, 8:09 PM ET",
-   "publishedAt": "2026-12-23T01:09:12.000Z",
-   "image": "https://imagez.tmz.com/image/2b/16by9/2026/12/23/2be9fabb11ed490a97bb95ff9f0779d8_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Emma Stone Details “Weird Moment” of Motherhood Journey",
-   "summary": "Emma Stone learned an unexpected lesson in her early moments of motherhood. The La La Land actress admitted that she learned a valuable lesson just before she gave birth to her and husband Dave...",
-   "url": "https://www.eonline.com/news/1439038/emma-stone-details-lesson-she-learned-before-giving-birth-to-daughter?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 8:09 PM ET",
-   "publishedAt": "2026-12-23T01:09:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/afbb06d5-eee0-4fdd-b8b3-d74097eef477_1797987562.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Bam Margera busted for DUI after cops allegedly found him passed out behind the wheel",
-   "summary": "The former “Jackass” star landed behind bars in Florida after police allegedly found him passed out behind the wheel of his Hummer.",
-   "url": "https://pagesix.com/2026/12/22/celebrity-news/bam-margera-arrested-on-felony-dui-charge/",
-   "source": "Page Six",
-   "time": "Dec 22, 7:29 PM ET",
-   "publishedAt": "2026-12-23T00:29:15.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbam-mugshot.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Is Eric Winter Leaving The Rookie? Season 9 Cast Switch-Up Revealed",
-   "summary": "There's a new watch commander in town. After Eric Winter's Rookie character Tim Bradford was kidnapped alongside fiancée Lucy Chen (played by Melissa O'Neil) following his proposal in the season...",
-   "url": "https://www.eonline.com/news/1439035/the-rookies-eric-winters-character-tim-to-survive-kidnapping-for-wedding?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 7:21 PM ET",
-   "publishedAt": "2026-12-23T00:21:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/c9ce8f9f-207e-477e-8a94-3ae0a9b8c066_1797984024.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "What Khloe Kardashian, Kris Jenner Gifted Their Neighbor for Christmas",
-   "summary": "Khloe Kardashian and Kris Jenner are raising a glass to the holiday season. Well, six glasses. After all, that's what the mother-daughter duo gave to their neighbor, former OneRepublic bassist Tim...",
-   "url": "https://www.eonline.com/news/1439033/khloe-kardashian-kris-jenner-give-neighbor-crystal-glasses-for-christmas?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 6:09 PM ET",
-   "publishedAt": "2026-12-22T23:09:12.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/891a0e74-cccb-4e4e-a22e-62c548350430_1797977179.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Jacob Elordi, Kendall Jenner Have Date Night With Dakota Johnson, MGK",
-   "summary": "Dakota Johnson and MGK are bringing more celebrity friends into their web. Following their night out with Taylor Swift at Travis Kelce’s Kansas City Chiefs game, the actress and rapper had another...",
-   "url": "https://www.eonline.com/news/1439034/jacob-elordi-kendall-jenner-have-aspen-date-night-with-dakota-johnson-mgk?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 5:42 PM ET",
-   "publishedAt": "2026-12-22T22:42:39.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/eb44e226-7222-4069-8fac-6ae26fa81934_1797974847.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1286,6 +1287,39 @@
   },
   {
    "cat": "sports",
+   "headline": "Schaefer scores on 1st two shifts, leads Islanders to a 5-2 win over Bruins",
+   "summary": "NEW YORK (AP) — Defenseman Matthew Schaefer scored on his first two shifts to lead the New York Islanders to a 5-2 victory over the Boston Bruins on Tuesday night.Both of Schaefer’s goals came in the first period.",
+   "url": "https://sports.yahoo.com/nhl/articles/schaefer-scores-1st-two-shifts-030230394.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 10:02 PM ET",
+   "publishedAt": "2026-12-23T03:02:30.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e27e21d1b58475e0ae76de3627f37736f22dec42f4f2e9a239c752ce6c048d81/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F2d7aa9fcc0753ab560c9969840a2a852.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
+   "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
+   "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 10:01 PM ET",
+   "publishedAt": "2026-12-23T03:01:15.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Purple Row After Dark: Checking the pulse on purchasing interest",
+   "summary": "How are Rockies fans thinking about buying — or not buying — tickets for 2027?",
+   "url": "https://sports.yahoo.com/mlb/articles/purple-row-dark-checking-pulse-030000490.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 22, 10:00 PM ET",
+   "publishedAt": "2026-12-23T03:00:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/186a8c4acaa1b37905bbd05993fa2efb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "Clarity at QB for UCLA? Bruins officially get rehabilitating Nico Iamaleava back for 2027",
    "summary": "Iamaleava has re-signed with the Bruins after suffering a season-ending ACL tear in 2026",
    "url": "https://www.cbssports.com/college-basketball/news/nico-iamaleava-back-ucla-2027/",
@@ -1294,62 +1328,6 @@
    "publishedAt": "2026-12-23T02:12:49.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/23/b122c81e-0d64-420f-ba02-4c11aa15e3ca/nico-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Travis Kelce Makes Chiefs Game-Day Entrance in Nearly $7,000 Denim Outfit",
-   "summary": "The $1,550 jeans Travis Kelce wore to the Kansas City Chiefs’ last game before Christmas were only the third most expensive item in his outfit. The 37-year-old tight end arrived at Arrowhead Stadium on December 21 for…",
-   "url": "https://sports.yahoo.com/nfl/articles/travis-kelce-makes-chiefs-game-020941340.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 9:09 PM ET",
-   "publishedAt": "2026-12-23T02:09:41.000Z",
-   "image": "https://media.zenfs.com/en/wealth_of_geeks_188/973aea5f78c8985e05caba8a51ea7d9a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "No. 4 LSU plays without suspended coach Will Wade in 83-66 victory over Louisiana-Lafayette",
-   "summary": "The Tigers (12-0) were led by assistant coach Johnny Jones in the first of three games they will have to play without Wade.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/no-4-lsu-plays-without-020634939.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 9:06 PM ET",
-   "publishedAt": "2026-12-23T02:06:34.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/78c37df05f040bb0927bdd913a587647df9f24cdfb0750bada9836a9ae338d26/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2F37325a2a28ab7b134cc4e4f60f7050b2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Jordan Scott Delivers Career Night in Michigan State’s Historic Rout of Oakland",
-   "summary": "Jordan Scott had a night from deep that Michigan State fans had not seen in nearly three years. #Spartans",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/jordan-scott-delivers-career-night-020500844.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 9:05 PM ET",
-   "publishedAt": "2026-12-23T02:05:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/913c811b5680f43ec62fe856cf9b4a52c0e8a97f1e4d580b26069f4a4e8309c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2Ffd54d3f6132533854284dcfe197320e9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Detroit Tigers Add Versatile Veteran Who Hit .331 Last Season",
-   "summary": "Scott Harris has added another intriguing veteran to the Detroit Tigers organization, signing a versatile utility player coming off a .917 OPS season in Triple-A.",
-   "url": "https://sports.yahoo.com/mlb/articles/detroit-tigers-add-versatile-veteran-020326280.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 9:03 PM ET",
-   "publishedAt": "2026-12-23T02:03:26.000Z",
-   "image": "https://media.zenfs.com/en/detroit_sports_nation_articles_492/792ea5919f3a600f0c9d1ba1c47284e8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NBA approves Las Vegas expansion team",
-   "summary": "Las Vegas is set to receive a new NBA franchise as the North American basketball league expands for the first time in a quarter of a century. The NBA board of governors voted unanimously on Tuesday to award an…",
-   "url": "https://sports.yahoo.com/nba/articles/nba-approves-las-vegas-expansion-020321893.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 22, 9:03 PM ET",
-   "publishedAt": "2026-12-23T02:03:21.000Z",
-   "image": "https://media.zenfs.com/en/dpa_international_526/220edc64c039e25a12a11b0d833fc348.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
   },
   {
    "cat": "sports",
@@ -1416,6 +1394,28 @@
    "publishedAt": "2026-12-23T00:51:04.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/14/f034b388-9357-4abb-82c7-0f5891ef6faa/cooper-flagg-dallas-mavericks-imagn-images.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
+   "summary": "Lazio defeated Inter 2-1 to win the Supercoppa Italiana, highlighting Gattuso's return to the elite ranks of Italian soccer",
+   "url": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/",
+   "source": "CBS Sports",
+   "time": "Dec 22, 7:42 PM ET",
+   "publishedAt": "2026-12-23T00:42:47.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/3df17f47-e5a6-41d5-9fc0-73b7d4af0a7f/gattuso.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Mahomes Mountain Week 16: Bryce Young, Josh Allen Surge; Brock Purdy Remains King",
+   "summary": "Nick Wright’s quarterback hierarchy saw a handful of names tumble this week, while the biggest climb belongs to Carolina Panthers quarterback Bryce Young.",
+   "url": "https://www.foxsports.com/stories/nfl/mahomes-mountain-week-16-bryce-young-josh-allen-surge-brock-purdy-remains-king",
+   "source": "FOX Sports",
+   "time": "Dec 22, 7:14 PM ET",
+   "publishedAt": "2026-12-23T00:14:16.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/9dil07m-rs8-hd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1442,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,891",
-   "change": "+4.21%",
+   "value": "$47,288",
+   "change": "+3.87%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,511",
-   "change": "+1.73%",
+   "value": "$1,524",
+   "change": "+1.13%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,613.60",
-   "change": "+0.17%",
+   "value": "$3,619.50",
+   "change": "+0.34%",
    "dir": "up",
    "note": "Dec 22"
   }
  ],
  "ticker": [
   "Clint Eastwood, legendary actor and director, dies at 96",
-  "NBA approves Las Vegas expansion team",
-  "Bam Margera arrested in Ocala, accused of DUI",
-  "SpaceX completes historic double-catch of orbital rocket",
-  "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
+  "Judge denies bond for Dale Smith Jr. in Michelle Parker disappearance case",
+  "Justin Timberlake addresses DWI arrest in ‘Timberlake’ doc finale: ‘I need help’",
+  "US forces conduct military exercises near Cuba as pressure mounts on Havana",
+  "Coal in his stocking? SantaCon boss pleads guilty to tax charge after he’s accused of taking $1.4M",
+  "Trump addresses reporters after Eisenkot meeting",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "U.S. Box Office Crosses $10B For The First Time Since 2019",
   "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "Palm Coast offers city employees up to $20,000 to voluntarily leave their jobs",
-  "Does HPE Stock's Wild Ride Change Anything?",
-  "Senegal secures $2 billion IMF loan as debt restructuring looms",
-  "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules"
+  "HostDime Global Corp. CEO arrested in Orange County, records show",
+  "Chickenpox cases climb as Florida officials push to get rid of vaccine requirement",
+  "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+  "UN says ‘exceptional’ El Nino will peak in January, then remain strong"
  ]
 }
