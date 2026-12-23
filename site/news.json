@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-23T05:28:40.825Z",
+ "updated": "2026-12-23T06:14:20.808Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+   "summary": "With Republicans losing control of Congress in January, Trump is hoping that a key end of year meeting will secure his construction ambitions.",
+   "url": "https://www.bbc.co.uk/news/articles/cq1j6j01yn0po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 1:08 AM ET",
+   "publishedAt": "2026-12-23T06:08:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/00ef/live/7a0ba450-fb1e-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Mistletoe claims world record for its super-sized genome",
+   "summary": "European mistletoe has the largest genome of any organism to be sequenced and assembled into order.",
+   "url": "https://www.bbc.co.uk/news/articles/c8r4gyq79eygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 1:00 AM ET",
+   "publishedAt": "2026-12-23T06:00:05.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Trump says 'no immediate' plans for action against Iran",
@@ -32,28 +54,6 @@
    "time": "Dec 22, 11:51 PM ET",
    "publishedAt": "2026-12-23T04:51:32.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e614/live/dc588ea0-fe86-11f1-886c-c5c2626c636f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Coffee, cake and 'terrified' cats: Former Kitty Cafe staff speak out",
-   "summary": "Former staff from a chain of cat cafes have accused the business of mistreating the animals.",
-   "url": "https://www.bbc.co.uk/news/articles/c935ry5zke5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 11:11 PM ET",
-   "publishedAt": "2026-12-23T04:11:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c08a/live/abfc7d60-fe3c-11f1-956f-bf3173795f07.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Lily Collins hints Emily in Paris could return after final series",
-   "summary": "After six years of berets, pastries and selfies, Emily in Paris is sashaying into its last season.",
-   "url": "https://www.bbc.co.uk/news/articles/cqrkg3pj5157o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 11:06 PM ET",
-   "publishedAt": "2026-12-23T04:06:40.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3be1/live/488bdf10-fdff-11f1-b16b-6d56b4275ee4.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -277,7 +277,8 @@
    "time": "Dec 22, 11:34 PM ET",
    "publishedAt": "2026-12-23T04:34:00.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -403,6 +404,29 @@
   },
   {
    "cat": "world",
+   "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+   "source": "NPR",
+   "time": "Dec 23, 1:11 AM ET",
+   "publishedAt": "2026-12-23T06:11:14.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
+   "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 12:14 AM ET",
+   "publishedAt": "2026-12-23T05:14:58.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b559614-1798002070.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "US says all Somali refugees must leave by February 15 or face deportation",
    "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
    "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
@@ -436,14 +460,25 @@
   },
   {
    "cat": "world",
-   "headline": "Plane’s dicey landing in Las Vegas",
-   "summary": "A United Airlines plane has had a near miss in Las Vegas as strong winds forced it to abort its landing.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/planes-dicey-landing-in-las-vegas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 10:10 PM ET",
-   "publishedAt": "2026-12-23T03:10:49.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1797995363.jpg?resize=1781%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "headline": "Russian air strikes kill at least seven in Ukraine on eve of Christmas ceasefire",
+   "summary": "In the hours before the first of three 48-hour ceasefires was due to begin, the two sides also stepped up attacks on bridges.",
+   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 10:54 PM ET",
+   "publishedAt": "2026-12-23T03:54:52.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1220/live/1dc0c180-fe70-11f1-b712-a9927e494361.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 10:03 PM ET",
+   "publishedAt": "2026-12-23T03:03:02.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/880d/live/565da710-fe6b-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -454,6 +489,17 @@
    "time": "Dec 22, 9:22 PM ET",
    "publishedAt": "2026-12-23T02:22:24.000Z",
    "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
+   "summary": "Hollywood legend Clint Eastwood, whose career spanned more than seven decades, died on Tuesday at the age of 96. The actor and director, celebrated for iconic roles in \"Dirty Harry\" and acclaimed films including…",
+   "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
+   "source": "France 24",
+   "time": "Dec 22, 9:09 PM ET",
+   "publishedAt": "2026-12-23T02:09:37.000Z",
+   "image": "https://s.france24.com/media/display/1d88bda0-fe73-11f1-81e9-93f4f5b28d02/w:1024/p:16x9/AP20149804255157.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -469,6 +515,17 @@
   },
   {
    "cat": "world",
+   "headline": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+   "summary": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+   "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 22, 8:18 PM ET",
+   "publishedAt": "2026-12-23T01:18:57.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
    "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
@@ -479,61 +536,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Live: Russian ballistic missiles strike Kyiv and Zaporizhzhia ahead of holiday ceasefires",
-   "summary": "Russian attacks killed nine people in southeastern Ukraine on Tuesday, while ballistic missiles struck Kyiv, damaging homes, a school and critical infrastructure. The strikes came two days before a series of holiday…",
-   "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires",
-   "source": "France 24",
-   "time": "Dec 22, 7:52 PM ET",
-   "publishedAt": "2026-12-23T00:52:58.000Z",
-   "image": "https://s.france24.com/media/display/f99248fa-fe5c-11f1-997e-93f4f5b28d02/w:1024/p:16x9/AP26356687086887.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
+   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
+   "source": "CNBC",
+   "time": "Dec 23, 1:00 AM ET",
+   "publishedAt": "2026-12-23T06:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
-   "summary": "President Donald Trump said Tuesday that Washington and Israel were not planning fresh military action against Iran, despite calls from former Israeli leader Benjamin Netanyahu for renewed strikes. Trump met new Prime…",
-   "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot",
-   "source": "France 24",
-   "time": "Dec 22, 7:39 PM ET",
-   "publishedAt": "2026-12-23T00:39:40.000Z",
-   "image": "https://s.france24.com/media/display/f181e36e-fe66-11f1-aa92-b345180e84f4/w:1024/p:16x9/2026-12-22T235039Z-1011396431-HP1EMCM1U8D15-RTRMADP-3-USA-TRUMP.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "What we know about MERS as Chinese officials report 3 confirmed cases",
-   "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials. Dr. Jon LaPook has more on the coronavirus…",
-   "url": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
-   "source": "CBS News",
-   "time": "Dec 22, 7:27 PM ET",
-   "publishedAt": "2026-12-23T00:27:29.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/23/8a5c1d6f-f873-4523-95da-e574a990ffda/thumbnail/1200x630/aa3724b6c7ce853cf394528813bfaac0/cbsn-fusion-what-we-know-mers-chinese-officials-report-3-confirmed-cases-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
-   "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 5:17 PM ET",
-   "publishedAt": "2026-12-22T22:17:03.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-   "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-   "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 4:32 PM ET",
-   "publishedAt": "2026-12-22T21:32:03.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ced0/live/b602eb20-fe1c-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "cat": "money",
+   "headline": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
+   "summary": "ASA Asset Management's Ralph Davidson sees opportunities in media stocks benefiting indirectly from AI, while cautioning that the S&P 500's recovery needs confirmation.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 12:18 AM ET",
+   "publishedAt": "2026-12-23T05:18:45.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2295800057_979b0c0a2b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -556,50 +578,6 @@
    "publishedAt": "2026-12-23T04:45:19.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108410314-1792006490122-gettyimages-2297502760-boivin-photoill261001_npTPF.jpeg?v=1792024446&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff, All Eyes On Inflation Data — SPCX, AGLT, KODK, COHR, KBH In Focus",
-   "summary": "Technology and semiconductor stocks fell on Tuesday following the passage of legislation aimed at tightening restrictions on exports of advanced AI chips and semiconductor manufacturing equipment to China.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/stock-market-futures-chip-selloff-pce-inflation-spcx-nvda-kodk-cohr/cNdKBoTRaIp?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 11:34 PM ET",
-   "publishedAt": "2026-12-23T04:34:31.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2305959490_f695ea03fe.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Moderna Stock’s 745% Surge Beats Tesla’s Historic 2020 Rally — Here’s How One Strategist Is Playing MRNA Into 2027",
-   "summary": "Moderna stock’s 745% rally in 2026 has beaten Tesla’s historic record of 743% in 2020.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/moderna-stock-s-745-surge-beats-tesla-s-historic-2020-rally-here-s-how-one-strategist-is-playing-mrna-into-2027/cNdK7WaRaIV?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 10:46 PM ET",
-   "publishedAt": "2026-12-23T03:46:42.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_mrna_100157676a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "My 10 Top Stocks to Buy in 2027",
-   "summary": "A mix of AI, value, growth, and dividend stocks should serve you well next year.",
-   "url": "https://www.fool.com/investing/2026/12/22/my-10-top-stocks-to-buy-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 9:20 PM ET",
-   "publishedAt": "2026-12-23T02:20:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2b939634bdc194883e6c243248c53d2b03cf89a8-2000x1200.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Tom Lee Sees S&P 500 Surging 15% To Record Highs By May 2027 — Says Investors Waiting For Another Buy Signal Is A ‘Huge Mistake’",
-   "summary": "Missing the 10 best trading days each year since 2017 would have turned a 14% annual gain into a 10% loss, according to Lee.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 22, 9:14 PM ET",
-   "publishedAt": "2026-12-23T02:14:14.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_tom_lee_2e6e7efafb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -658,25 +636,36 @@
   },
   {
    "cat": "money",
-   "headline": "Cramer's lightning round: Buy IBM",
-   "summary": "\"Mad Money\" host Jim Cramer rings the lightning round bell, which means he's giving his answers to callers' stock questions at rapid speed.",
-   "url": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
-   "source": "CNBC",
-   "time": "Dec 22, 6:55 PM ET",
-   "publishedAt": "2026-12-22T23:55:01.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108437537-1792505935354-gettyimages-2285488530-US_STOCKS.jpeg?v=1792505956&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "headline": "Nvidia’s $300 billion day meets a 331-0 vote — and a $150 billion dip",
+   "summary": "Nvidia is riding a Lutnick-Congress rollercoaster.",
+   "url": "https://fortune.com/2026/12/22/nvidias-300-billion-day-meets-a-331-0-vote-and-a-156-billion-dip-tech-chips-geopolitics-china/",
+   "source": "Fortune",
+   "time": "Dec 22, 4:45 PM ET",
+   "publishedAt": "2026-12-22T21:45:01.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2292606369-e1797975181936.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "36 Cool Products That Will Make Your Friends Ask, “Where On Earth Did You Get That?”",
-   "summary": "You're about to be giving out links to this glitter mascara and monochrome coloring book right and left.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cool-products-friends-ask",
-   "source": "BuzzFeed",
-   "time": "Dec 23, 12:01 AM ET",
-   "publishedAt": "2026-12-23T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/01/21/thumb/g_uhheWxi.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "cat": "money",
+   "headline": "Brace yourself—2027 is likely to be weird",
+   "summary": "AI-powered cyberattacks will continue, AI will accelerate biology, federal AI regulation is coming, and things could get very strange.",
+   "url": "https://fortune.com/2026/12/22/brace-yourself2027-is-likely-to-be-weird/",
+   "source": "Fortune",
+   "time": "Dec 22, 2:58 PM ET",
+   "publishedAt": "2026-12-22T19:58:42.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305773210.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Realtor.com scored 43 luxury housing markets. Naples won, Boise was No. 2, and Miami came in fifth",
+   "summary": "Realtor.com's year-end ranking rewards space, stability, and value, not just sky-high prices.",
+   "url": "https://fortune.com/2026/12/22/what-are-the-top-luxury-housing-markets-boise-miami-minneapolis-los-angeles-realtor-com-report-2026/",
+   "source": "Fortune",
+   "time": "Dec 22, 1:41 PM ET",
+   "publishedAt": "2026-12-22T18:41:53.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-112878145-e1797961968270.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "viral",
@@ -699,39 +688,6 @@
    "publishedAt": "2026-12-23T05:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/0085Y78b8Zf08u4e38co1J7/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "People Are Confessing The Secrets That Would Absolutely Wreck Lives If Anyone Found Out, And I Can't Stop Reading",
-   "summary": "\"My grandmother admitted this to me on her deathbed.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hannahmarder/43-secrets-that-would-ruin-lives",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 11:31 PM ET",
-   "publishedAt": "2026-12-23T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/7Sncq577w.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Just 27 Pairs Of Shoes From DSW You Will Definitely Want To Peruse",
-   "summary": "A pair of trendy Dr. Martens Mary Janes? I'll take 14 of 'em.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/adrianachavez/pairs-of-shoes-from-dsw-you-will-definitely-want-to",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 11:31 PM ET",
-   "publishedAt": "2026-12-23T04:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/20/thumb/wt7ZK5o3_.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Do Your Holiday Shopping Habits Reveal That Santa Is Coming Down Your Chimney, Or Is Krampus Lurking At Your Door?",
-   "summary": "They're making their lists and checking them twice!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/visionaryangel53/shop-for-christmas-and-discover-whether-santa-or-krampus-is-",
-   "source": "BuzzFeed",
-   "time": "Dec 22, 11:21 PM ET",
-   "publishedAt": "2026-12-23T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/21/thumb/LHgavAZ92.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -798,6 +754,50 @@
    "publishedAt": "2026-12-22T23:15:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-22T161216.321.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Roblox YouTuber “deeply unsettled” by creator accused of copying her looks and videos",
+   "summary": "Roblox YouTuber AshleyBunni has spoken out after side-by-side images accused fellow creator Royale Dior of copying her videos and looks.",
+   "url": "https://www.dexerto.com/youtube/roblox-youtuber-deeply-unsettled-by-creator-accused-of-copying-her-looks-and-videos-3438925/",
+   "source": "Dexerto",
+   "time": "Dec 22, 4:30 PM ET",
+   "publishedAt": "2026-12-22T21:30:20.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/Ashleybunni-Royale-Dior-copycat-allegations-1.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "School employee jailed for 18 months after killing 55 hamsters in ‘crush’ videos",
+   "summary": "A man has been sentenced to 18 months for arranging the deaths of 55 hamsters as part of a disturbing video business that earned him $62,000.",
+   "url": "https://www.dexerto.com/entertainment/school-employee-jailed-for-18-months-after-killing-55-hamsters-in-crush-videos-3438923/",
+   "source": "Dexerto",
+   "time": "Dec 22, 4:23 PM ET",
+   "publishedAt": "2026-12-22T21:23:47.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/hamster-crushing-creator-prison.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "McDonald’s reportedly testing late-night hours with “simplified” menu",
+   "summary": "McDonald’s is reportedly preparing to test a new late-night strategy in the US that would see select restaurants operate with a simplified menu.",
+   "url": "https://www.dexerto.com/food/mcdonalds-reportedly-testing-late-night-hours-with-simplified-menu-3438914/",
+   "source": "Dexerto",
+   "time": "Dec 22, 3:45 PM ET",
+   "publishedAt": "2026-12-22T20:45:18.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/10/mcdonalds.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Man fined $160 after neighbors call police over his 5am alarm clock",
+   "summary": "An Austrian man has been fined $160 for having an alarm clock so loud that his neighbors called the police, and he could even spend two days behind bars.",
+   "url": "https://www.dexerto.com/entertainment/man-fined-160-after-neighbors-call-police-over-his-5am-alarm-clock-3438915/",
+   "source": "Dexerto",
+   "time": "Dec 22, 3:44 PM ET",
+   "publishedAt": "2026-12-22T20:44:06.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/alarm-clock-fine.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -886,6 +886,17 @@
    "publishedAt": "2026-12-21T09:37:20.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/20/lebron-james.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Clint Eastwood Was the Last of the Hollywood Demigods",
+   "summary": "He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did…",
+   "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
+   "source": "Variety",
+   "time": "Dec 23, 12:53 AM ET",
+   "publishedAt": "2026-12-23T05:53:27.000Z",
+   "image": "https://variety.com/wp-content/uploads/2021/09/Clint-Eastwood-The-Good-The-Bad-and-The-Ugly.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -989,7 +1000,7 @@
   },
   {
    "cat": "movies",
-   "headline": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+   "headline": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Hilary Swank and More Praise ‘One of the Greatest Stars of All Time’",
    "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he “ever set foot in America, I…",
    "url": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
    "source": "Variety",
@@ -1000,24 +1011,13 @@
   },
   {
    "cat": "movies",
-   "headline": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Morgan Freeman, Arnold Schwarzenegger, Robert Patrick & More",
+   "headline": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
    "summary": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood…",
    "url": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
    "source": "Deadline",
    "time": "Dec 22, 9:50 PM ET",
    "publishedAt": "2026-12-23T02:50:33.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Daniel Radcliffe Shuts Down ‘Harry Potter’ Return In ‘Cursed Child’: “I Just Don’t Have The Desire”",
-   "summary": "Daniel Radcliffe doesn’t “have the desire” to reprise his role as Harry Potter in Harry Potter and the Cursed Child, unlike some of his co-stars. The question came up as his former co-stars, Rupert Grint and Tom…",
-   "url": "https://deadline.com/2026/12/daniel-radcliffe-harry-potter-return-cursed-child-1237257044/",
-   "source": "Deadline",
-   "time": "Dec 22, 9:18 PM ET",
-   "publishedAt": "2026-12-23T02:18:47.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/daniel-radcliffe-harry-potter.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
@@ -1287,13 +1287,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Player grades: Thunder go through motions in 127-117 loss to Isaiah Joe, Pistons",
-   "summary": "Player grades for the Oklahoma City Thunder's 127-117 loss to the Detroit Pistons.",
-   "url": "https://sports.yahoo.com/nba/articles/player-grades-thunder-motions-127-052348980.html",
+   "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
+   "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
+   "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 12:23 AM ET",
-   "publishedAt": "2026-12-23T05:23:48.000Z",
-   "image": "https://media.zenfs.com/en/thunder_wire_usa_today_sports_articles_686/e0e96f1fd70060a8594b94963f271de1.jpg",
+   "time": "Dec 23, 1:01 AM ET",
+   "publishedAt": "2026-12-23T06:01:21.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "The Browns are entering the final sprint to the finish line: 10 Tuesday Takes",
+   "summary": "At 8-6, the Browns control their playoff destiny with three games left despite a rough loss to the Giants.",
+   "url": "https://sports.yahoo.com/nfl/articles/browns-entering-final-sprint-finish-100114029.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 1:01 AM ET",
+   "publishedAt": "2026-12-23T06:01:20.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "How to Watch UConn vs. Villanova: Channel, Live Stream & Start Time for Women's College Basketball Game",
+   "summary": "Here is everything you need to know about UConn vs. Villanova, including TV and streaming options for the game.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-uconn-vs-villanova-channel-060001340.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 1:00 AM ET",
+   "publishedAt": "2026-12-23T06:00:01.000Z",
+   "image": "https://media.zenfs.com/en/nesn_articles_905/3be91a705f90558b21f6a9b6571d8b30",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "OTD (23/12/1899): Bobby Hogg’s Festive Hat-Trick Sinks Newcastle",
+   "summary": "Sunderland headed to St James’ Park just before Christmas 1899 and came away with a memorable derby victory. But who was the man behind the festive hat-trick?",
+   "url": "https://sports.yahoo.com/college-football/articles/otd-23-12-1899-bobby-060000135.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 1:00 AM ET",
+   "publishedAt": "2026-12-23T06:00:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/7a07848eee46ee025c6972cc843877ca.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Every Premier League club’s top priority in January transfer window",
+   "summary": "The January transfer window is around the corner with many sides having glaring issues to solve",
+   "url": "https://sports.yahoo.com/soccer/articles/every-premier-league-club-top-060000781.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 1:00 AM ET",
+   "publishedAt": "2026-12-23T06:00:00.000Z",
+   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/38aee70bbc6bab0f593895ed1edcf4a4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1306,50 +1350,6 @@
    "publishedAt": "2026-12-23T05:19:24.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Washington tops ASU in 50th Independence Bowl",
-   "summary": "Washington is ignited by two special plays to vault past Arizona State in the 50th Independence Bowl.",
-   "url": "https://sports.yahoo.com/college-football/articles/washington-tops-asu-50th-independence-051544524.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 12:15 AM ET",
-   "publishedAt": "2026-12-23T05:15:44.000Z",
-   "image": "https://media.zenfs.com/en/shreveport-times-the-times/4e304f9a207b1e99e68c521632ab0ec0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
-   "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
-   "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 12:10 AM ET",
-   "publishedAt": "2026-12-23T05:10:36.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "The Browns are entering the final sprint to the finish line: 10 Tuesday Takes",
-   "summary": "At 8-6, the Browns control their playoff destiny with three games left despite a rough loss to the Giants.",
-   "url": "https://sports.yahoo.com/nfl/articles/browns-entering-final-sprint-finish-100114029.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 12:10 AM ET",
-   "publishedAt": "2026-12-23T05:10:35.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Geyse Ferreira stars as Club América clinches back-to-back Mexican women's soccer titles",
-   "summary": "MEXICO CITY (AP) — Former Manchester United striker Geyse Ferreira scored a goal and assisted on another Tuesday to help Club América draw 3-3 with Monterrey and win back-to-back soccer titles in the Mexican league in…",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/geyse-ferreira-stars-club-am-051027814.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 12:10 AM ET",
-   "publishedAt": "2026-12-23T05:10:27.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/81d058e01e86eea8fc4443a97c8e12222e945e1b07ec0f0bf978294c292bfd72/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fbb09d3e219204c46e919b096b15e7d5b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1442,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,006",
-   "change": "+4.16%",
+   "value": "$47,081",
+   "change": "+5.17%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,517",
-   "change": "+3.08%",
+   "value": "$1,520",
+   "change": "+4.09%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,602.50",
-   "change": "−0.13%",
+   "value": "$3,607.30",
+   "change": "−0.00%",
    "dir": "down",
    "note": "Dec 23"
   }
  ],
  "ticker": [
+  "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
   "Clint Eastwood, legendary actor and director, dies at 96",
   "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
   "SpaceX makes history with first-ever Starship double catch",
+  "U.S. ramps up military activity near Cuba amid tensions with Havana",
   "‘Jackass’ star Bam Margera arrested outside Ocala Circle K gas station",
   "Justin Timberlake Insists He Doesn't Need Professional Help After DUI Arrest",
-  "Trump says 'no immediate plan' for new strikes on Iran after meeting Eisenkot",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-  "Japan’s megabanks are betting billions on India’s credit boom",
-  "US says all Somali refugees must leave by February 15 or face deportation",
-  "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-  "UK man filmed threatening to ‘go to mosque and kill’"
+  "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
+  "Mistletoe claims world record for its super-sized genome",
+  "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+  "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV"
  ]
 }
