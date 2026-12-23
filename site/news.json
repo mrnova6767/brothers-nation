@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23T06:14:20.808Z",
+ "updated": "2026-12-23T07:18:04.366Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+   "summary": "Many papers still focus on Joanne Young's case, while others reflect on Winter Solstice celebrations.",
+   "url": "https://www.bbc.co.uk/news/articles/crd66qx9q6w3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 1:49 AM ET",
+   "publishedAt": "2026-12-23T06:49:31.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5b81/live/ac614c20-fe5c-11f1-b3a8-a1d1a335625f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
@@ -44,17 +55,6 @@
    "publishedAt": "2026-12-23T05:11:32.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/clint-eastwood-morgan-freeman.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "'He was Hollywood': Showbiz mourns Clint Eastwood after his death at 96",
-   "summary": "Peers remember Eastwood's prolific career spanning seven decades – and his friendship behind the scenes.",
-   "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 11:51 PM ET",
-   "publishedAt": "2026-12-23T04:51:32.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e614/live/dc588ea0-fe86-11f1-886c-c5c2626c636f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -404,58 +404,80 @@
   },
   {
    "cat": "world",
-   "headline": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
-   "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-   "source": "NPR",
-   "time": "Dec 23, 1:11 AM ET",
-   "publishedAt": "2026-12-23T06:11:14.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "headline": "US military kills two people in strike on alleged drug boat in Caribbean",
+   "summary": "Rights groups say US's continued campaign of striking alleged drug trafficking boats amounts to extrajudicial killing.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 1:49 AM ET",
+   "publishedAt": "2026-12-23T06:49:52.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/screengrab-1798005352.png?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Mexican fisherman says SpaceX is hurting his catch",
+   "summary": "A Mexican fisherman says repeated SpaceX rocket launches across the border in Texas are scaring away fish.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 1:43 AM ET",
+   "publishedAt": "2026-12-23T06:43:04.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798008107.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+   "summary": "Stan, a 35-year-old National Guard soldier, returns to bartending at Kyiv's techno festivals when on leave from the front line. A former psychology student, he says rave culture offers a sense of community and helps…",
+   "url": "https://www.france24.com/en/europe/20261223-music-explosions-kill-ukrainian-soldier-front-line-bartending-kyiv-raves",
+   "source": "France 24",
+   "time": "Dec 23, 1:21 AM ET",
+   "publishedAt": "2026-12-23T06:21:32.000Z",
+   "image": "https://s.france24.com/media/display/17f4dd2a-f1ac-11f1-a2dd-bb901a9e300d/w:1024/p:16x9/C9200T01-2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+   "summary": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
+   "url": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+   "source": "France 24",
+   "time": "Dec 23, 1:18 AM ET",
+   "publishedAt": "2026-12-23T06:18:28.000Z",
+   "image": "https://s.france24.com/media/display/7558f6b6-fe6f-11f1-9f02-216aed18483f/w:1024/p:16x9/maradona-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Syria wants Assad regime to face justice, but returns from Russia unlikely",
+   "summary": "Bashar al-Assad is living an isolated life in Russia, but his extradition is still a longshot, analysts say.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 1:18 AM ET",
+   "publishedAt": "2026-12-23T06:18:09.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20241225__36RF84L__v2__HighRes__SyriaConflict-1765092018.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 1:15 AM ET",
+   "publishedAt": "2026-12-23T06:15:28.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
   {
    "cat": "world",
-   "headline": "Germany arrests 2 Latvians over alleged arson plot against drone parts firm",
-   "summary": "Police say the men hid materials for Molotov cocktails near the company, which makes components used in Ukraine.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/germany-arrests-2-latvians-over-alleged-arson-plot-against-drone-parts-firm?traffic_source=rss",
+   "headline": "Why ancient Greece and Rome still matter to the European far right",
+   "summary": "Nazism and fascism evoked their own versions of the ancient past for their agendas – a strategy employed today.",
+   "url": "https://www.aljazeera.com/features/2026/12/23/why-ancient-greece-and-rome-still-matter-to-the-european-far-right?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 23, 12:14 AM ET",
-   "publishedAt": "2026-12-23T05:14:58.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b559614-1798002070.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "US says all Somali refugees must leave by February 15 or face deportation",
-   "summary": "Over 4,000 legally admitted Somali refugees face February deadline to self-deport or risk immediate removal, DHS warns.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-says-all-somali-refugees-must-leave-by-february-15-or-face-deportation?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 11:54 PM ET",
-   "publishedAt": "2026-12-23T04:54:18.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26283758743869-1798000135.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "UK man filmed threatening to ‘go to mosque and kill’",
-   "summary": "UK police have arrested a 41-year-old man after he was filmed threatening to ‘go to a mosque and kill as many as I can’.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/uk-man-filmed-threatening-to-go-to-mosque-and?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 11:38 PM ET",
-   "publishedAt": "2026-12-23T04:38:18.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000685.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Clint Eastwood dead at 96",
-   "summary": "Clint Eastwood, the Hollywood actor and Oscar-winning director has died at 96.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 22, 11:34 PM ET",
-   "publishedAt": "2026-12-23T04:34:14.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798000410.jpg?resize=1893%2C1080&quality=80",
+   "time": "Dec 23, 1:14 AM ET",
+   "publishedAt": "2026-12-23T06:14:47.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b2b06d9f3-1797981914.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -482,6 +504,17 @@
   },
   {
    "cat": "world",
+   "headline": "Clint Eastwood, a compassionate conservative who ditched Trump",
+   "summary": "Clint Eastwood made his name by playing taciturn tough guys but the legendary actor and director, who died Tuesday at 96, was also famous for delivering one of the most rambling political endorsements in showbiz history.",
+   "url": "https://www.france24.com/en/culture/20261223-eastwood-compassionate-conservative-who-ditched-trump",
+   "source": "France 24",
+   "time": "Dec 22, 9:41 PM ET",
+   "publishedAt": "2026-12-23T02:41:34.000Z",
+   "image": "https://s.france24.com/media/display/5e242924-fe7a-11f1-895e-c96e65c7c051/w:1024/p:16x9/dee466f4fa695eac3d3985c17c71e7b767e5b656.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "US forces conduct military exercises near Cuba as pressure mounts on Havana",
    "summary": "The US military said Tuesday it was conducting maritime and amphibious exercises near Cuba, as President Donald Trump escalates pressure on the island's communist government and refuses to rule out regime change. Cuban…",
    "url": "https://www.france24.com/en/americas/20261223-us-forces-conduct-military-exercises-near-cuba-as-pressure-mounts-on-havana",
@@ -489,28 +522,6 @@
    "time": "Dec 22, 9:22 PM ET",
    "publishedAt": "2026-12-23T02:22:24.000Z",
    "image": "https://s.france24.com/media/display/438e3526-fe72-11f1-a31a-dda51d11c6f2/w:1024/p:16x9/AP26301648763243.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Hollywood star and Oscar-winning director Clint Eastwood dies at 96",
-   "summary": "Hollywood legend Clint Eastwood, whose career spanned more than seven decades, died on Tuesday at the age of 96. The actor and director, celebrated for iconic roles in \"Dirty Harry\" and acclaimed films including…",
-   "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96",
-   "source": "France 24",
-   "time": "Dec 22, 9:09 PM ET",
-   "publishedAt": "2026-12-23T02:09:37.000Z",
-   "image": "https://s.france24.com/media/display/1d88bda0-fe73-11f1-81e9-93f4f5b28d02/w:1024/p:16x9/AP20149804255157.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Senegal secures $2 billion IMF loan as debt restructuring looms",
-   "summary": "On Monday, Senegal secured a $2 billion IMF rescue programme as it confronts a debt crisis fuelled by years of undisclosed borrowing. The West African nation must now negotiate $6.55 billion in creditor relief to help…",
-   "url": "https://www.france24.com/en/africa/20261223-senegal-secures-2-billion-imf-loan-as-debt-restructuring-looms",
-   "source": "France 24",
-   "time": "Dec 22, 8:54 PM ET",
-   "publishedAt": "2026-12-23T01:54:07.000Z",
-   "image": "https://s.france24.com/media/display/8a2c52d4-fe4e-11f1-afdf-c96e65c7c051/w:1024/p:16x9/1869f64c43500a73a3b402c2784a3557b4c0c2e6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -525,15 +536,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 22, 8:08 PM ET",
-   "publishedAt": "2026-12-23T01:08:35.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+   "summary": "Cramer prefers Micron over cheaper SanDisk, citing its HBM business and long-term supply agreements.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 1:17 AM ET",
+   "publishedAt": "2026-12-23T06:17:25.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2251310812_298ead049b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Wall Street Is Betting On A Big 2027 For Stocks – Mike McGlone Says Bitcoin Is Sending A Warning",
+   "summary": "Morgan Stanley sees strong earnings lifting the S&P 500 next year, but Bloomberg’s McGlone thinks high bond yields could pull stocks down with Bitcoin.",
+   "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/wall-street-is-betting-on-stocks-rally-2027-mike-bitcoin-is-sending-a-warning/cNdKQ42RaIw?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 1:07 AM ET",
+   "publishedAt": "2026-12-23T06:07:31.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_1231054321_1c3ebcf314.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -545,17 +567,6 @@
    "publishedAt": "2026-12-23T06:00:01.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV",
-   "summary": "ASA Asset Management's Ralph Davidson sees opportunities in media stocks benefiting indirectly from AI, while cautioning that the S&P 500's recovery needs confirmation.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-rebound-media-entertainment-stocks-ai-opportunity-2027-themes/cNdKavrRaIr?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 12:18 AM ET",
-   "publishedAt": "2026-12-23T05:18:45.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2295800057_979b0c0a2b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -654,17 +665,6 @@
    "time": "Dec 22, 2:58 PM ET",
    "publishedAt": "2026-12-22T19:58:42.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305773210.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Realtor.com scored 43 luxury housing markets. Naples won, Boise was No. 2, and Miami came in fifth",
-   "summary": "Realtor.com's year-end ranking rewards space, stability, and value, not just sky-high prices.",
-   "url": "https://fortune.com/2026/12/22/what-are-the-top-luxury-housing-markets-boise-miami-minneapolis-los-angeles-realtor-com-report-2026/",
-   "source": "Fortune",
-   "time": "Dec 22, 1:41 PM ET",
-   "publishedAt": "2026-12-22T18:41:53.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-112878145-e1797961968270.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -889,6 +889,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Donald Trump Pays Tribute to Clint Eastwood By Resharing His Infamous Empty Chair Speech",
+   "summary": "Donald Trump is remembering Clint Eastwood, the Hollywood icon who died Dec. 22 at 96 years old, albeit not in the traditional way. The U.S. president took to his Truth Social page Tuesday night to share a clip of…",
+   "url": "https://variety.com/2026/film/news/donald-trump-clint-eastwood-death-1236983393/",
+   "source": "Variety",
+   "time": "Dec 23, 1:34 AM ET",
+   "publishedAt": "2026-12-23T06:34:32.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-U.S.-Hosts-The-G20-Leaders-Summit-In-Doral-Florida-CinemaCon-2015-CinemaCon-And-Warner-Bros.-Pictures-Present-The-Legend-Of-Cinema-Luncheon-A-Salute-To-Clint-Eastwood-1000.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Clint Eastwood Was the Last of the Hollywood Demigods",
    "summary": "He was a movie star and an icon, a hero and an antihero. He was a director, a mythmaker, a Hollywood player and a ruthlessly independent outsider. He arrived just as the studio system was fading, yet he probably did…",
    "url": "https://variety.com/2026/film/columns/clint-eastwood-dead-tribute-director-hollywood-demigods-1236983446/",
@@ -901,7 +912,7 @@
   {
    "cat": "movies",
    "headline": "Clint Eastwood Appreciation: Why His Final Film Was One Of His Best",
-   "summary": "It was just a little over two years, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
+   "summary": "It was just a little over two years ago, on October 28, 2024, when I wrote the following headline for my Deadline review of Clint Eastwood’s latest directorial achievement, Juror #2: “If This Riveting Courtroom Drama…",
    "url": "https://deadline.com/2026/12/clint-eastwood-appreciation-his-final-film-one-of-his-best-1237257133/",
    "source": "Deadline",
    "time": "Dec 23, 12:19 AM ET",
@@ -1008,17 +1019,6 @@
    "publishedAt": "2026-12-23T02:56:45.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/11/Clint-Eastwood-The-Good-The-Bad-and-the-Ugly.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Hollywood Mourns Clint Eastwood: Tributes From Steven Spielberg, Hilary Swank, Morgan Freeman, Arnold Schwarzenegger & More",
-   "summary": "Hollywood has lost one of its shining stars with the news of Clint Eastwood’s death at 96. “It is with deepest sorrow that today we announce the death of Clint Eastwood of natural causes at age 96,” a rep for Eastwood…",
-   "url": "https://deadline.com/2026/12/hollywood-reactions-clint-eastwood-dead-tributes-1237257090/",
-   "source": "Deadline",
-   "time": "Dec 22, 9:50 PM ET",
-   "publishedAt": "2026-12-23T02:50:33.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/clint-eastwood.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1287,12 +1287,45 @@
   },
   {
    "cat": "sports",
+   "headline": "Joan Laporta visits injured Barcelona star in hospital following nose fracture",
+   "summary": "Barcelona president Joan Laporta personally checked on Joan Garcia after the goalkeeper suffered a fractured nose during the 3-0 victory over Real Sociedad, according to Mundo Deportivo.The visit was ...",
+   "url": "https://sports.yahoo.com/soccer/articles/joan-laporta-visits-injured-barcelona-071000212.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 2:10 AM ET",
+   "publishedAt": "2026-12-23T07:10:00.000Z",
+   "image": "https://media.zenfs.com/en/barca_universal_articles_732/8e12a70b84f2405368f2333ff8552ce4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jake Peacock Re-Signs With ONE Championship",
+   "summary": "After rattling off four consecutive stoppage wins, the Canadian-British knockout artist returns to the global stage.",
+   "url": "https://sports.yahoo.com/mma/articles/jake-peacock-signs-one-championship-070159689.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 2:01 AM ET",
+   "publishedAt": "2026-12-23T07:01:59.000Z",
+   "image": "https://media.zenfs.com/en/one_championship_articles_385/ba761180f6e3719b584567b7d3a7cc49.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jaguars make expected injury move after losing another offensive lineman",
+   "summary": "The Jacksonville Jaguars recently made franchise history by recording back-to-back seasons with at least 10 victories for the first time since 1997-99 after defeating the Houston Texans. However, amid the celebrations…",
+   "url": "https://sports.yahoo.com/nfl/articles/jaguars-expected-injury-move-losing-070123158.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 2:01 AM ET",
+   "publishedAt": "2026-12-23T07:01:23.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/7af590e42788970214af43b5ccf8e74c.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
    "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
    "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 1:01 AM ET",
-   "publishedAt": "2026-12-23T06:01:21.000Z",
+   "time": "Dec 23, 2:01 AM ET",
+   "publishedAt": "2026-12-23T07:01:03.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
@@ -1302,42 +1335,9 @@
    "summary": "At 8-6, the Browns control their playoff destiny with three games left despite a rough loss to the Giants.",
    "url": "https://sports.yahoo.com/nfl/articles/browns-entering-final-sprint-finish-100114029.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 1:01 AM ET",
-   "publishedAt": "2026-12-23T06:01:20.000Z",
+   "time": "Dec 23, 2:00 AM ET",
+   "publishedAt": "2026-12-23T07:00:59.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How to Watch UConn vs. Villanova: Channel, Live Stream & Start Time for Women's College Basketball Game",
-   "summary": "Here is everything you need to know about UConn vs. Villanova, including TV and streaming options for the game.",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-uconn-vs-villanova-channel-060001340.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 1:00 AM ET",
-   "publishedAt": "2026-12-23T06:00:01.000Z",
-   "image": "https://media.zenfs.com/en/nesn_articles_905/3be91a705f90558b21f6a9b6571d8b30",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "OTD (23/12/1899): Bobby Hogg’s Festive Hat-Trick Sinks Newcastle",
-   "summary": "Sunderland headed to St James’ Park just before Christmas 1899 and came away with a memorable derby victory. But who was the man behind the festive hat-trick?",
-   "url": "https://sports.yahoo.com/college-football/articles/otd-23-12-1899-bobby-060000135.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 1:00 AM ET",
-   "publishedAt": "2026-12-23T06:00:00.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/7a07848eee46ee025c6972cc843877ca.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Every Premier League club’s top priority in January transfer window",
-   "summary": "The January transfer window is around the corner with many sides having glaring issues to solve",
-   "url": "https://sports.yahoo.com/soccer/articles/every-premier-league-club-top-060000781.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 1:00 AM ET",
-   "publishedAt": "2026-12-23T06:00:00.000Z",
-   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/38aee70bbc6bab0f593895ed1edcf4a4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1442,28 +1442,28 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,081",
-   "change": "+5.17%",
+   "value": "$47,319",
+   "change": "+5.70%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,520",
-   "change": "+4.09%",
+   "value": "$1,522",
+   "change": "+5.05%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,607.30",
-   "change": "−0.00%",
-   "dir": "down",
+   "value": "$3,610.50",
+   "change": "+0.09%",
+   "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
-  "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+  "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "Clint Eastwood, legendary actor and director, dies at 96",
   "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
   "SpaceX makes history with first-ever Starship double catch",
@@ -1471,9 +1471,9 @@
   "‘Jackass’ star Bam Margera arrested outside Ocala Circle K gas station",
   "Justin Timberlake Insists He Doesn't Need Professional Help After DUI Arrest",
   "Trump confirms deal to sell Red Cross headquarters to his library",
-  "Trump's latest plans to revamp Washington could hinge on special New Year's Eve meeting",
-  "Mistletoe claims world record for its super-sized genome",
-  "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-  "S&P 500’s Rebound Is Not An All-Clear Signal Yet, But This Market Strategist Sees Opportunity In Media Stocks Like NFLX And LYV"
+  "US military kills two people in strike on alleged drug boat in Caribbean",
+  "The Papers: 'Is any woman safe?' and 'Solstice lights up Stonehenge'",
+  "‘Music heals; explosions kill’: Ukrainian soldier swaps front line for bartending at Kyiv raves",
+  "Argentina: Heavy sentences handed down in Diego Maradona death trial"
  ]
 }
