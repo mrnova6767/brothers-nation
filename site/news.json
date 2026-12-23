@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T10:37:45.857Z",
+ "updated": "2026-12-23T11:21:18.123Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
+   "summary": "Greg Gutfeld told Riley Gaines at AmericaFest that parents hide how great raising kids is, saying single people without kids have been lied to.",
+   "url": "https://www.foxnews.com/media/greg-gutfeld-personal-becoming-dad-60-tells-childless-singles-youve-been-lied",
+   "source": "Fox News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:48.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/GREG-GUTFELD-FATHERHOOD-FOX-NEWS-1.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Mom called 'wolf in sheep's clothing' for burning husband, running him over as sons turn, daughters defend",
+   "summary": "Director Dani Sloane says Linda Stermer is a \"lightning rod\" in the Todd Stermer case, a Michigan murder that split five children into bitter camps.",
+   "url": "https://www.foxnews.com/us/mom-called-wolf-sheeps-clothing-burning-husband-running-him-over-sons-turn-daughters-defend",
+   "source": "Fox News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:27.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Linda-Stermer.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Eating like an Italian grandmother: Inside the Mediterranean diet trend known as 'Nonnamaxxing'",
+   "summary": "Experts say \"Nonnamaxxing\" home-cooked meals and healthy fats support heart health and lower stress as grandmothers like \"Nonna Gracie\" Geramita go viral.",
+   "url": "https://www.foxnews.com/food-drink/eating-like-italian-grandmother-inside-mediterranean-diet-trend-known-nonnamaxxing",
+   "source": "Fox News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:02.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/grandma-rolls-pasta.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Jolly and jacked: The protein-maxxing craze comes for holiday treats",
+   "summary": "Even Santa might be counting his macros this year.",
+   "url": "https://www.nbcnews.com/pop-culture/lifestyle/protein-maxxing-craze-holiday-treats-rcna615261",
+   "source": "NBC News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-stock-christmas-cookies-ch-1215-76d355.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Pet owners given more information on vet costs as reforms kick in",
+   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 5:39 AM ET",
+   "publishedAt": "2026-12-23T10:39:00.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
@@ -15,17 +70,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
-   "summary": "Philadelphia police are investigating at least seven meat and seafood truck thefts since September, involving more than $100,000 in stolen cargo.",
-   "url": "https://www.foxnews.com/us/wheres-beef-philadelphia-police-investigate-string-meat-truck-thefts",
-   "source": "Fox News",
-   "time": "Dec 23, 5:19 AM ET",
-   "publishedAt": "2026-12-23T10:19:14.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/screenshot-2026-12-21-at-5.04.06-pm.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Exceptionally mild weather could break Christmas temperature records",
    "summary": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
    "url": "https://www.bbc.co.uk/weather/articles/ck300l8rm0reo?at_medium=RSS&at_campaign=rss",
@@ -37,46 +81,24 @@
   },
   {
    "cat": "breaking",
-   "headline": "Midterm success gives Democrats only one big obstacle to fix pricey power bills",
-   "summary": "Pennsylvania Democrats split on permitting reform as the BAAJA aims to cut electricity costs, but a state climate push threatens to reverse the gains.",
-   "url": "https://www.foxnews.com/opinion/midterm-success-gives-democrats-one-big-obstacle-fix-pricey-power-bills",
-   "source": "Fox News",
-   "time": "Dec 23, 5:00 AM ET",
-   "publishedAt": "2026-12-23T10:00:41.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pennsylvania-energy-ai-natural-gas.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "headline": "Cole Palmer's mansion burgled during Chelsea match",
+   "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+   "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 5:14 AM ET",
+   "publishedAt": "2026-12-23T10:14:32.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a11d/live/d62229c0-fea8-11f1-9254-ef00a0bb8b1e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Social media acts like a funhouse mirror for Gen Z’s warped view of US economy",
-   "summary": "Gen Z's doubts about capitalism are shaped by social media algorithms that reward outrage, while inflation and record home prices fuel real anxiety.",
-   "url": "https://www.foxnews.com/opinion/social-media-acts-like-funhouse-mirror-gen-z-warped-view-us-economy",
-   "source": "Fox News",
-   "time": "Dec 23, 5:00 AM ET",
-   "publishedAt": "2026-12-23T10:00:24.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/07/1200/675/home-construction-workers-lifting-beams-getty.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "The U.S. is deporting detainees despite serious health risks",
-   "summary": "As the Trump administration has ramped up immigrant deportations, a KFF Health News investigation finds that officials are not caring for migrants before travel, putting them at risk of serious health complications in…",
-   "url": "https://www.cbsnews.com/news/ice-deportations-medical-care-investigation/",
-   "source": "CBS News",
-   "time": "Dec 23, 5:00 AM ET",
-   "publishedAt": "2026-12-23T10:00:18.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/67398a86-16e0-4501-9b3a-dd8ea89d7e1f/thumbnail/1200x630/66ea6524edc168544523a01c6d437559/zuraw-medical-limbo-3840x2560.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Before patients can get psychedelics, the DEA has to relax its regulations",
-   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
+   "headline": "Women are becoming grandmothers later. What that means for families",
+   "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
    "source": "NPR",
    "time": "Dec 23, 5:00 AM ET",
    "publishedAt": "2026-12-23T10:00:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3832x5109+0+0/resize/3832x5109!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2F47%2F69fe4b914e249d6c72234de4a0e7%2Fimg-5926.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
@@ -92,25 +114,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Women are becoming grandmothers later. What that means for families",
-   "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive childcare.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6060467/women-grandmothers-older-families-childcare",
+   "headline": "Before patients can get psychedelics, the DEA has to relax its regulations",
+   "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
+   "url": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule",
    "source": "NPR",
    "time": "Dec 23, 5:00 AM ET",
    "publishedAt": "2026-12-23T10:00:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3832x5109+0+0/resize/3832x5109!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F71%2F47%2F69fe4b914e249d6c72234de4a0e7%2Fimg-5926.jpg",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb0%2F24%2F7916ac214b89b0c171e17c3dca97%2Fgettyimages-2198739378.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Why new US chip controls will be all but impossible to enforce",
-   "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 4:57 AM ET",
-   "publishedAt": "2026-12-23T09:57:01.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d9c8/live/5b5268f0-feb1-11f1-9254-ef00a0bb8b1e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -124,16 +135,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-   "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
-   "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
-   "source": "CBS News",
-   "time": "Dec 23, 4:38 AM ET",
-   "publishedAt": "2026-12-23T09:38:46.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/8b050107-7547-4181-a481-bdc47e1a49a7/thumbnail/1200x630/cbbd57c5dafc4e548731d2c568776405/screenshot-2026-12-23-at-09-28-28.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "cat": "orlando",
+   "headline": "A look at the major Supreme Court cases to be decided in 2027",
+   "summary": "The Supreme Court cases that will be decided next year will have major implications for gun rights, immigration and more. Here's what’s at stake.",
+   "url": "https://www.wesh.com/article/supreme-court-cases-2027/74734866",
+   "source": "WESH 2",
+   "time": "Dec 23, 6:15 AM ET",
+   "publishedAt": "2026-12-23T11:15:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/969355cf-6f53-4ca9-98e5-5d96e46bfb95.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "50 Cent is pardoned by New York Gov. Hochul for old drug convictions",
+   "summary": "New York Gov. Kathy Hochul pardoned rapper and actor Curtis “50 Cent” Jackson for drug convictions from more than three decades ago.",
+   "url": "https://www.wesh.com/article/kathy-hochul-pardons-50-cent-drug-convictions/74779986",
+   "source": "WESH 2",
+   "time": "Dec 23, 6:08 AM ET",
+   "publishedAt": "2026-12-23T11:08:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/0fa2dc0f-181d-42df-88e8-5a1d2db83ffd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Severe storms, heavy rain possible in Central Florida ahead of Christmas",
+   "summary": "Warm, muggy air gives way to a severe storm threat in Central Florida on Thursday, with rain and possible thunderstorms in two rounds.",
+   "url": "https://www.wesh.com/article/central-florida-severe-storm-threat-before-christmas/74779798",
+   "source": "WESH 2",
+   "time": "Dec 23, 6:01 AM ET",
+   "publishedAt": "2026-12-23T11:01:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/b4d105b0-87cc-436e-855d-a809b3d512e2/3bfdc4dd-e1d4-400a-8499-2b240655eaa1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -167,18 +199,6 @@
    "publishedAt": "2026-12-23T09:26:08.000Z",
    "image": "https://www.wftv.com/resizer/v2/FMLK2JEPFJD2LE2SGES7WTXQ7U.png?auth=22c36b50df985feed48eed3b21112a5891adb7a427bee84c29f20bf3f6ac91e8&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Clint Eastwood, legendary actor and director, dies at 96",
-   "summary": "Clinton Eastwood, the actor-director, producer and composer, who rose to fame for his roles in “Rawhide” and “Dirty Harry,” died Tuesday. He was 96.",
-   "url": "https://www.wesh.com/article/clint-eastwood-dies-at-96/74776327",
-   "source": "WESH 2",
-   "time": "Dec 22, 11:58 PM ET",
-   "publishedAt": "2026-12-23T04:58:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/ec2cf9b9-788c-42e9-adb7-de6ef7060fd6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -249,26 +269,104 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "2026 StaffDNA Cure Bowl in Orlando raises money for cancer research",
-   "summary": "The Georgia Southern Eagles won Tuesday night's 12th Cure Bowl in Orlando, but the big winners are cancer survivors.",
-   "url": "https://www.wesh.com/article/2026-staffdna-cure-bowl-in-orlando-raises-money-for-cancer-research/74776863",
-   "source": "WESH 2",
-   "time": "Dec 22, 11:26 PM ET",
-   "publishedAt": "2026-12-23T04:26:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/2f5df6a0-8e96-4afa-b7f3-02930d5d7c1a/cc981af5-618f-423e-8103-cd15f0b14b3f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "cat": "politics",
+   "headline": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+   "summary": "New York City teachers' pension divestment push targets Israeli corporations as 419 delegates back advancing the UFT resolution before its defeat.",
+   "url": "https://www.foxnews.com/politics/anti-israel-campaigners-suffer-setback-major-union-blocks-pension-divestment-push-for-now",
+   "source": "Fox News",
+   "time": "Dec 23, 6:12 AM ET",
+   "publishedAt": "2026-12-23T11:12:20.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/931/523/israeli-flag-flutters-over-jerusalem.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Police seek to return gifts after accused porch pirate arrested in St. Cloud",
-   "summary": "St. Cloud police have arrested an accused porch pirate and are now trying to get the stolen gifts back to their rightful owners before the holidays are over.",
-   "url": "https://www.wesh.com/article/st-cloud-porch-pirate-arrested-stolen-gifts/74774070",
-   "source": "WESH 2",
-   "time": "Dec 22, 11:09 PM ET",
-   "publishedAt": "2026-12-23T04:09:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/12a6a817-0e91-4bf4-a48b-244176468f36.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "cat": "politics",
+   "headline": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+   "summary": "Senate Minority Leader Chuck Schumer D-N.Y. is retiring as Democrats demand new leadership, with Ted Cruz claiming a primary challenge would have crushed him.",
+   "url": "https://www.foxnews.com/politics/schumers-retirement-sparks-debate-over-aocs-influence-dems-acknowledge-appetite-change",
+   "source": "Fox News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:38.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/aoc-schumer-split-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+   "summary": "Ex-AFGE union boss Kimberly Goodwin was sentenced to 42 months in federal prison for wire fraud and money laundering after routing $1 million to herself.",
+   "url": "https://www.foxnews.com/politics/anti-trump-union-boss-sentenced-prison-stealing-nearly-1m-union-funds-bankroll-swanky-lifestyle",
+   "source": "Fox News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/AFGEDemonstrators.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "China's pursuit of Nvidia chips hid in plain sight, filings reveal",
+   "summary": "Chinese companies have inked deals in the past three years to buy half a billion dollars of Nvidia chips banned for unlicensed sale to China, a CBS News analysis has found.",
+   "url": "https://www.cbsnews.com/news/china-pursuit-nvidia-chips-corporate-filings-reveal/",
+   "source": "CBS News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:10.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/22/13b0ef89-85b1-471c-843a-6dc36ac64b04/thumbnail/1200x630/37a9c1f210875a2ed50a3a9004324a21/gettyimages-2244329701.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Vance faces hurdles to winning Rupert Murdoch media primary",
+   "summary": "Vice President Vance is taking hits from The Wall Street Journal and some hosts on Fox News over his criticism of GOP strategy in the midterms, raising questions about his ability to win the so-called Murdoch primary…",
+   "url": "https://thehill.com/homenews/administration/6297974-fox-wall-street-journal-vance/",
+   "source": "The Hill",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vancejd_113026gn04_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Democrats eye Iran war restrictions, $1.15 trillion top-line cuts in NDAA",
+   "summary": "House Democrats are looking to leave their imprint on the National Defense Authorization Act (NDAA) by reining in President Trump’s war with Iran and shaving off the $1.15 trillion top line once they take control of…",
+   "url": "https://thehill.com/policy/defense/6298355-trump-veto-threat-ndaa-cuts/",
+   "source": "The Hill",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/05/smithadam_051526gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump caught between Congress and China in high-stakes chip fight",
+   "summary": "President Trump’s decision on whether to sign the package of bills cracking down on the export of advanced computer chips to China could alter the course of U.S.-China relations, potentially escalating the fight for AI…",
+   "url": "https://thehill.com/homenews/administration/6298447-trump-chip-export-bill-china/",
+   "source": "The Hill",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Chips-AI_122326_Illo_CJ-GN-Adobe.png?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "The Memo: Trump's Red Cross deal finds few outside defenders",
+   "summary": "Revelations of a deal between President Trump’s administration and his library foundation for the sale of a historic Washington site occupied by the Red Cross has ignited a new furor. Democrats are lining up to…",
+   "url": "https://thehill.com/homenews/analysis/6298464-trump-administration-red-cross-deal/",
+   "source": "The Hill",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/redcross_dc_122226gn03_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "‘Lawfare’ is coming",
+   "summary": "‘Lawfare’ is coming lead image",
+   "url": "https://www.politico.com/video/2026/12/23/lawfare-is-coming-2261005",
+   "source": "Politico",
+   "time": "Dec 23, 5:45 AM ET",
+   "publishedAt": "2026-12-23T10:45:00.000Z",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/4485700d-6064-48b0-aaa3-ebbd602b7697/9113f080-2b75-4f56-bff5-738da310a5e7/1280x720/match/image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
   },
   {
    "cat": "politics",
@@ -280,17 +378,6 @@
    "publishedAt": "2026-12-23T10:08:24.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/1200/675/fbi-agents-doj-2025.png?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-   "summary": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
-   "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-   "source": "NPR",
-   "time": "Dec 23, 5:00 AM ET",
-   "publishedAt": "2026-12-23T10:00:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5351x3566+0+0/resize/5351x3566!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F31%2F99%2F62fb40544b95bb75865313469c58%2Fgettyimages-2296771994.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -315,93 +402,49 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Rep. Raskin puts MAGA insiders on notice ahead of Dem probes",
-   "summary": "As Democrats prepare to take control of Congress in January, the incoming House Judiciary Committee chairman is gearing up to investigate \"all forms of public corruption.\"",
-   "url": "https://www.cbsnews.com/news/jamie-raskin-letters-trump-insiders-preserve-evidence-corruption-investigations/",
-   "source": "CBS News",
-   "time": "Dec 23, 4:46 AM ET",
-   "publishedAt": "2026-12-23T09:46:16.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/2fb80980-8b62-46fc-9c57-b6bea95d6c41/thumbnail/1200x630/8228226bf7c69d56b7f621bda0e679a4/gettyimages-2280259194.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "world",
+   "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
+   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 6:09 AM ET",
+   "publishedAt": "2026-12-23T11:09:01.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Raskin launches probe into Trump allies over 'cottage industry of corruption'",
-   "summary": "Rep. Jamie Raskin (D-Md.), the top Democrat on the House Judiciary Committee, fired off letters to a series of Trump allies it says are key in their broader investigation into a “cottage industry of corruption” by the…",
-   "url": "https://thehill.com/homenews/house/6298320-jamie-raskin-probe-trump-allies/",
-   "source": "The Hill",
-   "time": "Dec 23, 4:45 AM ET",
-   "publishedAt": "2026-12-23T09:45:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/raskin_jamie_02122026_AP26043558549552-2.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-   "summary": "President Donald Trump named Jarrod Agen as White House communications director, replacing Steven Cheung, who is stepping down after nearly two years in the role.",
-   "url": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
-   "source": "Fox News",
-   "time": "Dec 23, 2:39 AM ET",
-   "publishedAt": "2026-12-23T07:39:18.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cheung-air-force-one.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "cat": "world",
+   "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+   "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+   "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 5:59 AM ET",
+   "publishedAt": "2026-12-23T10:59:03.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
   {
-   "cat": "politics",
-   "headline": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-   "summary": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-   "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-   "source": "CBS News",
-   "time": "Dec 22, 11:34 PM ET",
-   "publishedAt": "2026-12-23T04:34:00.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/19/60a2eaa2-e786-4a1e-9b28-522e72307c3e/thumbnail/1200x630/eedd2a4e1276c0f3dbd3b723b9a08543/cuba-us-military-action-possible.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "world",
+   "headline": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "summary": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+   "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 5:54 AM ET",
+   "publishedAt": "2026-12-23T10:54:54.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Mullin sets mid-February 2027 self-deportation deadline for Somali refugees",
-   "summary": "Homeland Security Secretary Markwayne Mullin on Tuesday set the deadline for Somali refugees to self-deport from the U.S. to mid-February 2027. \"The Department of Homeland Security is taking decisive action to begin…",
-   "url": "https://thehill.com/homenews/administration/6298694-mullin-somali-self-deportation-deadline/",
-   "source": "The Hill",
-   "time": "Dec 22, 11:12 PM ET",
-   "publishedAt": "2026-12-23T04:12:47.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26322549542366-e1797995741618.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump warns chip export bill could drive stocks down 'substantially'",
-   "summary": "President Trump warned that a bill unanimously passed by Congress restricting exports of advanced microchips and manufacturing equipment could severely lower stocks. The Wall Street Journal reported Tuesday after an…",
-   "url": "https://thehill.com/homenews/administration/6298663-trump-warns-chip-bill-stocks/",
-   "source": "The Hill",
-   "time": "Dec 22, 10:19 PM ET",
-   "publishedAt": "2026-12-23T03:19:05.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_100726gn12_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
-   "summary": "Democrat David Dillie was kicked out of his Georgia House race after a judge ruled he voted in Nevada's June primary, voiding the District 161 results.",
-   "url": "https://www.foxnews.com/politics/georgia-judge-disqualifies-democrat-who-voted-nevada-primary-opening-seat-gop",
-   "source": "Fox News",
-   "time": "Dec 22, 9:54 PM ET",
-   "publishedAt": "2026-12-23T02:54:42.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/political-ga-split.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
-   "summary": "Rep. James Gallagher says two Chico City Council members who stayed seated for the Pledge of Allegiance don't belong in public office, sparking a feud.",
-   "url": "https://www.foxnews.com/politics/california-city-council-members-refuse-stand-pledge-allegiance-igniting-political-firestorm",
-   "source": "Fox News",
-   "time": "Dec 22, 9:31 PM ET",
-   "publishedAt": "2026-12-23T02:31:03.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/chico-city-council-pledge-of-allegiance_001.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Israeli attacks kill at least four people in Gaza",
+   "summary": "Hamas accuses US-led Board of Peace of ignoring Gaza killings, while Israel demands disarmament within three months.",
+   "url": "https://www.aljazeera.com/news/2026/12/23/israeli-attacks-kill-at-least-four-people-in-gaza?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 5:39 AM ET",
+   "publishedAt": "2026-12-23T10:39:05.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T143509Z_1661543675_RC2TCPAYZLZJ_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1798019815.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -427,13 +470,13 @@
   },
   {
    "cat": "world",
-   "headline": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "headline": "Dozens killed in second deadly mudslide in Peru in a week",
+   "summary": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+   "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 23, 5:15 AM ET",
-   "publishedAt": "2026-12-23T10:15:38.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a55/live/d66d9860-fead-11f1-83aa-1be806eb3ef7.jpg",
+   "time": "Dec 23, 5:18 AM ET",
+   "publishedAt": "2026-12-23T10:18:51.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d3d2/live/ee85bb30-fe26-11f1-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -449,17 +492,6 @@
   },
   {
    "cat": "world",
-   "headline": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
-   "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
-   "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 5:06 AM ET",
-   "publishedAt": "2026-12-23T10:06:54.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b9ddc-1798020572.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Trump and Eisenkot meet at Mar-a-Lago",
    "summary": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump. Seeking to rebuild ties with Washington, Eisenkot faces the challenge of reversing…",
    "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
@@ -467,8 +499,7 @@
    "time": "Dec 23, 4:42 AM ET",
    "publishedAt": "2026-12-23T09:42:02.000Z",
    "image": "https://s.france24.com/media/display/48fd67f6-feb4-11f1-b50b-dda51d11c6f2/w:1024/p:16x9/EN-20261223-100518-100703-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -494,68 +525,91 @@
   },
   {
    "cat": "world",
-   "headline": "Clint Eastwood: From Hollywood to politics",
-   "summary": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s. He later made headlines at the 2012 Republican National Convention, where he endorsed…",
-   "url": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
-   "source": "France 24",
-   "time": "Dec 23, 4:36 AM ET",
-   "publishedAt": "2026-12-23T09:36:50.000Z",
-   "image": "https://s.france24.com/media/display/3ec047ca-feb1-11f1-88c7-c96e65c7c051/w:1024/p:16x9/EN-20261223-090512-090710-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Kenya declares itself free of Ebola after 42 days with no new cases",
-   "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-   "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 4:34 AM ET",
-   "publishedAt": "2026-12-23T09:34:19.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/97d6/live/ff938440-fea6-11f1-9254-ef00a0bb8b1e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "UK renews calls for release of Jimmy Lai following reports of hospitalisation",
-   "summary": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
-   "url": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 3:04 AM ET",
-   "publishedAt": "2026-12-23T08:04:26.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-   "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 3:03 AM ET",
-   "publishedAt": "2026-12-23T08:03:46.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "2 killed in strike on alleged drug trafficking boat, Pentagon says",
+   "summary": "Tuesday's strike is the fourth time the U.S. military says it struck an alleged drug boat in the Caribbean.",
+   "url": "https://www.cbsnews.com/news/us-caribbean-drug-boat-strike-military/",
+   "source": "CBS News",
+   "time": "Dec 23, 4:38 AM ET",
+   "publishedAt": "2026-12-23T09:38:00.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/8b050107-7547-4181-a481-bdc47e1a49a7/thumbnail/1200x630/cbbd57c5dafc4e548731d2c568776405/screenshot-2026-12-23-at-09-28-28.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
-   "headline": "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
-   "summary": "Forget predicting 2027. History says one simple, steady move beats them all.",
-   "url": "https://www.fool.com/investing/2026/12/23/if-you-only-make-1-investing-move-in-2027-history-says-it-should-be-this/?.tsrc=rss",
+   "headline": "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+   "summary": "",
+   "url": "https://www.marketwatch.com/story/trump-warns-a-unanimous-chip-export-bill-could-spark-a-large-scale-trade-war-heres-how-he-could-still-derail-it-a6cd43d8?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 23, 6:19 AM ET",
+   "publishedAt": "2026-12-23T11:19:00.000Z",
+   "image": "https://images.mktw.net/im-19141656",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+   "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
+   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 23, 6:16 AM ET",
+   "publishedAt": "2026-12-23T11:16:00.000Z",
+   "image": "https://images.mktw.net/im-21330584",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 23, 6:15 AM ET",
+   "publishedAt": "2026-12-23T11:15:00.000Z",
+   "image": "https://images.mktw.net/im-85577589",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+   "summary": "Moderna is up more than 730% this year, posting 13 daily gains of more than 10% along the way.",
+   "url": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+   "source": "CNBC",
+   "time": "Dec 23, 6:08 AM ET",
+   "publishedAt": "2026-12-23T11:08:41.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108222304-1762434767413-gettyimages-2235771696-CANADA_BIOMANUFACTURING.jpeg?v=1762434825&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The S&P 500 Is Having a Rare Down December. History Says This Is What Happens in 2027.",
+   "summary": "December is historically the strongest month of the year. Here's what happens when it's not.",
+   "url": "https://www.fool.com/investing/2026/12/23/sp-500-having-rare-down-december-history-what-happens-2027/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "Dec 23, 5:26 AM ET",
-   "publishedAt": "2026-12-23T10:26:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F704a433b15a6c8b0f36bf1b59e85fb698bbfb77a-3653x2033.jpg&w=1200&op=resize",
+   "time": "Dec 23, 6:05 AM ET",
+   "publishedAt": "2026-12-23T11:05:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F50609ddde42d67504b03e8299a694424badea279-5616x3744.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "headline": "6 big money topics to hash over the holidays: A Yahoo Finance guide to Nvidia, markets, and more",
+   "summary": "The Yahoo Finance guide to the holidays' key financial topics.",
+   "url": "https://finance.yahoo.com/economy/article/6-big-money-topics-to-hash-over-the-holidays-a-yahoo-finance-guide-to-nvidia-markets-and-more-110000099.html?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6d72504c36a52191f254787928a802223b08311ec622475737e0fa8b3537498b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F6264c47d-3916-4d3b-bad8-3900fad0c244",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=finance.yahoo.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "SoftBank’s $200 billion OpenAI bet: Why Masayoshi Son isn’t worried about a dot-com repeat",
+   "summary": "Artificial intelligence plus physical robotics is going to be responsible for 40% of the world’s gross domestic product by 2040 and generate around $25 trillion in profits is the sensational forecast by the founder and…",
+   "url": "https://www.marketwatch.com/story/softbanks-200-billion-openai-bet-why-masayoshi-son-isnt-worried-about-a-dot-com-repeat-21b2e73a?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "Dec 23, 5:15 AM ET",
-   "publishedAt": "2026-12-23T10:15:00.000Z",
-   "image": "https://images.mktw.net/im-81259084",
+   "time": "Dec 23, 5:58 AM ET",
+   "publishedAt": "2026-12-23T10:58:00.000Z",
+   "image": "https://images.mktw.net/im-32056637",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
@@ -593,28 +647,6 @@
   },
   {
    "cat": "money",
-   "headline": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-   "summary": "Former MLB star Clay Buchholz has renewed his efforts to effort to move his waterfront mansion in Austin, Texas, offering the property for $10.25 million after more than two years of trying to sell.",
-   "url": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 23, 4:59 AM ET",
-   "publishedAt": "2026-12-23T09:59:00.000Z",
-   "image": "https://images.mktw.net/im-69378103",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-   "summary": "A wild stat courtesy of Goldman Sachs: The S&P 500 would be trading at 3,290 — 55% below current levels — if the returns from Federal Reserve interest-rate decision days, and the trading day before, were removed.",
-   "url": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 23, 4:59 AM ET",
-   "publishedAt": "2026-12-23T09:59:00.000Z",
-   "image": "https://images.mktw.net/im-21330584",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "MrBeast, worth an estimated $2.6 billion, faces a new backlash over filming in the Colosseum",
    "summary": "The Season 3 finale of Beast Games arrives Jan. 13, trailing a dispute with Rome's City Hall and two years of lawsuits, firings, and criticism.",
    "url": "https://fortune.com/2026/12/23/mrbeast-colosseum-beast-games-controversies-net-worth/",
@@ -636,70 +668,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
-   "summary": "Warren Buffett successfully weathered many stock market downturns over his 60-year career at Berkshire Hathaway.",
-   "url": "https://www.fool.com/investing/2026/12/23/if-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 4:35 AM ET",
-   "publishedAt": "2026-12-23T09:35:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc61320ac7f318efde407129fa98d81ebe4033f64-2560x1707.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Got $5,000? 1 Artificial Intelligence (AI) Memory ETF to Buy Hand Over Fist in 2027.",
-   "summary": "Memory demand is surging thanks to the AI infrastructure build-out, and this ETF gives you pure exposure to the opportunity.",
-   "url": "https://www.fool.com/investing/2026/12/23/got-usd5-000-1-artificial-intelligence-ai-memory-etf-to-buy-hand-over-fist-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 4:29 AM ET",
-   "publishedAt": "2026-12-23T09:29:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6b40c1523f2278c08dd38b94dcbc3e4c131288c1-2000x1200.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
-   "summary": "The chip giant has been given the nickname the \"central bank of AI.\"",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-   "source": "CNBC",
-   "time": "Dec 23, 3:46 AM ET",
-   "publishedAt": "2026-12-23T08:46:15.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108550290-1794503934728-gettyimages-2304264858-media-notitle261112_nppF3.jpeg?v=1794504001&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "32 Cute Versions Of Useful Things (Because Why Not Make Life More Fun?)",
-   "summary": "Your everyday could use a little more \"awwwww.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bekoconnell/cute-versions-of-useful-things",
+   "headline": "This “12 Days Of Christmas” Mahjong Game Has Completely Taken Over My Afternoon, And I Can’t Seem To Solve It",
+   "summary": "Match the partridges, pipers and drummers to clear the board.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/audreyworboys/christmas-mahjong-game",
    "source": "BuzzFeed",
-   "time": "Dec 23, 5:31 AM ET",
-   "publishedAt": "2026-12-23T10:31:04.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/01/thumb/ltsbVtXKk.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 23, 6:15 AM ET",
+   "publishedAt": "2026-12-23T11:15:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/bH9u9RpD0.jpg?crop=2490%3A1660%3B5%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"I Don't Think Any Man Has Ever Had To Think That Quickly\": 27 Small, Constant Safety Precautions Women Take Every Day That Men Don't Even Know Exist, And Yep, Being A Woman Is A…",
-   "summary": "\"I won't do it again. It's not worth the risk.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jennifer_mcphee/how-women-think-in-order-to-stay-safe",
+   "headline": "JD Vance's Attempt To Recover From His Embarrassing Weekend Has Backfired Spectacularly",
+   "summary": "It's almost fun to watch.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mjs538/jd-vance-hype-video",
    "source": "BuzzFeed",
-   "time": "Dec 23, 5:31 AM ET",
-   "publishedAt": "2026-12-23T10:31:04.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/17/thumb/L90FHZANx.jpg?crop=1244%3A829%3B3%2C0",
+   "time": "Dec 23, 6:06 AM ET",
+   "publishedAt": "2026-12-23T11:06:11.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/10/thumb/qa2FQn0E6.jpg?crop=2996%3A1997%3B0%2C2",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "“That’s Why I’m Always Working…”: Nick Cannon Revealed The Eye-Wateringly Large Sum Of Money He Spends Per Month Looking After His 12 Kids",
-   "summary": "“How long has my son said, ‘This is not sustainable? Can you do this for the next 20 years at that rate?’”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/leylamohammed/nick-cannon-reveals-monthly-cost-of-raising-12-kids",
+   "headline": "\"I Never Used To Understand Why My Mom Always Loved It\": 37 \"Old Person Habits\" That People Suddenly Started Doing And Will Never Stop",
+   "summary": "\"I own a recliner, and no one else is allowed to sit in it.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/meganeliscomb/old-person-habits",
    "source": "BuzzFeed",
-   "time": "Dec 23, 5:28 AM ET",
-   "publishedAt": "2026-12-23T10:28:42.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/10/thumb/iPYhW8ZCR.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 23, 6:01 AM ET",
+   "publishedAt": "2026-12-23T11:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/20/thumb/ZRzgOZ96L.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Even If You Don’t Trust TikTok As Far As You Can Throw It, You’ll Probably Love These 36 TikTok Products",
+   "summary": "TikTok is whatever, but this \"flossing toothbrush\" and $20 luxury candle are legit.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/tiktok-trust-products",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 6:01 AM ET",
+   "publishedAt": "2026-12-23T11:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/00/thumb/NfuqvSGUw.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Baby born mid-flight gets free air travel until they’re 25",
+   "summary": "An airline has granted 25 years of free flights to a newborn baby that ended up being born on a flight over the Atlantic Ocean.",
+   "url": "https://www.dexerto.com/entertainment/baby-born-mid-flight-gets-free-air-travel-until-theyre-25-3438943/",
+   "source": "Dexerto",
+   "time": "Dec 23, 5:44 AM ET",
+   "publishedAt": "2026-12-23T10:44:04.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/baby-gets-25-years-of-free-flights-for-being-born-on-plane.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Claude can now save your passwords and sign in automatically. Be very careful about allowing that.",
+   "summary": "Anthropic's smart assistant Claude can now save passwords and automatically log into the sites it uses.",
+   "url": "https://mashable.com/tech/claude-passwords-logins",
+   "source": "Mashable",
+   "time": "Dec 23, 5:35 AM ET",
+   "publishedAt": "2026-12-23T10:35:32.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/07y3dCpFdSoqKpPmEibN94P/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -711,17 +743,6 @@
    "publishedAt": "2026-12-23T10:01:23.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/22/stephen-curry.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Just 27 Things From The Home Depot You’ll Use Pretty Much Daily",
-   "summary": "Because everyday essentials are what make your house a home.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sloanesmith/things-from-the-home-depot-youll-use-pretty-much-daily",
-   "source": "BuzzFeed",
-   "time": "Dec 23, 5:01 AM ET",
-   "publishedAt": "2026-12-23T10:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/nezU6P3bT.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -758,17 +779,6 @@
   },
   {
    "cat": "viral",
-   "headline": "2026: The year of the tech backlash",
-   "summary": "Big Tech faced a pressure-filled year of lawsuits, public protests, and federal legislation aimed at slowing down the industry's influence.",
-   "url": "https://mashable.com/tech/2026-tech-scandals-backlash-flock-google-meta",
-   "source": "Mashable",
-   "time": "Dec 23, 5:00 AM ET",
-   "publishedAt": "2026-12-23T10:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/02HAfzBJ26cj1ziHXdmm3VF/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Redditor Says Her Husband Got His Inexperienced Nepo Baby Boss Fired After the New Manager Tried to Undermine His Years of Factory Experience",
    "summary": "A Reddit post shared to r/MaliciousCompliance details how a hardworking husband was celebrated as a hero by his coworkers after getting their new, arrogant nepo baby boss fired for his belligerence and incompetence…",
    "url": "https://dailydot.com/redditor-says-her-husband-got-his-inexperienced-nepo-baby-boss-fired-after-the-new-manager-tried-to-undermine-his-years-of-factory-experience/",
@@ -787,17 +797,6 @@
    "time": "Dec 22, 8:08 PM ET",
    "publishedAt": "2026-12-23T01:08:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD366.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘I Was So Mortified’: TikToker Recalls the Water Balloon Incident That Made Her an Outcast Among Her Freshman Class",
-   "summary": "TikTok user @sophiaamari posted a video sharing an experience from her freshman year of high school that ultimately led to her being “canceled” by her entire freshman class. At the time of publication, the video had…",
-   "url": "https://dailydot.com/i-was-so-mortified-tiktoker-recalls-the-water-balloon-incident-that-made-her-an-outcast-among-her-freshman-class/",
-   "source": "The Daily Dot",
-   "time": "Dec 22, 6:42 PM ET",
-   "publishedAt": "2026-12-22T23:42:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD365.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -878,15 +877,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
-   "cat": "youtube",
-   "headline": "103-year-old man keeps being confused for 3-year-old and can’t check-in for flights",
-   "summary": "A 103-year-old man keeps being confused for a three-year-old in the UK, meaning he has struggled to check in for flights and renew his driving license.",
-   "url": "https://www.dexerto.com/entertainment/103-year-old-man-keeps-being-confused-for-3-year-old-and-cant-check-in-for-flights-3438427/",
-   "source": "Dexerto",
-   "time": "Dec 21, 6:18 AM ET",
-   "publishedAt": "2026-12-21T11:18:05.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/21/103-year-old-man-confused-for-3-year-old-and-cant-check-in-for-flights.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+   "cat": "movies",
+   "headline": "The Owl Screenwriting Workshop Sets 2027 Participants & Mentors",
+   "summary": "EXCLUSIVE: The Athens Film Office and The Black List have named the ten writers and projects selected for the 2027 edition of The Owl Screenwriting Workshop. Scroll down to see the projects. The 2027 workshop will run…",
+   "url": "https://deadline.com/2026/12/the-owl-screenwriting-workshop-2027-participants-1237257222/",
+   "source": "Deadline",
+   "time": "Dec 23, 6:14 AM ET",
+   "publishedAt": "2026-12-23T11:14:15.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Press-Release-Headshots-The-Owl-1-e1798021672566.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -952,7 +951,8 @@
    "time": "Dec 23, 12:53 AM ET",
    "publishedAt": "2026-12-23T05:53:27.000Z",
    "image": "https://variety.com/wp-content/uploads/2021/09/Clint-Eastwood-The-Good-The-Bad-and-The-Ugly.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -1011,15 +1011,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Steven Spielberg Pays Tribute to “My Pal” Clint Eastwood: “He Made Some of the Best Movies of the Past 55 Years”",
-   "summary": "The pair produced the Oscar-nominated World War II dramas ‘Flags of Our Fathers’ and ‘Letters From Iwo Jima.’",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/steven-spielberg-remembers-clint-eastwood-tribute-1236782792/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 22, 10:37 PM ET",
-   "publishedAt": "2026-12-23T03:37:13.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-72128636-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Tanisha Thomas Addresses Natalie Nunn Feud Over Bad Girls Club Reunion",
+   "summary": "Tanisha Thomas isn’t losing any sleep over her feud with Natalie Nunn. Weeks after the Bad Girls Club alums’ social media exchange confirmed there’s still bad blood between the pair, Thomas—who...",
+   "url": "https://www.eonline.com/news/1439021/tanisha-thomas-addresses-natalie-nunn-feud-over-bad-girls-club-reunion?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/a59fde21-0555-43cc-a7b3-794c6e0cd1b0_1797966778.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Pink, Jelly Roll, Ariana Grande & More Shocking Breakups of 2026",
+   "summary": "The year 2026 wasn't a complete love story for some. While Taylor Swift and Travis Kelce may have thrown the wedding of the year—if not, of the century—other beloved celebrity couples called it...",
+   "url": "https://www.eonline.com/news/1438701/celebrity-breakups-divorces-2026-pink-jelly-roll-more-shocking-splits?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261208/aefebe3d-8bd7-470b-b22b-ce8d564b75e7_1796776002.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1132,26 +1143,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "SantaCon Organizer Accused of Stealing About $1.4 Million",
-   "summary": "Stefan Pildes bringing SantaCon to town has come with legal consequences. The non-profit organizer—who originated the annual ticketed New York City bar crawl in 2019—pleaded guilty to tax...",
-   "url": "https://www.eonline.com/news/1439039/santacon-organizer-stefan-pildes-allegedly-stole-s1-million-tax-fraud-case?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 10:05 PM ET",
-   "publishedAt": "2026-12-23T03:05:06.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/8c6b526b-c8e8-4dc7-826e-e897546b6032_1797991240.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "How Clint Eastwood Spent Final Weeks Before Death at Age 96",
-   "summary": "Clint Eastwood was enjoying life every which way before his death. The legendary actor died at his home of natural causes at age 96, his family spokesperson told E! News in a statement Dec....",
-   "url": "https://www.eonline.com/news/1439041/clint-eastwoods-health-battle-before-death-what-daughter-alison-said?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 22, 10:01 PM ET",
-   "publishedAt": "2026-12-23T03:01:10.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/3d112b8e-c080-4554-87be-28441cc9dd77_1797994753.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "cat": "tech",
+   "headline": "This $99 phone has a vibe-codable OS",
+   "summary": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative…",
+   "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+   "source": "The Verge",
+   "time": "Dec 23, 5:39 AM ET",
+   "publishedAt": "2026-12-23T10:39:56.000Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1275,48 +1275,92 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
-   "cat": "tech",
-   "headline": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-   "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great…",
-   "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-   "source": "The Verge",
-   "time": "Dec 22, 12:49 PM ET",
-   "publishedAt": "2026-12-22T17:49:44.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
-  },
-  {
    "cat": "sports",
-   "headline": "Caleb Williams rises in Pro Bowl voting after Lions' fan's sneaky plan",
-   "summary": "A Lions fan is having some fun with a campaign to get rival Bears' QB Caleb Williams a Pro Bowl honor that could affect Chicago's salary cap next season.",
-   "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-rises-pro-bowl-103132083.html",
+   "headline": "ESPN sees Jaguars trade for Jordan Davis as 'home run'",
+   "summary": "One ESPN analyst is starting to believe that the Jaguars trade for Jordan Davis was a \"home run.\"",
+   "url": "https://sports.yahoo.com/nfl/articles/espn-sees-jaguars-trade-jordan-111553713.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 5:31 AM ET",
-   "publishedAt": "2026-12-23T10:31:32.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/39b875716edeed9f7c7f20a4b4a6d13e0119552d3c605945a6c67bf383402c99/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5e097e2398375c6992172336924b9b68.jpg",
+   "time": "Dec 23, 6:15 AM ET",
+   "publishedAt": "2026-12-23T11:15:53.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c0334f540fe19b322284a01f32b1f479241702f74da6e195ed3d456416a9575e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjacksonville_jaguars_wire_usa_today_sports_articles_630%2F7658bce3c20d3fe565fe654e164fcfd4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bowl game schedule today: Previewing four college football bowls on Dec. 23",
-   "summary": "Four matchups are on tap Wednesday as the pre-Christmas bowl schedule continues in college football. Previewing the games.",
-   "url": "https://sports.yahoo.com/college-football/articles/bowl-game-schedule-today-previewing-103059396.html",
+   "headline": "Vinicius: “I’m going through a rough stretch now but things change”",
+   "summary": "Real Madrid attacker Vinicius Junior talked in an extended interview with ABtalks where he shared his thoughts and feelings about some of his recent struggles in the Spanish capital. “When I signed for Real Madrid the…",
+   "url": "https://sports.yahoo.com/soccer/articles/vinicius-m-going-rough-stretch-111211625.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 5:30 AM ET",
-   "publishedAt": "2026-12-23T10:30:59.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fd83c539eb4179c508b5b827b68942ca016f5c66df2b89a9719a9f2b8addd15e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F8397e2113d5260b7de3679eac6bf013b.jpg",
+   "time": "Dec 23, 6:12 AM ET",
+   "publishedAt": "2026-12-23T11:12:11.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/3bf684916c16c03bfa355d5e82316a41.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Brock Purdy is worthy NFL MVP favorite: Comparing QB’s 2026 season to 49ers greats",
-   "summary": "The 49ers have had three quarterbacks win MVP before 2026.",
-   "url": "https://sports.yahoo.com/nfl/articles/brock-purdy-worthy-nfl-mvp-103001516.html",
+   "headline": "T.J. Watt questions ESPN report about Mike McCarthy. Laura Rutledge responds",
+   "summary": "T.J. Watt says he thought his comments to ESPN were private. Laura Rutledge disputes that claim after her report about Steelers coach Mike McCarthy.",
+   "url": "https://sports.yahoo.com/nfl/articles/t-j-watt-questions-espn-180109292.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 5:30 AM ET",
-   "publishedAt": "2026-12-23T10:30:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/f90a63d47d92dd993598fa7f206dfb1a",
+   "time": "Dec 23, 6:10 AM ET",
+   "publishedAt": "2026-12-23T11:10:53.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/fa7fef64d6060d155a27759b7a83c106.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Former Texas A&M 5-star recruiting target will enter the portal",
+   "summary": "Former Texas A&M 5-star recruiting target and Maryland Edge Zion Elee will reportedly enter the transfer portal. Should the Aggies pursue?",
+   "url": "https://sports.yahoo.com/college-football/articles/former-texas-m-5-star-111041470.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 6:10 AM ET",
+   "publishedAt": "2026-12-23T11:10:41.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c852218a727cd06524cddad836cb4bd7dc4d9df91a67b6e7f2a2c9c1d1a49a2a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F1bca04ffd2ebbbc79f8bfd0a976de95a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "‘Allowed identity politics to take over: Clay Travis urges Nike to drop LeBron James, saying he has ‘almost zero value’",
+   "summary": "Nike sent shockwaves through the basketball world this week when it ended its partnership with Kevin Durant, and LeBron James briefly looked like he could be next. But according to a new report, James is expected to…",
+   "url": "https://sports.yahoo.com/nba/articles/allowed-identity-politics-over-clay-111021210.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 6:10 AM ET",
+   "publishedAt": "2026-12-23T11:10:21.000Z",
+   "image": "https://media.zenfs.com/en/the_comeback_288/f839a3f24c873a9778843bfe41b1d302.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Kalshi promo code FOX55: Trade $25 get up to $55 on December 2026",
+   "summary": "Use Kalshi promo code FOX55 to get up to $55 in bonuses. Learn how Kalshi works, where it’s legal, and how prediction markets differ from sportsbooks.",
+   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 23, 6:05 AM ET",
+   "publishedAt": "2026-12-23T11:05:10.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/03/1fd964ae-artboard-1-3.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Prisco's Week 16 NFL picks: Bears, Bills and Seahawks all win close games on Christmas",
+   "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
+   "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
+   "source": "CBS Sports",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:18.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/2405cb1b-0255-404b-91dc-417047d8f167/loveiceman.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket vs. Kalshi: Which Prediction Market Should You Use in 2026?",
+   "summary": "Compare Polymarket and Kalshi on fees, sports markets, legal access and welcome bonuses to find the right prediction market platform for you.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-vs-kalshi",
+   "source": "FOX Sports",
+   "time": "Dec 23, 6:00 AM ET",
+   "publishedAt": "2026-12-23T11:00:11.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/07/wc-fifa-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1361,61 +1405,6 @@
    "publishedAt": "2026-12-23T05:19:24.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Clarity at QB for UCLA? Bruins officially get rehabilitating Nico Iamaleava back for 2027",
-   "summary": "Iamaleava has re-signed with the Bruins after suffering a season-ending ACL tear in 2026",
-   "url": "https://www.cbssports.com/college-basketball/news/nico-iamaleava-back-ucla-2027/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 11:13 PM ET",
-   "publishedAt": "2026-12-23T04:13:19.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/b122c81e-0d64-420f-ba02-4c11aa15e3ca/nico-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 16 picks and score predictions: Jets shock Patriots, Rams pull off Christmas stunner over Seahawks",
-   "summary": "John Breech makes his Week 16 NFL predictions, including a Christmas Day upset in Seattle, a playoff-clinching win for Chicago and a revenge victory for Buffalo",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-picks-score-predictions-jets-patriots-rams-christmas/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 9:34 PM ET",
-   "publishedAt": "2026-12-23T02:34:15.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/e1602b62-8fb1-4daf-b155-02fcf026f3f3/jets.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Tom Izzo's Christmas Sweater Tradition Rolls On As Michigan State Routs Oakland",
-   "summary": "Michigan State coach Tom Izzo ditched his track suit for a Christmas sweater as he celebrated the Holiday season with the Spartans win on Tuesday.",
-   "url": "https://www.foxsports.com/stories/mens-college-basketball/michigan-state-coach-tom-izzo-carries-christmas-sweater-tradition",
-   "source": "FOX Sports",
-   "time": "Dec 22, 8:49 PM ET",
-   "publishedAt": "2026-12-23T01:49:29.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/49a13073-gettyimages-2310539105-e1797984969584.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "theScore Bet Promo Code: Get $1,000 Bet Reset",
-   "summary": "theScore Bet Promo Code: Get $1,000 Bet Reset.",
-   "url": "https://www.foxsports.com/stories/betting/thescore-bet-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 22, 8:17 PM ET",
-   "publishedAt": "2026-12-23T01:17:53.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/12/untitled-1-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Mavericks vs. Warriors prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
-   "summary": "SportsLine's model reveals its Dallas Mavericks vs. Golden State Warriors NBA best bets on Tuesday with Steph Curry (elbow) out",
-   "url": "https://www.cbssports.com/betting/news/mavericks-warriors-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-22/",
-   "source": "CBS Sports",
-   "time": "Dec 22, 7:51 PM ET",
-   "publishedAt": "2026-12-23T00:51:04.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/14/f034b388-9357-4abb-82c7-0f5891ef6faa/cooper-flagg-dallas-mavericks-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1442,38 +1431,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,257",
-   "change": "+3.79%",
+   "value": "$47,177",
+   "change": "+3.64%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,518",
-   "change": "+2.99%",
+   "value": "$1,516",
+   "change": "+2.68%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,619.20",
-   "change": "+0.33%",
+   "value": "$3,624.60",
+   "change": "+0.48%",
    "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
+  "The Memo: Trump's Red Cross deal finds few outside defenders",
+  "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
   "Ukraine hit by deadly strikes in Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-  "Trump and Eisenkot meet at Mar-a-Lago",
   "2 killed in strike on alleged drug trafficking boat, Pentagon says",
-  "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-  "Clint Eastwood, legendary actor and director, dies at 96",
+  "Clint Eastwood Was the Last of the Hollywood Demigods",
   "Charli XCX on Sky Ferreira Songwriting Claims: “Hurtful and Destructive”",
   "SpaceX makes history with first-ever Starship double catch",
   "Judge denies bond for Dale Smith Jr. in Michelle Parker disappearance case",
-  "Children killed in Pakistani attack on Afghanistan, says Taliban",
-  "First commercial flight departs from Rene Mouawad airport in Lebanon",
-  "If You Only Make 1 Investing Move in 2027, History Says It Should Be This",
-  "Where's the beef? Philadelphia police investigate string of meat truck thefts"
+  "Trump warns a unanimous chip-export bill could spark a ‘large-scale trade war.’ Here’s how he could still derail it.",
+  "Without Fed decision days, the S&P 500 would be 55% lower — and that’s just one of Goldman Sachs’s wildest market stats",
+  "A look at the major Supreme Court cases to be decided in 2027",
+  "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?"
  ]
 }
