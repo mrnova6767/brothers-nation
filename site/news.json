@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-24T21:01:46.237Z",
+ "updated": "2026-12-24T21:43:34.250Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Administration must restore names of ICE detainees that 'disappeared' from database",
+   "summary": "The government must restore the names of thousands of migrant detainees that advocates say have \"disappeared\" from a database of people in ICE detention, a judge ruled.",
+   "url": "https://abcnews.com/US/administration-restore-names-ice-detainees-disappeared-database-judge/story?id=139172571",
+   "source": "ABC News",
+   "time": "Dec 24, 4:29 PM ET",
+   "publishedAt": "2026-12-24T21:29:46.000Z",
+   "image": "https://s.abcnews.com/images/US/ice-agent-ap-jef-261224_1798142186767_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Ford sued by families of students who died due to carbon monoxide leak",
+   "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
+   "url": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
+   "source": "CBS News",
+   "time": "Dec 24, 4:29 PM ET",
+   "publishedAt": "2026-12-24T21:29:35.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/9dad0538-e825-4fa1-8b7e-c14f92c7b5c9/thumbnail/1200x630/2528ae4417d07e90cbb92e3b278d5a89/gettyimages-2298707728.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+   "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+   "source": "ABC News",
+   "time": "Dec 24, 4:20 PM ET",
+   "publishedAt": "2026-12-24T21:20:26.000Z",
+   "image": "https://s.abcnews.com/images/US/rain-6-abc-gmh-261224_1798136560358_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
+   "summary": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun…",
+   "url": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
+   "source": "NBC News",
+   "time": "Dec 24, 4:09 PM ET",
+   "publishedAt": "2026-12-24T21:09:19.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-10/261030-Silver-Rail-Elementary-School-aa-648-a86870.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+   "summary": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
+   "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+   "source": "ABC News",
+   "time": "Dec 24, 4:08 PM ET",
+   "publishedAt": "2026-12-24T21:08:30.000Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_dcdd917434f10ae120f66641317e066a_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Cuban U.N. ambassador on potential U.S. operation: \"Cuba is ready\"",
@@ -21,17 +76,6 @@
    "time": "Dec 24, 3:46 PM ET",
    "publishedAt": "2026-12-24T20:46:41.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/03/36bd2e48-d34e-4ebb-8517-8109f24198dc/thumbnail/1200x630/d4871a9b2b7c2067b170476bb674b336/gettyimages-2294263524.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "NORAD tracks Santa on his trip around the globe",
-   "summary": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-   "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
-   "source": "CBS News",
-   "time": "Dec 24, 3:31 PM ET",
-   "publishedAt": "2026-12-24T20:31:25.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/0b814f1f-5453-481f-8e71-d0fcdf6b36b8/thumbnail/1200x630/f07947a1c8b70dd36d35238b5bbd9883/ap26353815175839.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
@@ -91,59 +135,60 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Arsenal back in for Vinicius Jr - Friday's gossip",
-   "summary": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 1:59 PM ET",
-   "publishedAt": "2026-12-24T18:59:18.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/92f1/live/05619670-ffae-11f1-b462-6bbda1ac84cb.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump tells NBC News he won't veto chip export controls bill",
-   "summary": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-   "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
-   "source": "NBC News",
-   "time": "Dec 24, 1:45 PM ET",
-   "publishedAt": "2026-12-24T18:45:53.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798137948603_now_daily_a_trump_exclusive_chips_261224_S3_1920x1080-22czv7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Draper won't make injury comeback in Australia",
-   "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 1:41 PM ET",
-   "publishedAt": "2026-12-24T18:41:07.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f74f/live/a26500f0-ffc3-11f1-9f13-292da05c728c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
-   "summary": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
-   "url": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
-   "source": "NBC News",
-   "time": "Dec 24, 1:40 PM ET",
-   "publishedAt": "2026-12-24T18:40:46.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-10/251001-new-york-police-department-vl-319p-93eb1d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
+   "summary": "\"We extend our deepest sympathies to this guest's family and loved ones during this very difficult time,\" a Universal Orlando spokesperson said.",
+   "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292",
+   "source": "WESH 2",
+   "time": "Dec 24, 4:34 PM ET",
+   "publishedAt": "2026-12-24T21:34:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/a89a6423-386c-4cd1-a05c-6b6511193656/6dd5ee39-5dfe-4253-9218-f381eaaffd92.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
-   "headline": "How to protect your skin while traveling this winter",
-   "summary": "Whether you’re flying for the holidays, heading to the ski slopes or escaping to a warmer destination, travel can call for a few adjustments to your skin care routine.",
-   "url": "https://www.wesh.com/article/protect-your-skin-while-traveling-this-winter/74791503",
+   "headline": "Child shot several times in Orlando neighborhood, police say",
+   "summary": "A minor was discovered with several gunshot wounds in an Orlando neighborhood on Thursday afternoon, according to the police department.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/24/child-shot-several-times-in-orlando-neighborhood-police-say/",
+   "source": "WKMG News 6",
+   "time": "Dec 24, 4:33 PM ET",
+   "publishedAt": "2026-12-24T21:33:47.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3dcfab94-8a10-4184-8aaa-3acdac55e62a/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Juvenile in critical condition after being shot in Orlando, police say",
+   "summary": "Orlando police are investigating a shooting on Christmas Eve that left a juvenile in critical condition.",
+   "url": "https://www.wesh.com/article/orlando-juvenile-shot-conley-street-christmas-eve/74791605",
    "source": "WESH 2",
-   "time": "Dec 24, 3:51 PM ET",
-   "publishedAt": "2026-12-24T20:51:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/f256abbd-e553-4b61-b797-46a27aff433d.jpg",
+   "time": "Dec 24, 4:26 PM ET",
+   "publishedAt": "2026-12-24T21:26:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/wesh/13308662-13308662.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Christmas Eve travelers face delays at MCO amid severe weather",
+   "summary": "“Terrible,” one traveler said. “Honestly, I’ve been here for a whole 24 hours now.”",
+   "url": "https://www.wesh.com/article/christmas-eve-travel-delays-orlando-international-airport-mco/74791433",
+   "source": "WESH 2",
+   "time": "Dec 24, 4:25 PM ET",
+   "publishedAt": "2026-12-24T21:25:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/0394cb80-fa72-4ac1-b7ea-897e005d3313/8693d4d8-4c39-4204-884b-f8af75f182c0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Juvenile critically injured in Orlando shooting on Christmas Eve, police say",
+   "summary": "A juvenile is in critical condition after being shot multiple times on Conley Street in Orlando on Christmas Eve, according to police",
+   "url": "https://www.wftv.com/news/local/juvenile-critically-injured-orlando-shooting-christmas-eve-police-say/22KT7X3EJ5FOJKN4QBUR7OL45Q/",
+   "source": "WFTV 9",
+   "time": "Dec 24, 4:01 PM ET",
+   "publishedAt": "2026-12-24T21:01:31.000Z",
+   "image": "https://www.wftv.com/resizer/v2/V6JNUX3N4BEI7IJ5AKM364M2MQ.jpeg?auth=e34e7d3acef131ba5ce0fe4e375fc6148f22594848f6d59f6e6ff5dd3f3f3cdc&smart=true&width=1280&height=720",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -158,17 +203,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "20-year-old dead in double stabbing on Christmas Eve",
-   "summary": "One man died. The other is expected to recover, the sheriff's office said.",
-   "url": "https://www.wesh.com/article/1-dead-double-stabbing-christmas-eve-ormond-beach/74790565",
-   "source": "WESH 2",
-   "time": "Dec 24, 3:30 PM ET",
-   "publishedAt": "2026-12-24T20:30:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/fd9e1957-3a64-4641-80bd-603a841d3779/6934fa7e-8019-4558-8975-680aca015450.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Central Florida could see a top-5 coldest Christmas. Here’s how cold it gets",
    "summary": "Rain from Christmas Eve will gradually taper off in the first few hours of Christmas morning.",
    "url": "https://www.clickorlando.com/weather/2026/12/24/central-florida-could-see-a-top-5-coldest-christmas-heres-how-cold-it-gets/",
@@ -176,28 +210,6 @@
    "time": "Dec 24, 3:28 PM ET",
    "publishedAt": "2026-12-24T20:28:30.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/12b37ec3-2e89-4bda-84cc-cae1d9edbd3c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Mount Dora police tout results of crackdown on disabled placard fraud",
-   "summary": "The Mount Dora Police Department's Traffic Unit is showing off its yearly haul of misused disabled parking placards, which were seized during a focused initiative \"to ensure accessible parking spaces remain available…",
-   "url": "https://www.wesh.com/article/mount-dora-disabled-placard-fraud-crackdown/74791372",
-   "source": "WESH 2",
-   "time": "Dec 24, 3:00 PM ET",
-   "publishedAt": "2026-12-24T20:00:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/b52fd9b3-95f7-4a18-bcf5-583497c0380d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Pet Alliance shelters in Orlando, Sanford almost empty as pets find foster homes for Christmas",
-   "summary": "Foster families for Pet Alliance gave almost 100 rescue pets a great Christmas present: a respite from their shelter kennel, if only for a few days.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/24/pet-alliance-shelters-in-orlando-sanford-almost-empty-as-pets-find-foster-homes-for-christmas/",
-   "source": "WKMG News 6",
-   "time": "Dec 24, 2:37 PM ET",
-   "publishedAt": "2026-12-24T19:37:44.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/ed02a54b-813d-466b-9cd0-7786bb6aecba/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
@@ -221,8 +233,7 @@
    "time": "Dec 24, 1:56 PM ET",
    "publishedAt": "2026-12-24T18:56:40.000Z",
    "image": "https://www.wftv.com/resizer/v2/ALXGVBTGMYXTQLPZHCV4EIPCTI.jpg?auth=eb7584e4a8437654b8c51534bbea11113bb2240b3d3d38136b976aad5671cfd1&smart=true&width=3000&height=1994",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -258,15 +269,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Deputies identify 20-year-old man killed in double stabbing near Flagler-Volusia county line",
-   "summary": "Flagler County deputies identified 20-year-old Gage Nolan Queen as the man killed in a double stabbing near Ormond Beach Thursday morning",
-   "url": "https://www.wftv.com/news/local/one-dead-another-injured-double-stabbing-near-flagler-volusia-county-line/QUP6IAKNGZHJ3KPLTQ37PSIF6U/",
-   "source": "WFTV 9",
-   "time": "Dec 24, 11:08 AM ET",
-   "publishedAt": "2026-12-24T16:08:21.000Z",
-   "image": "https://www.wftv.com/resizer/v2/E465JFQUWNFVXIU4UXHCOUTSMI.jpg?auth=036bebb919afbc1d5eec8a501284d824ddabea9784acba8fb5498e695cef16a7&smart=true&width=2048&height=1365",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "cat": "politics",
+   "headline": "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
+   "summary": "A group of licensed Arkansas attorneys, who say they were inadvertently caught up in a bar exam score manipulation scandal, is suing the state Supreme Court in a bid to halt their impending suspensions. Nine attorneys…",
+   "url": "https://thehill.com/regulation/court-battles/6301776-attorneys-challenge-arkansas-bar-suspensions/",
+   "source": "The Hill",
+   "time": "Dec 24, 4:36 PM ET",
+   "publishedAt": "2026-12-24T21:36:19.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341811017692-e1797374499309.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "Kansas City mayor says he'll decide on Missouri statewide run in next few months",
+   "summary": "Kansas City, Mo., Mayor Quinton Lucas (D) said he will decide in the coming months on whether to seek higher office, eyeing the chance to take one of the state's Republican-held Senate seats or governor's mansion in…",
+   "url": "https://thehill.com/homenews/campaign/6301709-quinton-lucas-missouri-governor-senate-run/",
+   "source": "The Hill",
+   "time": "Dec 24, 4:18 PM ET",
+   "publishedAt": "2026-12-24T21:18:41.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2025/08/AP24221770274567.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "McEntee says support from Fuentes is 'welcome'",
+   "summary": "Former Trump White House aide John McEntee said he would “welcome” support from far-right influencer Nick Fuentes but acknowledged they have not been in communication. During a recent interview, CNN’s Elex Michaelson…",
+   "url": "https://thehill.com/homenews/campaign/6301747-john-mcentee-nick-fuentes/",
+   "source": "The Hill",
+   "time": "Dec 24, 4:11 PM ET",
+   "publishedAt": "2026-12-24T21:11:32.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Zoom-In-McEntee_121826_AP_Jae-C-Hong.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -277,39 +311,6 @@
    "time": "Dec 24, 3:56 PM ET",
    "publishedAt": "2026-12-24T20:56:22.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/04/Greene-Trump-04.16.png?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump says US will 'figure out' in next few weeks whether to take military action against Cuba",
-   "summary": "President Trump said Thursday that the U.S. will review whether it will take military action in Cuba and will “figure it out” within a few weeks, NBC News reported. “We don’t know, but over the next couple of weeks…",
-   "url": "https://thehill.com/homenews/administration/6301679-trump-reviews-cuba-military-action/",
-   "source": "The Hill",
-   "time": "Dec 24, 3:26 PM ET",
-   "publishedAt": "2026-12-24T20:26:50.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b16fcf8d3ef56.05191891-e1798143670595.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Stephen A. Smith warns Democrats against political arrogance after midterm wins",
-   "summary": "Sports and political commentator Stephen A. Smith described Democrats' sweeping midterm election victories as “one of the worst things that happened,” saying Thursday he believes the big wins may give the party a false…",
-   "url": "https://thehill.com/homenews/campaign/6301654-stephen-a-smith-democrats-midterms-arrogance/",
-   "source": "The Hill",
-   "time": "Dec 24, 3:12 PM ET",
-   "publishedAt": "2026-12-24T20:12:06.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26316734793522-e1798143102360.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Andy Kim says he’s ‘barely holding it together’ after father’s Alzheimer's diagnosis",
-   "summary": "Sen. Andy Kim (D-N.J.) expressed in a new interview that he was “barely holding it together” following his father’s Alzheimer’s diagnosis last year amid his push to lower healthcare costs for struggling families. “It’s…",
-   "url": "https://thehill.com/homenews/senate/6301669-andy-kim-father-diagnosis-healthcare/",
-   "source": "The Hill",
-   "time": "Dec 24, 3:04 PM ET",
-   "publishedAt": "2026-12-24T20:04:46.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2025/01/kimandy_011525gn02_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -403,6 +404,61 @@
   },
   {
    "cat": "world",
+   "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
+   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
+   "source": "NPR",
+   "time": "Dec 24, 4:27 PM ET",
+   "publishedAt": "2026-12-24T21:27:24.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
+   "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+   "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 24, 4:22 PM ET",
+   "publishedAt": "2026-12-24T21:22:33.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "In Nazareth, Christmas and a new Israeli government bring some hope",
+   "summary": "Nazareth, where Jesus is believed to have grown up, hosts a traditional Christmas market where the local Arab Christian community, along with their Muslim and Jewish neighbors, gathers with their families to enjoy the…",
+   "url": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
+   "source": "CBS News",
+   "time": "Dec 24, 4:03 PM ET",
+   "publishedAt": "2026-12-24T21:03:51.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/ad3c973f-3862-4c59-980c-2984c98a18f7/thumbnail/1200x630/3519dbc795fd884a2f9674dec37f5af6/gettyimages-2310605145.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 24, 3:56 PM ET",
+   "publishedAt": "2026-12-24T20:56:02.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3b83/live/71de7e80-ffe0-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+   "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+   "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 24, 3:54 PM ET",
+   "publishedAt": "2026-12-24T20:54:43.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
    "summary": "Palestinians mark a muted Christmas Eve under occupation.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
@@ -481,59 +537,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
-   "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
-   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 1:08 PM ET",
-   "publishedAt": "2026-12-24T18:08:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "Investors feel holiday cheer, but how long will the good times last?",
+   "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+   "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 24, 4:39 PM ET",
+   "publishedAt": "2026-12-24T21:39:35.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/26450f97-bd5f-442b-9176-5dbcaf7c6144/thumbnail/1200x630/53ce12bd1454e320c27c8633db133a94/gettyimages-2310393738.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
-   "summary": "Australians shared footage of the summer snowfall in the Snowy Mountains, home to the region's ski resorts.",
-   "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 12:33 PM ET",
-   "publishedAt": "2026-12-24T17:33:06.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/141a/live/de226390-ffc2-11f1-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
+   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+   "source": "CNBC",
+   "time": "Dec 24, 4:23 PM ET",
+   "publishedAt": "2026-12-24T21:23:37.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Christmas: What do Ukrainians and Russians think about the truce?",
-   "summary": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of…",
-   "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
-   "source": "France 24",
-   "time": "Dec 24, 12:15 PM ET",
-   "publishedAt": "2026-12-24T17:15:11.000Z",
-   "image": "https://s.france24.com/media/display/fd5ccfc6-ffbc-11f1-b979-b345180e84f4/w:1024/p:16x9/EN-20261224-180145-180331-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 24, 4:15 PM ET",
+   "publishedAt": "2026-12-24T21:15:00.000Z",
+   "image": "https://images.mktw.net/im-81259084",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-   "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-   "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 12:14 PM ET",
-   "publishedAt": "2026-12-24T17:14:35.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1971/live/d78ccb80-ff93-11f1-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-   "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and…",
-   "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-   "source": "France 24",
-   "time": "Dec 24, 12:03 PM ET",
-   "publishedAt": "2026-12-24T17:03:38.000Z",
-   "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
+   "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 24, 4:03 PM ET",
+   "publishedAt": "2026-12-24T21:03:00.000Z",
+   "image": "https://images.mktw.net/im-29429589",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -581,39 +626,6 @@
   },
   {
    "cat": "money",
-   "headline": "This Gas-Station Pizza Chain Priced Richer Than Nvidia: Casey’s Stock Is Up 43%",
-   "summary": "Casey's sells pizza beside the gas pumps, yet Wall Street now pays more per dollar of its profit than for one of the world's most dominant chipmakers. Before chasing the rally, check what fuel prices, cash flow, and…",
-   "url": "https://247wallst.com/investing/2026/12/24/this-gas-station-pizza-chain-priced-richer-than-nvidia-caseys-stock-is-up-43/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 24, 3:02 PM ET",
-   "publishedAt": "2026-12-24T20:02:34.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2021/08/imageForEntry32-eww.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 24, 3:00 PM ET",
-   "publishedAt": "2026-12-24T20:00:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "summary": "“My father has diabetes, my mother has arthritis, and neither has long-term-care insurance.”",
-   "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 24, 2:30 PM ET",
-   "publishedAt": "2026-12-24T19:30:00.000Z",
-   "image": "https://images.mktw.net/im-87755380",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
    "summary": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs.",
    "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
@@ -657,15 +669,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "The Trump bump, 10 years later: Republicans who closely follow the news have fallen from 57% to 31%, Pew finds",
-   "summary": "In 2016, the head of CBS called Trump’s run “damn good” for business. A decade later, just 31% of Americans closely follow the news.",
-   "url": "https://fortune.com/2026/12/24/trump-bump-10-years-later-republicans-follow-news-pew-research/",
-   "source": "Fortune",
-   "time": "Dec 24, 11:23 AM ET",
-   "publishedAt": "2026-12-24T16:23:30.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/donald-trump-reporters-miami.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "A star is slurping up its planets atmosphere. Hubble caught it.",
+   "summary": "For the first time, NASA's Hubble sees a young star's magnetic field siphon gas from an exoplanet, DS Tucanae Ab, and swallow it.",
+   "url": "https://mashable.com/science/hubble-first-star-siphoning-planet-atmosphere",
+   "source": "Mashable",
+   "time": "Dec 24, 4:13 PM ET",
+   "publishedAt": "2026-12-24T21:13:37.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/07sD1J3vxH8NeVBJ5nxcmjZ/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "It’s Not Too Late To Get These 33 Gifts From Sur La Table…For You!",
+   "summary": "Chop chop!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/colingorenstein/gifts-from-sur-la-table-an",
+   "source": "BuzzFeed",
+   "time": "Dec 24, 4:01 PM ET",
+   "publishedAt": "2026-12-24T21:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/26/03/thumb/mz-R-pBKV.jpg?crop=2999:1999;1,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘I Can’t Believe This Thing Survived Longer Than Our Family Arguments’: $15 Thrift Store Jacket Leads to Unexpected Reunion",
+   "summary": "A Reddit post shared on r/AmazingStories describes how a man’s purchase of a $15 jacket from a thrift store, which had a name and number attached, sparked his curiosity. That curiosity led to an unexpected family…",
+   "url": "https://dailydot.com/i-cant-believe-this-thing-survived-longer-than-our-family-arguments-15-thrift-store-jacket-leads-to-unexpected-reunion/",
+   "source": "The Daily Dot",
+   "time": "Dec 24, 4:01 PM ET",
+   "publishedAt": "2026-12-24T21:01:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-24T001916.220.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "viral",
@@ -680,13 +714,13 @@
   },
   {
    "cat": "viral",
-   "headline": "People Are Sharing Their Biggest Home Upgrade Pet Peeves — And The DIY Projects They Never, Ever Want To See Again",
+   "headline": "\"Don't Let Influencers Swindle You\": People Are Revealing The Common Home Upgrades They're Officially Sick Of Seeing",
    "summary": "\"Speaking as an architect here, for the love of god, too many people think it’s acceptable to do this...\"View Entire Post ›",
    "url": "https://www.buzzfeed.com/rossyoder/worst-diy-home-trends-fs2",
    "source": "BuzzFeed",
    "time": "Dec 24, 3:31 PM ET",
    "publishedAt": "2026-12-24T20:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-11/24/21/enhanced/5cde8b187e55/original-6755-1732484633-2.jpg?crop=1243.5%3A829%3B0%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-11/24/21/enhanced/bc6073be697b/original-6000-1732485083-2.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -699,6 +733,17 @@
    "publishedAt": "2026-12-24T20:27:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD369.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Police cancel auction for drug-sniffing dog after $50 starting bid sparks outrage",
+   "summary": "A police department in Nebraska has canceled plans to auction off a drug-sniffing dog after its decision to sell the canine to the highest bidder sparked backlash online.",
+   "url": "https://www.dexerto.com/entertainment/police-cancel-auction-for-drug-sniffing-dog-after-50-starting-bid-sparks-outrage-3439227/",
+   "source": "Dexerto",
+   "time": "Dec 24, 3:24 PM ET",
+   "publishedAt": "2026-12-24T20:24:37.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/24/LucyPoliceDepartment.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "viral",
@@ -735,35 +780,13 @@
   },
   {
    "cat": "viral",
-   "headline": "Tell Me Which Of These Winter Movies You've Seen, And I'll Assign You The Perfect Comfort Meal To Eat",
+   "headline": "Find The Perfect Comfort Food To Eat During Your Winter Movie Marathon",
    "summary": "It's time to substitute buttery popcorn for a comfort meal!View Entire Post ›",
    "url": "https://www.buzzfeed.com/jbennett300/watch-some-cozy-winter-movies-and-get-some-comfort-food-to-h",
    "source": "BuzzFeed",
    "time": "Dec 24, 2:51 PM ET",
    "publishedAt": "2026-12-24T19:51:10.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/24/18/thumb/96oOGsXfS.jpg?crop=2304%3A1536%3B0%2C73",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Why Would I Pay if My Family Member With Dementia Already Did?’: Woman Accuses Maid of Honor of Taking Money Twice for Wedding Alcohol",
-   "summary": "A woman on TikTok named Jubilee, who goes by @jubileedawns on the platform, says her wedding was overshadowed by someone she considered her best friend. She had chosen the woman to be her maid of honor but eventually…",
-   "url": "https://dailydot.com/why-would-i-pay-if-my-family-member-with-dementia-already-did-woman-accuses-maid-of-honor-of-taking-money-twice-for-wedding-alcohol/",
-   "source": "The Daily Dot",
-   "time": "Dec 24, 2:37 PM ET",
-   "publishedAt": "2026-12-24T19:37:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/money-final.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "23 Target Products You Won't Just \"Normal\" Like, You'll *Reallllllllyyyy* Like",
-   "summary": "Just a bunch of all-star little treats that deserve a spot in your Target cart lineup.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ashleyschumacher/target-products-you-will-really-really-like-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 24, 2:01 PM ET",
-   "publishedAt": "2026-12-24T19:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/06/15/thumb/XHfvJ4Zd5.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -778,25 +801,14 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Report: Texas man becomes first private individual to buy a driverless car",
-   "summary": "A Tesla superfan looks to have become the first private person to buy an autonomous vehicle.",
-   "url": "https://mashable.com/tech/texas-man-buys-driverless-cybercab",
-   "source": "Mashable",
-   "time": "Dec 24, 1:09 PM ET",
-   "publishedAt": "2026-12-24T18:09:51.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01W5paM8eZ9mDZprMC33sl6/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "YouTube is changing how creator collaborations appear on channels",
-   "summary": "YouTube has announced a change to how creator collaborations appear on the platform, making it easier for viewers to discover videos featuring their favorite YouTubers.",
-   "url": "https://www.dexerto.com/youtube/youtube-is-changing-how-creator-collaborations-appear-on-channels-3439204/",
+   "cat": "youtube",
+   "headline": "Influencer Sbahle Mpisane found stabbed to death aged 33",
+   "summary": "South African influencer and reality TV star Sbahle Mpisane has been found dead at the age of 33 after suffering stab wounds in Johannesburg on Christmas Eve.",
+   "url": "https://www.dexerto.com/tiktok/influencer-sbahle-mpisane-found-stabbed-to-death-aged-33-3439233/",
    "source": "Dexerto",
-   "time": "Dec 24, 11:55 AM ET",
-   "publishedAt": "2026-12-24T16:55:45.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/14/Youtube-keyboard.jpg?width=1080&quality=75&format=auto",
+   "time": "Dec 24, 4:31 PM ET",
+   "publishedAt": "2026-12-24T21:31:56.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/24/InfluencerStabbed.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -866,15 +878,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
-   "cat": "youtube",
-   "headline": "Netflix gets physical by adding bodybuilder Jesse James West to its creator lineup",
-   "summary": "The latest YouTube star to ink a deal with Netflix is one of the top creators in his category. Jesse James West, a bodybuilder and former Division 1 lacrosse player who boasts more than 11 million subscribers on his…",
-   "url": "https://www.tubefilter.com/2026/12/22/jesse-james-west-fitness-creator-netflix-deal/",
-   "source": "Tubefilter",
-   "time": "Dec 22, 4:06 PM ET",
-   "publishedAt": "2026-12-22T21:06:39.000Z",
-   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/jesse-james-west.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+   "cat": "movies",
+   "headline": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
+   "summary": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 24, 4:27 PM ET",
+   "publishedAt": "2026-12-24T21:27:35.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -995,30 +1007,84 @@
    "time": "Dec 24, 1:00 PM ET",
    "publishedAt": "2026-12-24T18:00:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/Traitors-Ariana-Grande.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Werwulf’ Director Robert Eggers on the Movie’s Disturbing Transformation Scene and Why It’s a Great Christmas Film",
-   "summary": "Writer-director Robert Eggers has returned for the holidays with the feel-bad movie of the year. Two years after the Christmas Day release of the blood-drenched romance “Nosferatu,” Eggers is gifting his nightmarish…",
-   "url": "https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/",
-   "source": "Variety",
-   "time": "Dec 24, 1:00 PM ET",
-   "publishedAt": "2026-12-24T18:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDWERW_UC025.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Here’s how the Kardashian-Jenner family is wrapping their Christmas gifts in 2026",
-   "summary": "The famous siblings made sure their presents were wrapped up in luxury for this year's holiday.",
-   "url": "https://pagesix.com/2026/12/24/style/the-kardashian-jenner-family-christmas-2026-wrapping-paper-is-here/",
+   "headline": "Savannah Guthrie posts heartbreaking look at first Christmas without mom Nancy nearly 11 months after she vanished",
+   "summary": "Nancy Guthrie was reported missing from her Arizona home on Feb. 1.",
+   "url": "https://pagesix.com/2026/12/24/celebrity-news/savannah-guthrie-posts-look-at-first-christmas-without-mom-nancy/",
    "source": "Page Six",
-   "time": "Dec 24, 3:45 PM ET",
-   "publishedAt": "2026-12-24T20:45:07.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhvxvjzi0kn-153023626.jpg?w%3D1024",
+   "time": "Dec 24, 4:41 PM ET",
+   "publishedAt": "2026-12-24T21:41:58.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsavannah-guthrie-posts-heartbreaking-look-153029750.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Candice Swanepoel is hot enough to melt snow in the Victoria’s Secret Christmas campaign",
+   "summary": "Tom Brady is one lucky guy.",
+   "url": "https://pagesix.com/2026/12/24/style/candice-swanepoel-models-strappy-lingerie-in-victorias-secret-christmas-campaign/",
+   "source": "Page Six",
+   "time": "Dec 24, 4:35 PM ET",
+   "publishedAt": "2026-12-24T21:35:28.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-victoriassecret-p-153027602.jpg?w%3D819",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Why King Charles Broke Royal Tradition With Christmas Speech at Home",
+   "summary": "King Charles III is making an unprecedented move this Christmas. For the first time in British history, the 78-year-old will be addressing the nation from his private home at Highgrove House in...",
+   "url": "https://www.eonline.com/news/1439080/king-charles-iii-breaks-royal-tradition-with-christmas-speech-at-home?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 24, 4:34 PM ET",
+   "publishedAt": "2026-12-24T21:34:38.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/6d9dd969-766d-4097-a143-bdd413a4ba9d_1798144837.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Brooke Sassa Was Called A 'Rock Star' By Good American Supervisor During Trial",
+   "summary": "Brooke Sassa -- the employee who just won a huge judgment against Good American in a wrongful termination lawsuit -- was a \"rock star\" while at the company ... her former supervisor revealed during critical court…",
+   "url": "https://www.tmz.com/2026/12/24/brooke-sassa-called-rock-star-employee-in-former-supervisor-testimony/",
+   "source": "TMZ",
+   "time": "Dec 24, 4:33 PM ET",
+   "publishedAt": "2026-12-24T21:33:23.000Z",
+   "image": "https://imagez.tmz.com/image/b6/16by9/2026/12/24/b6d55db05ff641a484867371bd3dfe73_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Influencer Roxanne Lloyd Gerken praises daughter for being ‘strong’ during cancer battle as she mourns the loss of her 11-year-old",
+   "summary": "The young child lost her battle to osteosarcoma, a rare cancer, just days before Christmas.",
+   "url": "https://pagesix.com/2026/12/24/parents/influencer-roxanne-lloyd-gerken-praises-late-daughter-dixie-for-being-strong-during-cancer-battle/",
+   "source": "Page Six",
+   "time": "Dec 24, 4:24 PM ET",
+   "publishedAt": "2026-12-24T21:24:46.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Finfluencer-roxanne-lloyd-gerken-shares-153020879_4ecf6b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Meghan Markle’s childhood belongings placed in child porn-riddled storage unit without her knowledge: source",
+   "summary": "Samantha Markle claimed her dad, Thomas, \"had no access\" to storage units that authorities found child pornography in earlier this year.",
+   "url": "https://pagesix.com/2026/12/24/celebrity-news/meghan-markles-childhood-belongings-placed-in-child-porn-riddled-storage-unit-without-her-knowledge-source/",
+   "source": "Page Six",
+   "time": "Dec 24, 4:08 PM ET",
+   "publishedAt": "2026-12-24T21:08:46.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fstory-aired-channel-5-uk-146134731_d2101d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Brooke Shields Shares Christmas Eve Photo Without Husband After DWI Arrest",
+   "summary": "Brooke Shields is spreading some holiday cheer with her daughters by her side ... sharing a festive family photo weeks after her husband Chris Henchy’s DWI arrest. The actress posted the Christmas Eve snap Thursday…",
+   "url": "https://www.tmz.com/2026/12/24/brooke-shields-shares-christmas-eve-family-picture-without-husband/",
+   "source": "TMZ",
+   "time": "Dec 24, 4:00 PM ET",
+   "publishedAt": "2026-12-24T21:00:44.000Z",
+   "image": "https://imagez.tmz.com/image/7c/16by9/2026/12/24/7c2dd1d503a445e1a82fc0519fdd2110_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1033,28 +1099,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Brooke Shields poses for festive photo with lookalike daughters after husband Chris Henchy’s DWI arrest",
-   "summary": "The model shares daughters Rowan and Grier with husband Chris Henchy.",
-   "url": "https://pagesix.com/2026/12/24/parents/brooke-shields-poses-for-festive-photo-with-lookalike-daughters/",
-   "source": "Page Six",
-   "time": "Dec 24, 3:40 PM ET",
-   "publishedAt": "2026-12-24T20:40:57.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhvjvtypzls-153023551.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Bianca Censori shares new video from over-the-top Kanye West wedding",
-   "summary": "The grand event took place over the weekend at West's home in Beverly Hills, California.",
-   "url": "https://pagesix.com/2026/12/24/celebrity-news/bianca-censori-shares-new-video-from-over-the-top-kanye-west-wedding/",
-   "source": "Page Six",
-   "time": "Dec 24, 3:39 PM ET",
-   "publishedAt": "2026-12-24T20:39:47.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbianca-censori-shares-new-video-153025202.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Influencer Who Received Larger Breasts Implants Than Intended Is Happy to Expose Doctor",
    "summary": "An influencer who says a doctor gave him breast implants that were way too big is glad his story is gaining traction ... because he wants to expose the man who put them in. Here's the deal ... Reciel Xarson -- a…",
    "url": "https://www.tmz.com/2026/12/24/reciel-xarson-explains-botched-implant-surgery/",
@@ -1063,17 +1107,6 @@
    "publishedAt": "2026-12-24T20:26:52.000Z",
    "image": "https://imagez.tmz.com/image/ab/16by9/2026/12/24/ab345d5c33404805836947745669d8bc_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Nordstrom’s End of Season Clearance sale has beauty faves and designer labels for up to 60% off",
-   "summary": "It's the most wonderful time of the year — for post-holiday deals.",
-   "url": "https://pagesix.com/2026/12/24/style/nordstrom-end-of-season-clearance-sale-has-clothing-and-beauty-for-up-to-60-off/",
-   "source": "Page Six",
-   "time": "Dec 24, 3:12 PM ET",
-   "publishedAt": "2026-12-24T20:12:19.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F153021789-1.jpg?quality%3D90%26strip%3Dall",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1106,39 +1139,6 @@
    "time": "Dec 24, 2:56 PM ET",
    "publishedAt": "2026-12-24T19:56:43.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/a904995d-fa23-4cfa-b9da-6fb7bfa279db_1798142046.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Ethan Klein's Alleged Mistress Spotted at Disney World",
-   "summary": "Tamara Joseph is trying to end her year on a more positive note ... hitting The Most Magical Place on Earth for some fun after her alleged affair apparently ended a marriage. Ethan Klein's alleged mistress was spotted…",
-   "url": "https://www.tmz.com/2026/12/24/tamara-joseph-seen-at-disney-world/",
-   "source": "TMZ",
-   "time": "Dec 24, 2:44 PM ET",
-   "publishedAt": "2026-12-24T19:44:41.000Z",
-   "image": "https://imagez.tmz.com/image/b7/16by9/2026/12/24/b7395a7a95d443c881016e7a336341d0_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death",
-   "summary": "Chuck Norris' family is struggling this Christmas without him ... noting that the holiday simply doesn't feel the same since he passed away. The late star's fam hopped on his official social media page to share the…",
-   "url": "https://www.tmz.com/2026/12/24/chuck-norris-family-mourns-his-death-christmas-holiday/",
-   "source": "TMZ",
-   "time": "Dec 24, 1:51 PM ET",
-   "publishedAt": "2026-12-24T18:51:14.000Z",
-   "image": "https://imagez.tmz.com/image/44/16by9/2026/12/24/44529454d2ef416dbf9e4063d478f711_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Nick Cannon Addresses Misconceptions About His Narcissism Diagnosis",
-   "summary": "Nick Cannon isn’t wildin’ out over his truth. After the 46-year-old was diagnosis with narcissistic personality disorder (a.k.a. NPD) in 2024, he's addressing the biggest misconceptions about his...",
-   "url": "https://www.eonline.com/news/1439076/nick-cannon-details-his-place-on-narcissistic-personality-disorder-spectrum?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 1:28 PM ET",
-   "publishedAt": "2026-12-24T18:28:10.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261110/ae33cc7a-c9af-493f-a754-6d8071482154_1794317206.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
@@ -1275,58 +1275,91 @@
   },
   {
    "cat": "sports",
-   "headline": "Paul vs. Doumbe results: Alistair Overeem makes boxing debut with demolition of Errol Zimmerman",
-   "summary": "Alistair Overeem looked perfectly comfortable in his first boxing match. Errol Zimmerman did not.",
-   "url": "https://sports.yahoo.com/boxing/breaking-news/article/paul-vs-doumbe-results-alistair-overeem-makes-boxing-debut-with-demolition-of-errol-zimmerman-205611558.html",
+   "headline": "IND vs SL 2nd T20I: Why is Ishan Kishan not keeping wickets in the second innings?",
+   "summary": "A back spasm suffered by Kishan while batting ruled him out of wicketkeeping during India's second innings, with Prabhsimran Singh stepping in as the BCCI medical team monitored him. Kishan still made 82 off 54 balls…",
+   "url": "https://sports.yahoo.com/general/articles/ind-vs-sl-2nd-t20i-213700450.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 3:56 PM ET",
-   "publishedAt": "2026-12-24T20:56:11.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d4a8b2c7d01301bf710bd0b7c324c9c318794430aaec609e068c7e5272ebeb10/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F7a54593e-b0b3-48b1-b160-dc6cd94003de",
+   "time": "Dec 24, 4:37 PM ET",
+   "publishedAt": "2026-12-24T21:37:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/90dedb7d1bf273aed9d046777fafe85a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jaguars’ Trevor Lawrence poised for return after major injury update",
-   "summary": "The Jacksonville Jaguars are getting their starting quarterback back at an important point in the season. Trevor Lawrence has officially cleared the NFL’s concussion protocol and is expected to start Sunday night…",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-trevor-lawrence-poised-return-205547360.html",
+   "headline": "Former Dolphins HC will work on Netflix's Christmas NFL broadcast",
+   "summary": "A former Miami Dolphins head coach recently lost his job, but he'll be working on Friday as an analyst on Netflix's broadcast.",
+   "url": "https://sports.yahoo.com/nfl/articles/former-dolphins-hc-netflixs-christmas-213445144.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 3:55 PM ET",
-   "publishedAt": "2026-12-24T20:55:47.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/45ea08b3407ab29358fd4c303b8b39d5.jpg_up.jpg",
+   "time": "Dec 24, 4:34 PM ET",
+   "publishedAt": "2026-12-24T21:34:45.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/031e186a89bcf858553640a41dba64954e9f1ba51a92d7a5e8200a2d462544c0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmiami_dophins_wire_usa_today_sports_articles_974%2F44355123ab258a210a4ddb1aa9fae56b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Will Howard gets nickname from Steelers teammates thanks to Mike McCarthy",
-   "summary": "Will Howard's teammates are leaning into Mike McCarthy's snafu.",
-   "url": "https://sports.yahoo.com/nfl/articles/howard-gets-nickname-steelers-teammates-205359276.html",
+   "headline": "NFL predictions: 2 young, promising teams face off in Week 16 Las Vegas Raiders-Tennessee Titans matchup",
+   "summary": "Silver and Black Pride’s Pick’em competition continues, too!",
+   "url": "https://sports.yahoo.com/nfl/articles/nfl-predictions-2-young-promising-213400370.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 3:53 PM ET",
-   "publishedAt": "2026-12-24T20:53:59.000Z",
-   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/cb8b3c79f29a9ad609f3c3a502b279ab.jpg",
+   "time": "Dec 24, 4:34 PM ET",
+   "publishedAt": "2026-12-24T21:34:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/04fc8a002ff059f4365f1af4226d44db.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Surging Detroit Lions defense is still 'God awful' in one area",
-   "summary": "The Lions lead the NFL in sacks, but rank near the bottom of the league in red zone defense",
-   "url": "https://sports.yahoo.com/nfl/articles/surging-detroit-lions-defense-still-205152101.html",
+   "headline": "Paul vs. Doumbe Results: LIVE updates of the undercard and main event",
+   "summary": "Jake Paul, Cedric Doumbe headline event in Dubai",
+   "url": "https://sports.yahoo.com/mma/articles/paul-vs-doumbe-results-live-050000032.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 3:51 PM ET",
-   "publishedAt": "2026-12-24T20:51:52.000Z",
-   "image": "https://media.zenfs.com/en/detroit-free-press/10619f619ec11813d8476416b670e235.jpg",
+   "time": "Dec 24, 4:33 PM ET",
+   "publishedAt": "2026-12-24T21:33:11.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/22280ae94204d8e7d67f0352d6a3cc5e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Wiggins’ Struggle In Miami Goes Deeper Than Just Points",
-   "summary": "Andrew Wiggins is averaging a career-low 8.3 points for the Heat. Sportsnaut explains why his drop is worse than the box score shows for Miami.",
-   "url": "https://sports.yahoo.com/nba/articles/wiggins-struggle-miami-goes-deeper-205100454.html",
+   "headline": "Bucks’ Mismanagement Makes Heat’s Giannis Trade Look Genius",
+   "summary": "Miami traded for Giannis Antetokounmpo while Milwaukee misused the return. The Heat are 17-3 off the bench, and the Bucks have wasted young talent in a rebuild.",
+   "url": "https://sports.yahoo.com/nba/articles/bucks-mismanagement-makes-heat-giannis-213100301.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 3:51 PM ET",
-   "publishedAt": "2026-12-24T20:51:00.000Z",
-   "image": "https://media.zenfs.com/en/sportswire_miami_241/dda9d9d011ed8d9d5a6d04bf3aa90266.jpg",
+   "time": "Dec 24, 4:31 PM ET",
+   "publishedAt": "2026-12-24T21:31:00.000Z",
+   "image": "https://media.zenfs.com/en/sportswire_miami_241/b4a37bad49ee1a861330d5e638858623.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "After Steelers' OT Blunder, Tom Brady Advocates For QBs To Step In When Things Go South",
+   "summary": "Even Tom Brady was seemingly confused by what the Steelers were doing in Sunday's tie against the Ravens.",
+   "url": "https://www.foxsports.com/stories/nfl/tom-brady-steelers-mike-mccarthy-mason-rudolph",
+   "source": "FOX Sports",
+   "time": "Dec 24, 4:17 PM ET",
+   "publishedAt": "2026-12-24T21:17:27.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/26brady-ask-tom-week-15-a.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
+   "summary": "Rhamondre Stevenson draws a favorable matchup, while Anthony Richardson and Breece Hall are risky semifinal options",
+   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
+   "source": "CBS Sports",
+   "time": "Dec 24, 4:08 PM ET",
+   "publishedAt": "2026-12-24T21:08:21.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/01/22/fd909cfc-29e1-4869-a117-b6c606791869/rhamondre.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
+   "summary": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
+   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
+   "source": "CBS Sports",
+   "time": "Dec 24, 4:08 PM ET",
+   "publishedAt": "2026-12-24T21:08:12.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/13/c85074cc-7682-4c5c-b51c-d62abcf257fe/imagn-chuba-hubbard-panthers.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1337,7 +1370,18 @@
    "time": "Dec 24, 3:43 PM ET",
    "publishedAt": "2026-12-24T20:43:39.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/12/untitled-1-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
+   "summary": "Lawrence missed a Week 15 win over the Texans after but said Thursday he's 'feeling great now'",
+   "url": "https://www.cbssports.com/nfl/news/trevor-lawrence-jaguars-qb-concussion-protocol-start-vs-cowboys-sunday-night/",
+   "source": "CBS Sports",
+   "time": "Dec 24, 3:42 PM ET",
+   "publishedAt": "2026-12-24T20:42:15.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/24/928e6d94-add7-469d-a6af-4c2bcaa6dd17/trevor-lawrence-jaguars-5.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
    "top": true
   },
   {
@@ -1353,57 +1397,13 @@
   },
   {
    "cat": "sports",
-   "headline": "New Steelers QB Will Howard: 'I'm Prepared' For Pittsburgh Playoff Push",
-   "summary": "After a dispiriting tie to the Baltimore Ravens, quarterback Will Howard is ready to spring into action for the Pittsburgh Steelers.",
-   "url": "https://www.foxsports.com/stories/nfl/steelers-press-conference-schedule-will-howard-stats",
-   "source": "FOX Sports",
-   "time": "Dec 24, 3:26 PM ET",
-   "publishedAt": "2026-12-24T20:26:23.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/will.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Motor Sports Betting Guide 2026: Best F1 Racing Sites & Apps",
-   "summary": "Your 2026 guide to motorsports betting, covering F1 and NASCAR, the best betting apps and expert tips on how to bet on every race.",
-   "url": "https://www.cbssports.com/betting/news/motor-sports/",
+   "headline": "HQ PM Newsletter 12/24/2026",
+   "summary": "What to watch on Christmas Eve, Christmas Day: Plenty of NFL, NBA action",
+   "url": "https://www.cbssports.com/",
    "source": "CBS Sports",
-   "time": "Dec 24, 3:00 PM ET",
-   "publishedAt": "2026-12-24T20:00:33.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/03/23/0c0f400e-e289-4d53-8208-6cf78b18beaf/nascar-imagn.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Best horse racing betting sites: Where to bet on horse racing",
-   "summary": "Discover the best horse racing betting sites, plus how to bet on horse racing online, bet types, and expert tips.",
-   "url": "https://www.cbssports.com/betting/news/horse-racing/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 2:54 PM ET",
-   "publishedAt": "2026-12-24T19:54:39.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/07/15/8c053dd4-d230-4cf2-a037-f0943f94c195/horse-racing-betting.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Jake Paul vs. Cedric Doumbe odds, picks: Use FanDuel promo code to get $150 bonus bets for Christmas Eve bout",
-   "summary": "Sign up with the latest FanDuel promo code to get your bonus bets when you wager on the Jake Paul vs. Cedric Doumbe fight, set for Christmas Eve in Dubai",
-   "url": "https://www.cbssports.com/betting/news/jake-paul-cedric-doumbe-odds-picks-use-fanduel-promo-code-to-get-150-bonus-bets-christmas-eve-bout/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 2:36 PM ET",
-   "publishedAt": "2026-12-24T19:36:43.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "PrizePicks promo code and app review: Play $5, Get $50",
-   "summary": "Here's a look at the latest PrizePicks promo code and review of the app",
-   "url": "https://www.cbssports.com/betting/news/prizepicks/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 2:31 PM ET",
-   "publishedAt": "2026-12-24T19:31:24.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/04/20/0b11b1ae-5a37-4f47-ac37-397a23084740/prizepicks-jpg.jpg",
+   "time": "Dec 24, 3:35 PM ET",
+   "publishedAt": "2026-12-24T20:35:48.000Z",
+   "image": "https://sportsfly.cbsistatic.com/fly-941/bundles/sportsmediacss/images/fantasy/default-article-image-large.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1431,15 +1431,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,552",
-   "change": "+3.07%",
+   "value": "$48,407",
+   "change": "+3.26%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
    "value": "$1,545",
-   "change": "+1.58%",
+   "change": "+1.93%",
    "dir": "up",
    "note": "24h"
   },
@@ -1452,17 +1452,17 @@
   }
  ],
  "ticker": [
-  "theScore Bet Promo Code: Get $1,000 Bet Reset",
+  "Arkansas attorneys sue to halt suspensions in wake of bar exam scandal",
+  "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
+  "Trevor Lawrence status: Jaguars QB clears concussion protocol, to start vs. Cowboys on 'Sunday Night Football'",
   "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
   "Ukraine, Russia say Christmas truce largely holding despite violations reported by both sides",
   "Why talk of US military action against Cuba is growing",
   "Christmas Eve travelers warned of potential severe storms across Central Florida",
-  "Visitor dies after medical emergency at Universal Orlando attraction",
   "Trump says he will sign export controls bill into law",
-  "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
-  "Is the stock market open on Christmas? Will the post office deliver mail?",
-  "Greene floats theory that Trump’s interest in Cuba is tied to AI race with China",
-  "How to protect your skin while traveling this winter",
-  "Cuban U.N. ambassador on potential U.S. operation: \"Cuba is ready\""
+  "Investors feel holiday cheer, but how long will the good times last?",
+  "Child shot several times in Orlando neighborhood, police say",
+  "Administration must restore names of ICE detainees that 'disappeared' from database",
+  "Ford sued by families of students who died due to carbon monoxide leak"
  ]
 }
