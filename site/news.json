@@ -1,6 +1,61 @@
 {
- "updated": "2026-12-23T23:55:58.484Z",
+ "updated": "2026-12-24T00:28:54.995Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "UN appoints first woman to lead global body as months of deadlock leave permanent leadership in limbo",
+   "summary": "Catherine Pollard becomes the United Nations' first woman caretaker secretary-general, from Jan. 1 through Feb. 28, 2027, amid a deadlock over a successor.",
+   "url": "https://www.foxnews.com/world/un-appoints-first-woman-lead-global-body-months-deadlock-leave-permanent-leadership-limbo",
+   "source": "Fox News",
+   "time": "Dec 23, 7:16 PM ET",
+   "publishedAt": "2026-12-24T00:16:57.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/catherine-pollard.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Notable deaths 2026",
+   "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
+   "url": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 7:09 PM ET",
+   "publishedAt": "2026-12-24T00:09:06.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/00a4/live/313e4f70-f326-11f1-a094-5fdc692f3e33.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Drone restrictions introduced at over 150 UK defence sites",
+   "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
+   "url": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 7:00 PM ET",
+   "publishedAt": "2026-12-24T00:00:08.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/266f/live/cae860f0-ff1c-11f1-83c0-314a3fe5de18.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
+   "summary": "New York Liberty GM Jonathan Kolb allegedly grabbed an Amazon worker's phone in a Brooklyn parking dispute, and reportedly surrendered to the police on Wednesday.",
+   "url": "https://www.foxnews.com/outkick-sports/liberty-executive-arrested-allegedly-taking-phone-amazon-worker-heated-confrontation-report",
+   "source": "Fox News",
+   "time": "Dec 23, 6:57 PM ET",
+   "publishedAt": "2026-12-23T23:57:30.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jonathan-kolb-new-york-liberty-wnba.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Utah woman traveling home for Christmas fatally shot by Oregon police officer",
+   "summary": "A 26-year-old Utah woman who was driving home for the Christmas holiday was fatally shot by an Oregon police officer.",
+   "url": "https://abcnews.com/US/utah-woman-traveling-home-christmas-fatally-shot-oregon/story?id=139152688",
+   "source": "ABC News",
+   "time": "Dec 23, 6:56 PM ET",
+   "publishedAt": "2026-12-23T23:56:11.000Z",
+   "image": "https://s.abcnews.com/images/US/Katie-Timmerman-ht-gmh-261223_1798060169607_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
@@ -21,41 +76,7 @@
    "time": "Dec 23, 6:38 PM ET",
    "publishedAt": "2026-12-23T23:38:51.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
-   "summary": "Rob Manfred claims Major League Baseball has lost money for seven straight seasons, yet the league reported record revenues just months earlier.",
-   "url": "https://www.foxnews.com/outkick-sports/major-league-baseball-misleading-fans-league-losing-money-record-revenues",
-   "source": "Fox News",
-   "time": "Dec 23, 6:33 PM ET",
-   "publishedAt": "2026-12-23T23:33:07.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/rob-manfred-world-series-dodger-stadium.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 6:27 PM ET",
-   "publishedAt": "2026-12-23T23:27:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Man bursts into flames after federal wildlife officer deploys stun gun at gas pump",
-   "summary": "Body camera video shows a wildlife officer deploy an electronic control device at a Mohave Valley gas station, sparking a fire that burned Clarence Coyl.",
-   "url": "https://www.foxnews.com/us/man-bursts-flames-after-federal-wildlife-officer-deploys-stun-gun-gas-pump",
-   "source": "Fox News",
-   "time": "Dec 23, 6:25 PM ET",
-   "publishedAt": "2026-12-23T23:25:11.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/arizona-taser-fire-arrest-display.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -113,60 +134,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "WATCH: Tips for sticking to your new year resolution",
-   "summary": "Motivational speaker Geo Derice shares how to set goals and stick to them and astrologer Kyle Thomas has more on what the stars are saying about 2027.",
-   "url": "https://abcnews.com/video/139154855/",
-   "source": "ABC News",
-   "time": "Dec 23, 5:17 PM ET",
-   "publishedAt": "2026-12-23T22:17:44.000Z",
-   "image": "https://s.abcnews.com/images/US/261223_abcnl_searched_spiral_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "State declares state of emergency ahead of holiday storm",
-   "summary": "Heavy snow and strong winds threatened more travel disruption in parts of the Midwest on Wednesday morning and elsewhere this week.",
-   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-   "source": "ABC News",
-   "time": "Dec 23, 5:00 PM ET",
-   "publishedAt": "2026-12-23T22:00:15.000Z",
-   "image": "https://s.abcnews.com/images/US/Snow-DB-261223_1798029612751_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
    "cat": "orlando",
    "headline": "From Noel, Missouri, to Rudolph, Wisconsin: These are the most festive towns in the US",
    "summary": "Some places — like Santa Claus, Indiana, and North Pole, Alaska — are common spots where letters to Santa Claus are addressed.",
    "url": "https://www.wesh.com/article/holiday-town-names/74763952",
    "source": "WESH 2",
-   "time": "Dec 23, 6:55 PM ET",
-   "publishedAt": "2026-12-23T23:55:53.966Z",
+   "time": "Dec 23, 7:28 PM ET",
+   "publishedAt": "2026-12-24T00:28:49.840Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/8ead86de-723e-40d1-85ed-9227870669fd.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
-   "summary": "President Donald Trump signed a five-year farm bill Wednesday. Here's what we know.",
-   "url": "https://www.wesh.com/article/farm-bill-to-expand-ethanol-in-gasoline-delay-snap-changes-becomes-law/74785893",
+   "headline": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+   "summary": "The U.S. and China will extend their trade truce by six months until July 10, 2027, the Trump administration announced Wednesday.",
+   "url": "https://www.wesh.com/article/us-china-tariff-truce-extended-until-2027/74785538",
    "source": "WESH 2",
-   "time": "Dec 23, 6:46 PM ET",
-   "publishedAt": "2026-12-23T23:46:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/cf1f9686-0230-4d7c-b55e-eb9dc2b08c90.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "time": "Dec 23, 7:17 PM ET",
+   "publishedAt": "2026-12-24T00:17:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/570a87ae-1eaa-4ab7-adab-42b754b9034d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
-   "headline": "Strong to severe thunderstorms possible on Christmas Eve in Central Florida",
-   "summary": "Large weather system brings big temperature drop on Christmas day",
-   "url": "https://www.wesh.com/article/orlando-florida-weather-forecast-strong-to-severe-thunderstorms-possible-on-christmas-eve-in-central-florida/74785923",
-   "source": "WESH 2",
-   "time": "Dec 23, 6:44 PM ET",
-   "publishedAt": "2026-12-23T23:44:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/79e2d920-690d-4816-b2cd-e25c12b53266/19af1965-97b5-45f4-a564-e6a600221922.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "headline": "Orlando weather: Storms arrive in Central Florida for Christmas Eve",
+   "summary": "There will be a big cold front that comes through during the afternoon and evening hours on Thursday.",
+   "url": "https://www.fox35orlando.com/news/orlando-weather-storms-arrive-central-florida-christmas-eve",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 23, 7:03 PM ET",
+   "publishedAt": "2026-12-24T00:03:40.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wx-gfx-122326-2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "A 5-year farm bill to expand ethanol in gasoline and delay SNAP changes becomes law",
+   "summary": "President Donald Trump signed a five-year farm bill Wednesday. Here's what to know.",
+   "url": "https://www.wesh.com/article/farm-bill-to-expand-ethanol-in-gasoline-delay-snap-changes-becomes-law/74785893",
+   "source": "WESH 2",
+   "time": "Dec 23, 6:59 PM ET",
+   "publishedAt": "2026-12-23T23:59:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/cf1f9686-0230-4d7c-b55e-eb9dc2b08c90.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -236,17 +247,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Stop using these deadly immersion water heaters sold on Amazon, eBay, feds warn",
-   "summary": "Over 200,000 of the soon-to-be-banned immersion water heaters have been sold, the CPSC stated.",
-   "url": "https://www.fox35orlando.com/news/stop-using-deadly-immersion-water-heaters-sold-amazon-ebay-feds-warn",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 23, 4:57 PM ET",
-   "publishedAt": "2026-12-23T21:57:14.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/immersion-heater-9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Sanford flooding leaves downtown businesses fighting to recover",
    "summary": "Cleanup is underway in Sanford after historic flooding left some streets, including North Park Avenue, still underwater. But for downtown business owners, the damage goes beyond the waterline.",
    "url": "https://www.clickorlando.com/news/local/2026/12/23/sanford-flooding-leaves-downtown-businesses-fighting-to-recover/",
@@ -269,6 +269,17 @@
   },
   {
    "cat": "politics",
+   "headline": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+   "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+   "source": "CBS News",
+   "time": "Dec 23, 7:00 PM ET",
+   "publishedAt": "2026-12-24T00:00:11.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/22/3578c809-1320-4de1-850d-6a14261cf6d9/thumbnail/1200x630/de3ca64371ce51fb12770075fe389a9d/whatsapp-image-2026-12-20-at-10-29-36-pm-12.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
    "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for answers.",
    "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
@@ -282,7 +293,7 @@
   {
    "cat": "politics",
    "headline": "Moskowitz says Trump 'trying to draw' Democrats into early impeachment to unite GOP",
-   "summary": "Democratic Rep. Jared Moskowitz (Fla.) said that President Trump is trying to draw Congress into impeaching him, which the Florida lawmaker said is an attempt unite the Republican party. “I think he’s going to try to…",
+   "summary": "Democratic Rep. Jared Moskowitz (Fla.) said President Trump is trying to draw Congress into impeaching him, which the Florida lawmaker said is an attempt to unite the Republican Party. “I think he’s going to try to do…",
    "url": "https://thehill.com/homenews/administration/6300696-moskowitz-trump-impeachment-strategy/",
    "source": "The Hill",
    "time": "Dec 23, 6:35 PM ET",
@@ -322,8 +333,7 @@
    "time": "Dec 23, 5:56 PM ET",
    "publishedAt": "2026-12-23T22:56:40.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/23/d1491112-6952-4a13-a044-b4139cb21ce9/thumbnail/1200x630/5394c88362a4c3ad9a8ac6de8cb71b4e/gettyimages-2309228051.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -392,15 +402,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Judge pauses Trump administration's plan to deport Somali refugees",
-   "summary": "A federal judge temporarily halted the Trump administration's new policy that seeks to detain and deport thousands of Somali refugees.",
-   "url": "https://www.cbsnews.com/news/judge-somali-refugees-trump-administration-deportations/",
-   "source": "CBS News",
-   "time": "Dec 23, 2:52 PM ET",
-   "publishedAt": "2026-12-23T19:52:00.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/23/58fcaa96-abd5-4ba9-849f-d9e6b050bf35/thumbnail/1200x630g2/b31f854fdfb51c08f98243fa09b93b8e/gettyimages-2310537446.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "world",
+   "headline": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 7:01 PM ET",
+   "publishedAt": "2026-12-24T00:01:20.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+   "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 7:00 PM ET",
+   "publishedAt": "2026-12-24T00:00:00.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 6:54 PM ET",
+   "publishedAt": "2026-12-23T23:54:02.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -448,28 +481,6 @@
   },
   {
    "cat": "world",
-   "headline": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-   "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 6:23 PM ET",
-   "publishedAt": "2026-12-23T23:23:27.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798068074.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-   "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 6:08 PM ET",
-   "publishedAt": "2026-12-23T23:08:24.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798067279.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
    "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
    "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
@@ -488,17 +499,6 @@
    "time": "Dec 23, 6:00 PM ET",
    "publishedAt": "2026-12-23T23:00:48.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1b35/live/49e77fc0-feb5-11f1-9254-ef00a0bb8b1e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "The doctor taking on India's healthcare giants to save children",
-   "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-   "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 5:54 PM ET",
-   "publishedAt": "2026-12-23T22:54:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7432/live/350b4a70-fd41-11f1-ad09-436e17b59a2d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -537,6 +537,39 @@
   },
   {
    "cat": "money",
+   "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
+   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "source": "CNBC",
+   "time": "Dec 23, 7:27 PM ET",
+   "publishedAt": "2026-12-24T00:27:47.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108432771-1792420713935-gettyimages-2300899125-es2_6954_csisntth.jpeg?v=1792420777&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
+   "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
+   "source": "CNBC",
+   "time": "Dec 23, 6:58 PM ET",
+   "publishedAt": "2026-12-23T23:58:09.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108576569-1797984878018-gettyimages-1808156686-Faisalapp1.jpeg?v=1797984894&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Stocks Rise as Consumer Spending Offsets Hot Inflation; Super Micro, Disney Gain and Hub Group Sinks",
+   "summary": "Key TakeawaysU. S. stocks closed higher on Wednesday as stronger consumer spending offset a three-year high in core inflation, with the Nasdaq Composite up 1.",
+   "url": "https://investorshub.advfn.com/market-news/article/42321/stocks-rise-consumer-spending-super-micro-disney-hub-group?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 23, 6:40 PM ET",
+   "publishedAt": "2026-12-23T23:40:45.000Z",
+   "image": "https://us.advfn-editors.com/wp-content/uploads/2026/09/nyse-wall-street-usa-stocks-newsize.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=investorshub.advfn.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Dow Closes Above 50,000 as Nvidia Rebounds and U.S.-China Truce Is Extended",
    "summary": "Key TakeawaysThe Dow Jones Industrial Average rose 0. 65% to 50,106.",
    "url": "https://investorshub.advfn.com/market-news/article/42315/dow-closes-above-50000-nvidia-rebound-us-china-truce?.tsrc=rss",
@@ -559,17 +592,6 @@
   },
   {
    "cat": "money",
-   "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-   "summary": "A 7% limited partner stake in the Golden State Group, which owns the NBA's Warriors and the WNBA's Valkyries, is being sold for roughly $700 million.",
-   "url": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-   "source": "CNBC",
-   "time": "Dec 23, 6:02 PM ET",
-   "publishedAt": "2026-12-23T23:02:13.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108432771-1792420713935-gettyimages-2300899125-es2_6954_csisntth.jpeg?v=1792420777&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Does FDL Protect Your Stocks In A Crash?",
    "summary": "Many investors keep large sums in First Trust's Dividend Leaders fund (FDL), an exchange-traded fund that trades like a stock and holds large US dividend payers. Over the past week it rose about 3%, while the S&P 500…",
    "url": "https://www.trefis.com/stock/fdl/articles/638098/fdl-dividend-etf-vs-the-s-p-500-in-big-falls/2026-12-23?.tsrc=rss",
@@ -577,17 +599,6 @@
    "time": "Dec 23, 5:58 PM ET",
    "publishedAt": "2026-12-23T22:58:33.000Z",
    "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/06/01080421/dollar-6771238_1920.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Why Did SharkNinja Stock Fall?",
-   "summary": "SharkNinja stock fell 6.9% on Tuesday, December 22, while the S&P 500 slipped 0.4%. On the same day, the Food and Drug Administration said it was evaluating two of the company's LED face masks over safety concerns…",
-   "url": "https://www.trefis.com/stock/sn/articles/638073/why-did-sharkninja-stock-fall/2026-12-23?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 5:52 PM ET",
-   "publishedAt": "2026-12-23T22:52:23.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/04/24224645/smart-home-4905026_1920.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
   },
   {
@@ -657,58 +668,58 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "summary": "After pulling down his firm's exposure to the AI buildout in May, Brad Gerstner said the steep selloff in Nvidia and CoreWeave made the stocks cheap.",
-   "url": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "source": "CNBC",
-   "time": "Dec 23, 4:37 PM ET",
-   "publishedAt": "2026-12-23T21:37:12.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108576938-1798049338473-gettyimages-2304972253-AFP_D7N928Y.jpeg?v=1798049356&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "Trim Your Tree With Baubles Aplenty To Reveal Where You Need To Jet Off To In 2027",
-   "summary": "There's no better ornament than one you've picked up on your travels!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jbennett300/add-some-ornaments-to-your-tree-and-find-out-where-you-shoul",
+   "headline": "I Bet You Can't Get Through This Christmas Song Quiz Without Humming Along, But Can You Actually Finish The Lyrics?",
+   "summary": "From Mariah to the Grich — we're reallyyyyy going to test you.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bluepear345/can-you-finish-the-lyrics-to-these-classic-christmas-songs",
    "source": "BuzzFeed",
-   "time": "Dec 23, 6:37 PM ET",
-   "publishedAt": "2026-12-23T23:37:42.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/22/thumb/k_ZFF0yfu.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 23, 7:16 PM ET",
+   "publishedAt": "2026-12-24T00:16:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/21/thumb/2Y_2VZHrA.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Unless You're Obsessed With Classic Movies, I Bet You Can't Name Where These Quotes Are From",
-   "summary": "\"You're gonna need a bigger boat.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/classic-movie-quotes-quiz-fs",
+   "headline": "28 People Are Getting Real About Their Deepest Regrets, And I'm Taking Notes Because These Life Lessons Hit Hard",
+   "summary": "\"I wasn't there to say goodbye.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/cmc33/biggest-life-regrets",
    "source": "BuzzFeed",
-   "time": "Dec 23, 6:31 PM ET",
-   "publishedAt": "2026-12-23T23:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2025-11/07/15/thumb/qnJbNl6gx.jpg?crop=2999%3A1999%3B0%2C0",
+   "time": "Dec 23, 7:16 PM ET",
+   "publishedAt": "2026-12-24T00:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/22/18/thumb/ZdNFOOYAP.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "34 Cozy Products For Anyone Trying To Find Polite Ways To Say “Leave Me Alone, I Would Like To Burrow Into My Home All Winter”",
-   "summary": "\"Byeeeeee\" —you dropping into a bath full of \"Snowy Night\" epsom salt and opening a bag of Nutella biscuits.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cozy-products-polite-home",
+   "headline": "Woman Questions Whether She Was Too Judgmental After Friend’s Unusual Dating Plan: ‘The Whole Thing Felt Weirdly Rehearsed’",
+   "summary": "A Redditor wondered if they were too harsh on their friend after they were babysitting their kids while they went on a date. When they asked if it was okay to return the kids, they were told to bring them to the…",
+   "url": "https://dailydot.com/woman-questions-whether-she-was-too-judgmental-after-friends-unusual-dating-plan-the-whole-thing-felt-weirdly-rehearsed/",
+   "source": "The Daily Dot",
+   "time": "Dec 23, 7:07 PM ET",
+   "publishedAt": "2026-12-24T00:07:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/date-final-2.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "27 Affordable Clothing Items From Amazon That Reviewers Say Actually Hold Up Over Time",
+   "summary": "These styles are designed to go the distance with you.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jasminnina/affordable-clothing-items-amazon-reviewers-say",
    "source": "BuzzFeed",
-   "time": "Dec 23, 6:31 PM ET",
-   "publishedAt": "2026-12-23T23:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/18/thumb/N6g6ce89P.jpg?crop=1245%3A830%3B2%2C0",
+   "time": "Dec 23, 7:01 PM ET",
+   "publishedAt": "2026-12-24T00:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/07/thumb/Qi8z1OJcq.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "This Quiz Will Determine If You're Super Festive Or A Total Scrooge This Holiday Season",
-   "summary": "'Tis the season.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/whats-your-holiday-cheer-percentage",
+   "headline": "11 Questions, 5 Possible Answers — What Holiday Sweet Will You Be?",
+   "summary": "Are you a super sweet cinnamon roll or more like a spicy and surprising candy cane?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/meamrosie/find-out-once-and-for-all-what-christmas-treat-you-are-by-ta",
    "source": "BuzzFeed",
-   "time": "Dec 23, 6:27 PM ET",
-   "publishedAt": "2026-12-23T23:27:51.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/00/thumb/5_h5i6udw.jpg?crop=1999%3A1333%3B0%2C204",
+   "time": "Dec 23, 7:00 PM ET",
+   "publishedAt": "2026-12-24T00:00:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/21/thumb/a-Lr5AKWp.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -757,17 +768,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Therapist Says Two Men Called Her Ugly on the Same Day She Went to Work Without Makeup: ‘It Was Like It Personally Offended Him’",
-   "summary": "Laney, or @deathbylaney on TikTok, works as a therapist and regularly sees several clients. One day, she decided not to wear makeup to work, and the decision struck a chord with not one but two of her patients. Both…",
-   "url": "https://dailydot.com/therapist-says-two-men-called-her-ugly-on-the-same-day-she-went-to-work-without-makeup-it-was-like-it-personally-offended-him/",
-   "source": "The Daily Dot",
-   "time": "Dec 23, 4:01 PM ET",
-   "publishedAt": "2026-12-23T21:01:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/ugly-final.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "What is TikToks airport theory? Please dont try it this holiday season.",
    "summary": "Does airport theory actually work? Here's what to know about the viral TikTok travel trend ahead of the holidays.",
    "url": "https://mashable.com/life/airport-theory-tiktok-travel-trend-explained",
@@ -798,6 +798,17 @@
    "publishedAt": "2026-12-23T20:06:56.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/23/Protective-dog-saves-woman.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "youtube",
+   "headline": "Have you heard? LaurenZside’s gender gap, Jesser’s award, and Asmongold’s deep clean.",
+   "summary": "Each week, we handpick a selection of stories to give you a snapshot of trends, updates, business moves, and more from around the creator industry. This week, one of YouTube’s top gamers is speaking out about lack of…",
+   "url": "https://www.tubefilter.com/2026/12/23/have-you-heard-laurenzside-jesser-asmongold/",
+   "source": "Tubefilter",
+   "time": "Dec 23, 7:07 PM ET",
+   "publishedAt": "2026-12-24T00:07:39.000Z",
+   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/laurenzside-youtube.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -877,15 +888,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "youtube",
-   "headline": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/20/2026",
-   "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected…",
-   "url": "https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/",
-   "source": "Tubefilter",
-   "time": "Dec 21, 7:06 PM ET",
-   "publishedAt": "2026-12-22T00:06:19.000Z",
-   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/m-night-shyamalan.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+   "cat": "movies",
+   "headline": "‘Heated Rivalry’ Wraps ‘A Kingfisher Christmas’ Special Starring François Arnaud & Robbie G.K.",
+   "summary": "Christmas has come early as Heated Rivalry wraps its holiday special, which just went into production earlier this month. On Tuesday, François Arnaud and Robbie G.K. marked the end of filming Heated Rivalry Presents… A…",
+   "url": "https://deadline.com/2026/12/heated-rivalry-wraps-a-kingfisher-christmas-special-1237257716/",
+   "source": "Deadline",
+   "time": "Dec 23, 7:21 PM ET",
+   "publishedAt": "2026-12-24T00:21:44.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/francois-arnaud-robbie-g-k-_1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Frisco King’ Launches As Best Paramount+ Original Since ‘Dutton Ranch’",
+   "summary": "Frisco King is off to a strong start on Paramount+ with 4.8 million viewers through its first three days globally, per Skydance. The company says that the latest expansion of the Taylor Sheridan creative universe…",
+   "url": "https://deadline.com/2026/12/frisco-king-premiere-viewership-paramount-record-1237257735/",
+   "source": "Deadline",
+   "time": "Dec 23, 7:14 PM ET",
+   "publishedAt": "2026-12-24T00:14:17.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/frisco-king-samuel-l-jackson-sylvester-stallone.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -999,27 +1021,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
-   "summary": "Robert Carradine’s family has settled their wrongful death lawsuit against the Regents of the University of California, according to People. The outlet reports, citing court documents filed in Los Angeles County…",
-   "url": "https://variety.com/2026/film/news/robert-carradine-family-settlement-wrongful-death-lawsuit-1236984068/",
-   "source": "Variety",
-   "time": "Dec 23, 4:21 PM ET",
-   "publishedAt": "2026-12-23T21:21:27.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-23-Feb-2026-09-47-PM-17.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "cat": "celebs",
+   "headline": "Does Johnny Depp’s Daughter Lily-Rose Depp Want Kids? She Says…",
+   "summary": "Lily-Rose Depp has always idolized motherhood. So when The Idol alum found herself playing a mom in her new film Werwulf, she was able to pull from her own desires of one day having her own...",
+   "url": "https://www.eonline.com/news/1439066/johnny-depps-daughter-lily-rose-depp-excited-to-have-kids-be-a-mom?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 23, 6:57 PM ET",
+   "publishedAt": "2026-12-23T23:57:03.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261223/e0b37ae3-7595-48cb-9938-94660c59bcd2_1798068948.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”",
-   "summary": "Michelle and Robert King have a provocative message for Jensen Huang: stop stealing plot points from Cupertino. The couple’s new drama for CBS is so on point when it comes to depicting scandalous behavior out of…",
-   "url": "https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/",
-   "source": "Deadline",
-   "time": "Dec 23, 4:15 PM ET",
-   "publishedAt": "2026-12-23T21:15:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2025/08/Mike-Colter-and-Robert-King-Michelle-King.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Lizzo Undergoes Hair Transplant After Struggles With Traction Alopecia",
+   "summary": "Lizzo is hoping she can feel good as hell about her hair again. The \"Truth Hurts\" singer shared she underwent a hair transplant after struggling with traction alopecia, a form of hair loss caused...",
+   "url": "https://www.eonline.com/news/1439065/lizzo-undergoes-hair-transplant-for-traction-alopecia?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 23, 6:54 PM ET",
+   "publishedAt": "2026-12-23T23:54:12.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261223/c4df5cd4-1988-406e-8472-891ed2865717_1798067356.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1100,17 +1121,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Ryan Lochte Marries Molly Gillihan After Kayla Reid Divorce",
-   "summary": "UPDATE: Ryan Lochte and Molly Gillihan tied the knot on Dec. 22 after nearly two years of dating. “This is what I’ve always wanted my entire life,” he told People following the wedding, which took...",
-   "url": "https://www.eonline.com/news/1433180/ryan-lochte-engaged-to-girlfriend-molly-gillihan-one-year-after-divorce?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 23, 5:49 PM ET",
-   "publishedAt": "2026-12-23T22:49:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260619/e3ad09af-7377-4128-ab9d-54948a80681c_1781912126.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Elon Musk and Ashley St. Clair Reach Settlement in Custody Dispute",
    "summary": "Elon Musk and Ashley St. Clair are putting their bitter custody battle behind them ... reaching a settlement nearly 2 years after their legal drama began. TMZ has confirmed the custody settlement was finalized…",
    "url": "https://www.tmz.com/2026/12/23/elon-musk-ashley-st-clair-custody-dispute-settlement/",
@@ -1141,17 +1151,6 @@
    "publishedAt": "2026-12-23T21:30:10.000Z",
    "image": "https://imagez.tmz.com/image/28/16by9/2026/12/23/28107c1479b842abb2fea59d04a21844_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Clint Eastwood’s Ex Frances Fisher Shares Rare Family Pics After Death",
-   "summary": "Clint Eastwood's legacy will always include his family. One day after his Dec. 22 death, his ex Frances Fisher—with whom he shared daughter Francesca Eastwood—paid tribute by posting photos of the...",
-   "url": "https://www.eonline.com/news/1439055/clint-eastwood-dead-ex-frances-fisher-posts-family-photos-as-tribute?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 23, 4:07 PM ET",
-   "publishedAt": "2026-12-23T21:07:56.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261223/4ae310b8-3d4d-47c7-9399-9c4a630c272c_1798057096.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1287,36 +1286,70 @@
   },
   {
    "cat": "sports",
-   "headline": "Tank Dell receives questionable tag",
-   "summary": "Texans WR Tank Dell was a limited participant all week and is listed as questionable for the Week 16 game",
-   "url": "https://sports.yahoo.com/nfl/articles/tank-dell-receives-questionable-tag-235034940.html",
+   "headline": "Week 16 fantasy football WR rankings (Top 39)",
+   "summary": "Josh Norris and Hayden Winks break down Hayden's Week 16 WR rankings.",
+   "url": "https://sports.yahoo.com/article/week-16-fantasy-football-wr-rankings-top-39-002143835.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 6:50 PM ET",
-   "publishedAt": "2026-12-23T23:50:34.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/202fbd8a19218d291c2bef4a1cb6e2bb52ae87af96b42a8e4f131cc8ba6b1a66/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F6f77a9ee6bfa180d4701c787feab8718.jpg",
+   "time": "Dec 23, 7:21 PM ET",
+   "publishedAt": "2026-12-24T00:21:43.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/week-16-wr-rankings-vod_8235.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Lakers' Luka Doncic talks relationship with Sixers star LeBron James",
+   "summary": "Los Angeles Lakers star Luka Doncic discusses his relationship with Philadelphia 76ers star LeBron James.",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-luka-doncic-talks-relationship-002044978.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 23, 7:20 PM ET",
+   "publishedAt": "2026-12-24T00:20:44.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9add8e02175b74073ca1e034b0f618c03337d39931a5feadfeeb6f30f87956a0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsixers_wire_usa_today_sports_articles_847%2F88ba45c5ce7181ca356943ab696feecd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Washington Commanders vs. Minnesota Vikings: How to watch the NFL Saturday night game, start time, where to stream and more",
-   "summary": "Find out how to watch the Washington Commanders vs. Minnesota Vikings Saturday game this week.",
-   "url": "https://sports.yahoo.com/nfl/article/washington-commanders-vs-minnesota-vikings-how-to-watch-the-nfl-saturday-night-game-start-time-where-to-stream-and-more-234700864.html",
+   "headline": "Packers’ Matt LaFleur Raises Major Concern Over Bears’ Controversial Defensive Tactic",
+   "summary": "Jeffery Simmons is under fire for copying quarterbacks’ snap counts to draw false-start penalties. With the Green Bay Packers next to face the Chicago Bears and the 28-year-old tackle on Christmas, Matt LaFleur…",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-matt-lafleur-raises-major-001642004.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 6:47 PM ET",
-   "publishedAt": "2026-12-23T23:47:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5b7c3bc711f8adfe91ab7b90a441ab8532e75fe2098581fbd4b7bdd267732ab9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff721a2a2-f0cb-4194-be3b-210085730bbd",
+   "time": "Dec 23, 7:16 PM ET",
+   "publishedAt": "2026-12-24T00:16:42.000Z",
+   "image": "https://media.zenfs.com/en/gridiron_heroics_307/5a5c97d798847a25d8e4b2ede242178d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Chiefs push Nick Wright to the point of literally banging his head against the wall",
-   "summary": "As a Kansas City native, Nick Wright grew up loving the Kansas City Chiefs, so he naturally became the predominant Chiefs guy in the national media once the Patrick Mahomes era began in 2018. From 2018 to ’24, Wright…",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-push-nick-wright-point-234510113.html",
+   "headline": "'Follow your dreams': 10-year-old Jordan Edgerton sports reporter heads to Chick-fil-A Peach Bowl",
+   "summary": "Jordan Edgerton is set to become the youngest reporter to cover one of college football's biggest games, the Chick-fil-A Peach Bowl in Atlanta.",
+   "url": "https://sports.yahoo.com/college-football/articles/dreams-10-old-fayetteville-sports-234242143.html",
    "source": "Yahoo Sports",
+   "time": "Dec 23, 7:16 PM ET",
+   "publishedAt": "2026-12-24T00:16:13.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/da4e437f9842587eb4fcf035ea3c258db7a34b291e103e01ff086524d884a26d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwtvd_articles_701%2F332a9850ad3009a227ba996725d39e1b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 16 injuries: Rams' Davante Adams ruled out, Bijan Robinson misses practice for Falcons",
+   "summary": "Several stars are dealing with injuries ahead of the NFL's Christmas slate, with key absences confirmed and playoff contenders monitoring important players",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-rams-davante-adams-ruled-out-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 23, 6:52 PM ET",
+   "publishedAt": "2026-12-23T23:52:28.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/1e2e0b1b-37a7-4148-a03f-5ac0b499dfa0/da.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Liberty vs. New Mexico odds, prediction, time: 2026 Frisco Bowl picks from proven model",
+   "summary": "SportsLine's model has locked in best bets for the Frisco Bowl 2026 on Wednesday between the Liberty Flames and New Mexico Lobos",
+   "url": "https://www.cbssports.com/betting/news/liberty-new-mexico-odds-prediction-time-2026-frisco-bowl-picks-best-bets/",
+   "source": "CBS Sports",
    "time": "Dec 23, 6:45 PM ET",
-   "publishedAt": "2026-12-23T23:45:10.000Z",
-   "image": "https://media.zenfs.com/en/awful_announcing_173/2075580331041ed45559fe7eedf8c18f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-23T23:45:08.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/1ac9ff6b-7f6a-492c-833a-e323edaa48ff/deshawn-purdie-cbs.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1361,17 @@
    "publishedAt": "2026-12-23T23:41:11.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/sotu1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Sophia Wilson will not return to Portland Thorns, enters unrestricted free agency",
+   "summary": "One of NWSL's biggest stars will be on the move this offseason",
+   "url": "https://www.cbssports.com/soccer/news/sophia-wilson-will-not-return-to-portland-thorns-enters-unrestricted-free-agency/",
+   "source": "CBS Sports",
+   "time": "Dec 23, 6:35 PM ET",
+   "publishedAt": "2026-12-23T23:35:32.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/23/c5819acc-5f0c-412e-a9c2-3c629d886833/sophia-wison.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1372,50 +1416,6 @@
    "publishedAt": "2026-12-23T23:06:05.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy football Start 'Em, Sit 'Em WR in Week 16: Start Parker Washington everywhere",
-   "summary": "It's the Fantasy semi-finals week and Jamey Eisenberg has you covered with wide receiver starts, sleepers, sits and one bust to consider benching.",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-start-em-sit-em-wr-in-week-16-start-parker-washington-everywhere/",
-   "source": "CBS Sports",
-   "time": "Dec 23, 5:58 PM ET",
-   "publishedAt": "2026-12-23T22:58:12.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/9b86d638-4716-4c78-9879-d05246dbbde5/parker-washington-jaguars-g.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "What is a Moneyline Bet? How to Read & Bet Moneylines",
-   "summary": "Learn how moneyline betting works, how to read moneyline odds, and when to use this simple yet powerful wager.",
-   "url": "https://www.foxsports.com/stories/betting/how-to-bet-on-moneylines",
-   "source": "FOX Sports",
-   "time": "Dec 23, 5:34 PM ET",
-   "publishedAt": "2026-12-23T22:34:59.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/08/16x9moneyline-be.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Arkansas Sports Betting: Best AR Sportsbooks, Apps and Promos for 2026",
-   "summary": "Arkansas sports betting is legal online and in person. Compare FanDuel, DraftKings and BetSaracen, see the best AR sportsbook promos and learn how to sign up.",
-   "url": "https://www.foxsports.com/stories/betting/arkansas-sports-betting",
-   "source": "FOX Sports",
-   "time": "Dec 23, 5:31 PM ET",
-   "publishedAt": "2026-12-23T22:31:48.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/90b0aaae-artboard-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Stanford vs. Oregon State odds, prediction, time: 2026 Poinsettia Bowl picks from proven model",
-   "summary": "SportsLine's model has locked in its best bets for the SDCCU Poinsettia Bowl 2026 featuring the Stanford Cardinal vs. Oregon State Beavers",
-   "url": "https://www.cbssports.com/betting/news/stanford-oregon-state-odds-prediction-time-2026-poinsettia-bowl-picks-best-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 23, 5:30 PM ET",
-   "publishedAt": "2026-12-23T22:30:10.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/08/29/7b67d20f-c124-4117-9328-3f31bf18dec5/micah-ford-stanford-cardinal-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1442,38 +1442,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,995",
-   "change": "−2.21%",
+   "value": "$47,094",
+   "change": "−1.11%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,524",
-   "change": "−1.64%",
+   "value": "$1,531",
+   "change": "−0.28%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,637.80",
-   "change": "+0.85%",
+   "value": "$3,632.90",
+   "change": "+0.71%",
    "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
-  "Strong to severe thunderstorms possible on Christmas Eve in Central Florida",
+  "Week 16 fantasy football WR rankings (Top 39)",
+  "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+  "Orlando weather: Storms arrive in Central Florida for Christmas Eve",
+  "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
   "Clint Eastwood: Embraced by Hollywood Even as He Rewrote Its Rules",
-  "US-China trade truce extended by six months, Bessent says",
   "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
   "Trump signs farm bill into law",
-  "MLB defends push for salary caps in letter to Congress",
-  "Robert Carradine’s Family Reaches Settlement in Wrongful Death Lawsuit",
   "Russian missiles slam Ukraine before Christmas ceasefire",
   "From Noel, Missouri, to Rudolph, Wisconsin: These are the most festive towns in the US",
-  "Surveillance video: Bears behaving more like the 'Grinch' outside Florida home",
-  "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
-  "Myanmar to pause offensives over Christmas as air strikes continue"
+  "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+  "UN appoints first woman to lead global body as months of deadlock leave permanent leadership in limbo",
+  "Notable deaths 2026"
  ]
 }
