@@ -1,16 +1,116 @@
 {
- "updated": "2026-12-24T18:00:37.560Z",
+ "updated": "2026-12-24T18:52:24.366Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Urgent Christmas Eve spacewalk begins space station repair",
-   "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-   "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+   "headline": "Megaspeed to face charges in Singapore",
+   "summary": "Authorities in Singapore plan to charge former Nvidia partner Megaspeed with money laundering, according to court documents.",
+   "url": "https://www.cbsnews.com/video/megaspeed-to-face-charges-in-singapore/",
    "source": "CBS News",
-   "time": "Dec 24, 12:57 PM ET",
-   "publishedAt": "2026-12-24T17:57:08.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/8923ec0f-6cf9-4b79-bd3a-ad5b304783f4/thumbnail/1200x630/8c5893bcd9f01cbd4f98cf7bd0751069/122426-menon-arm1.jpg",
+   "time": "Dec 24, 1:46 PM ET",
+   "publishedAt": "2026-12-24T18:46:15.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/746fde29-42ef-4ed1-b31e-43b69c1bd047/thumbnail/1200x630/72057e4f4ea1bc9fd62209afcc7b1ee3/cbsn-fusion-megaspeed-to-face-charges-in-singapore-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
+   "summary": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
+   "url": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
+   "source": "NBC News",
+   "time": "Dec 24, 1:40 PM ET",
+   "publishedAt": "2026-12-24T18:40:46.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-10/251001-new-york-police-department-vl-319p-93eb1d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Steve Cohen wins his first title as a professional sports team owner, and did it at a bargain in WTGL",
+   "summary": "Steve Cohen watched New York Golf Club sweep Motor City Golf Club 2-0 in the WTGL Finals, delivering a trophy in year one of his $20 million franchise.",
+   "url": "https://www.foxnews.com/outkick-sports/steve-cohen-wins-first-title-professional-sports-team-owner-bargain-wtgl",
+   "source": "Fox News",
+   "time": "Dec 24, 1:40 PM ET",
+   "publishedAt": "2026-12-24T18:40:06.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/wtgl-trophy-steve-cohen.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Wicked winter weather freezes some holiday plans",
+   "summary": "Many Americans are bracing for travel difficulties this Christmas Eve amid a widespread storm system. CBS News' Lilia Luciano reports, plus meteorologist Tony Sadiku has the forecast.",
+   "url": "https://www.cbsnews.com/video/wicked-winter-weather-freezes-some-holiday-plans/",
+   "source": "CBS News",
+   "time": "Dec 24, 1:38 PM ET",
+   "publishedAt": "2026-12-24T18:38:06.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/558445a1-d796-4d43-9329-23f9393c3895/thumbnail/1200x630/bd202afa4487da6bd92c9aa4d53bfe02/cbsn-fusion-wicked-winter-weather-freezes-some-holiday-plans-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Packers linebacker can now wishes us all a Merry Christmas after regaining his two front teeth",
+   "summary": "Ty'Ron Hopper got his front teeth back after losing them tackling Jaylen Wright in the Packers' 28-7 Miami Dolphins win, vowing to wear a mouthpiece.",
+   "url": "https://www.foxnews.com/outkick-sports/packers-linebacker-wishes-merry-christmas-regaining-two-front-teeth",
+   "source": "Fox News",
+   "time": "Dec 24, 1:35 PM ET",
+   "publishedAt": "2026-12-24T18:35:01.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tyron-hopper-national-anthem-lambeau.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Holiday gifts that could quietly track you and your family",
+   "summary": "Smart rings, smartwatches and smart TVs can reveal your parents' sleep, health and viewing habits. Here's how to lock down their privacy settings.",
+   "url": "https://www.foxnews.com/tech/holiday-gifts-quietly-track-you-family",
+   "source": "Fox News",
+   "time": "Dec 24, 1:33 PM ET",
+   "publishedAt": "2026-12-24T18:33:32.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gifts-That-Track-Photo-2.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+   "summary": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+   "source": "ABC News",
+   "time": "Dec 24, 1:32 PM ET",
+   "publishedAt": "2026-12-24T18:32:29.000Z",
+   "image": "https://s.abcnews.com/images/US/rain-5-abc-gmh-261224_1798136513509_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Officer who used Taser on 70-year-old woman wasn't fully certified",
+   "summary": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
+   "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
+   "source": "CBS News",
+   "time": "Dec 24, 1:32 PM ET",
+   "publishedAt": "2026-12-24T18:32:00.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/14/2c14d2a7-20e9-45b1-a345-4fb49d9fb420/thumbnail/1200x630g8/3051445885da70705093b06dd41f7028/1797255451797.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "OpenAI's Altman warns AI has reached turning point, urges stronger federal oversight",
+   "summary": "OpenAI CEO Sam Altman is urging federal oversight of the AI industry, highlighting that AI now surpasses humans in some areas",
+   "url": "https://abcnews.com/Technology/wireStory/openais-altman-warns-ai-reached-turning-point-urges-139170410",
+   "source": "ABC News",
+   "time": "Dec 24, 1:31 PM ET",
+   "publishedAt": "2026-12-24T18:31:09.000Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_3d10f19c663c16ac63dac554bcf4830f_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Experts are begging you to stop lifting weights in running sneakers — try these options instead",
+   "summary": "Don’t wear your running sneakers to lift weights. Experts share why training shoes are best for strength training, HIIT and more, plus shop tester-approved options.",
+   "url": "https://www.nbcnews.com/select/shopping/best-training-shoes-rcna616299",
+   "source": "NBC News",
+   "time": "Dec 24, 1:22 PM ET",
+   "publishedAt": "2026-12-24T18:22:40.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/2612023-best-training-shoes-kb-sq-b05f81.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -35,139 +135,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "WATCH: NBA's 'Dunk the Halls' set for Christmas Day",
-   "summary": "The NBA is getting ready to spread Christmas cheer with its third annual \"Dunk the Halls\" broadcast on Christmas Day.",
-   "url": "https://abcnews.com/video/139166480/",
-   "source": "ABC News",
-   "time": "Dec 24, 12:50 PM ET",
-   "publishedAt": "2026-12-24T17:50:46.000Z",
-   "image": "https://s.abcnews.com/images/GMA/261224_gma_popnews_818_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
-   "summary": "A federal judge has turned away the latest attempt to block Donald Trump’s future presidential library in Miami, ruling that a group of local residents doesn’t have standing to sue over the planned 47-story monument to…",
-   "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
-   "source": "ABC News",
-   "time": "Dec 24, 12:50 PM ET",
-   "publishedAt": "2026-12-24T17:50:24.000Z",
-   "image": "https://s.abcnews.com/images/US/wirestory_cf0760e53fa3150ac2be33a0fef4d97f_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Christmas Eve bowl betting guide: Best bets for Wyoming vs Tulane and UNLV vs San Diego State",
-   "summary": "New Mexico Bowl and Hawaii Bowl picks for Christmas Eve: why we're on Tulane against a short-handed Wyoming and the under in Honolulu.",
-   "url": "https://www.foxnews.com/outkick-betting/christmas-eve-bowl-betting-guide-best-bets-wyoming-vs-tulane-unlv-vs-san-diego-state",
-   "source": "Fox News",
-   "time": "Dec 24, 12:50 PM ET",
-   "publishedAt": "2026-12-24T17:50:03.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/sdsu-fans.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "BetMGM Bonus Code FOXNEWS: Cover Your First Jake Paul vs Cédric Doumbé Bet up to $1500",
-   "summary": "BetMGM bonus code FOXNEWS covers new users' first Jake Paul vs Cédric Doumbé bet up to $1,500 for the Christmas Eve fight in Dubai on DAZN and Prime Video.",
-   "url": "https://www.foxnews.com/outkick-betting/betmgm-bonus-code-foxnews-cover-your-first-jake-paul-vs-cedric-doumbe-bet-up-1500",
-   "source": "Fox News",
-   "time": "Dec 24, 12:46 PM ET",
-   "publishedAt": "2026-12-24T17:46:39.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/07/931/524/Jake-Paul5.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Jake Paul vs Cédric Doumbé",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Jake Paul vs Cédric Doumbé.",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-when-betting-jake-paul-vs-cedric-doumbe",
-   "source": "Fox News",
-   "time": "Dec 24, 12:41 PM ET",
-   "publishedAt": "2026-12-24T17:41:55.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/524/Jake-Paul-speaks-2.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump will sign sweeping export controls bill despite reservations",
-   "summary": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
-   "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
-   "source": "NBC News",
-   "time": "Dec 24, 12:38 PM ET",
-   "publishedAt": "2026-12-24T17:38:30.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "50+ eye patches later, these are the ones we think are the very best",
-   "summary": "The best under-eye patches for dark circles, fine lines, dryness and more — shop editor-approved options from Topicals, Grace & Stella, Medicube and more.",
-   "url": "https://www.nbcnews.com/select/shopping/best-under-eye-patches-rcna616301",
-   "source": "NBC News",
-   "time": "Dec 24, 11:46 AM ET",
-   "publishedAt": "2026-12-24T16:46:18.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261217-best-under-eye-patches-dj-sq-6dead1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Cross-country storm threatens holiday travel with snow, heavy rain",
-   "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-   "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-   "source": "CBS News",
-   "time": "Dec 24, 11:35 AM ET",
-   "publishedAt": "2026-12-24T16:35:47.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
-   "summary": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
-   "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
-   "source": "NBC News",
-   "time": "Dec 24, 11:30 AM ET",
-   "publishedAt": "2026-12-24T16:30:46.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/25714357845__517249-tpz9z8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-   "summary": "Ukrainians marked Christmas Eve under a two-day ceasefire with Russia on Thursday, as cities across the country worked to recover from a deadly missile and drone attack hours before the truce began.",
-   "url": "https://www.wesh.com/article/us-brokered-christmas-truce-begins-between-russia-ukraine/74789044",
-   "source": "WESH 2",
-   "time": "Dec 24, 12:48 PM ET",
-   "publishedAt": "2026-12-24T17:48:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/4069ad92-3bad-465a-bfa0-65556ff9a89b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "VIDEO: Beloved Indiana K-9 gets viral tennis-ball farewell from students",
-   "summary": "A beloved K-9's farewell is going viral on social media.",
-   "url": "https://www.wesh.com/article/k9-viral-tennis-ball-farewell-indiana-students/74790923",
-   "source": "WESH 2",
-   "time": "Dec 24, 12:38 PM ET",
-   "publishedAt": "2026-12-24T17:38:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/af1fe92c-9576-4554-a676-3d5fd36f431e.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
    "cat": "orlando",
    "headline": "Impact Weather: Front bringing strong storms to Central Florida on Christmas Eve",
    "summary": "A cold front is bringing storms to Central Florida on Christmas Eve, with a major temperature drop just in time for Christmas morning.",
    "url": "https://www.wesh.com/article/central-florida-christmas-eve-storms-christmas-day-cold-front-forecast/74789069",
    "source": "WESH 2",
-   "time": "Dec 24, 12:28 PM ET",
-   "publishedAt": "2026-12-24T17:28:00.000Z",
+   "time": "Dec 24, 1:48 PM ET",
+   "publishedAt": "2026-12-24T18:48:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/c7aff858-b47d-485e-a8bd-6f3d7b0626ac/9796f021-62fb-40b4-b881-17c59831933f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Church in Brevard County opening inclement weather shelter tonight",
+   "summary": "With isolated storms and wind gusts expected Christmas Eve, Lifepointe Ministries in Brevard County is opening a shelter for people needing a warm and dry place to stay. The church and outreach center is opening the…",
+   "url": "https://www.clickorlando.com/news/local/2026/12/24/church-in-brevard-county-opening-inclement-weather-shelter-tonight/",
+   "source": "WKMG News 6",
+   "time": "Dec 24, 1:47 PM ET",
+   "publishedAt": "2026-12-24T18:47:14.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/BFSEFB2V2NHGJJGEIUXZJ4X2JE.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Registered nurse at Orlando Health files class action lawsuit in response to cyber event",
+   "summary": "Cecilia Schelmety, a registered nurse at Orlando Health, has filed a class action lawsuit against the hospital in response to Monday's cyber event that disrupted services.",
+   "url": "https://www.wesh.com/article/registered-nurse-files-class-action-lawsuit-response-orlando-health-cyber-event/74791018",
+   "source": "WESH 2",
+   "time": "Dec 24, 1:44 PM ET",
+   "publishedAt": "2026-12-24T18:44:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/9ee8d6ea-3d5b-4c70-b450-8431a0d1525d.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower",
+   "summary": "A federal judge has turned away the latest attempt to block Donald Trump’s future presidential library in Miami, ruling that a group of local residents doesn’t have standing to sue over the planned 47-story monument to…",
+   "url": "https://www.wesh.com/article/judge-throws-out-lawsuit-challenging-donald-trumps-planned-presidential-library-tower-in-miami/74791220",
+   "source": "WESH 2",
+   "time": "Dec 24, 1:43 PM ET",
+   "publishedAt": "2026-12-24T18:43:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/cc3e3994-3478-4f02-a7e5-f458aa920f0f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
@@ -203,18 +212,6 @@
    "publishedAt": "2026-12-24T17:04:53.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/08/wofl_flagler-sheriff.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Surfing Santas return to hang ten on Cocoa Beach",
-   "summary": "Hundreds of Santas traded their sleighs for surfboards on Christmas Eve, bringing a wave of holiday cheer to Cocoa Beach for the annual Surfing Santas celebration.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/24/surfing-santas-return-to-hang-ten-on-cocoa-beach/",
-   "source": "WKMG News 6",
-   "time": "Dec 24, 11:54 AM ET",
-   "publishedAt": "2026-12-24T16:54:27.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/JSVSUSUHSZEI3BQRVJ4OHWYH4M.png?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -273,24 +270,80 @@
   },
   {
    "cat": "politics",
-   "headline": "Hillary Clinton says she once ‘left’ Chelsea at the Kremlin like Kevin in ‘Home Alone’",
+   "headline": "Mullin: ‘What happens in Congress doesn’t make any difference to us’",
+   "summary": "Homeland Security Secretary Markwayne Mullin said Thursday that the Department of Homeland Security (DHS) would push on with immigration enforcement despite criticism from congressional Democrats, some of whom have…",
+   "url": "https://thehill.com/homenews/administration/6301573-mullin-dhs-immigration-enforcement/",
+   "source": "The Hill",
+   "time": "Dec 24, 1:34 PM ET",
+   "publishedAt": "2026-12-24T18:34:45.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b12182f5acdd9.16781580-e1798136615259.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump says he will sign export controls bill into law",
+   "summary": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
+   "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+   "source": "CBS News",
+   "time": "Dec 24, 1:32 PM ET",
+   "publishedAt": "2026-12-24T18:32:41.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/b2f82bcd-04dc-4089-8d9c-a3755ab3fd99/thumbnail/1200x630g2/71d9880456566c5dfc7102e0dd14bcf2/gettyimages-2310644219.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief’s murder",
+   "summary": "The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
+   "url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
+   "source": "Fox News",
+   "time": "Dec 24, 1:30 PM ET",
+   "publishedAt": "2026-12-24T18:30:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/minneapolis-city-council.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump says he will sign export control bill despite reservations",
+   "summary": "President Trump said Thursday he would sign the chip export package into law, despite previously expressing reservations about the legislation. “I think it’s a bill that can cause lots of problems but I’m going to sign…",
+   "url": "https://thehill.com/homenews/administration/6301568-trump-to-sign-chip-export-legislation/",
+   "source": "The Hill",
+   "time": "Dec 24, 1:27 PM ET",
+   "publishedAt": "2026-12-24T18:27:49.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357783114891-e1798136822217.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "America is investing in newborns. Why are mothers still left without paid leave?",
+   "summary": "As the federal government introduces the Trump Accounts program to help children build wealth, experts argue that the U.S. should also implement a national paid maternity leave program to support families' immediate…",
+   "url": "https://thehill.com/opinion/finance/6299823-national-paid-family-medical-leave/",
+   "source": "The Hill",
+   "time": "Dec 24, 1:00 PM ET",
+   "publishedAt": "2026-12-24T18:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/GettyImages-1278202071-e1791467897391.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
+   "summary": "Ro Khanna says it's time for \"America's next New Deal,\" pitching a $25 minimum wage, Medicare for All and a billionaire tax as he weighs a 2028 run.",
+   "url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
+   "source": "Fox News",
+   "time": "Dec 24, 12:55 PM ET",
+   "publishedAt": "2026-12-24T17:55:54.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ro-khanna-thomas-massie-war-powers-resolution.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Hillary Clinton: Motorcade 'forgot Chelsea' at Kremlin like Christmas favorite 'Home Alone'",
    "summary": "Former Secretary of State Hillary Clinton recalled an incident from when she was first lady where her daughter Chelsea was left at the Kremlin while talking about how \"Home Alone\" is her favorite Christmas movie. “I…",
    "url": "https://thehill.com/blogs/in-the-know/6301476-clinton-chelsea-kremlin-home-alone/",
    "source": "The Hill",
    "time": "Dec 24, 12:32 PM ET",
    "publishedAt": "2026-12-24T17:32:15.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2022/09/8f8df32ef4bd48cc9a1640307a7f0887.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Hegseth approves Pentagon assistance to ICE for deportation flights",
-   "summary": "Defense Secretary Pete Hegseth has approved having the Pentagon assist U.S. Immigration and Customs Enforcement (ICE) for deportation flights of illegal immigrants from facilities in the U.S. and outside the country…",
-   "url": "https://thehill.com/policy/defense/6301455-hegseth-authorizes-military-immigration-support/",
-   "source": "The Hill",
-   "time": "Dec 24, 12:28 PM ET",
-   "publishedAt": "2026-12-24T17:28:13.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1b3da08a77b6.96421886-e1797768382971.jpeg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -303,28 +356,6 @@
    "publishedAt": "2026-12-24T17:11:07.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/Brooke-Rollins-podium.png?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "America pressured Ukraine to become nonnuclear. It cannot now walk away",
-   "summary": "The article argues that the United States has a moral and strategic responsibility to provide robust support to Ukraine, citing historical precedents like the disarmament of its massive post-Soviet nuclear arsenal and…",
-   "url": "https://thehill.com/opinion/international/6299661-congress-russia-ukraine-policy/",
-   "source": "The Hill",
-   "time": "Dec 24, 12:00 PM ET",
-   "publishedAt": "2026-12-24T17:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357591874878.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "El-Sayed accuses Wall Street Journal of libel, demands retraction over opinion column",
-   "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) slammed a Wall Street Journal opinion that accused him of advocating for Jewish people to be \"slaughtered,\" demanding the Journal retract the column and apologize. Zach Kessel, the…",
-   "url": "https://thehill.com/media/6301428-el-sayed-wsj-retraction-libel/",
-   "source": "The Hill",
-   "time": "Dec 24, 11:44 AM ET",
-   "publishedAt": "2026-12-24T16:44:34.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/elsayedabdul_110926gn06_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -350,28 +381,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
-   "summary": "Three teens are accused of killing Brooklyn chef Jacky Liang in a New York City subway, and Democratic lawmakers are split on whether it was a hate crime.",
-   "url": "https://www.foxnews.com/politics/fatal-subway-beating-jacky-liang-hate-crime-dems-weigh",
-   "source": "Fox News",
-   "time": "Dec 24, 9:36 AM ET",
-   "publishedAt": "2026-12-24T14:36:58.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/image-2.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "'Even my many enemies': Trump's most memorable holiday greetings through the years",
-   "summary": "Donald Trump's holiday messages have ranged from a viral Cinco de Mayo taco bowl post to a Thanksgiving note saying he loves his enemies, sometimes.",
-   "url": "https://www.foxnews.com/politics/even-my-many-enemies-trumps-most-memorable-holiday-greetings-through-years",
-   "source": "Fox News",
-   "time": "Dec 24, 8:00 AM ET",
-   "publishedAt": "2026-12-24T13:00:27.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/trump-turkey-pardon.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Trump signs sweeping 5-year farm bill",
    "summary": "The 1,370-page legislation is projected to cost roughly $1.4 trillion over the next decade. It's the first farm bill Congress has passed since 2018.",
    "url": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
@@ -393,15 +402,49 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Poll: Americans are all over the place on who should run in 2028",
-   "summary": "JD Vance and Kamala Harris top their fields, a new POLITICO Poll shows. But splits emerge based on whether voters prioritize winning — or an ideological purity test.",
-   "url": "https://www.politico.com/news/2026/12/24/poll-voter-splits-2028-electability-ideology-01227066",
-   "source": "Politico",
-   "time": "Dec 24, 6:00 AM ET",
-   "publishedAt": "2026-12-24T11:00:00.000Z",
-   "image": "https://static.politico.com/37/87/bf86e8084d0588e615694307d373/https-delivery-gettyimages.com/downloads/2309996485",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+   "cat": "world",
+   "headline": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+   "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 1:38 PM ET",
+   "publishedAt": "2026-12-24T18:38:02.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d5a8a1ead-1798134410.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Where's Santa? Follow his sleigh with US military's annual tracker",
+   "summary": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 24, 1:08 PM ET",
+   "publishedAt": "2026-12-24T18:08:52.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/490b/live/4418b9a0-ffc4-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+   "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 1:01 PM ET",
+   "publishedAt": "2026-12-24T18:01:52.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-29T173713Z_1539961249_RC2KCOAHPS92_RTRMADP_3_RUSSIA-AFRICA-SUMMIT-1798129632.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
+   "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
+   "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 12:56 PM ET",
+   "publishedAt": "2026-12-24T17:56:22.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261224__E3D763C__v1__HighRes__CricketIndSriT20-1798133563.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -427,17 +470,6 @@
   },
   {
    "cat": "world",
-   "headline": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-   "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-   "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 12:21 PM ET",
-   "publishedAt": "2026-12-24T17:21:51.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T174710Z_863125178_UP1EMCK1DEK3K_RTRMADP_3_SOCCER-ENGLAND-ARS-MUN-1798130853.jpg?resize=1920%2C1406",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Christmas: What do Ukrainians and Russians think about the truce?",
    "summary": "The Christmas ceasefire between Russia and Ukraine appears to be largely holding, despite reports of violations from both sides. Ukraine's air force says it detected Russian drones over the south-eastern region of…",
    "url": "https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce",
@@ -460,6 +492,17 @@
   },
   {
    "cat": "world",
+   "headline": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
+   "summary": "European food producers on Thursday denounced a provision in a US farm law, signed by President Donald Trump on Wednesday, that seeks to let American producers sell goods abroad under names such as “Camembert” and…",
+   "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
+   "source": "France 24",
+   "time": "Dec 24, 12:03 PM ET",
+   "publishedAt": "2026-12-24T17:03:38.000Z",
+   "image": "https://s.france24.com/media/display/e1cfbe6e-ffc4-11f1-b4fa-c96e65c7c051/w:1024/p:16x9/AFP-20231218-HL-NGUYONNET-2242203-v1-HighRes-FranceDailyLifeSupermarketConsumpt.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Ukraine: Is there any chance of an extension to the ceasefire?",
    "summary": "Five European powers and the EU said Thursday that a Christmas truce in Ukraine offered a \"unique\" opportunity to end the nearly five-year war with Russia, calling for the ceasefire to be extended for a full two weeks…",
    "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire",
@@ -468,29 +511,6 @@
    "publishedAt": "2026-12-24T17:01:11.000Z",
    "image": "https://s.france24.com/media/display/b7b66290-ffba-11f1-902f-dda51d11c6f2/w:1024/p:16x9/EN-20261224-170058-170831-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-   "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-   "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 12:00 PM ET",
-   "publishedAt": "2026-12-24T17:00:29.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T134935Z_1899753326_RC2CPNAX1AEK_RTRMADP_3_NETHERLANDS-META-SMART-GLASSES-1798123714.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Can India challenge China’s manufacturing dominance?",
-   "summary": "India's trade deals with the US, EU and Canada open new markets but industrial bottlenecks and reliance on China remain.",
-   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 12:00 PM ET",
-   "publishedAt": "2026-12-24T17:00:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798130780.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -505,17 +525,6 @@
   },
   {
    "cat": "world",
-   "headline": "Sale of Meta smart glasses banned in Netherlands",
-   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 11:40 AM ET",
-   "publishedAt": "2026-12-24T16:40:54.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Ukraine and Russia trade blame over violations as Christmas truce begins",
    "summary": "Ukraine and Russia began the first of three holiday ceasefires with no major assaults or strikes reported on Thursday, though each accused the other of violations, with Kyiv reporting Russian artillery, small arms and…",
    "url": "https://www.france24.com/en/video/20261224-ukraine-and-russia-trade-blame-over-violations-as-christmas-truce-begins",
@@ -526,59 +535,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "How to navigate hot-button debates during the Christmas holidays",
-   "summary": "AI, wars, the Epstein files… No topic is off the table at Christmas, but some conversations can quickly turn heated. How do we navigate sensitive subjects with family and friends over the festive season? We discuss the…",
-   "url": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
-   "source": "France 24",
-   "time": "Dec 24, 10:53 AM ET",
-   "publishedAt": "2026-12-24T15:53:37.000Z",
-   "image": "https://s.france24.com/media/display/94d853de-ffa9-11f1-b9fe-dda51d11c6f2/w:1024/p:16x9/EN-20261224-131816-132502-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Five Years Ago, Royal Caribbean Was Losing Billions. $1,000 Invested Then Is Worth More Than $4,000 Now",
+   "summary": "Royal Caribbean bled billions and froze its dividend when the fleet sat idle. The rebound rewarded buyers handsomely, but one stretch of the decade-long chart shows how quickly this business can stop earning, and why…",
+   "url": "https://247wallst.com/investing/2026/12/24/five-years-ago-royal-caribbean-was-losing-billions-1000-invested-then-is-worth-more-than-4000-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 24, 1:33 PM ET",
+   "publishedAt": "2026-12-24T18:33:28.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2019/07/imageforentry12-tqc.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-   "summary": "Rates have been stuck in a narrow range and above 7% for several months.",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
+   "headline": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday — and beyond",
+   "summary": "The new deduction could help millions of people reap some tax savings when they donate money to charity. Here’s the simple way to use it.",
+   "url": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "Dec 24, 12:53 PM ET",
-   "publishedAt": "2026-12-24T17:53:00.000Z",
-   "image": "https://images.mktw.net/im-85477479",
+   "time": "Dec 24, 1:33 PM ET",
+   "publishedAt": "2026-12-24T18:33:00.000Z",
+   "image": "https://images.mktw.net/im-85477992",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
-   "summary": "On Dec. 24, 2026, stocks extend gains as the broader market pushes higher before the holiday break.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-midday-dec-24-markets-rally-on-u-s-china-trade-truce-extension/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 24, 12:40 PM ET",
-   "publishedAt": "2026-12-24T17:40:05.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffc944219823c51008e5ed503fd3809cee2982bb2-1301x867.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+   "headline": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 24, 1:24 PM ET",
+   "publishedAt": "2026-12-24T18:24:00.000Z",
+   "image": "https://images.mktw.net/im-14624165",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
-   "summary": "Key TakeawaysOklo stock rose 10% in the past week and Vistra gained 14%, as nuclear stocks including Constellation Energy beat the market. Oklo’s own catalyst, an expanded fuel agreement with Lightbridge, is nonbinding…",
-   "url": "https://www.tikr.com/blog/oklo-is-up-10-in-a-week-while-vistra-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261224-pwqvjgp6&.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 24, 12:36 PM ET",
-   "publishedAt": "2026-12-24T17:36:14.000Z",
-   "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792469528/images/11-7_141625a940f/11-7_141625a940f.png?_i=AA",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Boeing Stock: What Could Still Go Wrong?",
-   "summary": "If you own Boeing stock, you have watched it lose about 26% over the past year while the S&P 500 gained more than 8%. On its October 27, 2026 earnings call, Boeing told investors that the range of outcomes for the…",
-   "url": "https://www.trefis.com/stock/ba/articles/638252/boeing-stock-what-could-still-go-wrong/2026-12-24?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 24, 12:35 PM ET",
-   "publishedAt": "2026-12-24T17:35:04.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2025/07/14004047/euro-1353420_1920.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
+   "headline": "How Nvidia tumbled from its perch as the world’s most valuable company — in one chart",
+   "summary": "Here’s Nvidia’s stock action over the past two years, charted alongside key events.",
+   "url": "https://www.marketwatch.com/story/how-nvidia-tumbled-from-its-perch-as-americas-most-valuable-company-in-one-chart-b2a3c8ad?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 24, 1:08 PM ET",
+   "publishedAt": "2026-12-24T18:08:00.000Z",
+   "image": "https://images.mktw.net/im-35907765",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -586,32 +584,21 @@
    "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
    "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
    "source": "MarketWatch",
-   "time": "Dec 24, 11:55 AM ET",
-   "publishedAt": "2026-12-24T16:55:00.000Z",
+   "time": "Dec 24, 1:00 PM ET",
+   "publishedAt": "2026-12-24T18:00:00.000Z",
    "image": "https://images.mktw.net/im-29429589",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 24, 11:46 AM ET",
-   "publishedAt": "2026-12-24T16:46:00.000Z",
-   "image": "https://images.mktw.net/im-83833120",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Cyberattacks are driving the next big AI trade",
-   "summary": "Also in Weekend Reads: How AI affects mortgage borrowers, stocks with heavy insider buying, a present to brighten your child’s financial future and the Moneyist’s year-end roundup.",
-   "url": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 24, 11:45 AM ET",
-   "publishedAt": "2026-12-24T16:45:00.000Z",
-   "image": "https://images.mktw.net/im-82220010",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "headline": "Gad Levanon: economists were late on AI and jobs. They’re still underestimating it",
+   "summary": "Too many economists waited for proof when there was already enough evidence to form a view: a technology this capable was affecting productivity and jobs.",
+   "url": "https://fortune.com/2026/12/24/economists-late-ai-jobs-still-underestimating-gad-levanon/",
+   "source": "Fortune",
+   "time": "Dec 24, 12:30 PM ET",
+   "publishedAt": "2026-12-24T17:30:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2227636955-e1798128787426.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,15 +656,114 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
+   "cat": "money",
+   "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+   "summary": "CNBC’s Jim Cramer recommended five stocks to buy for your kids this Christmas and hold for years: SpaceX, Anthropic, Eli Lilly, Amazon and Apple.",
+   "url": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+   "source": "CNBC",
+   "time": "Dec 24, 11:11 AM ET",
+   "publishedAt": "2026-12-24T16:11:59.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/107109968-NUP_198430_00193r.jpg?v=1696632386&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
    "cat": "viral",
-   "headline": "Retail Worker Says a Customer Demanded Last Visit’s Price for Produce, and Refused to Leave Without It: ‘This Isn’t a Flea Market’",
-   "summary": "TikTok user @callmekalebj, who works in retail, shared his frustration over a customer who wanted to pay the same price for items he had bought during a previous visit to the store. Despite the creator explaining that…",
-   "url": "https://dailydot.com/retail-worker-says-a-customer-demanded-last-visits-price-for-produce-and-refused-to-leave-without-it-this-isnt-a-flea-market/",
+   "headline": "Let's Settle This: Which Christmas Tree Decorations Reign Supreme?",
+   "summary": "We MUST settle some VERY important Christmas decorating debates.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alpacagalore/lets-settle-this-which-christmas-tree-decorations-reign-supr",
+   "source": "BuzzFeed",
+   "time": "Dec 24, 1:51 PM ET",
+   "publishedAt": "2026-12-24T18:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/14/thumb/l_sIZYR3V.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Woman Who Doesn’t Drink Beer Says Her Husband Suggested Renting a Brewery for Her 30th Birthday: ‘Thank You, but No, Thank You’",
+   "summary": "A woman’s husband suggested a brewery for her upcoming 30th birthday, despite her dislike of beer. Her TikTok video about the conversation drew millions of views and prompted speculation about his explanation…",
+   "url": "https://dailydot.com/husband-brewery-birthday-plan-wife-hates-beer/",
    "source": "The Daily Dot",
-   "time": "Dec 24, 12:16 PM ET",
-   "publishedAt": "2026-12-24T17:16:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Customer-Demands-Old-Prices-For-Groceries-Leaving-Retail-Worker-Furious.jpg?w=564",
+   "time": "Dec 24, 1:44 PM ET",
+   "publishedAt": "2026-12-24T18:44:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/alexandra-husband-brewery-birthday-plan-tiktok.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘What Else Could She Be Lying About?’: Man Questions His Hinge Match After Realizing She Looks Nothing Like Her Dating Profile Pictures",
+   "summary": "A TikTok video posted by @christiancooks99 describes how a first date with a woman he matched with on Hinge became a trainwreck after he realized he had been catfished. He said she looked at least 20 years older than…",
+   "url": "https://dailydot.com/what-else-could-she-be-lying-about-man-questions-his-hinge-match-after-realizing-she-looks-nothing-like-her-dating-profile-pictures/",
+   "source": "The Daily Dot",
+   "time": "Dec 24, 1:40 PM ET",
+   "publishedAt": "2026-12-24T18:40:09.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-24T134551.812.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"Today, Tiny Tim Would Die From An Insurance Denial\": Just 40 Hilariously Dark Posts From This Week That Are Guaranteed To Make The 99% Feel Seen",
+   "summary": "\"If anyone is looking for a last minute Christmas gift for me I would love to be hunted for sport.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/zoerobotin/relatable-posts-about-modern-life-december-24-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 24, 1:16 PM ET",
+   "publishedAt": "2026-12-24T18:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/17/thumb/pBfCf32Q2.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Report: Texas man becomes first private individual to buy a driverless car",
+   "summary": "A Tesla superfan looks to have become the first private person to buy an autonomous vehicle.",
+   "url": "https://mashable.com/tech/texas-man-buys-driverless-cybercab",
+   "source": "Mashable",
+   "time": "Dec 24, 1:09 PM ET",
+   "publishedAt": "2026-12-24T18:09:51.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01W5paM8eZ9mDZprMC33sl6/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "TikToker Plans Elaborate Date After Talking to Woman for Months, Only to Get Ghosted: ‘People You Meet Online Are Real People’",
+   "summary": "A TikToker named Trey, who goes by @trey.lars on the platform, shared a story about falling for a woman he met on Snapchat. The two had been communicating for months, and Trey thought things were going well…",
+   "url": "https://dailydot.com/tiktoker-plans-elaborate-date-after-talking-to-woman-for-months-only-to-get-ghosted-people-you-meet-online-are-real-people/",
+   "source": "The Daily Dot",
+   "time": "Dec 24, 1:01 PM ET",
+   "publishedAt": "2026-12-24T18:01:33.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/date-final-3.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "My Mom Gets Me The Same Annoying Gift Every Christmas — Can I Tell Her To Stop?",
+   "summary": "Am I being a brat?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/stephenlaconte/mom-gives-same-christmas-present-every-year-advice",
+   "source": "BuzzFeed",
+   "time": "Dec 24, 1:01 PM ET",
+   "publishedAt": "2026-12-24T18:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/20/thumb/mrAHsIDPD.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "TikTok Worker Shares Awkward Exchange With Passive-Aggressive Customer. Viewers Praise Her Response",
+   "summary": "A TikTok user shared a humorous interaction with a difficult customer, prompting viewers to share similar experiences and speculate about the woman’s behavior. @honeygracebee posted a one-minute video on Nov. 2…",
+   "url": "https://dailydot.com/tiktok-worker-shares-awkward-exchange-with-passive-aggressive-customer-viewers-praise-her-response/",
+   "source": "The Daily Dot",
+   "time": "Dec 24, 12:59 PM ET",
+   "publishedAt": "2026-12-24T17:59:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-worker-shares-an-awkward-exchange-with-a-customer-who-called-her-bossy.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If These 25 Products From Walmart Could Get Report Cards, They'd Get Straight A's",
+   "summary": "Because only teacher's pets deserve your hard-earned cash.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/ashleyschumacher/if-these-walmart-products-could-get-report-cards-an",
+   "source": "BuzzFeed",
+   "time": "Dec 24, 12:01 PM ET",
+   "publishedAt": "2026-12-24T17:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/03/thumb/2DWpVD2sJ.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -692,17 +778,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Woman Gets Fed Up After Husband Repeatedly Explains Her Own Point Back to Her ‘I’m Just Making Sure You Fully Understand’",
-   "summary": "A Reddit user’s account of her husband repeatedly explaining things she had already understood has sparked frustration online. She shared a text exchange as an example, saying his condescending responses continued…",
-   "url": "https://dailydot.com/husband-explains-womans-own-words-reddit-post/",
-   "source": "The Daily Dot",
-   "time": "Dec 24, 11:31 AM ET",
-   "publishedAt": "2026-12-24T16:31:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/reddit-husband-explains-womans-own-words-condescending-texts.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Steam players are rejecting “lazy” and “soulless” generative AI games, study finds",
    "summary": "A Steam review study found that over half of reviews mentioning generative AI are negative, with players thinking of it as “lazy” and “soulless.”",
    "url": "https://www.dexerto.com/gaming/steam-players-are-rejecting-lazy-and-soulless-generative-ai-games-study-finds-3439196/",
@@ -714,17 +789,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Person on the Way to Put Down Their Cat Asks if They Overreacted by Screaming at a Cab Driver Who Wouldn’t Let Them Out",
-   "summary": "A Redditor described screaming at a cab driver and later feeling guilty about it. However, after hearing the full story, commenters reassured them that they had done nothing wrong. u/RadiantRattery made a post on…",
-   "url": "https://dailydot.com/person-on-the-way-to-put-down-their-cat-asks-if-they-overreacted-by-screaming-at-a-cab-driver-who-wouldnt-let-them-out/",
-   "source": "The Daily Dot",
-   "time": "Dec 24, 10:49 AM ET",
-   "publishedAt": "2026-12-24T15:49:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-woman-says-she-screamed-at-a-cab-driver-after-he-ignored-her-requests-to-get-out.jpg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Build an Army codes (December 2026)",
    "summary": "Here are the latest Build an Army codes for December 2026, offering free Cash, special units, Luck boosts, and Snowflakes to help build a stronger army.",
    "url": "https://www.dexerto.com/roblox/build-an-army-codes-3439152/",
@@ -733,72 +797,6 @@
    "publishedAt": "2026-12-24T15:30:32.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/24/Roblox-Build-an-Army-Codes.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "PewDiePie’s custom AI assistant could be hijacked by a single news headline",
-   "summary": "PewDiePie’s custom AI assistant, Odysseus, was found to contain a critical security vulnerability that could allow attackers to hijack the software using a single news headline.",
-   "url": "https://www.dexerto.com/youtube/pewdiepies-custom-ai-assistant-could-be-hijacked-by-a-single-news-headline-3439197/",
-   "source": "Dexerto",
-   "time": "Dec 24, 10:23 AM ET",
-   "publishedAt": "2026-12-24T15:23:48.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/06/01/PewDiePie-Odysseus.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Woman Suspects Boyfriend’s Christmas Gift Is More For Him Than Her After Seeing Account Charge",
-   "summary": "A 20-year-old woman wrote about the Christmas gift her boyfriend had bought for her in a Reddit post. When she spotted a charge at a gun store on her boyfriend’s account, her heart sank because she felt the gift was…",
-   "url": "https://dailydot.com/woman-suspects-boyfriends-christmas-gift-is-more-for-him-than-her-after-seeing-account-charge/",
-   "source": "The Daily Dot",
-   "time": "Dec 24, 10:06 AM ET",
-   "publishedAt": "2026-12-24T15:06:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Woman-Gets-Worried-After-Realizing-Boyfriends-Christmas-Gift-Reflects-His-Own-Hobby.jpg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Spotify sees users reporting issues, offers fix",
-   "summary": "If your Spotify isn't working properly, try this.",
-   "url": "https://mashable.com/tech/spotify-down-issue-outage-fix",
-   "source": "Mashable",
-   "time": "Dec 24, 8:27 AM ET",
-   "publishedAt": "2026-12-24T13:27:44.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/05R3yVnVONZdoyNHacuygtz/hero-image.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Threads is freaking out over Ocean Spray posting…cranberry Santa smut?",
-   "summary": "On Christmas Eve, American cranberry juice company Ocean Spray is freaking out Threads with a spicy seasonal post.",
-   "url": "https://mashable.com/life/ocean-spray-threads-santa-spicy-post",
-   "source": "Mashable",
-   "time": "Dec 24, 7:32 AM ET",
-   "publishedAt": "2026-12-24T12:32:03.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/034DgmzcMzRmsLKTADZTfDt/hero-image.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "The Legend of Vox Machina Season 5 announces date with epic first look images",
-   "summary": "Critical Role's lauded adult animated series \"The Legend of Vox Machina\" has a streaming date with first look images.",
-   "url": "https://mashable.com/entertainment/the-legend-of-vox-machina-season-5-date-images",
-   "source": "Mashable",
-   "time": "Dec 24, 6:41 AM ET",
-   "publishedAt": "2026-12-24T11:41:53.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00aOCHUWyOIQ0a1yymnhRTZ/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Give your New Year’s plans a place to grow with Microsoft Office 2024 Home for just $109.97",
-   "summary": "Get Microsoft Office 2024 Home for one Mac or PC for $109.97 through Jan. 3, with Word, Excel, PowerPoint, and OneNote.",
-   "url": "https://mashable.com/tech/dec-24-microsoft-office-2024-home-for-mac-or-pc-one-time-purchase",
-   "source": "Mashable",
-   "time": "Dec 24, 6:00 AM ET",
-   "publishedAt": "2026-12-24T11:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/046vgiW2vpfGfO3X2Qa2K3r/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -879,6 +877,40 @@
   },
   {
    "cat": "movies",
+   "headline": "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
+   "summary": "The Lily Collins-starring comedy initially faced criticism from French media outlets, but now the Netflix hit is wrapping on its own terms after six seasons with the denouement creator Darren Star envisioned \"for a…",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/emily-in-paris-end-darren-star-lucas-bravo-minnie-driver-1236783695/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 24, 1:45 PM ET",
+   "publishedAt": "2026-12-24T18:45:38.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg?crop=0px%2C193px%2C3600px%2C2015px&resize=1440%2C810",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "movies",
+   "headline": "Felicia Day’s ‘The Guild: Ren Faire’d’ Feature Film Brings Web Series Original Cast Back Together",
+   "summary": "EXCLUSIVE: Felicia Day has turned her web series, The Guild, into a feature film, The Guild: Ren Faire’d in celebration of the show’s 20th anniversary, reteaming with the series original cast. For the first time since…",
+   "url": "https://deadline.com/2026/12/felicia-day-the-guild-movie-1237258156/",
+   "source": "Deadline",
+   "time": "Dec 24, 1:03 PM ET",
+   "publishedAt": "2026-12-24T18:03:53.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Felicia-Day-photo-credit-Emily-Sandifer-copy.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘The Studio’ Creators Seth Rogen and Evan Goldberg Reveal How Madonna Biopic Became Part of Season 2 Story Line",
+   "summary": "They also hope that this spurs the long-gestating film to finally get made: \"I want to see this movie so f***ing badly. I think everyone will after this. And they’ll want Julia Garner to be the star of it.”",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/the-studio-seth-rogen-evan-goldberg-madonna-biopic-season-2-1236783689/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 24, 1:03 PM ET",
+   "publishedAt": "2026-12-24T18:03:16.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/01/The_Studio_Photo_010801-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
    "summary": "Santa Peacock is leaving an Ariana Grande and “Traitors” surprise in the NBC stockings. NBC was set to announce on Christmas Eve that Ariana Grande’s “The Eternal Sunshine Tour,” currently streaming on Peacock, will…",
    "url": "https://variety.com/2026/tv/news/ariana-grande-concert-film-traitors-premiere-peacock-nbc-1236984135/",
@@ -886,8 +918,7 @@
    "time": "Dec 24, 1:00 PM ET",
    "publishedAt": "2026-12-24T18:00:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/Traitors-Ariana-Grande.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -978,37 +1009,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
-   "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With megastar Shah Rukh Khan in the…",
-   "url": "https://variety.com/2026/film/news/king-review-1236984165/",
-   "source": "Variety",
-   "time": "Dec 24, 11:33 AM ET",
-   "publishedAt": "2026-12-24T16:33:50.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/SRK-King-poster.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Inside Lady Gaga’s plans for first Christmas with baby daughter: ‘She’s loving being a mom’",
+   "summary": "The singer and her fiancé welcomed their daughter, Rose Bean, in June.",
+   "url": "https://pagesix.com/2026/12/24/celebrity-news/lady-gagas-first-christmas-plans-with-daughter-rose-revealed/",
+   "source": "Page Six",
+   "time": "Dec 24, 1:34 PM ET",
+   "publishedAt": "2026-12-24T18:34:00.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2026-lady-gaga-spotted-enjoying-151755100_e3ff1e.jpg?w%3D683",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Amazon Dropped ‘Artificial’ After CEO Andy Jassy Watched It",
-   "summary": "The Wall Street Journal reported that after Jassy saw a cut, he spoke to Prime Video chief Mike Hopkins about finding another option for the film, which it ultimately sold to Neon.",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 24, 11:30 AM ET",
-   "publishedAt": "2026-12-24T16:30:03.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/02/GettyImages-2188101054.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Influencer Roxanne Lloyd Gerken shares tragic death of 11-year-old daughter Dixie: ‘Our hearts are shattered’",
+   "summary": "\"We spoke to her all day and all night, as we felt the time was coming,\" she heartbreakingly shared.",
+   "url": "https://pagesix.com/2026/12/24/parents/influencer-roxanne-lloyd-gerken-shares-tragic-death-of-11-year-old-daughter-dixie/",
+   "source": "Page Six",
+   "time": "Dec 24, 1:33 PM ET",
+   "publishedAt": "2026-12-24T18:33:01.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Four-hearts-shattered-https-www-153020607.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "NFL Holiday TV Schedule: Where To Watch All The Christmas Day Games",
-   "summary": "The December holidays are a time for family and friends to gather in celebration with good food and company, which is the perfect setting for football, with the NFL playing five consecutive days for the first time…",
-   "url": "https://deadline.com/2026/12/nfl-christmas-games-tv-schedule-1237257019/",
-   "source": "Deadline",
-   "time": "Dec 24, 11:30 AM ET",
-   "publishedAt": "2026-12-24T16:30:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/nfl-holiday-games-schedule-times-entertainment.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Nick Cannon Addresses Misconceptions About His Narcissism Diagnosis",
+   "summary": "Nick Cannon isn’t wildin’ out over his truth. After the 46-year-old was diagnosis with narcissistic personality disorder (a.k.a. NPD) in 2024, he's addressing the biggest misconceptions about his...",
+   "url": "https://www.eonline.com/news/1439076/nick-cannon-details-his-place-on-narcissistic-personality-disorder-spectrum?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 24, 1:28 PM ET",
+   "publishedAt": "2026-12-24T18:28:10.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261110/ae33cc7a-c9af-493f-a754-6d8071482154_1794317206.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "‘Selling Sunset’ real estate agency sued after freak accident at West Hollywood office",
+   "summary": "The alleged incident happened in January 2025 as Los Angeles dealt with high winds.",
+   "url": "https://pagesix.com/2026/12/24/celebrity-news/selling-sunset-west-hollywood-real-estate-office-sued-over-freak-accident/",
+   "source": "Page Six",
+   "time": "Dec 24, 1:19 PM ET",
+   "publishedAt": "2026-12-24T18:19:04.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fexterior-view-oppenheim-group-real-153021626.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Chase Chrisley Details \"Unconditional Love\" With Wife Sarah Chrisley",
+   "summary": "Chase Chrisley didn't know he could feel a love like this. The Chrisley Knows Best alum shared insight into his relationship with wife Sarah Chrisley, whose identity he kept private until the...",
+   "url": "https://www.eonline.com/news/1439075/chase-chrisley-never-had-unconditional-love-until-meeting-wife-sarah?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 24, 1:17 PM ET",
+   "publishedAt": "2026-12-24T18:17:49.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/cc2f1790-5f0a-48f9-9ccb-0ec940f69734_1798136024.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Katy Perry’s daughter Daisy, 6, bonds with Justin Trudeau in sweet ice skating snaps",
+   "summary": "The singer co-parents her 6-year-old child, Daisy, with ex-fiancé Orlando Bloom. The former couple broke up in 2025 after nearly a decade together.",
+   "url": "https://pagesix.com/2026/12/24/parents/katy-perrys-daughter-bonds-with-justin-trudeau-in-sweet-ice-skating-snaps/",
+   "source": "Page Six",
+   "time": "Dec 24, 1:04 PM ET",
+   "publishedAt": "2026-12-24T18:04:01.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2027-use-thereafter-cleared-tmz-153017491.jpg?w%3D576",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1023,17 +1087,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Nick Cannon’s son Moroccan, 15, throws shade at dad on Instagram — and actor’s baby mama Bre Tiesi reacts",
-   "summary": "The teen roasted his dad on social media.",
-   "url": "https://pagesix.com/2026/12/24/parents/nick-cannons-son-moroccan-15-throws-shade-at-dad-on-instagram-and-actors-baby-mama-bre-tiesi-reacts/",
-   "source": "Page Six",
-   "time": "Dec 24, 12:50 PM ET",
-   "publishedAt": "2026-12-24T17:50:20.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F153019419.jpg?w%3D578",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "FAA Grounds Flights on Christmas Eve as East Coast Storms Cause Travel Chaos",
    "summary": "Santa might have some trouble getting around tonight ... ’cause Christmas Eve travelers are already facing a major mess at airports, with the FAA grounding flights. According to FlightAware data, nearly 2,200 flights…",
    "url": "https://www.tmz.com/2026/12/24/faa-issues-ground-stop-at-jfk-laguardia-airports/",
@@ -1042,28 +1095,6 @@
    "publishedAt": "2026-12-24T17:22:26.000Z",
    "image": "https://imagez.tmz.com/image/06/16by9/2026/12/24/06ca175f14d24d919eb1c2a51fc3dd68_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Eva Longoria reveals staggering amount of flights in 2026 — despite climate control activism",
-   "summary": "On Monday, the \"Desperate Housewives\" actress took to TikTok to share a video of all of the traveling she did by plane for the year.",
-   "url": "https://pagesix.com/2026/12/24/celebrity-news/eva-longoria-reveals-staggering-amount-of-flights-in-2026-despite-climate-control-activism/",
-   "source": "Page Six",
-   "time": "Dec 24, 12:11 PM ET",
-   "publishedAt": "2026-12-24T17:11:12.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F7721864595320720670-eva-longoria-reveals-153018574.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "AnnaSophia Robb details years-long struggle with ‘really bad’ parasite",
-   "summary": "The \"I Play Rocky\" actress revealed that she picked up the parasite after attending a friend's wedding.",
-   "url": "https://pagesix.com/2026/12/24/celebrity-news/annasophia-robb-details-years-long-struggle-with-really-bad-parasite/",
-   "source": "Page Six",
-   "time": "Dec 24, 12:10 PM ET",
-   "publishedAt": "2026-12-24T17:10:33.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-youtube-com-watch-v-153017884.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1089,17 +1120,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Lily Collins wore this ‘perfect’ blush and ‘iconic’ mascara for ‘Emily in Paris’ Season 6",
-   "summary": "\"I wanted to introduce [the idea] in Season 6 that being grounded doesn't mean having a lot of makeup on,\" the show's head makeup artist told us.",
-   "url": "https://pagesix.com/2026/12/24/style/all-the-details-on-lily-collins-emily-in-paris-season-6-makeup-looks/",
-   "source": "Page Six",
-   "time": "Dec 24, 11:56 AM ET",
-   "publishedAt": "2026-12-24T16:56:34.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152975332.jpg?quality%3D90%26strip%3Dall",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Josh Allen Gifts Bills' Offensive Linemen Off-Road Rides for Christmas",
    "summary": "Josh Allen’s offensive linemen are getting a chance to do some driving of their own this Christmas ... ’cause the Bills quarterback surprised the guys who protect him with brand-new off-road vehicles! Josh teamed up…",
    "url": "https://www.tmz.com/2026/12/24/josh-allen-gifts-offensive-linemen-off-road-vehicles/",
@@ -1121,26 +1141,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Chad Lowe Says He’s Looking for Meaning After Daughter Fiona’s Death",
-   "summary": "Content warning: This story discusses suicide. Chad Lowe is still grappling with an unimaginable loss. Two months after his and wife Kim Painter’s 13-year-old daughter Fiona died by suicide, Lowe...",
-   "url": "https://www.eonline.com/news/1439072/chad-lowe-details-search-for-meaning-after-daughter-fionas-death?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 10:55 AM ET",
-   "publishedAt": "2026-12-24T15:55:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261016/d6dc17ff-e526-43b3-b55d-1ba9db2351ec_1792161403.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "cat": "tech",
+   "headline": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "source": "Ars Technica",
+   "time": "Dec 24, 1:44 PM ET",
+   "publishedAt": "2026-12-24T18:44:38.000Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/oddballs13-1152x648.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Miami Heat Shares Update on Dancer After Collapsing Mid-Performance",
-   "summary": "A Miami Heat dancer is recovering following a scary health crisis. After a dancer for the Florida-based NBA team collapsed from what appeared to be a seizure in the middle of the team’s Dec....",
-   "url": "https://www.eonline.com/news/1439071/miami-heat-dancer-recovering-after-medical-emergency-during-bulls-game?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 10:52 AM ET",
-   "publishedAt": "2026-12-24T15:52:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/444d69b2-135e-4933-831f-a9cf72b88dda_1798124301.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "cat": "tech",
+   "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\"…",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "source": "The Verge",
+   "time": "Dec 24, 1:00 PM ET",
+   "publishedAt": "2026-12-24T18:00:00.000Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1217,7 +1237,8 @@
    "time": "Dec 24, 8:45 AM ET",
    "publishedAt": "2026-12-24T13:45:26.000Z",
    "image": "https://techcrunch.com/wp-content/uploads/2026/12/zuckerberg-2173579243.jpg?resize=1200,704",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64",
+   "top": true
   },
   {
    "cat": "tech",
@@ -1253,59 +1274,82 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
-   "cat": "tech",
-   "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
-   "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates…",
-   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-   "source": "The Verge",
-   "time": "Dec 24, 7:34 AM ET",
-   "publishedAt": "2026-12-24T12:34:55.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
-  },
-  {
-   "cat": "tech",
-   "headline": "We made some big predictions for 2026 in spaceflight. How did we do?",
-   "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-   "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-   "source": "Ars Technica",
-   "time": "Dec 24, 7:00 AM ET",
-   "publishedAt": "2026-12-24T12:00:10.000Z",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/art2_sm_sep_1-1152x648.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
+   "cat": "sports",
+   "headline": "Kevin Durant trolls J.R. Smith, Kevin Love in response to discussion revisiting Cavs-Warriors rivalry: 'My life’s mission was to piss on their parade'",
+   "summary": "Durant also roasted Smith for his infamous flub in the 2018 Finals: 'That was my championship.'",
+   "url": "https://sports.yahoo.com/nba/article/kevin-durant-trolls-jr-smith-kevin-love-in-response-to-discussion-revisiting-cavs-warriors-rivalry-my-lifes-mission-was-to-piss-on-their-parade-184431974.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 24, 1:44 PM ET",
+   "publishedAt": "2026-12-24T18:44:31.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/4e9a458575bfc41aee3c84c844c4dcc413255b36d33bb40ebf2fb4a5797a5e2f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F9f83a277-b77c-44f6-bae8-f3c5f32b0cf0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Giants vs. Lions: 5 storylines to watch in Week 16",
-   "summary": "The New York Giants visit the Detroit Lions on Sunday, and here are five storylines to watch in Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-vs-lions-5-storylines-175515311.html",
+   "headline": "Yahoo Fantasy Playoff Leagues: Strategy tips and rankings for the projected postseason field",
+   "summary": "Fantasy football analyst Hayden Winks breaks down some key strategy points for Yahoo's new playoff game.",
+   "url": "https://sports.yahoo.com/fantasy/article/yahoo-fantasy-playoff-leagues-strategy-tips-and-rankings-for-the-projected-postseason-field-184421955.html",
    "source": "Yahoo Sports",
+   "time": "Dec 24, 1:44 PM ET",
+   "publishedAt": "2026-12-24T18:44:21.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2a527e486d9909c6c99c99b7282824cdcda16e90bf3e8b223d43e04e87cd56ae/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Faf9a7f7f-5e85-4ec0-a8e5-6a537a6cdf87",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Draper won't make injury comeback in Australia",
+   "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+   "url": "https://sports.yahoo.com/tennis/articles/draper-wont-injury-comeback-australia-184112367.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 24, 1:41 PM ET",
+   "publishedAt": "2026-12-24T18:41:12.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/074c5526ad2fb98ea89193f6afa72c40.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "3 Raiders named among the league's best in certain skills",
+   "summary": "An ESPN writer created a list of the best NFL players in 107 skills, and three Las Vegas Raiders athletes were in it.",
+   "url": "https://sports.yahoo.com/nfl/articles/3-raiders-named-among-leagues-184022675.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 24, 1:40 PM ET",
+   "publishedAt": "2026-12-24T18:40:22.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/ffa3ed0a50086d221ccab47c4bca2f6c5e4527cd9c15a1d90c03219894bba2b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flas_vegas_raiders_wire_usa_today_sports_articles_842%2F62c08a5017e786733328ea52c8f56077.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Live Stream Jake Paul vs Cedric Doumbe online: Fight card, start time",
+   "summary": "Jake Paul returns to boxing at the Coca-Cola Arena in Dubai to face two-time boxing champion Cedric Doumbe.",
+   "url": "https://sports.yahoo.com/boxing/articles/live-stream-jake-paul-vs-184000824.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 24, 1:40 PM ET",
+   "publishedAt": "2026-12-24T18:40:00.000Z",
+   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/7fa2a0ebb80a79ce6effb8d8a97a5533.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Aaron Glenn Gives Injury Update On Jets Star Rookie David Bailey",
+   "summary": "Jets rookie David Bailey is dealing with a hamstring issue, but coach Aaron Glenn is optimistic about his chances of playing against the Patriots.",
+   "url": "https://www.foxsports.com/stories/nfl/david-bailey-injury-update-news-aaron-glenn-presser-jets-patriots",
+   "source": "FOX Sports",
+   "time": "Dec 24, 1:13 PM ET",
+   "publishedAt": "2026-12-24T18:13:24.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/bailey2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Wyoming vs. Tulane odds, prediction, time: 2026 New Mexico Bowl picks from advanced model",
+   "summary": "SportsLine's model has locked in its best bets for the Isleta New Mexico Bowl 2026 featuring the Wyoming Cowboys vs. Tulane Green Wave",
+   "url": "https://www.cbssports.com/betting/news/wyoming-tulane-odds-prediction-time-2026-new-mexico-bowl-picks/",
+   "source": "CBS Sports",
    "time": "Dec 24, 12:55 PM ET",
-   "publishedAt": "2026-12-24T17:55:15.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/620138acc156a194a3ba466d1aa3b6ddd23f5de44f789cda2e2a0828829a68ee/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_york_giants_wire_usa_today_sports_articles_591%2F522850ae256fddb8e58ca57f3a946c7f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "USA Today Power Rankings: Where did the Browns land for Week 16?",
-   "summary": "USA Today ranked the Cleveland Browns here in their Week 16 power rankings.",
-   "url": "https://sports.yahoo.com/nfl/articles/usa-today-power-rankings-where-175509562.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 24, 12:55 PM ET",
-   "publishedAt": "2026-12-24T17:55:09.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0917f284a0e3a0bf02e97a8b160b90056f7f15b26b89d952d6173f0bfbd9595b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcleveland_browns_wire_usa_today_sports_articles_724%2Fea293100ac79146bfe75d1c338a7b342.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "'Ball was bouncing variably off hard lengths': Shreyas Iyer reasons after getting out to the short ball again at Cuttack",
-   "summary": "Shreyas Iyer revealed the real reason why he got out to the short ball yet again in Cuttack during the 2nd T20I against Sri Lanka.",
-   "url": "https://sports.yahoo.com/cricket/articles/ball-bouncing-variably-off-hard-175251908.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 24, 12:52 PM ET",
-   "publishedAt": "2026-12-24T17:52:51.000Z",
-   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/0470a183c09566f171a5b09ad860df76",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-24T17:55:13.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/4c48565a-e54a-433a-9ae3-e4e6ad32df1e/destyn-hill-tulane-green-wave-imagn.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1353,17 +1397,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Is Polymarket Legal in California? December 2026 Status",
-   "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
-   "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 12:28 PM ET",
-   "publishedAt": "2026-12-24T17:28:59.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/04/4145f5d6-c18a-44fe-9001-9225ae615a75/is-polymarket-legal-in-california.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Best Sportsbook Promos & Bonus Bets - December 2026 Top Offers",
    "summary": "Discover the best sportsbook promos and bonus bets for October 2026. Compare welcome offers and top bonuses from leading betting sites.",
    "url": "https://www.foxsports.com/stories/betting/sportsbook-promo-bonus",
@@ -1372,52 +1405,19 @@
    "publishedAt": "2026-12-24T16:39:06.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/artboard-1sb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 NFL Week 16 Picks: Best Bets For Every Game — Will's Wagers",
-   "summary": "Will Hill delivers his best bet for EVERY NFL Week 16 game, including the holiday slate. Dive in.",
-   "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-week-16-picks-best-bets-every-game-wills-wagers",
-   "source": "FOX Sports",
-   "time": "Dec 24, 11:31 AM ET",
-   "publishedAt": "2026-12-24T16:31:11.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/artboard-12-5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026 NFL Odds Week 16: Lines, Spreads, Results For All 16 Games",
-   "summary": "Check out the odds for every NFL Week 16 contest, including a few Christmas Day showdowns.",
-   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-16-lines-spreads-results-all-16-games",
-   "source": "FOX Sports",
-   "time": "Dec 24, 11:11 AM ET",
-   "publishedAt": "2026-12-24T16:11:08.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/3d412c5d-artboard-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026 NFL Christmas Odds: Lines, Spreads, What To Know For All 4 Games",
-   "summary": "The NFL's holiday slate features four games, from Texans-Eagles on Christmas Eve to a Christmas Day tripleheader. Here are the odds and what to know.",
-   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-christmas-odds-lines-spreads-what-know-all-4-games",
-   "source": "FOX Sports",
-   "time": "Dec 24, 11:08 AM ET",
-   "publishedAt": "2026-12-24T16:08:14.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/01/rams-116.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
   {
    "name": "S&P 500",
-   "value": "7,431.08",
+   "value": "7,430.93",
    "change": "+0.71%",
    "dir": "up",
    "note": "Dec 24"
   },
   {
    "name": "Dow",
-   "value": "50,538.62",
+   "value": "50,539.15",
    "change": "+0.86%",
    "dir": "up",
    "note": "Dec 24"
@@ -1431,38 +1431,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,500",
-   "change": "+5.69%",
+   "value": "$48,649",
+   "change": "+3.66%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,570",
-   "change": "+3.92%",
+   "value": "$1,545",
+   "change": "+2.24%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,642.90",
-   "change": "+0.67%",
+   "value": "$3,646.70",
+   "change": "+0.78%",
    "dir": "up",
    "note": "Dec 24"
   }
  ],
  "ticker": [
-  "Peacock’s ‘The Traitors’ Season Premiere and Ariana Grande Concert Film to Get Special Airings on NBC",
-  "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
-  "Christmas Eve bowl betting guide: Best bets for Wyoming vs Tulane and UNLV vs San Diego State",
-  "Russia and Ukraine accuse each other of violating Christmas ceasefire",
-  "BetMGM Bonus Code FOXNEWS: Cover Your First Jake Paul vs Cédric Doumbé Bet up to $1500",
   "Impact Weather: Front bringing strong storms to Central Florida on Christmas Eve",
-  "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-  "Surfing Santas return to hang ten on Cocoa Beach",
-  "Tube strike on New Year's Eve called off",
-  "Mortgage rates inch higher, offering no help for home buyers limping into 2027",
-  "WATCH: Victory Challenge raises $7.6 million for pediatric cancer research",
-  "WATCH: NBA's 'Dunk the Halls' set for Christmas Day"
+  "Megaspeed to face charges in Singapore",
+  "‘Emily in Paris’ Stars Tease “Serious Closure” in Final Season: “I Cried When I Read the Ending”",
+  "Judge throws out lawsuit challenging Donald Trump’s planned presidential library tower",
+  "Live Stream Jake Paul vs Cedric Doumbe online: Fight card, start time",
+  "Trump says he will sign export control bill despite reservations",
+  "Where's Santa? Follow his sleigh with US military's annual tracker",
+  "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+  "Church in Brevard County opening inclement weather shelter tonight",
+  "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+  "Registered nurse at Orlando Health files class action lawsuit in response to cyber event",
+  "Woman charged after powder attacks on pregnant Netflix star, subway rider"
  ]
 }
