@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T07:39:58.270Z",
+ "updated": "2026-12-24T08:35:04.988Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+   "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 24, 2:51 AM ET",
+   "publishedAt": "2026-12-24T07:51:44.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cad/live/7c0b9800-f876-11f1-a11e-7d1d67700488.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
@@ -21,17 +32,6 @@
    "time": "Dec 24, 1:20 AM ET",
    "publishedAt": "2026-12-24T06:20:16.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Are female athletes being left behind in battle for brand power?",
-   "summary": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
-   "url": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 1:15 AM ET",
-   "publishedAt": "2026-12-24T06:15:01.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ed1a/live/df39b260-f24d-11f1-ab47-41c52e61b6df.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -87,7 +87,8 @@
    "time": "Dec 23, 9:23 PM ET",
    "publishedAt": "2026-12-24T02:23:51.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -140,8 +141,8 @@
    "summary": "Some places — like Santa Claus, Indiana, and North Pole, Alaska — are common spots where letters to Santa Claus are addressed.",
    "url": "https://www.wesh.com/article/holiday-town-names/74763952",
    "source": "WESH 2",
-   "time": "Dec 24, 2:39 AM ET",
-   "publishedAt": "2026-12-24T07:39:54.141Z",
+   "time": "Dec 24, 3:35 AM ET",
+   "publishedAt": "2026-12-24T08:35:01.049Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/8ead86de-723e-40d1-85ed-9227870669fd.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
@@ -268,6 +269,17 @@
   },
   {
    "cat": "politics",
+   "headline": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+   "summary": "US District Judge Rodolfo Ruiz tossed a challenge to Trump's proposed downtown Miami presidential library, noting plans remain in preliminary stages.",
+   "url": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed",
+   "source": "Fox News",
+   "time": "Dec 24, 3:04 AM ET",
+   "publishedAt": "2026-12-24T08:04:08.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-library-plane.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "U.S. and China agree to extend their trade truce for 6 months until July",
    "summary": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles…",
    "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
@@ -391,25 +403,36 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
-   "summary": "President Donald Trump signed two resolutions striking down California Air Resources Board vessel rules that Republicans say cost $4.8 billion.",
-   "url": "https://www.foxnews.com/politics/trump-blocks-newsoms-green-agenda-climate-tax-californias-gas-price-battle-continues",
-   "source": "Fox News",
-   "time": "Dec 23, 5:11 PM ET",
-   "publishedAt": "2026-12-23T22:11:54.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/1200/675/resized-trumpoval-gettyimages-2219202087-594x594-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "The last supermoon of the year lights up skies around the world",
+   "summary": "The last supermoon of the year peaked Wednesday night, and will be visible on Thursday night as well. The moon’s path around the Earth isn’t a perfect circle, so it gets nearer and farther as it orbits. When a full…",
+   "url": "https://www.france24.com/en/science/20261224-the-last-supermoon-of-the-year-lights-up-skies-around-the-world",
+   "source": "France 24",
+   "time": "Dec 24, 3:17 AM ET",
+   "publishedAt": "2026-12-24T08:17:22.000Z",
+   "image": "https://s.france24.com/media/display/b5312dfc-ff6f-11f1-84a8-c96e65c7c051/w:1024/p:16x9/AP26358027128970.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Malaysia king orders ministers who resigned to stay on amid political row",
-   "summary": "The Barisian Nasional faction's exit is PM Anwar’s greatest test of power since he took office in 2022.",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss",
+   "headline": "South Korean students protest against chief justice’s impeachment",
+   "summary": "The South Korean president's popularity ratings have fallen in the wake of the impeachment.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/south-korean-students-protest-against-chief-justices-impeachment?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 24, 2:13 AM ET",
-   "publishedAt": "2026-12-24T07:13:41.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-10T025421Z_1148469582_RC220OAFH483_RTRMADP_3_MALAYSIA-EGYPT-1798096127.jpg?resize=1920%2C1440",
+   "time": "Dec 24, 3:07 AM ET",
+   "publishedAt": "2026-12-24T08:07:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2cc63c-1798096444.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "The Arab world must tame the panther of identity",
+   "summary": "From Morocco to Iraq, the struggle for recognition exposes the need for a common civic identity.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/24/the-arab-world-must-tame-the-panther-of-identity?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 3:04 AM ET",
+   "publishedAt": "2026-12-24T08:04:35.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ccf30bc470-1798098736.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -418,10 +441,43 @@
    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
    "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 24, 2:09 AM ET",
-   "publishedAt": "2026-12-24T07:09:37.000Z",
+   "time": "Dec 24, 2:48 AM ET",
+   "publishedAt": "2026-12-24T07:48:00.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Bomb kills at least 12 people at funeral ceremony in northwestern Pakistan",
+   "summary": "At least 30 wounded in blast in Qambar Khel village in Khyber Pakhtunkhwa province, sources tell Al Jazeera.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 2:41 AM ET",
+   "publishedAt": "2026-12-24T07:41:07.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26358267714080-1798098170.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Heavy rain and snow disrupt holiday air travel across the eastern US",
+   "summary": "Travelers in central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. Heavy rain starting overnight Thursday could cause flooding from New York to Maine during one of the…",
+   "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us",
+   "source": "France 24",
+   "time": "Dec 24, 2:39 AM ET",
+   "publishedAt": "2026-12-24T07:39:57.000Z",
+   "image": "https://s.france24.com/media/display/3dce5324-ff6b-11f1-9381-dda51d11c6f2/w:1024/p:16x9/AP26357482611643.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+   "summary": "Refugees collected testimonies of Myanmar's atrocities and travelled from Bangladeshi camps to The Hague for the trial.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/it-wasnt-easy-the-rohingya-who-went-to-icj-to-win-rare-genocide-ruling?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 2:33 AM ET",
+   "publishedAt": "2026-12-24T07:33:27.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6aff31da-1795109338.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -436,39 +492,6 @@
   },
   {
    "cat": "world",
-   "headline": "Chilean police clash with protestors over copper mine spill",
-   "summary": "Chilean police used water cannons against protesters demonstrating outside Anglo American’s offices in Santiago.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/chilean-police-clash-with-protestors-over-copper-mine-spill?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 1:55 AM ET",
-   "publishedAt": "2026-12-24T06:55:16.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798095305.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Why I find little comfort in the Christmas truce in Ukraine",
-   "summary": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 1:46 AM ET",
-   "publishedAt": "2026-12-24T06:46:27.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2b8364-1798013796.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "‘He wants to tell stories again’: How reading sessions help Gaza children",
-   "summary": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
-   "url": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 1:29 AM ET",
-   "publishedAt": "2026-12-24T06:29:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A1686-copy-1798056339.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Cristiano Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
    "summary": "After scoring in the Saudi Super Cup final for his club, Al-Nassr, Cristiano Ronaldo is now just eight goals away from reaching the historic and symbolic milestone of 1,000 career goals.",
    "url": "https://www.france24.com/en/tv-shows/sports/20261224-cristiano-ronaldo-scores-992nd-goal-as-al-nassr-win-super-cup",
@@ -476,17 +499,6 @@
    "time": "Dec 24, 1:29 AM ET",
    "publishedAt": "2026-12-24T06:29:03.000Z",
    "image": "https://s.france24.com/media/display/bd145558-ff2e-11f1-bcbd-216aed18483f/w:1024/p:16x9/CR7-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-   "summary": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence…",
-   "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
-   "source": "France 24",
-   "time": "Dec 23, 11:19 PM ET",
-   "publishedAt": "2026-12-24T04:19:44.000Z",
-   "image": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1024/p:16x9/000-C98C8ZQ.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -513,17 +525,6 @@
   },
   {
    "cat": "world",
-   "headline": "Dozens killed by El Niño-fueled heavy rain in Peru",
-   "summary": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather…",
-   "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
-   "source": "France 24",
-   "time": "Dec 23, 10:31 PM ET",
-   "publishedAt": "2026-12-24T03:31:05.000Z",
-   "image": "https://s.france24.com/media/display/669abbc4-ff1d-11f1-9e9a-b345180e84f4/w:1024/p:16x9/2026-12-23T203718Z-1573123158-RC2LDPALYHNF-RTRMADP-3-PERU-WEATHER.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
@@ -532,6 +533,39 @@
    "publishedAt": "2026-12-24T03:20:17.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/47d8/live/e3844df0-ff3e-11f1-80f6-8de9d6d309d6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Should You Buy Bonds in 2027? Here Are 3 Reasons to Think About It.",
+   "summary": "Sometimes in investing, “boring” is better. Bonds might even outperform stocks in 2027.",
+   "url": "https://www.fool.com/investing/2026/12/24/should-you-buy-bonds-in-2027-here-are-3-reasons-to-think-about-it/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 24, 3:20 AM ET",
+   "publishedAt": "2026-12-24T08:20:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F20c6bad578b8860e8df60fed216ff54674a7d121-2119x1414.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Prediction: The S&P 500 Will End 2027 at This Level (Hint: AI Stocks Will Decide It)",
+   "summary": "Which Wall Street firm nailed its prediction for 2026?",
+   "url": "https://www.fool.com/investing/2026/12/24/prediction-the-s-and-p-500-will-end-2027-at-this-level-hint-ai-stocks-decide-it/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 24, 3:05 AM ET",
+   "publishedAt": "2026-12-24T08:05:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05f4c3d6f89d48595958c51b2013ebd1a2158408-5014x3343.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
+   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
+   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 24, 3:03 AM ET",
+   "publishedAt": "2026-12-24T08:03:00.000Z",
+   "image": "https://images.mktw.net/im-19985744",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -576,28 +610,6 @@
    "publishedAt": "2026-12-24T05:43:55.000Z",
    "image": "https://news.stocktwits-cdn.com/large_santa_nyse_607c3b529c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The S&P 500 Growth Index Just Changed Its Rules. Here's What That Means for Millions of Investors.",
-   "summary": "The rules that pick the stocks in your growth fund are not necessarily the ones that built its track record. That matters when you compare funds.",
-   "url": "https://www.fool.com/investing/2026/12/24/sp-500-growth-index-changed-its-rules-heres-what-means-for-millions-of-investors/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 24, 12:37 AM ET",
-   "publishedAt": "2026-12-24T05:37:48.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F92ed4963fadc37585e2fec873d392cd0ba7652c2-2560x1440.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Her Mother Bought 20 Gold Coins for About $14,250 as Stocks Crashed in 2008 and Hid Them in the Freezer. Her 67-Year-Old Daughter Found Them Worth About $73,000, and the Gain…",
-   "summary": "A 67-year-old found 20 American Gold Eagles her late mother bought in October 2008 and kept wrapped in foil in the freezer. As of the Dec. 18, 2026 close, they were worth about $73,153.",
-   "url": "https://247wallst.com/personal-finance/2026/12/23/her-mother-bought-20-gold-coins-for-about-14250-as-stocks-crashed-in-2008-and-hid-them-in-the-freezer-her-67-year-old-daughter-found-them-worth-about-73000-and-the-gain-from-her-lifetime-will-ne/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 11:26 PM ET",
-   "publishedAt": "2026-12-24T04:26:00.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2019/03/imageforentry2-pzj.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -655,59 +667,47 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-   "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs…",
-   "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 23, 5:13 PM ET",
-   "publishedAt": "2026-12-23T22:13:00.000Z",
-   "image": "https://images.mktw.net/im-06786767",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64",
-   "top": true
-  },
-  {
    "cat": "viral",
-   "headline": "44 Products That Are Every Bit As Spectacular As People On TikTok Say They Are",
-   "summary": "This beloved \"universal\" red lip tint and customizable memory foam pillow are holy grails so sacred that nobody would ever dare lie about them.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/tiktok-say-spectacular-products-an",
+   "headline": "34 Things To Help You Squash Infuriating Body Issues *Before* 2027 Arrives",
+   "summary": "It's like gifting yourself an everything shower for your whole self before the new year.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/ashleyschumacher/things-to-help-you-squash-infuriating-body-issues-an",
    "source": "BuzzFeed",
-   "time": "Dec 24, 2:01 AM ET",
-   "publishedAt": "2026-12-24T07:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/02/18/thumb/fYmN1ON88.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 24, 3:01 AM ET",
+   "publishedAt": "2026-12-24T08:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/18/thumb/KrAO2DsVH.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Just 41 Home Products That Are Downright Adorable",
-   "summary": "Things I didn't know I needed in my life: a rubber ducky toilet cap, a taco holder shaped like an armadillo, and a porch goose.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jenae_sitzes/adorable-home-products",
+   "headline": "Before Santa Hits The Road, Clear These 5 Traffic Jams In 40 Moves",
+   "summary": "Gridlock Shuffle #42 · Dec 24, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-24-2026",
    "source": "BuzzFeed",
-   "time": "Dec 24, 1:14 AM ET",
-   "publishedAt": "2026-12-24T06:14:19.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/18/thumb/9FZRHM10Z.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 24, 3:00 AM ET",
+   "publishedAt": "2026-12-24T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/13/thumb/d6m8aiAj4.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "47 Gifts For Moms To Just Give Themselves This Holiday Season",
-   "summary": "Let's take matters in our own hands and hit \"add to cart\" on this luxurious marshmallow comforter, mama — you can thank me later.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jenae_sitzes/holiday-gifts-moms-treat-yourself-an",
+   "headline": "Before Santa Arrives, See If You Can Sort These 16 Familiar Characters",
+   "summary": "Put down the wrapping paper for a minute and give your holiday-season pop culture knowledge a little workout.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/syd_mills/fandom-4x4-daily-vol-119",
    "source": "BuzzFeed",
-   "time": "Dec 24, 1:01 AM ET",
-   "publishedAt": "2026-12-24T06:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/17/thumb/pXdMFS7kr.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 24, 3:00 AM ET",
+   "publishedAt": "2026-12-24T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/21/thumb/VOQcmECMsP.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "27 Beauty Products From Sokoglam That Are So Good You Might Shed A Tear When They Run Out",
-   "summary": "Tears that'll fall onto soft, hydrated, glowy skin, though.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmagkershaw/beauty-products-from-sokoglam-that-are-so-good-you-might",
+   "headline": "Waiting For Santa? Today's Christmas Eve Jigsaw Sudoku Will Keep Your Brain Busy",
+   "summary": "Jigsaw Sudoku #24 · Dec 24, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-24-2026",
    "source": "BuzzFeed",
-   "time": "Dec 24, 12:31 AM ET",
-   "publishedAt": "2026-12-24T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/16/thumb/_q0V7fFMc.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 24, 3:00 AM ET",
+   "publishedAt": "2026-12-24T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/13/thumb/xm3p_H5YR.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -940,8 +940,7 @@
    "time": "Dec 23, 10:51 PM ET",
    "publishedAt": "2026-12-24T03:51:12.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/jlaw-taylor-sheridan.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -975,17 +974,6 @@
    "publishedAt": "2026-12-24T02:15:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/clintons-home-alone.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Taylor Sheridan Refunded Jennifer Lawrence After One Acting Lesson When She Was 17-Years-Old",
-   "summary": "The writer-director told the 'Hunger Games' star's mother that she'd \"have an Academy Award in five or 10 years\" after the lesson.",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/taylor-sheridan-jennifer-lawrence-refund-acting-lesson-17-1236783593/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 23, 8:22 PM ET",
-   "publishedAt": "2026-12-24T01:22:13.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/JLaw-TSheridan-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1033,6 +1021,51 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
+   "cat": "movies",
+   "headline": "‘Werwulf’ Gets Mixed Reviews: Here’s What the Critics Are Saying",
+   "summary": "Robert Eggers' latest horror movie, which hits theaters on Christmas Day, stars Aaron Taylor-Johnson, Lily-Rose Depp and Willem Dafoe.",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 23, 7:50 PM ET",
+   "publishedAt": "2026-12-24T00:50:36.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/07/4251_D053_00127-00135_FF_rgb-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Guess Which 'Mean Girl' This Santa's Helper Turned Into!",
+   "summary": "Before this sweet girl with rosey cheeks and blonde hair was jingle bell rockin' on stage with Regina George, she was just firing off her Christmas wishes to Santa Claus! \"Mama Mia,\" \"Jennifer's Body\" and \"Dear John\"…",
+   "url": "https://www.tmz.com/2026/12/24/amanda-seyfried-christmas-throwback-photo/",
+   "source": "TMZ",
+   "time": "Dec 24, 3:01 AM ET",
+   "publishedAt": "2026-12-24T08:01:00.000Z",
+   "image": "https://imagez.tmz.com/image/0f/16by9/2026/12/02/0f657289642a401ca307cdd822c3a658_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "How Emily in Paris Ended After 6 Seasons",
+   "summary": "This article contains spoilers for Emily in Paris season six. Emily in Paris has reached its fin—but not without a grand sendoff. After six seasons of watching Lily Collins’ Emily Cooper’s...",
+   "url": "https://www.eonline.com/news/1438942/emily-in-paris-season-6-finale-summary-lily-collins-fate?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 24, 3:00 AM ET",
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261218/e03b6d5b-9fd1-4f0b-8a00-101d0e6a0a68_1797621467.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Taylor Sheridan refunded Jennifer Lawrence after one acting lesson when she was 17",
+   "summary": "\"Never take an acting class. Don’t do it. You are perfect,\" Sheridan recalled telling Lawrence.",
+   "url": "https://pagesix.com/2026/12/24/celebrity-news/taylor-sheridan-refunded-jennifer-lawrence-after-one-acting-lesson-when-she-was-17/",
+   "source": "Page Six",
+   "time": "Dec 24, 2:40 AM ET",
+   "publishedAt": "2026-12-24T07:40:33.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Factress-jennifer-lawrence-attends-premiere-30682010.jpg?w%3D746",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64",
+   "top": true
+  },
+  {
    "cat": "celebs",
    "headline": "Bruce Willis can no longer say iconic line from ‘Die Hard’ amid dementia battle, wife Emma reveals",
    "summary": "“Bruce can no longer say the line that made him globally famous,\" Emma Heming Willis wrote.",
@@ -1078,6 +1111,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Country Music Star Russell Dickerson and Wife Kailey Welcome 3rd Child",
+   "summary": "Many stars grew their families in 2026. Ushering in the year, Becca Kufrin, Justin Theroux, MLB player Freddie Freeman, TikTok star Allison Kuch and NFL star Baker Mayfield all welcomed little ones into their…",
+   "url": "https://www.usmagazine.com/celebrity-moms/pictures/celebrity-babies-of-2026-stars-who-gave-birth-this-year/",
+   "source": "Us Weekly",
+   "time": "Dec 23, 8:10 PM ET",
+   "publishedAt": "2026-12-24T01:10:56.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2278189648-celebrirty-babies-of-2026-russell-dickerson-Kailey-e1798074637278.jpg?crop=0px%2C70px%2C1482px%2C838px&resize=1000%2C563&quality=78&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "MAFS Couple Nicole Thielk and Chris Thielk's 11-Month-Old Son Dies",
    "summary": "Nicole Thielk and Chris Thielk are navigating an unimaginable loss. The Married at First Sight couple shared that their 11-month-old son Anthony recently died. \"With heavy hearts, we announce that...",
    "url": "https://www.eonline.com/news/1439067/married-at-first-sight-nicole-thielk-chris-thielks-son-dies-at-11-months?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1119,50 +1163,6 @@
    "publishedAt": "2026-12-24T00:00:38.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/121212_Photo_010501.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Does Johnny Depp’s Daughter Lily-Rose Depp Want Kids? She Says…",
-   "summary": "Lily-Rose Depp has always idolized motherhood. So when The Idol alum found herself playing a mom in her new film Werwulf, she was able to pull from her own desires of one day having her own...",
-   "url": "https://www.eonline.com/news/1439066/johnny-depps-daughter-lily-rose-depp-excited-to-have-kids-be-a-mom?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 23, 6:57 PM ET",
-   "publishedAt": "2026-12-23T23:57:03.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261223/e0b37ae3-7595-48cb-9938-94660c59bcd2_1798068948.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lizzo Undergoes Hair Transplant After Struggles With Traction Alopecia",
-   "summary": "Lizzo is hoping she can feel good as hell about her hair again. The \"Truth Hurts\" singer shared she underwent a hair transplant after struggling with traction alopecia, a form of hair loss caused...",
-   "url": "https://www.eonline.com/news/1439065/lizzo-undergoes-hair-transplant-for-traction-alopecia?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 23, 6:54 PM ET",
-   "publishedAt": "2026-12-23T23:54:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261223/c4df5cd4-1988-406e-8472-891ed2865717_1798067356.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Married at First Sight’s Chris and Nicole Thielk Mourn 11-Month Baby's Death",
-   "summary": "Married at First Sight alums Nicole Thielk and her husband, Chris Thielk, are in mourning after the death of their 11-month-old son, Anthony. “With heavy hearts, we announce that last week we lost our sweet baby boy…",
-   "url": "https://www.usmagazine.com/celebrity-news/news/married-at-first-sights-chris-and-nicole-mourn-death-of-baby/",
-   "source": "Us Weekly",
-   "time": "Dec 23, 6:40 PM ET",
-   "publishedAt": "2026-12-23T23:40:23.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/married-at-first-sight-chris-nicole.jpg?crop=0px%2C311px%2C1200px%2C677px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Meghan Markle shares sweet moment with daughter Princess Lilibet at their UK home ahead of Christmas",
-   "summary": "The Duke and Duchess of Sussex moved back to the UK in August.",
-   "url": "https://pagesix.com/2026/12/23/royal-family/meghan-markle-shares-moment-with-princess-lilibet-at-their-uk-home/",
-   "source": "Page Six",
-   "time": "Dec 23, 6:33 PM ET",
-   "publishedAt": "2026-12-23T23:33:07.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmeghan-markle-shares-sweet-moment-152979230.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1298,58 +1298,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Double injury blow for Sunderland! Granit Xhaka and Brian Brobbey ruled out of Everton and Man United clashes",
-   "summary": "Sunderland have been dealt a major double injury blow after head coach Regis Le Bris confirmed that captain Granit Xhaka and striker Brian Brobbey will miss their upcoming clashes against Everton and Manchester United…",
-   "url": "https://sports.yahoo.com/soccer/articles/double-injury-blow-sunderland-granit-072657253.html",
+   "headline": "The Daily Hilario: Thursday",
+   "summary": "Your daily dose of off-topic shenanigans",
+   "url": "https://sports.yahoo.com/olympics/articles/daily-hilario-thursday-082301666.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 2:26 AM ET",
-   "publishedAt": "2026-12-24T07:26:57.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/f926364c74ff3a1bee9d0844bb4d1d41.jpg",
+   "time": "Dec 24, 3:23 AM ET",
+   "publishedAt": "2026-12-24T08:23:01.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/784771830554a8bb610d995009718f33.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Enzo Maresca throws his support behind his number-one keeper and Manchester City need him to respond",
-   "summary": "On the pitch, the biggest area of concern for Manchester City is the form of Gianluigi Donnarumma. The Italian keeper has been well below his best for the majority of this season. Donnarumma’s poor ...",
-   "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-throws-support-behind-072600856.html",
+   "headline": "Chelsea 0-2 Aston Villa, Player Ratings: Bah, humbug",
+   "summary": "Community player ratings from yet another damaging home defeat",
+   "url": "https://sports.yahoo.com/soccer/articles/chelsea-0-2-aston-villa-082246500.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 2:26 AM ET",
-   "publishedAt": "2026-12-24T07:26:00.000Z",
-   "image": "https://media.zenfs.com/en/esteemed_kompany_articles_332/01eed85b69ed1e706c78281ce7f06124.jpg_up.jpg",
+   "time": "Dec 24, 3:22 AM ET",
+   "publishedAt": "2026-12-24T08:22:46.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/f789b2c883a4c0aa0863ade1cee2a649.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Alonso urges Chelsea to seize congested fixture list and close six-point gap to Champions League places",
-   "summary": "Xabi Alonso believes Chelsea's upcoming fixture list is a great opportunity to climb up a rapidly changing Premier League table.Chelsea are 10th in thePremier League table after a disappointing defeat...",
-   "url": "https://sports.yahoo.com/soccer/articles/alonso-urges-chelsea-seize-congested-072400092.html",
+   "headline": "Gossip: Toffees may try to sign Balogun again",
+   "summary": "[BBC] Everton remain determined to add another striker in January, with the club considering going back in for Monaco and United States forward Folarin Balogun after their failed attempt to sign the 25-year-old in the…",
+   "url": "https://sports.yahoo.com/soccer/articles/gossip-toffees-may-try-sign-081808108.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 2:24 AM ET",
-   "publishedAt": "2026-12-24T07:24:00.000Z",
-   "image": "https://media.zenfs.com/en/football_muse_articles_776/1ef0fea3f0f47d7a2f027b5f6d9ac111.jpg_up.jpg",
+   "time": "Dec 24, 3:18 AM ET",
+   "publishedAt": "2026-12-24T08:18:08.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/8a4ebbe0b55c3fba9b041ae906694768.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'I'm KD, I wear KDs' - Kevin Durant reveals why he's still wearing Nike sneakers despite them releasing him",
-   "summary": "Houston Rockets forward Kevin Durant was wearing his Nike-made KD 19s for their 124-97 win over the Philadelphia 76ers days after being released. Nike made a huge decision earlier this week, releasing Durant from his…",
-   "url": "https://sports.yahoo.com/sports-business/articles/im-kd-wear-kds-kevin-072131285.html",
+   "headline": "Arsenal are 'worse off' than last season despite being top of the Premier League, claims Theo Walcott",
+   "summary": "Arsenal may be sitting pretty at the top of the Premier League table this Christmas, but former winger Theo Walcott is far from convinced by their recent displays. Despite holding a six-point lead in their quest to…",
+   "url": "https://sports.yahoo.com/soccer/articles/arsenal-worse-off-last-season-081715251.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 2:21 AM ET",
-   "publishedAt": "2026-12-24T07:21:31.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/d56e67a5ff6d14dec8993ac60d2c1a1f.jpg",
+   "time": "Dec 24, 3:17 AM ET",
+   "publishedAt": "2026-12-24T08:17:15.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/c0f5c8a12a0656b4417d287d95d261b1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Hawks torch Pistons 129-102 behind season-best shooting and Lu Dort’s 27 points",
-   "summary": "Lu Dort scored a season-high 27 points and the Atlanta Hawks dominated the Detroit Pistons 129-102 on Wednesday night while shooting a season-high 59.5% from the floor and 48.3% from 3-point range.",
-   "url": "https://sports.yahoo.com/nba/articles/hawks-torch-pistons-129-102-071931463.html",
+   "headline": "Mikel Arteta issues Bukayo Saka update as Arsenal receive injury boost",
+   "summary": "The England winger has spent two months sidelined with a quad injury",
+   "url": "https://sports.yahoo.com/soccer/articles/mikel-arteta-issues-bukayo-saka-152707459.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 2:19 AM ET",
-   "publishedAt": "2026-12-24T07:19:31.000Z",
-   "image": "https://media.zenfs.com/en/wsb_cox_articles_232/06b13bc18a2bfa1b42a67789081623cf.jpg",
+   "time": "Dec 24, 3:16 AM ET",
+   "publishedAt": "2026-12-24T08:16:21.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e592f520cfa0b43324a849abbecd1a3eeeffc69d327b2157c5d8b13c9539d15b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_us_sports_articles_270%2F9bbbd9063ed801e9edb690e977f88112.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX: Deposit $10, Earn Up to $70",
+   "summary": "Use Polymarket promo code FOX to deposit $10 and earn up to $70: $10 per day for seven days when you meet the daily trading requirement. New users only. 18+.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 24, 3:00 AM ET",
+   "publishedAt": "2026-12-24T08:00:48.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1416,17 +1427,6 @@
    "publishedAt": "2026-12-24T01:24:13.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/freeman-1223.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
-   "summary": "Rhamondre Stevenson draws a favorable matchup, while Anthony Richardson and Breece Hall are risky semifinal options",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
-   "source": "CBS Sports",
-   "time": "Dec 23, 8:17 PM ET",
-   "publishedAt": "2026-12-24T01:17:50.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/01/22/fd909cfc-29e1-4869-a117-b6c606791869/rhamondre.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1439,7 +1439,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,106.46",
+   "value": "50,106.50",
    "change": "+0.65%",
    "dir": "up",
    "note": "Dec 23"
@@ -1453,38 +1453,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,812",
-   "change": "+1.27%",
+   "value": "$48,135",
+   "change": "+1.84%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,552",
-   "change": "+1.95%",
+   "value": "$1,565",
+   "change": "+2.87%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,666.60",
-   "change": "+1.33%",
+   "value": "$3,668.70",
+   "change": "+1.38%",
    "dir": "up",
    "note": "Dec 24"
   }
  ],
  "ticker": [
+  "Taylor Sheridan refunded Jennifer Lawrence after one acting lesson when she was 17",
   "U.S. and China agree to extend their trade truce for 6 months until July",
   "‘Emily in Paris’ Star Ashley Park Says Season 6 ‘Doesn’t Feel Like the End’: ‘There’s Always Potential for More’",
-  "Taylor Sheridan Refunded Jennifer Lawrence for an Acting Class as a Teen Because She Was Already ‘Perfect’ and ‘Going to Have an Academy Award in 5 Years’",
+  "Cross-country storm threatens holiday travel with snow, heavy rain",
   "SpaceX offers new details on why it restricted Starlink in Ukraine",
   "Clint Eastwood Was Hollywood’s Most Economical Director",
   "Ukraine and Russia begin Christmas ceasefire after deadly barrage",
   "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-  "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
   "From Noel, Missouri, to Rudolph, Wisconsin: These are the most festive towns in the US",
-  "Weekly sports quiz: When were Man Utd last bottom at Christmas?",
-  "Malaysia king orders ministers who resigned to stay on amid political row",
-  "Chilean police clash with protestors over copper mine spill"
+  "Should You Buy Bonds in 2027? Here Are 3 Reasons to Think About It.",
+  "The last supermoon of the year lights up skies around the world",
+  "South Korean students protest against chief justice’s impeachment"
  ]
 }
