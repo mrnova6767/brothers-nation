@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-24T02:27:23.969Z",
+ "updated": "2026-12-24T03:15:10.152Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Final and biggest supermoon of 2026 brightens night sky around the world",
+   "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
+   "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 9:24 PM ET",
+   "publishedAt": "2026-12-24T02:24:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f229/live/dbc7a030-fefd-11f1-9fa6-cf13276c3d88.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Cross-country storm threatens holiday travel with snow, heavy rain",
@@ -12,6 +23,17 @@
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
+   "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
+   "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 23, 9:01 PM ET",
+   "publishedAt": "2026-12-24T02:01:59.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -48,17 +70,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "When do shops shut on Christmas Eve and will parcels be delivered today? Your essential guide to Christmas",
-   "summary": "From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 8:26 PM ET",
-   "publishedAt": "2026-12-24T01:26:32.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
    "summary": "A Delta Air Lines passenger accidentally flushed his wedding ring down an airplane toilet in the middle of a flight, prompting pilots to alert ground crews before landing in Atlanta.",
    "url": "https://www.foxnews.com/travel/traveler-accidentally-flushes-valuable-item-down-plane-toilet-triggering-scramble-save",
@@ -67,17 +78,6 @@
    "publishedAt": "2026-12-24T01:15:58.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/931/523/people-sitting-airplane-seats.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 23, 8:04 PM ET",
-   "publishedAt": "2026-12-24T01:04:46.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -141,32 +141,65 @@
    "summary": "Some places — like Santa Claus, Indiana, and North Pole, Alaska — are common spots where letters to Santa Claus are addressed.",
    "url": "https://www.wesh.com/article/holiday-town-names/74763952",
    "source": "WESH 2",
-   "time": "Dec 23, 9:27 PM ET",
-   "publishedAt": "2026-12-24T02:27:20.023Z",
+   "time": "Dec 23, 10:14 PM ET",
+   "publishedAt": "2026-12-24T03:14:55.042Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/8ead86de-723e-40d1-85ed-9227870669fd.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Bobby Shantz, the 1952 American League MVP, dies at 101",
-   "summary": "Bobby Shantz, a deft and versatile left-hander who was the American League’s MVP in 1952 despite pitching for a fourth-place team, has died at the age of 101.",
-   "url": "https://www.wesh.com/article/bobby-shantz-the-1952-american-league-mvp-dies-at-101/74786349",
+   "headline": "Man dies in electrical emergency at Palm Bay construction site, police say",
+   "summary": "A man died Wednesday in an electrical emergency at a construction site in Palm Bay, according to police.",
+   "url": "https://www.wesh.com/article/palm-bay-construction-site-electrical-emergency-death/74785665",
    "source": "WESH 2",
-   "time": "Dec 23, 9:17 PM ET",
-   "publishedAt": "2026-12-24T02:17:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/4d85f493-7cb5-4b00-9785-4c5c92aaedc4.jpg",
+   "time": "Dec 23, 10:09 PM ET",
+   "publishedAt": "2026-12-24T03:09:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/palm-bay-police-departemnt-6814d7f9a660c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "EPA releases new test results after Iowa Army plant detonation",
-   "summary": "The Environmental Protection Agency says the data supports its conclusion that the detonation did not increase lead levels outside the plant. Here’s what the testing found.",
-   "url": "https://www.wesh.com/article/epa-lead-azide-test-results-iowa-army-ammunition/74786339",
+   "headline": "Swoosh, there it is! Durant wears Nikes in 1st game since shoe giant severs ties",
+   "summary": "Kevin Durant stuck with Nike sneakers Wednesday night, playing in a pair of his signature KD19 Christmas shoes in his first game since the shoe giant severed ties with the NBA star.",
+   "url": "https://www.wesh.com/article/kevin-durant-wears-nikes-in-1st-game-since-shoe-giant-severs-ties-with-rockets-star/74786545",
    "source": "WESH 2",
-   "time": "Dec 23, 8:48 PM ET",
-   "publishedAt": "2026-12-24T01:48:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/db8e96f4-1f92-4c8a-b8f6-802771e23cee/f5f0a336-aeb6-41b1-a34f-a4e0ea9c0d69.jpeg",
+   "time": "Dec 23, 9:56 PM ET",
+   "publishedAt": "2026-12-24T02:56:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/12d2c33a-1792-46c1-aeb9-ab73dcaf31d8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "What to know about teen killed in Orlando crash days before Christmas: 'My pride and joy'",
+   "summary": "Sean Gutierrez had just accomplished a milestone his family couldn't wait to celebrate. The 19-year-old had graduated from U.S. Marine Corps boot camp and returned home to Orlando to spend the holidays with his loved…",
+   "url": "https://www.fox35orlando.com/news/what-know-about-teen-killed-orlando-crash-days-before-christmas-my-pride-joy",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 23, 9:34 PM ET",
+   "publishedAt": "2026-12-24T02:34:04.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-sean-gutierrez-edgewater-drive-crash-victim-on-scooter.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Father remembers son killed in Orlando crash that claimed 3 lives",
+   "summary": "Sean Gutierrez had just accomplished a milestone his family couldn't wait to celebrate. The 19-year-old had graduated from U.S. Marine Corps boot camp and returned home to Orlando to spend the holidays with his loved…",
+   "url": "https://www.fox35orlando.com/video/fmc-dx5ay9pwks2mykhx",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 23, 9:31 PM ET",
+   "publishedAt": "2026-12-24T02:31:10.000Z",
+   "image": "https://static-media.fox.com/fmcv3/prod/fts/yf4ajg78e2zhmlkr/ysppnmtdjaxr27zq.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "New photos hint at possible changes to Universal's Stardust Racers after deadly accident, injury lawsuits",
+   "summary": "New photos appear to offer a glimpse of possible changes coming to Universal's Stardust Racers roller coaster, more than a year after a rider died on the attraction.",
+   "url": "https://www.fox35orlando.com/news/new-photos-hint-possible-changes-universals-stardust-racers-after-deadly-accident-injury-lawsuits",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 23, 9:23 PM ET",
+   "publishedAt": "2026-12-24T02:23:32.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wofl-stardust-racers-seat-restraints.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -192,17 +225,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Possible changes to Universal's Stardust Racers after deadly accident",
-   "summary": "New photos appear to offer a glimpse of possible changes coming to Universal's Stardust Racers roller coaster, more than a year after a rider died on the attraction.",
-   "url": "https://www.fox35orlando.com/video/fmc-mfy6nsmmuchv3ypy",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 23, 8:33 PM ET",
-   "publishedAt": "2026-12-24T01:33:58.000Z",
-   "image": "https://static-media.fox.com/fmcv3/prod/fts/l0p4c5g7grvqglhd/1d88llqi5jmy4vqk.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Port Malabar Boulevard opens once again - after second washout",
    "summary": "Palm Bay Boulevard opened back up Tuesday night, but this time there was no ribbon cutting ceremony to mark the occasion. The reopening comes a month after the road closed due to damage from flood waters.",
    "url": "https://www.clickorlando.com/news/local/2026/12/24/port-malabar-boulevard-opens-once-again-after-second-washout/",
@@ -222,29 +244,6 @@
    "publishedAt": "2026-12-24T00:35:42.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-24-2026%2Ft_1004f40b75824356960265b079334b02_name_NJC3PCEOYBEN3JITOP4IRPRO7A.jpg?auth=d1c185f5aa76cb1b49de24ced59b7b1e652f8b2ca35b6308e692baf1cc53b878&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "One common snack may slash diabetes risk, while another popular favorite falls short",
-   "summary": "Analysis of 7,738 adults showed tree nut eaters carried specific bacteria tied to healthier cholesterol and less weight gain.",
-   "url": "https://www.fox35orlando.com/news/one-common-snack-may-slash-diabetes-risk-while-another-popular-favorite-falls-short",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 23, 7:29 PM ET",
-   "publishedAt": "2026-12-24T00:29:18.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-1206513830-pantry.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Orlando weather: Storms arrive in Central Florida for Christmas Eve",
-   "summary": "There will be a big cold front that comes through during the afternoon and evening hours on Thursday.",
-   "url": "https://www.fox35orlando.com/news/orlando-weather-storms-arrive-central-florida-christmas-eve",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 23, 7:03 PM ET",
-   "publishedAt": "2026-12-24T00:03:40.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/wx-gfx-122326-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -288,8 +287,7 @@
    "time": "Dec 23, 8:50 PM ET",
    "publishedAt": "2026-12-24T01:50:06.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/24/dc7f613c-d351-40b2-a523-93ad39b25768/thumbnail/1200x630/e1410045dfc2415b7adb5bc58fb6ef28/gettyimages-2303474855.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -404,6 +402,29 @@
   },
   {
    "cat": "world",
+   "headline": "Can West Africa stay economically united after the Sahel split?",
+   "summary": "Trade and transport links still bind the Sahel states to their former ECOWAS partners.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 9:33 PM ET",
+   "publishedAt": "2026-12-24T02:33:44.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+   "summary": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+   "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 23, 9:10 PM ET",
+   "publishedAt": "2026-12-24T02:10:17.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c5cd91dc03-1798069465.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Severe weather sweeps across US on busiest travel day before Christmas",
    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
    "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
@@ -472,28 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
-   "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
-   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 7:01 PM ET",
-   "publishedAt": "2026-12-24T00:01:20.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
-   "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 23, 7:00 PM ET",
-   "publishedAt": "2026-12-24T00:00:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261216__E2N64BU__v2__HighRes__TopshotIranUsIsraelWarDailyLife-1798063282.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
    "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -535,6 +534,28 @@
    "publishedAt": "2026-12-23T21:05:23.000Z",
    "image": "https://s.france24.com/media/display/a366445c-ff12-11f1-b883-93f4f5b28d02/w:1024/p:16x9/AFP-20261223-E3BY8GV-v1-MidRes-UnDiplomacyInterimSecretaryGeneral.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
+   "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 23, 9:52 PM ET",
+   "publishedAt": "2026-12-24T02:52:00.000Z",
+   "image": "https://images.mktw.net/im-79369983",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "OpenAI is planning special retail spaces to demo and sell its mystery Jony Ive-designed hardware device",
+   "summary": "Job listings outline \"OpenAI-owned experiences\" designed to win over shoppers ahead of the gadget’s expected 2027 debut.",
+   "url": "https://fortune.com/2026/12/23/openai-retail-spaces-jony-ive-hardware-device/",
+   "source": "Fortune",
+   "time": "Dec 23, 8:43 PM ET",
+   "publishedAt": "2026-12-24T01:43:27.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2294958067-e1798070582777.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -615,17 +636,6 @@
   },
   {
    "cat": "money",
-   "headline": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
-   "summary": "On Dec. 23, 2026, Nvidia shares climbed as easing export-ban worries and fresh AI-chip demand headlines lifted the stock.",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 23, 6:10 PM ET",
-   "publishedAt": "2026-12-23T23:10:10.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F1a4bae1da4a05d0d0e00a764e0d498057cecc411-3240x2160.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
    "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
@@ -648,17 +658,6 @@
   },
   {
    "cat": "money",
-   "headline": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 23, 5:03 PM ET",
-   "publishedAt": "2026-12-23T22:03:00.000Z",
-   "image": "https://images.mktw.net/im-19985744",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "‘I don’t know that we’re going to be able to do it’: Trump wavers on $25 million Red Cross HQ deal a top Democrat called ‘basically stealing’",
    "summary": "The Trump administration announced on Tuesday a deal to sell the Red Cross headquarters to the president’s library foundation led by his son Eric Trump.",
    "url": "https://fortune.com/2026/12/23/trump-wavers-25-million-dollar-red-cross-building-sale-democratic-scrutiny-basically-stealing/",
@@ -667,6 +666,28 @@
    "publishedAt": "2026-12-23T20:44:27.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2311077043-e1798056663839.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "An Ex-Trump Aide Offered 1 Brutal Reason For Why JD Vance Will \"Never\" Be President",
+   "summary": "Sarah Matthews explained why she thinks the vice president is “never going” to get the top job.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/leemoran/sarah-matthews-jd-vance-president",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 9:46 PM ET",
+   "publishedAt": "2026-12-24T02:46:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/20/thumb/yc_sOBmRX.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Just 41 Home Products That Are Downright Adorable",
+   "summary": "Things I didn't know I needed in my life: a rubber ducky toilet cap, a taco holder shaped like an armadillo, and a porch goose.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jenae_sitzes/adorable-home-products",
+   "source": "BuzzFeed",
+   "time": "Dec 23, 9:31 PM ET",
+   "publishedAt": "2026-12-24T02:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/18/thumb/wVM7IIDXt.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -681,13 +702,13 @@
   },
   {
    "cat": "viral",
-   "headline": "Pick Out Every Trait For Your Dream Boyfriend, And We'll Tell You If Your Parents Will Love Him",
+   "headline": "Create The Perfect Holiday Boyfriend, And I'll Reveal If Your Parents Would Approve",
    "summary": "Meeting the parents can be super nerve-racking!View Entire Post ›",
    "url": "https://www.buzzfeed.com/laughingbunny255/build-your-dream-boyfriend-to-bring-home-for-the-holidays-an",
    "source": "BuzzFeed",
    "time": "Dec 23, 8:51 PM ET",
    "publishedAt": "2026-12-24T01:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/14/thumb/JEkcRTaIk.jpg?crop=2999%3A1999%3B0%2C1",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/19/thumb/qs3UxqSFq.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -700,28 +721,6 @@
    "publishedAt": "2026-12-24T01:38:15.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/001XbmXiz3I8i1Z1PrHlgD8/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "The 50 Best Christmas Songs Of All Time",
-   "summary": "The ultimate Christmas list.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mikespohr/i-ranked-the-50-greatest-christmas-songs-of-all-time-and-i",
-   "source": "BuzzFeed",
-   "time": "Dec 23, 8:31 PM ET",
-   "publishedAt": "2026-12-24T01:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/23/thumb/3AXRbLuPT.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "31 Things To Get For Your Home If You’re Determined To Entertain More In 2027",
-   "summary": "A good reason to finally upgrade your cookware, dining table, bowls, lighting...View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sallydadisman/things-to-get-if-youre-determined-to-entertain-more-in-2027",
-   "source": "BuzzFeed",
-   "time": "Dec 23, 8:31 PM ET",
-   "publishedAt": "2026-12-24T01:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/22/thumb/mwKLkR-pO.jpg?crop=1245:830;2,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -919,7 +918,8 @@
    "time": "Dec 23, 8:22 PM ET",
    "publishedAt": "2026-12-24T01:22:13.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/JLaw-TSheridan-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -1298,57 +1298,46 @@
   },
   {
    "cat": "sports",
-   "headline": "LeBron James after Kevin Durant fallout: 'Nothing is changing with Nike and me'",
-   "summary": "Two days after Nike announced that it was terminating what had been billed as a lifetime contract with Kevin Durant, James wrote on social media that his relationship with the apparel giant will remain the same.",
-   "url": "https://sports.yahoo.com/nba/breaking-news/article/lebron-james-after-kevin-durant-fallout-nothing-is-changing-with-nike-and-me-022306971.html",
+   "headline": "LeBron James Confirms Commitment To Nike",
+   "summary": "Philadelphia 76ers star LeBron James affirmed he no longer has any investment stake with The Futures League.",
+   "url": "https://sports.yahoo.com/sports-business/articles/lebron-james-confirms-commitment-nike-030331773.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 9:23 PM ET",
-   "publishedAt": "2026-12-24T02:23:06.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3907dc2dc8777bc473206e0dc131db5e0fc56e6308dbfc5dda911fb489c6d026/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Febbdfb34-3382-4899-9e95-d9eeb3e6d091",
+   "time": "Dec 23, 10:03 PM ET",
+   "publishedAt": "2026-12-24T03:03:31.000Z",
+   "image": "https://media.zenfs.com/en/forbes_contributor_845/df46ea2ebd61958d2419a4ae52ecf2f1.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "PFT Live takes a break, but multiple episodes of PFTPM are coming",
-   "summary": "The Christmas holiday has arrived.",
-   "url": "https://sports.yahoo.com/nfl/articles/pft-live-takes-break-multiple-022135276.html",
+   "headline": "Bulls go on huge 2nd-half run, roll past Heat 143-110 and snap Miami's 13-game home win streak",
+   "summary": "MIAMI (AP) — Buddy Hield scored 25 points in 18 minutes off the bench, including six in an 11-second span in the opening moments of the fourth quarter as the Chicago Bulls began pulling away to what became a 143-110…",
+   "url": "https://sports.yahoo.com/nba/articles/bulls-huge-2nd-half-run-030327519.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 9:21 PM ET",
-   "publishedAt": "2026-12-24T02:21:35.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/33af1a471e8394f8b37bd91181df618b00f1e05ef954e8a8d6913cf3b9667ef4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa405b5be2ca090899dcfd442a30ebee9.jpg",
+   "time": "Dec 23, 10:03 PM ET",
+   "publishedAt": "2026-12-24T03:03:27.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9c6c16646f93c282b5ca2295846e9b7785a55fdd4bdac0a507e65913c351df69/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fbb9bd85461ccb51ab3e73e6456925a72.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "3 big questions for Packers vs. Bears: Can Green Bay contain Caleb on Christmas Day?",
-   "summary": "Highlighting the three big questions that will determine if the Packers can beat the Bears on Christmas Day.",
-   "url": "https://sports.yahoo.com/nfl/articles/3-big-questions-packers-vs-021958171.html",
+   "headline": "Steelers see 3 players limited in Wednesday's practice before Week 16 vs. Panthers",
+   "summary": "Three Pittsburgh Steelers players were limited during Wednesday's practice, including Mason McCormick, who returned to practice from injured reserve.",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-see-3-players-limited-030037135.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 9:19 PM ET",
-   "publishedAt": "2026-12-24T02:19:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d426ec079b22fde60cdc469ff872e3c3f801ab1b972dc4745a448eede3f81e52/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgreen_bay_packers_wire_usa_today_sports_articles_327%2Ffc1052468d1a48f8fbf1707d4f203835.jpg",
+   "time": "Dec 23, 10:00 PM ET",
+   "publishedAt": "2026-12-24T03:00:37.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1bd2df9d2b528cf67af0d999420095d26ccf592edcabae1e87c8341ebed05df0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2F9d8418124ca79eb58bfcb513d8b3fac0.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "76ers star LeBron James speaks out on any concern about deal with Nike",
-   "summary": "Philadelphia 76ers star LeBron James speaks out on any concern regarding his current deal with Nike.",
-   "url": "https://sports.yahoo.com/nba/articles/76ers-star-lebron-james-speaks-021905432.html",
+   "headline": "Abundance of RB Reinforcements Await Washington in Transfer Portal",
+   "summary": "From a pair of SEC bounce-backs to a record-setting FCS veteran, Washington has no shortage of potential running back targets.",
+   "url": "https://sports.yahoo.com/college-football/articles/abundance-rb-reinforcements-await-washington-030018026.html",
    "source": "Yahoo Sports",
-   "time": "Dec 23, 9:19 PM ET",
-   "publishedAt": "2026-12-24T02:19:05.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/91f284cbd03cb444d044f894bf2bae750cdb87d4718bf4de86694e18c1b129f2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsixers_wire_usa_today_sports_articles_847%2F04972541729c69871977f49a1ea8454d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "New Orleans Bowl Takeaways: Louisiana Bullies Jacksonville St.",
-   "summary": "Louisiana and Jacksonville State both had really good seasons. The New Orleans Bowl gave them the chance to cap it off in strong fashion. It was the Ragin’ Cajuns who were the stronger team, walking away with the 31-25…",
-   "url": "https://sports.yahoo.com/college-football/articles/orleans-bowl-takeaways-louisiana-bullies-021850798.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 23, 9:18 PM ET",
-   "publishedAt": "2026-12-24T02:18:50.000Z",
-   "image": "https://media.zenfs.com/en/last_word_on_sports_293/0fda25058747b592a255d2a35b472758.jpg",
+   "time": "Dec 23, 10:00 PM ET",
+   "publishedAt": "2026-12-24T03:00:18.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb187f76d772f0d6d6824045637325b151de0b41295f95eb68e6910d5c473823/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhuskies_wire_articles_664%2Fddfa92f948d9da1bc82554147aa78167.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1427,6 +1416,17 @@
    "publishedAt": "2026-12-24T01:21:13.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/23/bdd4a751-d5d9-4d06-83e8-43ef560a1286/marvin-harrison-houston-texans-imagn-images.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Will Hill's Parlay Of The Week: Back Josh Allen's Legs Against Broncos",
+   "summary": "Find out which teams Will Hill is adding to his 5-leg parlay this week, including a player prop for a quarterback's rushing yards.",
+   "url": "https://www.foxsports.com/stories/nfl/will-hills-parlay-week-back-josh-allens-big-rushing-day-against-denver",
+   "source": "FOX Sports",
+   "time": "Dec 23, 8:15 PM ET",
+   "publishedAt": "2026-12-24T01:15:56.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/josh-1223.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1453,38 +1453,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,120",
-   "change": "+0.56%",
-   "dir": "up",
+   "value": "$47,095",
+   "change": "−0.23%",
+   "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,531",
-   "change": "+1.41%",
+   "value": "$1,530",
+   "change": "+0.61%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,638.70",
-   "change": "+0.56%",
+   "value": "$3,647.60",
+   "change": "+0.80%",
    "dir": "up",
    "note": "Dec 23"
   }
  ],
  "ticker": [
   "Cross-country storm threatens holiday travel with snow, heavy rain",
-  "SpaceX offers new details on why it restricted Starlink in Ukraine",
+  "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+  "Taylor Sheridan Refunded Jennifer Lawrence After One Acting Lesson When She Was 17-Years-Old",
   "Russian missiles slam Ukraine before Christmas ceasefire",
   "Clint Eastwood Was Hollywood’s Most Economical Director",
   "Trump announces extension of Chinese trade deal",
   "US and China agree to extend trade truce by six months",
-  "Orlando weather: Storms arrive in Central Florida for Christmas Eve",
   "Trump signs farm bill into law",
   "From Noel, Missouri, to Rudolph, Wisconsin: These are the most festive towns in the US",
-  "Bobby Shantz, the 1952 American League MVP, dies at 101",
-  "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-  "Cowboys star CeeDee Lamb says he has been fined over $200,000 for his 'appearance' on the field"
+  "Man dies in electrical emergency at Palm Bay construction site, police say",
+  "Swoosh, there it is! Durant wears Nikes in 1st game since shoe giant severs ties",
+  "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails"
  ]
 }
