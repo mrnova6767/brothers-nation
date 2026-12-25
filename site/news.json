@@ -1,38 +1,95 @@
 {
- "updated": "2026-12-25T12:55:14.902Z",
+ "updated": "2026-12-25T13:41:35.689Z",
  "items": [
-  {
-   "cat": "breaking",
-   "headline": "Watch: Royals attend Christmas Day church service without Queen Camilla",
-   "summary": "Members of the Royal Family have attended their traditional Christmas Day church service at Sandringham.",
-   "url": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 7:35 AM ET",
-   "publishedAt": "2026-12-25T12:35:46.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2318/live/1409ac80-0062-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
   {
    "cat": "breaking",
    "headline": "Camilla misses traditional service at Sandringham due to flu",
    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
    "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 25, 7:34 AM ET",
-   "publishedAt": "2026-12-25T12:34:28.000Z",
+   "time": "Dec 25, 8:25 AM ET",
+   "publishedAt": "2026-12-25T13:25:30.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Android phones can now share photos with a simple tap",
-   "summary": "Google's Android Tap to Share lets you send photos in Google Photos by tapping two phones together, but an unlocked phone could trigger a request.",
-   "url": "https://www.foxnews.com/tech/android-phones-share-photos-simple-tap",
+   "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "source": "CBS News",
+   "time": "Dec 25, 8:18 AM ET",
+   "publishedAt": "2026-12-25T13:18:24.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Airlines play catch up after Christmas Eve flight chaos",
+   "summary": "More than 7,000 flights were delayed and hundreds of others canceled after high winds prompted ground stops at major airport hubs in the Northeast. Now with the weather improved, airlines are working to get back on…",
+   "url": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708",
+   "source": "NBC News",
+   "time": "Dec 25, 8:08 AM ET",
+   "publishedAt": "2026-12-25T13:08:47.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tm-tdy-cln-travel-gnya2z.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Christmas porch pirate suspect arrested, Florida police recover more than 70 packages in time for holiday",
+   "summary": "St. Cloud, Florida police tracked Andy Joseph Ponce by drone in a porch piracy case involving around 70 packages, and the chief says the \"real Grinch\" got caught.",
+   "url": "https://www.foxnews.com/us/christmas-porch-pirate-suspect-arrested-florida-police-recover-70-packages-holiday",
    "source": "Fox News",
-   "time": "Dec 25, 7:28 AM ET",
-   "publishedAt": "2026-12-25T12:28:33.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/meta-lawsuit-photo-1.jpg?ve=1&tl=1",
+   "time": "Dec 25, 8:07 AM ET",
+   "publishedAt": "2026-12-25T13:07:55.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/porch-pirate-feature-photo-1.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "T.S. Eliot's Christmas poem reveals why coming to Christ is never easy",
+   "summary": "T.S. Eliot's 'Journey of the Magi' captures what every convert learns: Coming to Christ means a hard road, mockery from doubters and the death of the old self, but it is worth it.",
+   "url": "https://www.foxnews.com/opinion/t-s-eliots-christmas-poem-reveals-why-coming-christ-never-easy",
+   "source": "Fox News",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:49.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/TRUE-DATE-OF-CHRISTMAS-RESEARCH-JESUS-CHRIST-ARCHAEOLOGY-DISCOVERY-ANCIENT-HISTORY-2.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Harry Potter fans and critics give their verdicts on new TV show",
+   "summary": "After years of waiting, the first two episodes of the new Harry Potter TV show are finally here.",
+   "url": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e978/live/150ff190-0065-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Ancient church emerges at biblical site where Apostle Paul made final stop before Rome",
+   "summary": "Archaeologists in Italy have uncovered a fifth-century church on the Appian Way at the Three Taverns, where the Apostle Paul stopped on his way to Rome.",
+   "url": "https://www.foxnews.com/travel/ancient-church-emerges-biblical-site-apostle-paul-stop-rome",
+   "source": "Fox News",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:05.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ITALY-ANCIENT-CHURCH-ST-PAUL-THREE-TAVERNS-ARCHAEOLOGY-DISCOVERY-HISTORY-3-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "China threatens reprisals as Trump says he'll sign chip controls law",
+   "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 7:50 AM ET",
+   "publishedAt": "2026-12-25T12:50:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f4a8/live/74032840-0059-11f2-a018-bd4753dcd909.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -47,29 +104,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Hundreds brave wintery waters for Christmas Day dips",
-   "summary": "Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 7:21 AM ET",
-   "publishedAt": "2026-12-25T12:21:04.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/59d7/live/0f03a030-0056-11f2-857b-116d6e26972c.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Airlines Play Catch Up After Christmas Eve Flight Chaos",
-   "summary": "More than 7,000 flights were delayed and hundreds of others canceled after high winds prompted ground stops at major airport hubs in the Northeast. Now with the weather improved, airlines are working to get back on…",
-   "url": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885125652",
-   "source": "NBC News",
-   "time": "Dec 25, 7:08 AM ET",
-   "publishedAt": "2026-12-25T12:08:28.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200503367_tdy_news_7a_brock_christmas_travel_261225_S3_1920x1080-ditx3b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
    "headline": "Trump Says He'll Sign Bipartisan Bill Curbing Exports of AI Chips",
    "summary": "President Donald Trump said he’ll sign the bipartisan bill passed by Congress designed to keep the United States’ most powerful AI chips out of the hands of adversaries. NBC’s Julie Tsirkin reports for TODAY.",
    "url": "https://www.today.com/video/trump-says-he-ll-sign-bill-tightening-controls-on-ai-chip-exports-275883589776",
@@ -78,28 +112,6 @@
    "publishedAt": "2026-12-25T12:05:44.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798200339032_tdy_news_7a_tsirkin_trump_chip_bill_261225_S3_1920x1080-g3pt10.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
-   "summary": "National Geographic explorer Dan Buettner reveals four new blue zones, from Kyoto's tight-knit neighborhoods to Kauai's purpose-driven community values.",
-   "url": "https://www.foxnews.com/health/4-unexpected-blue-zones-reveal-simple-daily-habits-living-longer-healthier-lives",
-   "source": "Fox News",
-   "time": "Dec 25, 7:00 AM ET",
-   "publishedAt": "2026-12-25T12:00:59.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/woman-hiking-rakssetra-fjord-viking-town.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Caleb Williams and the Bears at home make Chicago the smart NFL Christmas Day pick over Green Bay",
-   "summary": "Merry Christmas! Jordan Love has 3,877 passing yards and 29 touchdowns this season, but the 8-6 Green Bay Packers visit a Chicago Bears team 6-1 at home.",
-   "url": "https://www.foxnews.com/outkick-betting/caleb-williams-bears-home-make-chicago-smart-nfl-christmas-day-pick-over-green-bay",
-   "source": "Fox News",
-   "time": "Dec 25, 7:00 AM ET",
-   "publishedAt": "2026-12-25T12:00:59.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/caleb-williams-bears-warmup.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -124,15 +136,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Hundreds of flights cancelled as storm batters the East Coast",
-   "summary": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-   "source": "ABC News",
-   "time": "Dec 25, 5:40 AM ET",
-   "publishedAt": "2026-12-25T10:40:32.000Z",
-   "image": "https://s.abcnews.com/images/US/rain-6-abc-gmh-261224_1798136560358_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Christmas tree safety tips to prevent holiday house fires",
+   "summary": "Fire officials are sharing Christmas tree safety tips to help prevent holiday house fires, including how to spot a dry tree and safely use Christmas lights.",
+   "url": "https://www.wesh.com/article/christmas-tree-safety-tips-prevent-house-fires/74734091",
+   "source": "WESH 2",
+   "time": "Dec 25, 8:23 AM ET",
+   "publishedAt": "2026-12-25T13:23:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/1f8d05bd-283e-494a-85ed-7f94a7b8db3a/8935d9e3-b73c-42a5-a23f-8d4b3f8a2640.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -166,17 +178,6 @@
    "time": "Dec 25, 6:30 AM ET",
    "publishedAt": "2026-12-25T11:30:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/dcf117f1-40b2-4986-84e0-7181c632bcdc.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Temps drop into the 30s and 40s on Christmas Day in Central Florida",
-   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
-   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-forecast/74793518",
-   "source": "WESH 2",
-   "time": "Dec 25, 6:28 AM ET",
-   "publishedAt": "2026-12-25T11:28:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/0ea9b2fe-cf93-4031-a814-e490e81a14bc/c320aaf5-c2b4-4e23-b2e6-7f2b2621155f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -270,6 +271,39 @@
   },
   {
    "cat": "politics",
+   "headline": "Merry Federal Holiday!",
+   "summary": "A Pew Research Center study reveals that while many Americans continue to celebrate Christmas through religious services and traditions, there is a growing trend toward secularization and commercialism during the…",
+   "url": "https://thehill.com/opinion/congress-blog/religious-rights/6300339-christmas-secularization-pew-study/",
+   "source": "The Hill",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25339150181424.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Whole Hog Politics: The gift of humility, or, what I got wrong in 2026",
+   "summary": "Something like 90 percent of Americans celebrate Christmas — whether they are more in the “O Little Town of Bethlehem” or “Merry Christmas from the Family” traditions, the research does not say. If we take out the 1…",
+   "url": "https://thehill.com/homenews/6300084-democrats-win-senate-house-landslide/",
+   "source": "The Hill",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/SouthCarolina_Parnes_AP_SamWolfe.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Finnish president: Object shot down in Finnish airspace ‘highly likely’ Russian cruise missile",
+   "summary": "Finnish President Alexander Stubb on Friday said that it is “highly likely” that an object shot down in his country’s airspace on Wednesday was a Russian cruise missile carrying explosives. “Finland is not facing a…",
+   "url": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/",
+   "source": "The Hill",
+   "time": "Dec 25, 7:58 AM ET",
+   "publishedAt": "2026-12-25T12:58:02.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323487137385-e1798203328761.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
    "summary": "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
    "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
@@ -288,17 +322,6 @@
    "time": "Dec 25, 6:00 AM ET",
    "publishedAt": "2026-12-25T11:00:00.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2028-Dem-Rankings_Parnes_Illo_CJ-Adobe.png?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Tom Cotton plays the long game as GOP looks beyond Trump",
-   "summary": "Sen. Tom Cotton (R-Ark.) has emerged as an important independent conservative voice in the Senate, seeking to create some political distance from President Trump as GOP lawmakers start to think more seriously about the…",
-   "url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
-   "source": "The Hill",
-   "time": "Dec 25, 6:00 AM ET",
-   "publishedAt": "2026-12-25T11:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/07/cottontom_072826gn01_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -323,28 +346,6 @@
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "politics",
-   "headline": "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
-   "summary": "Dani Bensky, a victim of convicted sex offender Jeffrey Epstein, slammed the Department of Justice (DOJ) and its head, Attorney General Todd Blanche, for selective redactions that leaked the names of other victims of…",
-   "url": "https://thehill.com/homenews/administration/6302069-epstein-victim-slams-doj/",
-   "source": "The Hill",
-   "time": "Dec 24, 10:52 PM ET",
-   "publishedAt": "2026-12-25T03:52:10.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/benskydanielle_120226gn01_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump directs administration to explore ways to curb white-collar job offshoring",
-   "summary": "President Trump directed administration officials to investigate methods to prevent white-collar jobs from being offshored to other countries, according to a newly released memo. The Thursday memo directed various…",
-   "url": "https://thehill.com/homenews/administration/6302055-administration-investigates-white-collar-offshoring/",
-   "source": "The Hill",
-   "time": "Dec 24, 10:02 PM ET",
-   "publishedAt": "2026-12-25T03:02:17.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_lutnick_howard_080620216_AP26218744941475-1.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -404,7 +405,30 @@
   },
   {
    "cat": "world",
-   "headline": "From the ISS to Paris's concert halls: Some of the women who made history in 2026",
+   "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 8:03 AM ET",
+   "publishedAt": "2026-12-25T13:03:48.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Pope Leo makes appeal for human dignity amid wars, rise in AI",
+   "summary": "He also emphasized the need to recognize human dignity and warned against prioritizing economic interests over human life.",
+   "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai/",
+   "source": "CBS News",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:34.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/34a20830-fe28-4efe-8814-724bc871514a/thumbnail/1200x630/bb9a7e762f2db7e177d662a8515e8ef4/gettyimages-2310733048.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "From the ISS to Paris concert halls: Some of the women who made history in 2026",
    "summary": "Over the past year, countless women excelled in sports, culture, science and politics – with many making history and setting records. To highlight some of their achievements, FRANCE 24 takes a look at nine of the women…",
    "url": "https://www.france24.com/en/culture/20261225-from-the-iss-to-paris-s-concert-halls-some-of-the-women-who-made-history-in-2026",
    "source": "France 24",
@@ -412,6 +436,17 @@
    "publishedAt": "2026-12-25T12:50:00.000Z",
    "image": "https://s.france24.com/media/display/16b52a3a-feb0-11f1-ae7b-dda51d11c6f2/w:1024/p:16x9/mxzwovyg.jfif",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+   "summary": "Winter storms threaten holiday celebrations as heavy rain, snow and winds cause flight disruptions and flood roads.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 7:38 AM ET",
+   "publishedAt": "2026-12-25T12:38:55.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e6bdc75a7-1798204380.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -445,18 +480,6 @@
    "publishedAt": "2026-12-25T12:18:27.000Z",
    "image": "https://s.france24.com/media/display/0a2ea972-005d-11f2-bfb2-93f4f5b28d02/w:1024/p:16x9/EN-20261225-130157-130658-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-   "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-   "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 7:09 AM ET",
-   "publishedAt": "2026-12-25T12:09:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
   },
   {
    "cat": "world",
@@ -504,17 +527,6 @@
   },
   {
    "cat": "world",
-   "headline": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
-   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 6:32 AM ET",
-   "publishedAt": "2026-12-25T11:32:57.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Camilla misses U.K. royal family's Christmas Day service due to flu",
    "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
    "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
@@ -526,15 +538,26 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Catherine Pollard to become first female UN secretary general, but only temporarily",
-   "summary": "The UN names its first female Secretary-General — but only for two months.",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
-   "source": "NPR",
-   "time": "Dec 25, 4:47 AM ET",
-   "publishedAt": "2026-12-25T09:47:23.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "money",
+   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 25, 8:30 AM ET",
+   "publishedAt": "2026-12-25T13:30:00.000Z",
+   "image": "https://images.mktw.net/im-81259084",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Visa and Mastercard Stocks Just Hit Records in a Quarter When the S&P 500 Is Down",
+   "summary": "Two payment giants are outrunning the market by the widest margin in over a decade, yet one of them carries hidden pressures that could slow its next chapter. Which record-setting stock still deserves your money?",
+   "url": "https://247wallst.com/investing/2026/12/25/visa-and-mastercard-stocks-just-hit-records-in-a-quarter-when-the-sp-500-is-down/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 25, 7:47 AM ET",
+   "publishedAt": "2026-12-25T12:47:53.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2017/05/visa-mastercard.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -546,6 +569,17 @@
    "publishedAt": "2026-12-25T12:30:00.000Z",
    "image": "https://images.mktw.net/im-62481411",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
+   "summary": "Dealers set the prices and close the sales. Amazon, which has expanded from 48 cities to more than 150, says it makes its money on advertising.",
+   "url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
+   "source": "Fortune",
+   "time": "Dec 25, 7:28 AM ET",
+   "publishedAt": "2026-12-25T12:28:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2208317443.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -568,6 +602,17 @@
    "publishedAt": "2026-12-25T12:06:23.000Z",
    "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1794228156/images/FEATURED-IMAGE-MAKER-1916/FEATURED-IMAGE-MAKER-1916.png?_i=AA",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC",
+   "time": "Dec 25, 7:00 AM ET",
+   "publishedAt": "2026-12-25T12:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -615,28 +660,6 @@
   },
   {
    "cat": "money",
-   "headline": "Less than 10 billionaires have kept their promise to give away their fortune—and a philanthropy CEO says Elon Musk is right about why: ‘It’s hard’",
-   "summary": "Exclusive: The CEO who gives away billions for a living says Elon Musk is right: Philanthropy is very hard—but stop waiting on billionaires to do it.",
-   "url": "https://fortune.com/article/less-than-10-billionaires-have-given-away-fortune-philanthropy-ceo-says-elon-musk-is-right-about-why/",
-   "source": "Fortune",
-   "time": "Dec 25, 6:28 AM ET",
-   "publishedAt": "2026-12-25T11:28:41.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/03/GettyImages-2194949556-1-e1773757082860.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street",
-   "summary": "Most Wall Street analysts see substantial upside in Nvidia, DigitalOcean, and Micron.",
-   "url": "https://www.fool.com/investing/2026/12/25/4-stocks-with-50-upside-buy-before-2027-wall-street/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 25, 5:32 AM ET",
-   "publishedAt": "2026-12-25T10:32:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F000351917540345a6d09282b2911f8c60374eff7-2560x1440.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Johnny Depp’s property portfolio: From L.A. and the Bahamas to a French estate",
    "summary": "Johnny Depp is the latest A-lister to invite cameras into his home for a probing documentary. These are some of his properties.",
    "url": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
@@ -647,36 +670,69 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
-   "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-   "url": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-   "source": "CNBC",
-   "time": "Dec 24, 9:26 PM ET",
-   "publishedAt": "2026-12-25T02:26:05.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108574547-1797599317873-gettyimages-1047292596-MONGOLIA_OYU_TOLGOI.jpeg?v=1797599342&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-   "summary": "The divestment comes as Democrats prepare to investigate the UAE’s investment in Trump’s World Liberty Financial and subsequent U.S. policy decisions.",
-   "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-   "source": "CNBC",
-   "time": "Dec 24, 7:22 PM ET",
-   "publishedAt": "2026-12-25T00:22:25.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "80 Extremely Funny Christmas Day Posts From People Who Refuse To Log Off",
+   "summary": "A very online Christmas to us all.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mjs538/christmas-day-posts",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 8:36 AM ET",
+   "publishedAt": "2026-12-25T13:36:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/13/thumb/k0sjR5vqw.jpg?crop=1244%3A829%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Only 32% Of Americans Can Ace These Tricky Christmas Riddles",
-   "summary": "Even the Elf on the Shelf would have to think twice about these.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/monstahblowfish/only-father-christmas-can-solve-these-15-holiday-riddles",
+   "headline": "If You’re In Your “Sorry, I Already Have Plans (To Stay At Home)” Era, You’ll Love These 34 Cozy Products",
+   "summary": "Everything you need to turn a Friday night in into the highlight of your week. 😏View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mariagutierrezorozco/sorry-home-plans-products",
    "source": "BuzzFeed",
-   "time": "Dec 25, 7:51 AM ET",
-   "publishedAt": "2026-12-25T12:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/jKmyibfvK.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 25, 8:31 AM ET",
+   "publishedAt": "2026-12-25T13:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/13/thumb/_MpH3GJ08.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Her Mother-in-Law Kept Inviting Her for Tea, Then She Suffered Three Miscarriages",
+   "summary": "A TikTok creator says she experienced three miscarriage after visits with her mother-in-law. Years later, she noticed a troubling pattern involving the tea her mother-in-law repeatedly served. Viewers responded with…",
+   "url": "https://dailydot.com/tiktoker-mother-in-law-tea-visits-miscarriages-story/",
+   "source": "The Daily Dot",
+   "time": "Dec 25, 8:25 AM ET",
+   "publishedAt": "2026-12-25T13:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktok-mother-in-law-tea-miscarriage-story.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"I Envy Those Who Have Not Met You\" And 30 More Insults That Are So Smart, It Took A Minute For People To Even Realize They'd Been Burned",
+   "summary": "\"Well, aren't you just at the top of the bell curve.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alicelahoda/clever-insults",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 8:16 AM ET",
+   "publishedAt": "2026-12-25T13:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/20/18/thumb/VEC3_kfzi.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘Hard Work Isn’t Enough’: Workers Share the Corporate Realities Nobody Warned Them About",
+   "summary": "A Reddit discussion about corporate life has prompted workers to share lessons about office politics, networking and career growth. Many say professional relationships and visibility can matter as much as doing good…",
+   "url": "https://dailydot.com/corporate-life-realities-office-politics-networking/",
+   "source": "The Daily Dot",
+   "time": "Dec 25, 8:10 AM ET",
+   "publishedAt": "2026-12-25T13:10:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/corporate-life-realities-office-politics-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "What are your thoughts on the new \"Harry Potter\" show?",
+   "summary": "Wands up! 🪄View Entire Post ›",
+   "url": "https://www.buzzfeed.com/discuss/new-harry-potter-show-dq",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 8:01 AM ET",
+   "publishedAt": "2026-12-25T13:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/18/thumb/FnFSchhVp.jpg?crop=2490:1660;5,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -692,39 +748,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Hillary Clinton Had Her Own Real-Life \"Home Alone\" Experience In Russia In The '90s, And The Story Is Bonkers",
-   "summary": "Truly a great idea for the reboot.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mjs538/hillary-clinton-home-alone-experience",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 7:38 AM ET",
-   "publishedAt": "2026-12-25T12:38:20.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/12/thumb/bUnF-vYE6w.jpg?crop=1244%3A829%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "27 TikTok Products You Might Have Missed If You’ve Been Trying To Cut Down Your Screen Time",
-   "summary": "I spent hours scouring TikTok so you don't have to.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/marielguzman/tiktok-products-you-might-have-missed-if-youve-been",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 7:31 AM ET",
-   "publishedAt": "2026-12-25T12:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/00/thumb/Jhq0mxwbd.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "49 Vintage Christmas Photos From The Late '90s And Early '00s That Will Make Every Millennial Long For A Time When Their Biggest Worry Was Getting The Right Gift",
-   "summary": "I can hear those Hershey's Kiss bells ringing right now.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/kristatorres/49-vintage-christmas-photos-from-the-late-90s-and-early-00s",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 7:31 AM ET",
-   "publishedAt": "2026-12-25T12:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/01/thumb/RaYY9w8xl.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "TikToker Says She Has Raised Her Niece for 14 Years, but Her Sister Still Refuses to Give Up Parental Rights",
    "summary": "A TikTok creator says a temporary babysitting favor became a 14-year parenting commitment. She claims her sister left her daughter with the family, offered little support and still refuses to transfer legal rights…",
    "url": "https://dailydot.com/woman-raises-niece-14-years-without-legal-rights/",
@@ -732,17 +755,6 @@
    "time": "Dec 25, 7:12 AM ET",
    "publishedAt": "2026-12-25T12:12:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/woman-raises-niece-14-years-without-legal-rights-tiktok.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Why Do Some Ultra-Wealthy Men Seek New Partners After Decades of Marriage?",
-   "summary": "A Reddit post questioning why wealthy, successful men leave longtime wives has sparked a debate about power, entitlement and relationships. The discussion explores whether fame and money change people’s expectations or…",
-   "url": "https://dailydot.com/successful-men-leaving-longtime-partners-wealth-power/",
-   "source": "The Daily Dot",
-   "time": "Dec 25, 6:30 AM ET",
-   "publishedAt": "2026-12-25T11:30:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/successful-men-longtime-partners-wealth-power-reddit.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -790,17 +802,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "My Oil Tycoon codes (December 2026)",
-   "summary": "Here are the latest My Oil Tycoon codes for December 2026, offering free Crates with random items and resources to help expand your oil empire.",
-   "url": "https://www.dexerto.com/roblox/my-oil-tycoon-codes-3439254/",
-   "source": "Dexerto",
-   "time": "Dec 25, 4:44 AM ET",
-   "publishedAt": "2026-12-25T09:44:26.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/25/Roblox-My-Oil-Tycoon-Codes.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
    "cat": "youtube",
    "headline": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
    "summary": "Back in August, YouTube announced that it would begin counting a view from the “first frame” of a video. It took only a few weeks for the consequences of that change to manifest; by September, data from Agentio showed…",
@@ -843,6 +844,39 @@
    "publishedAt": "2026-12-23T21:24:26.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/tiktok-live.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+   "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once…",
+   "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
+   "source": "Variety",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
+   "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton…",
+   "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
+   "source": "Deadline",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Franchaela.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "What Happened When Jalen Brunson Met Quinta Brunson",
+   "summary": "Chase connected the two Brunsons, no relation that they know of, for a comedic ad campaign that debuted on Christmas.",
+   "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Courtesy-of-Chase-Freedom_Jalen-Brunson-and-Quinta-Brunson-with-Freedom-Unlimited-Card.jpg?crop=0px%2C292px%2C3646px%2C2040px&resize=1440%2C810",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -934,17 +968,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Film & TV-Themed Yule Logs: Where To Watch & How To Stream Them",
-   "summary": "Christmas isn’t just for giving anymore, it’s also for streaming. And while there will be HBO’s new Harry Potter series and an NBA quintiple-header on ABC and ESPN, some folks prefer tradition. For that there is the…",
-   "url": "https://deadline.com/2026/12/yule-logs-film-tv-themed-1237258413/",
-   "source": "Deadline",
-   "time": "Dec 24, 6:27 PM ET",
-   "publishedAt": "2026-12-24T23:27:05.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/yule-log-bridgerton.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Rick Du Brow, Longtime Hollywood Writer and Columnist, Dies at 94",
    "summary": "The journalist worked for the Los Angeles Herald Examiner and Los Angeles Times after two decades at United Press International.",
    "url": "https://www.hollywoodreporter.com/news/general-news/rick-du-brow-dead-los-angeles-herald-examiner-times-upi-1236783803/",
@@ -955,26 +978,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Frieren’ Star Ichinose Kana to Lead Viz Media Anime of Julietta Suzuki’s ‘Otaku Vampire’s Love Bite’ (EXCLUSIVE)",
-   "summary": "Ichinose Kana, the voice actor known for “Frieren: Beyond Journey’s End,” “Mobile Suit Gundam: The Witch from Mercury” and “Medalist,” has been cast as the lead of “Otaku Vampire’s Love Bite,” the TV anime based on…",
-   "url": "https://variety.com/2026/tv/news/frieren-star-ichinose-kana-otaku-vampires-love-bite-anime-1236981188/",
-   "source": "Variety",
-   "time": "Dec 24, 6:00 PM ET",
-   "publishedAt": "2026-12-24T23:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Ichinose-Kana-Otaku-Vampires-Love-Bite.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Inside the Kardashian-Jenner family’s lavish annual Christmas bash: Toy station, Starbucks café and more",
+   "summary": "Khloé Kardashian recently compared their holiday parties to \"doing a wedding once a year.\"",
+   "url": "https://pagesix.com/2026/12/25/celebrity-news/kardashian-jenner-family-goes-all-out-for-annual-christmas-party/",
+   "source": "Page Six",
+   "time": "Dec 25, 8:36 AM ET",
+   "publishedAt": "2026-12-25T13:36:58.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkardashian-holiday-party-ig-stories-153053837.jpg?w%3D576",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Au Revoir, ‘Emily in Paris’: Why Netflix’s Unrepentant Ode to Capitalism Was, Unfortunately, the Show of Our Time",
-   "summary": "SPOILER ALERT: This article contains light spoilers for the final season of “Emily in Paris,” now streaming on Netflix. You could find a worse way to track the decline of the American dream than the arc of the Darren…",
-   "url": "https://variety.com/2026/tv/columns/emily-in-paris-series-finale-review-netflix-1236983207/",
-   "source": "Variety",
-   "time": "Dec 24, 6:00 PM ET",
-   "publishedAt": "2026-12-24T23:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/EIP_Unit_03467R.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Jake Paul Knocked Out Cold by Cédric Doumbé During Boxing Match",
+   "summary": "Jake Paul got knocked out cold and woke up in a hospital bed after going down in flames during his cruiserweight boxing match against Cédric Doumbé. Paul went toe-to-toe with Doumbe in the ring on Christmas Eve in…",
+   "url": "https://www.tmz.com/2026/12/25/jake-paul-knocked-out-by-cedric-doumbe-boxing-match/",
+   "source": "TMZ",
+   "time": "Dec 25, 8:18 AM ET",
+   "publishedAt": "2026-12-25T13:18:08.000Z",
+   "image": "https://imagez.tmz.com/image/b3/16by9/2026/12/25/b3cea7cea6a34712850dd21c21c8b071_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Former child star shares heartwarming memories of working with Hollywood greats Robert Mitchum and John Wayne",
+   "summary": "The former child star is now an architecture professor in New York City.",
+   "url": "https://pagesix.com/2026/12/25/entertainment/former-child-star-gordon-gebert-shares-memories-of-working-with-robert-mitchum-and-john-wayne/",
+   "source": "Page Six",
+   "time": "Dec 25, 8:01 AM ET",
+   "publishedAt": "2026-12-25T13:01:00.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgordon-gebert-interview-152913817.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "The Xs and Os of Sportscaster Salaries: Tom Brady, Erin Andrews & More",
+   "summary": "Huddle up, because we have some crucial stats to share with you. No, they have nothing to do with Travis Kelce's receiving yards or Patrick Mahome's completion percentage. (Though, if you ask...",
+   "url": "https://www.eonline.com/news/1436366/how-much-do-tom-brady-erin-andrews-more-sports-broadcasters-make?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260923/91660a24-1b25-4fc8-b5b9-8863e038317e_1790186581.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1022,17 +1067,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
-   "summary": "King Charles is expected ⁠to lead other members of the ​royal family to the service at St ​Mary Magdalene Church on the Sandringham estate.",
-   "url": "https://pagesix.com/2026/12/25/royal-family/queen-camilla-to-miss-christmas-day-church-service-as-she-recovers-from-flu/",
-   "source": "Page Six",
-   "time": "Dec 25, 5:37 AM ET",
-   "publishedAt": "2026-12-25T10:37:40.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fqueen-camilla-hosts-children-special-151709191.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Prince Harry, Meghan Markle's Holiday Plans With Archie, Lili Revealed",
    "summary": "Meghan Markle and Prince Harry are ending the year with a royally sweet trip to the United States. As King Charles III, Prince William and Kate Middleton gather at Sandringham for Christmas, the...",
    "url": "https://www.eonline.com/news/1438941/prince-harry-meghan-markle-celebrating-christmas-2026-in-u-s-with-kids?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1066,28 +1100,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Bah, Humbug! The Worst Christmas Movies of All-Time",
-   "summary": "From ho-ho-ho to no-no-no. We here at E! News love the holidays. The time spent with family. The seasonal beverages. The twinkling lights. The food. And, of course, the movies. There's nothing we...",
-   "url": "https://www.eonline.com/news/1098604/bah-humbug-the-worst-christmas-movies-of-all-time?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 25, 3:00 AM ET",
-   "publishedAt": "2026-12-25T08:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20211120/rs_1200x1200-211220035925-1200-Last-Christmas-Henry-Golding-Emilia-Clark-2-movies-122021.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
-   "summary": "Brown said she turned to God after years of \"snorting my personality\" to escape past trauma.",
-   "url": "https://pagesix.com/2026/12/25/celebrity-news/cherry-pie-star-bobbie-jean-brown-says-people-were-repulsed-after-she-traded-hollywood-excess-for-jesus/",
-   "source": "Page Six",
-   "time": "Dec 25, 12:09 AM ET",
-   "publishedAt": "2026-12-25T05:09:29.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hollywood-star-max-gc-153034532.jpg?w%3D675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Jennifer Aniston’s Boyfriend Jim Curtis Shares Christmas Plans, Dodges Question About Her",
    "summary": "Jennifer Aniston’s boyfriend Jim Curtis is giving us a little peek at his Christmas plans ... but he’s keeping quiet when it comes to his famous girlfriend. We caught up with Jim out in Los Angeles and asked how he’d…",
    "url": "https://www.tmz.com/2026/12/24/jennifer-aniston-boyfriend-jim-curtis-shares-christmas-plans/",
@@ -1098,15 +1110,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Actress Jenifer Lewis Explains Getting Duped Out of $50K by Alleged Con Man",
-   "summary": "Jenifer Lewis says she was taken for a ride by a con man ... and the ride allegedly wasn't even that good in the bedroom! Towanda sat down with the actress to dive into her allegations against Antonio Wilson ... who is…",
-   "url": "https://www.tmz.com/2026/12/24/jenifer-lewis-duped-50k-con-man/",
-   "source": "TMZ",
-   "time": "Dec 24, 8:38 PM ET",
-   "publishedAt": "2026-12-25T01:38:26.000Z",
-   "image": "https://imagez.tmz.com/image/86/16by9/2026/12/19/86a68598300e480ab8fab7435553832f_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+   "cat": "tech",
+   "headline": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
+   "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+   "source": "The Verge",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1230,15 +1242,59 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
-   "cat": "tech",
-   "headline": "Popular to-do app Things now works with ChatGPT and Claude",
-   "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-   "source": "TechCrunch",
-   "time": "Dec 24, 10:00 AM ET",
-   "publishedAt": "2026-12-24T15:00:00.000Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
+   "cat": "sports",
+   "headline": "Broncos vs. Bills radio coverage: Station, channels, live streams to listen live to NFL Christmas broadcast",
+   "summary": "Two of the best teams in the AFC clash on Christmas Day as the Denver Broncos welcome the conference-leading Buffalo Bills to Mile High Stadium on a festive occasion.",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-radio-coverage-133001928.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 8:30 AM ET",
+   "publishedAt": "2026-12-25T13:30:01.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/cd054237c5dddfb559b066b45b050699",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Raiders have very obvious No. 1 offseason wish to complete for Fernando Mendoza",
+   "summary": "This top wish for the Raiders' offseason is a very obvious one to help their young QB.",
+   "url": "https://sports.yahoo.com/nfl/articles/raiders-very-obvious-no-1-133001008.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 8:30 AM ET",
+   "publishedAt": "2026-12-25T13:30:01.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/92123e3231db97ed92b3ff62402af157",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Broadcaster breaks down why NFL has ‘leapfrogged’ NBA on Christmas Day",
+   "summary": "A broadcaster has figured out how the NFL has snatched Christmas Day from the NBA. For years, Christmas Day games used to be the NBA’s tradition as basketball fans tuned in to watch some of the biggest stars in the…",
+   "url": "https://sports.yahoo.com/nfl/articles/broadcaster-breaks-down-why-nfl-133000720.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 8:30 AM ET",
+   "publishedAt": "2026-12-25T13:30:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/315268fb3b4accd8fbbb8e79396168d9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Former Duck Nate Bittle scores career-high 20 points in 7th NBA game",
+   "summary": "Nate Bittle hasn't been on the Raptors' active roster for awhile, but he's already making an impact in scoring 20 points while making in six triples.",
+   "url": "https://sports.yahoo.com/nba/articles/former-duck-nate-bittle-scores-132721968.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 8:27 AM ET",
+   "publishedAt": "2026-12-25T13:27:21.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3b4f7deedfa811157407c2d96962c97ff3f8594199d612824ab5eb1b338d2fb0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fducks_wire_usa_today_articles_200%2F3169ebd91e2df21fba4bfd8e9c56df12.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Boston Celtics vs. Miami Heat: Stream, lineups, injury reports, broadcast (12/25)",
+   "summary": "A rivalry will be renewed on Christmas Day, as the Boston Celtics host the Miami Heat in a clash of Eastern Conference titans.",
+   "url": "https://sports.yahoo.com/nba/articles/boston-celtics-vs-miami-heat-132133253.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 8:21 AM ET",
+   "publishedAt": "2026-12-25T13:21:33.000Z",
+   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/df65d6590296d706d9122165889e34db.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1249,8 +1305,7 @@
    "time": "Dec 25, 7:47 AM ET",
    "publishedAt": "2026-12-25T12:47:38.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/04/75d1fb46-6a5d-4606-ba60-9b82474e9396/ceedee-lamb-dallas-cowboys-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1262,61 +1317,6 @@
    "publishedAt": "2026-12-25T12:45:11.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/14/bf969959-6d97-4fc7-8799-9db61830de6d/jaylen-warren-pittsburgh-steelers-imagn-images-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Christmas Day best bets: Seahawks lead Week 16 picks with Rams short-handed",
-   "summary": "All three unders join two favorites and a road underdog on a holiday card that could send Chicago to the playoffs and shake up the AFC race.",
-   "url": "https://sports.yahoo.com/betting/articles/nfl-christmas-day-best-bets-124324448.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 7:43 AM ET",
-   "publishedAt": "2026-12-25T12:43:24.000Z",
-   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/b1257e1d47570767667c6b192e7133b4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How Todd Monken is excited to see Shedeur Sanders play Sunday in what he hopes will be the start of ‘a long journey together’",
-   "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
-   "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 7:40 AM ET",
-   "publishedAt": "2026-12-25T12:40:44.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How A.J. Brown is involved in Patriots' top priority this upcoming 2027 offseason",
-   "summary": "The Patriots' top offseason priority is all about A.J. Brown.",
-   "url": "https://sports.yahoo.com/nfl/articles/j-brown-involved-patriots-top-124001171.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 7:40 AM ET",
-   "publishedAt": "2026-12-25T12:40:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/cd2da81ab470d82c0b5870e232eb1374",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Jeff Van Gundy had said that the final possession during the Cavaliers vs. Warriors' Christmas Day game was a foul",
-   "summary": "The 2016 Christmas Day Game between the Cleveland Cavaliers and the Golden State Warriors was special for many reasons. It was a repeat of the most exciting NBA Finals of all time, which the Cavaliers won in seven games.",
-   "url": "https://sports.yahoo.com/nba/articles/jeff-van-gundy-had-said-123900813.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 7:39 AM ET",
-   "publishedAt": "2026-12-25T12:39:00.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/ec9487f2a79034a913d277ecc9def70b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Who’s Coming Back For MSU Football In 2027?",
-   "summary": "All the players who have announced they will remain Spartans",
-   "url": "https://sports.yahoo.com/college-football/articles/coming-back-msu-football-2027-123835236.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 7:38 AM ET",
-   "publishedAt": "2026-12-25T12:38:35.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/ebc2bc91fc9b03c37d7386388181361a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,260",
-   "change": "+3.80%",
+   "value": "$49,608",
+   "change": "+2.10%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,608",
-   "change": "+2.69%",
+   "value": "$1,586",
+   "change": "+1.10%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
-  "Finnish president says downed object was likely a Russian cruise missile",
+  "Airlines play catch up after Christmas Eve flight chaos",
   "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-  "Airlines Play Catch Up After Christmas Eve Flight Chaos",
+  "Harry Potter fans and critics give their verdicts on new TV show",
+  "Finnish president says downed object was likely a Russian cruise missile",
   "Camilla misses U.K. royal family's Christmas Day service due to flu",
   "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
   "Judge rules ICE agents who arrested man at airport violated his rights",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
-  "From the ISS to Paris's concert halls: Some of the women who made history in 2026",
-  "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-  "Android phones can now share photos with a simple tap",
-  "Orlando weather: Cold Christmas morning but warmup expected for the weekend"
+  "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+  "Christmas tree safety tips to prevent holiday house fires",
+  "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+  "T.S. Eliot's Christmas poem reveals why coming to Christ is never easy"
  ]
 }
