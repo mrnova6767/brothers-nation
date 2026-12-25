@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-25T22:00:16.692Z",
+ "updated": "2026-12-25T22:33:43.171Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Hilary Swank gives birth to her third child at age 52",
+   "summary": "The two-time Oscar-winning actress gave birth to twins in 2023 at the age of 48.",
+   "url": "https://www.cbsnews.com/news/hilary-swank-gives-birth-third-child-age-52/",
+   "source": "CBS News",
+   "time": "Dec 25, 5:26 PM ET",
+   "publishedAt": "2026-12-25T22:26:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/9fb6578f-ee2a-4b0a-aa5e-c4a6a91de7a8/thumbnail/1200x630/307221a04ac6acc0d8e3b8d1b90e49fd/gettyimages-2272680766.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Faith leaders warn AI personhood would harm society",
+   "summary": "Leaders across faiths and the political spectrum warn that giving artificial intelligence legal rights would harm society. \"Human identity and human destiny are at stake,\" they write in an open letter.",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
+   "source": "NPR",
+   "time": "Dec 25, 5:23 PM ET",
+   "publishedAt": "2026-12-25T22:23:20.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1372x915+0+0/resize/1372x915!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F8b%2F7ab6a7224ada98ab634663532d01%2Fap25254644570367.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
+   "summary": "A disputed roughing the punter call and fumble ruling fueled the Chicago Bears' Christmas Day win, and Green Bay Packers coach Matt LaFleur had questions.",
+   "url": "https://www.foxnews.com/outkick-sports/nfl-officiating-scrutiny-penalties-missed-calls-shape-packers-bears-outcome",
+   "source": "Fox News",
+   "time": "Dec 25, 5:21 PM ET",
+   "publishedAt": "2026-12-25T22:21:14.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/matt-lafleur-packers-bears-soldier-field.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "source": "CBS News",
+   "time": "Dec 25, 5:12 PM ET",
+   "publishedAt": "2026-12-25T22:12:26.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
@@ -36,17 +80,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-   "summary": "Judge Tiffany M. Cartwright ruled ICE violated Ricardo Larrondo Mendoza's rights after his viral Seattle airport arrest, citing his pending asylum claim.",
-   "url": "https://www.foxnews.com/us/federal-judge-rules-ice-violated-mexican-mans-rights-viral-seattle-airport-arrest",
-   "source": "Fox News",
-   "time": "Dec 25, 4:33 PM ET",
-   "publishedAt": "2026-12-25T21:33:25.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cartwright-judge-airport.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
    "summary": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
    "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
@@ -66,17 +99,6 @@
    "publishedAt": "2026-12-25T21:01:04.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a83c/live/a7b6c5c0-009f-11f2-b1cc-e7b97d2bcccc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-   "source": "CBS News",
-   "time": "Dec 25, 3:43 PM ET",
-   "publishedAt": "2026-12-25T20:43:16.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -113,26 +135,26 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "UK sees one of its mildest Christmas Days on record",
-   "summary": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
-   "url": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 2:24 PM ET",
-   "publishedAt": "2026-12-25T19:24:16.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6521/live/ee52d640-0095-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Frost advisories and freeze warnings for Central Florida",
+   "summary": "Another chilly Saturday morning",
+   "url": "https://www.wesh.com/article/orlando-florida-wether-forecast-frost-advisories-and-freeze-warnings-for-central-florida/74794748",
+   "source": "WESH 2",
+   "time": "Dec 25, 5:27 PM ET",
+   "publishedAt": "2026-12-25T22:27:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/1eadf51f-8955-47d5-a2c6-0fc268131011/60762e6a-0721-4e60-b482-1118cac1173c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "King Charles, William, Kate and kids step out for Christmas service",
-   "summary": "Prince William and Kate, the Princess of Wales, and their three children joined King Charles III for the royal family's Christmas church service Friday.",
-   "url": "https://abcnews.com/GMA/Culture/king-charles-prince-william-kate-middleton-kids-step/story?id=139146490",
-   "source": "ABC News",
-   "time": "Dec 25, 2:20 PM ET",
-   "publishedAt": "2026-12-25T19:20:55.000Z",
-   "image": "https://s.abcnews.com/images/US/GettyImages-2310730710_1798205847658_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Frigid in Central Florida as temps struggle to reach 50 degrees",
+   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
+   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-below-average-highs/74793539",
+   "source": "WESH 2",
+   "time": "Dec 25, 5:24 PM ET",
+   "publishedAt": "2026-12-25T22:24:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/d72542ce-e539-4463-a4d4-362bd68ced72.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -143,28 +165,6 @@
    "time": "Dec 25, 4:55 PM ET",
    "publishedAt": "2026-12-25T21:55:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/bf39a891-ac53-4566-ac19-177efa2c3bd1/5e3c37ec-7be5-4180-8f77-d3cdaa464784.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Holiday heart attacks are a thing | Doctor explains deadliest 3 days of the year",
-   "summary": "\"Your heart doesn’t take holidays off.\"",
-   "url": "https://www.wesh.com/article/holiday-heart-attacks-doctor-explains-deadliest-3-days-year/74794297",
-   "source": "WESH 2",
-   "time": "Dec 25, 4:53 PM ET",
-   "publishedAt": "2026-12-25T21:53:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/ec116ab6-3e68-4fbf-a08d-a8c374e11bb9/bbcf364f-10fc-4d95-9fd4-2f2d152383af.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "How to sleigh the holiday travel rush | Consumer Reports",
-   "summary": "Whether you’re flying across the country or driving a few hours to see family, holiday travel can get stressful fast. Consumer Reports has simple ways to travel smarter this season.",
-   "url": "https://www.wesh.com/article/how-to-sleigh-the-holiday-travel-rush-consumer-reports/74763202",
-   "source": "WESH 2",
-   "time": "Dec 25, 4:38 PM ET",
-   "publishedAt": "2026-12-25T21:38:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/56e52d54-fd7d-46cc-a3b4-fbe18e66bd16/023caa08-e87b-426f-8134-2dfaffc59a83.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -268,6 +268,17 @@
   },
   {
    "cat": "politics",
+   "headline": "Top House Democrat clashes with Justice Department over Epstein files",
+   "summary": "Rep. Robert Garcia (D-Calif.), incoming chair of the House Oversight Committee, is clashing with the Department of Justice (DOJ) over the release of records tied to convicted sex offender Jeffrey Epstein, including his…",
+   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
+   "source": "The Hill",
+   "time": "Dec 25, 5:06 PM ET",
+   "publishedAt": "2026-12-25T22:06:25.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/03/garciarobert_022426gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Diesel below $5 for first time in months",
    "summary": "Average national prices of a gallon of diesel fell below $5 on Thursday for the first time in months, according to the AAA. Diesel prices spiked in September to AAA’s highest recorded average price at $6.52. Since…",
    "url": "https://thehill.com/business/6302373-diesel-prices-fall-below-five-dollars/",
@@ -308,17 +319,6 @@
    "time": "Dec 25, 1:11 PM ET",
    "publishedAt": "2026-12-25T18:11:20.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831704032-e1798221292674.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "The 3 Trump projects at the center of a legal fight with DC",
-   "summary": "The National Capital Planning Commission (NCPC) is racing toward a New Year’s Eve vote on several of President Trump’s renovation projects in the nation’s capital. That’s much to the dismay of local leaders who claim…",
-   "url": "https://thehill.com/regulation/court-battles/6301544-trump-dc-renovations-ncpc-vote/",
-   "source": "The Hill",
-   "time": "Dec 25, 1:00 PM ET",
-   "publishedAt": "2026-12-25T18:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/poy_2026_38.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -374,7 +374,8 @@
    "time": "Dec 24, 11:37 PM ET",
    "publishedAt": "2026-12-25T04:37:02.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -400,6 +401,51 @@
   },
   {
    "cat": "world",
+   "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
+   "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 5:23 PM ET",
+   "publishedAt": "2026-12-25T22:23:34.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+   "summary": "Iran's spokesman threatens US-linked AI infrastructure across the Gulf as it warns against renewed military action.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 5:13 PM ET",
+   "publishedAt": "2026-12-25T22:13:39.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e6f1e4f3b0-1798205214.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+   "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information…",
+   "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+   "source": "France 24",
+   "time": "Dec 25, 5:07 PM ET",
+   "publishedAt": "2026-12-25T22:07:57.000Z",
+   "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Analyst criticises closure of Al Jazeera in Pakistan",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/analyst-criticises-closure-of-al-jazeera-in-pakistan?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 4:58 PM ET",
+   "publishedAt": "2026-12-25T21:58:09.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMITIAZ-HORIZONTAL-THUMB-1798235848.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
    "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
    "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
@@ -407,18 +453,6 @@
    "time": "Dec 25, 4:15 PM ET",
    "publishedAt": "2026-12-25T21:15:05.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
-   "summary": "The short ceasefire was the first of three brokered by the US earlier this month covering Christmas, the New Year and the Orthodox Christmas.",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 4:14 PM ET",
-   "publishedAt": "2026-12-25T21:14:34.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
@@ -457,28 +491,6 @@
   },
   {
    "cat": "world",
-   "headline": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
-   "summary": "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 3:18 PM ET",
-   "publishedAt": "2026-12-25T20:18:38.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798229693.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
-   "summary": "A likely breakthrough in diplomacy and more negative impacts on global energy trade are some of the predictions.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 3:12 PM ET",
-   "publishedAt": "2026-12-25T20:12:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2de5ac44b5d-1798170028.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
    "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
    "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
@@ -510,17 +522,6 @@
    "image": "https://s.france24.com/media/display/7b29d838-007e-11f2-9128-dda51d11c6f2/w:1024/p:16x9/AP26357626118681.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Ex-PM Hasina plans to enter Bangladesh",
-   "summary": "Sheikh Hasina’s ousted party says the former Bangladeshi prime minister plans to return to the country on Monday, despite having been sentenced to death for crimes against humanity. After more than two years in exile…",
-   "url": "https://www.france24.com/en/ex-pm-hasina-plans-to-enter-bangladesh",
-   "source": "France 24",
-   "time": "Dec 25, 11:42 AM ET",
-   "publishedAt": "2026-12-25T16:42:59.000Z",
-   "image": "https://s.france24.com/media/display/e2af9f76-0081-11f2-bdcd-b345180e84f4/w:1024/p:16x9/EN-20261225-160728-160919-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -667,6 +668,28 @@
   },
   {
    "cat": "viral",
+   "headline": "Everyone Has An Inner Monster — Eat Sweet Treats A-Z To Determine Yours",
+   "summary": "I've got some seriously spooky results waiting for you!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/laurenohmacht/pick-a-dessert-for-every-letter-of-the-alphabet-and-ill-show",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 5:21 PM ET",
+   "publishedAt": "2026-12-25T22:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/16/thumb/u3AzQ_QT5.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "25 Things To Upgrade Your \"Bed Rotting\" Into A More Luxe Experience",
+   "summary": "Consider this your permission slip to get horizontal in style, with ceiling projectors, silk bedding, bedside snack stations, mood lighting, and other upgrades that turn an ordinary duvet cave into a 5-star…",
+   "url": "https://www.buzzfeed.com/moumita_roy/things-to-upgrade-your-bed-rotting-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 5:01 PM ET",
+   "publishedAt": "2026-12-25T22:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/16/thumb/J3jpDriin.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Save Your Pillows From A Gross, Yellow Fate With This $8 Fix",
    "summary": "Reviewers call these a “godsend” for allergies and extending the life of pillows.View Entire Post ›",
    "url": "https://www.buzzfeed.com/ericakam/save-your-pillows-from-a-gross-yellow-fate-with-this-8-fix",
@@ -685,28 +708,6 @@
    "time": "Dec 25, 3:45 PM ET",
    "publishedAt": "2026-12-25T20:45:43.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/03/thumb/cFBZwyOHw.jpg?crop=1245:830;2,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Genuinely Can’t Watch “National Lampoon’s Christmas Vacation” The Same Way After Learning These 25 Facts",
-   "summary": "Drumroll, please...... drumroll.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jeremyhayes/national-lampoons-christmas-vacation-movie-facts-fs",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 3:31 PM ET",
-   "publishedAt": "2026-12-25T20:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2025-12/08/21/thumb/bRRqFa8Xr.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Oh Boy, Donald Trump Celebrated Christmas In The Most Donald Trump Way Possible",
-   "summary": "We somehow went from murder statistics to Resy. Merry Christmas!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mjs538/donald-trump-had-a-very-donald-trump-christmas",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 3:23 PM ET",
-   "publishedAt": "2026-12-25T20:23:43.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/sODZknUXW.jpg?crop=1244%3A829%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -832,6 +833,28 @@
   },
   {
    "cat": "movies",
+   "headline": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+   "summary": "“Harry Potter” creator J.K. Rowling appeared to shade the beloved series of movies based on her books in her Christmas Day assessment of HBO’s new series about the boy wizard. “I said to my family before we pressed…",
+   "url": "https://variety.com/2026/tv/news/j-k-rowling-harry-potter-series-this-time-we-did-it-right-1236984474/",
+   "source": "Variety",
+   "time": "Dec 25, 5:18 PM ET",
+   "publishedAt": "2026-12-25T22:18:41.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/The-World-Premiere-of-Fantastic-Beasts-The-Secrets-of-Dumbledore-1000.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Russell Brand’s Company Could Be Dissolved Within Weeks",
+   "summary": "The U.K.'s corporate registry issued a strike-off notice after a filing deadline passed during his trial.",
+   "url": "https://www.hollywoodreporter.com/news/general-news/russell-brand-company-dissolved-1236783978/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 25, 5:03 PM ET",
+   "publishedAt": "2026-12-25T22:03:32.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/11/FotoJet-2026-11-02T115057.348.jpg?w=1440&h=810&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
    "summary": "Ted Grossman, a longtime Hollywood stuntman and bit actor who worked in Jaws, Indiana Jones pics, Return of the Jedi and dozens of other films and TV shows, has died. He was 95. TMZ reports that his nephew told the…",
    "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
@@ -860,7 +883,7 @@
    "source": "Variety",
    "time": "Dec 25, 4:20 PM ET",
    "publishedAt": "2026-12-25T21:20:43.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/clipping3-1.jpg?w=755&h=1000",
+   "image": "https://variety.com/wp-content/uploads/2026/12/RickDuBrow.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
@@ -942,26 +965,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Jeff Headlee Dies: ‘Mountain Monsters’ Cast Member Was 69",
-   "summary": "Jeff Headlee, known for his role on the reality show Mountain Monsters, has died. His brother Cody tells TMZ Headlee had been battling health issues and died of natural causes Wednesday at his home in Beverly, Ohio. He…",
-   "url": "https://deadline.com/2026/12/jeff-headlee-dead-mountain-monsters-1237258611/",
-   "source": "Deadline",
-   "time": "Dec 25, 12:37 PM ET",
-   "publishedAt": "2026-12-25T17:37:56.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Jeff-headlee-Candles.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Clint Eastwood’s daughter Francesca pays tribute to ‘best dad in the world’ in sweet Christmas post",
+   "summary": "Clint Eastwood's daughter, Francesca, posted a Christmas tribute to her late father, as the Hollywood icon recently died at 96.",
+   "url": "https://pagesix.com/2026/12/25/celebrity-news/clint-eastwoods-daughter-francesca-pays-tribute-to-actor-in-sweet-christmas-post/",
+   "source": "Page Six",
+   "time": "Dec 25, 5:01 PM ET",
+   "publishedAt": "2026-12-25T22:01:02.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fclint-eastwood-s-daughter-francesca-153065142.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
-   "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series…",
-   "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/",
-   "source": "Variety",
-   "time": "Dec 25, 11:57 AM ET",
-   "publishedAt": "2026-12-25T16:57:22.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Reality TV Star Sbahle Mpisane Found Stabbed to Death on Christmas Eve",
+   "summary": "Sbahle Mpisane, a South African reality TV star and fitness influencer, was found stabbed to death in Johannesburg on Christmas Eve. Sbahle's body was found Thursday by a passerby in Brixton ... and cops say she had…",
+   "url": "https://www.tmz.com/2026/12/25/sbahle-mpisane-stabbed-to-death/",
+   "source": "TMZ",
+   "time": "Dec 25, 4:56 PM ET",
+   "publishedAt": "2026-12-25T21:56:28.000Z",
+   "image": "https://imagez.tmz.com/image/52/16by9/2026/12/25/520d30611e114f12a8b479c764e95f78_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1009,17 +1032,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Kate Hudson shares the surprisingly risqué way her family celebrates Christmas",
-   "summary": "The actress said it's something that the entire family participates in.",
-   "url": "https://pagesix.com/2026/12/25/celebrity-news/kate-hudson-shares-the-surprisingly-risque-way-her-family-celebrates-christmas/",
-   "source": "Page Six",
-   "time": "Dec 25, 4:05 PM ET",
-   "publishedAt": "2026-12-25T21:05:30.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkate-hudson-defends-mom-goldie-8939287.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke’Zyah Jean Darring",
    "summary": "KeKe Wyatt's family is navigating the unimaginable. The \"Nothing in This World\" singer and ex-husband Zackariah Darring's son Ke’Zyah Jean Darring died on December 23 at the age of 4, Keke...",
    "url": "https://www.eonline.com/news/1439089/keke-wyatts-son-kezyah-jean-darring-dies-at-4?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1051,17 +1063,6 @@
    "image": "https://imagez.tmz.com/image/4f/16by9/2026/12/25/4faf06d57e1c4eaeb910cdee85d01f72_xl.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "celebs",
-   "headline": "Connecticut Fire Official Leaves N-word Note on Driver's Car After Parking Lot Spat",
-   "summary": "A fire department battalion chief in Connecticut got into a nasty spat with another shopper in a Costco parking lot days before Christmas ... and he left them a racially charged message ... at least according to cops…",
-   "url": "https://www.tmz.com/2026/12/25/connecticut-fire-department-official-fired-after-hate-crime-charge/",
-   "source": "TMZ",
-   "time": "Dec 25, 2:12 PM ET",
-   "publishedAt": "2026-12-25T19:12:11.000Z",
-   "image": "https://imagez.tmz.com/image/e9/16by9/2026/12/25/e9ebac8c56d049638562b7647ebc3b91_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1231,58 +1232,80 @@
   },
   {
    "cat": "sports",
-   "headline": "Lions WR Amon-Ra St. Brown has positive injury update ahead of Giants game",
-   "summary": "Amon-Ra St. Brown is inching closer to playing in the Detroit Lions’ Monday night showdown with the Green Bay Packers.",
-   "url": "https://sports.yahoo.com/nfl/articles/lions-wr-amon-ra-st-215306572.html",
+   "headline": "Five NFL draft prospects to watch closely during Saturday's bowl games",
+   "summary": "With big names sitting out, five prospects have a wide-open stage in Saturday's bowls, from a 355-pound tackle to Bill Belichick's top receiver.",
+   "url": "https://sports.yahoo.com/nfl/articles/five-nfl-draft-prospects-watch-222745876.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 4:53 PM ET",
-   "publishedAt": "2026-12-25T21:53:06.000Z",
-   "image": "https://media.zenfs.com/en/detroit_free_press_usa_today_sports_articles_655/39c790af8105b3c76a9dddb652641dac.jpg",
+   "time": "Dec 25, 5:27 PM ET",
+   "publishedAt": "2026-12-25T22:27:45.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/8ec9150373c932b7df349c00e63092b825a8e347a5a12a3a20273b257a7e88c4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdraft_wire_usa_today_sports_articles_126%2Fd753c1330abe12dd988de05bf2021e58.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Swift equals record as Bears deny Packers in thriller",
-   "summary": "D’Andre Swift equals Bears record as Chicago down Packers and secure playoff place - The Bears are now in the playoffs and will battle with the Detroit Lions and Minnesota Vikings for the NFC North division title",
-   "url": "https://sports.yahoo.com/nfl/articles/swift-equals-record-bears-deny-214926052.html",
+   "headline": "Gary Trent Jr. released by Bucks after NBA punishment, expected to sign with Blazers, per report",
+   "summary": "Trent Jr.'s tenure with the Bucks ends after massive penalties for cap circumvention and he will now reportedly return to Portland",
+   "url": "https://www.cbssports.com/nba/news/gary-trent-jr-bucks-release-salary-cap-circumvention-trail-blazers/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 5:26 PM ET",
+   "publishedAt": "2026-12-25T22:26:24.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/cca6f501-0c32-4eba-b3f0-c15fa27f38b7/trent-getty-2.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Packers’ Zaire Franklin defends reputation after dirty Kyle Monangai hit",
+   "summary": "Green Bay Packers linebacker Zaire Franklin spoke to the media after his dirty hit on Chicago Bears running back Kyle Monangai.",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-zaire-franklin-defends-reputation-222327123.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 4:49 PM ET",
-   "publishedAt": "2026-12-25T21:49:26.000Z",
-   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/a4d9811fd264739186b94a93a9b10b10.jpg",
+   "time": "Dec 25, 5:23 PM ET",
+   "publishedAt": "2026-12-25T22:23:27.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e5ca5cde2a654f7ed35310ef0a684362af2426e770812083f4f8162a0580b6e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F345f3df25451e1d0d759bfe8ea3986f2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Lakers coach JJ Redick talks LeBron James joining 76ers in free agency",
-   "summary": "Los Angeles Lakers coach JJ Redick gives his thoughts on LeBron James leaving to join the Philadelphia 76ers in free agency.",
-   "url": "https://sports.yahoo.com/nba/articles/lakers-coach-jj-redick-talks-214827023.html",
+   "headline": "Wemby scores 41 as Spurs edge Knicks, Celtics thrash Heat",
+   "summary": "Victor Wembanyama scored 18 of his 41 points in the fourth quarter Friday as the San Antonio Spurs held off the reigning champion New York Knicks 93-91 in an NBA Finals Christmas rematch.It was a grim flashback for the…",
+   "url": "https://sports.yahoo.com/nba/articles/wembys-41-points-fuel-spurs-202718158.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 4:48 PM ET",
-   "publishedAt": "2026-12-25T21:48:27.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/788f5f84f74134c133fe7d3b2f11ed63f509cfcd06df30889fe0e11f0f6e8309/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsixers_wire_usa_today_sports_articles_847%2F483194f61149cbff126ef9e5cb145d9f.jpg",
+   "time": "Dec 25, 5:23 PM ET",
+   "publishedAt": "2026-12-25T22:23:03.000Z",
+   "image": "https://media.zenfs.com/en/afp.com/04b2b4c873ef6284877979e9fe80d675.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Broncos vs. Bills: Week 16 Live Christmas Day Fan Discussion",
-   "summary": "Join Mile High Report to discuss the action from this Week 16 Christmas Day matchup between the Denver Broncos and Buffalo Bills.",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-vs-bills-week-16-210000758.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 4:48 PM ET",
-   "publishedAt": "2026-12-25T21:48:03.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/10acafc2942640a85613f9fb9706b220.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
+   "summary": "Chicago quickly ruled Monangai out with a knee injury",
+   "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 5:18 PM ET",
+   "publishedAt": "2026-12-25T22:18:00.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/a74a889c-f989-4dae-bc33-0956d2e4457f/kyle-monangai-bears.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "ASU assistant coach expected to be named head coach at NAU, reports say",
-   "summary": "Jason Mohns has been on coach Kenny Dillingham's staff at ASU the last four years. He is expected to be named the next head coach at NAU, according to reports.",
-   "url": "https://sports.yahoo.com/college-football/articles/asu-assistant-coach-expected-named-214803171.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 4:48 PM ET",
-   "publishedAt": "2026-12-25T21:48:03.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3403f49368bb34c2b6acd691be92134c49b98373ba6ac9c425f38bd090220bb8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fazcentral-the-arizona-republic%2F9af181f5aa0a2764ed10796dfe92f9ec.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
+   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 5:16 PM ET",
+   "publishedAt": "2026-12-25T22:16:58.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Winners and losers of NBA's Christmas slate: Victor Wembanyama leads Spurs over Knicks; Celtics blow out Heat",
+   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 5:04 PM ET",
+   "publishedAt": "2026-12-25T22:04:48.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/503d7709-caea-43a1-ad54-5e93285ce802/wemby-getty.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1294,17 +1317,6 @@
    "publishedAt": "2026-12-25T21:47:30.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/bears-packers-takeaways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kyle Monangai injury: Bears RB carted off after Zaire Franklin yanks his leg following tackle",
-   "summary": "Chicago quickly ruled Monangai out with a knee injury",
-   "url": "https://www.cbssports.com/nfl/news/kyle-monangai-injury-bears-rb-carted-off-zaire-franklin-yanks-leg-tackle/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 4:46 PM ET",
-   "publishedAt": "2026-12-25T21:46:35.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/a74a889c-f989-4dae-bc33-0956d2e4457f/kyle-monangai-bears.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1337,8 +1349,7 @@
    "time": "Dec 25, 4:15 PM ET",
    "publishedAt": "2026-12-25T21:15:40.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/monangaih1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1349,17 +1360,6 @@
    "time": "Dec 25, 3:37 PM ET",
    "publishedAt": "2026-12-25T20:37:24.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/mixonh1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalshi Promo Code FOX55 Unlocks Exciting $55 Welcome Bonus Ahead of Broncos vs. Bills on Christmas Day",
-   "summary": "Kalshi Promo Code FOX55 unlocks a $55 Welcome Bonus before of Broncos vs. Bills on Christmas Day.",
-   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-exciting-55-welcome-bonus-ahead-broncos-vs-bills-christmas-day",
-   "source": "FOX Sports",
-   "time": "Dec 25, 3:30 PM ET",
-   "publishedAt": "2026-12-25T20:30:30.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/josh-allen-scaled-e1798140105544.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
@@ -1387,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,686",
-   "change": "+2.31%",
+   "value": "$49,949",
+   "change": "+1.37%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,583",
-   "change": "+2.27%",
+   "value": "$1,593",
+   "change": "+1.82%",
    "dir": "up",
    "note": "24h"
   },
@@ -1408,17 +1408,17 @@
   }
  ],
  "ticker": [
-  "Bears RB Kyle Monangai Carted Off With Knee Injury",
+  "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
   "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
   "US storms leave thousands without power and travel disrupted on Christmas Day",
-  "Christmas truce between Russia and Ukraine ends with no reports of major strikes",
   "'Jaws' Actor Ted Grossman Dead at 95",
   "Watch: Rare pygmy hippo born at Virginia zoo days before Christmas",
   "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
   "Scott Eastwood Shares Rare Clint Eastwood Photo After His Death",
-  "Cardiologist gets patients moving again by running with them",
-  "Holiday heart attacks are a thing | Doctor explains deadliest 3 days of the year",
-  "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
-  "New York family killed in car crash while driving wrongly accused son home from jail"
+  "Judge rules ICE agents who arrested man at airport violated his rights",
+  "Frost advisories and freeze warnings for Central Florida",
+  "Hilary Swank gives birth to her third child at age 52",
+  "Faith leaders warn AI personhood would harm society",
+  "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome"
  ]
 }
