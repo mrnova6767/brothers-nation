@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T16:29:30.248Z",
+ "updated": "2026-12-25T17:07:46.136Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "source": "CBS News",
+   "time": "Dec 25, 12:07 PM ET",
+   "publishedAt": "2026-12-25T17:07:04.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Social Security cuts state access after cyberattacks",
+   "summary": "The Social Security Administration cut ties with state unemployment systems after cyberattacks hit a dozen states, leaving new claims at risk of delays.",
+   "url": "https://www.foxnews.com/tech/social-security-cuts-state-access-cyberattacks",
+   "source": "Fox News",
+   "time": "Dec 25, 11:31 AM ET",
+   "publishedAt": "2026-12-25T16:31:24.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/retiree-data-protection.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -14,7 +36,7 @@
   },
   {
    "cat": "breaking",
-   "headline": "320 flights canceled and thousands without power as storms stretch into Christmas Day",
+   "headline": "340 flights canceled and thousands without power as storms stretch into Christmas Day",
    "summary": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas morning, dumping heavy snow in western New York and leaving thousands of people without power.",
    "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
    "source": "NBC News",
@@ -69,17 +91,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash on Christmas Day Ahead of Bears vs Packers",
-   "summary": "Fanatics Sportsbook promo code FOXNEWS unlocks up to $1,000 in FanCash, a 100% bet match up to $100 a day for 10 days, for Bears vs Packers on Christmas Day.",
-   "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-claim-1000-fancash-christmas-day-ahead-bears-vs-packers",
-   "source": "Fox News",
-   "time": "Dec 25, 10:40 AM ET",
-   "publishedAt": "2026-12-25T15:40:30.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/Rome-Odunze-Chicago-Bears.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Technology must never eclipse light of humanity, King says in Christmas broadcast",
    "summary": "This year's traditional Christmas message had a personal feel to it having been recorded at the King's own private home.",
    "url": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss",
@@ -124,15 +135,15 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
-   "summary": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
-   "url": "https://www.cbsnews.com/video/secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore/",
-   "source": "CBS News",
-   "time": "Dec 25, 9:42 AM ET",
-   "publishedAt": "2026-12-25T14:42:22.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/8285a447-49eb-45f3-a6b7-463cc5a56387/thumbnail/1200x630/1f048b7d5ed1a780f1979fa0d88ed471/cbsn-fusion-secret-santa-delivers-nearly-10000-in-cash-to-strangers-in-baltimore-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Expert shares why it’s important to get outside even during the winter",
+   "summary": "Spending time outdoors offers physical and mental health benefits for children and adults alike, expert says.",
+   "url": "https://www.wesh.com/article/winter-outdoor-play-benefits-for-kids-and-adults/74794177",
+   "source": "WESH 2",
+   "time": "Dec 25, 11:44 AM ET",
+   "publishedAt": "2026-12-25T16:44:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/52d10d56-a041-4472-868e-dfd0a039ec40.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -158,14 +169,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
-   "summary": "President Donald Trump on Thursday said that he will sign sweeping legislation that would further restrict China's access to powerful computing chips.",
-   "url": "https://www.wesh.com/article/us-fragile-trade-truce-china-ai-chip-access/74794059",
-   "source": "WESH 2",
-   "time": "Dec 25, 10:34 AM ET",
-   "publishedAt": "2026-12-25T15:34:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/48cc0972-c8da-4193-acb9-cc68ea8fa6df.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "headline": "Here's what restaurants and chains are open on Christmas Day 2026",
+   "summary": "Several restaurant chains plan to serve customers on Christmas Day. Here's a list.",
+   "url": "https://www.fox35orlando.com/news/heres-what-restaurants-chains-open-christmas-day-2026",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 25, 8:31 AM ET",
+   "publishedAt": "2026-12-25T13:31:23.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-647381958-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -256,15 +267,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
-   "summary": "The rain clears out Christmas morning as sharply colder temperatures settle into the region.",
-   "url": "https://www.fox35orlando.com/news/orlando-weather-forecast-rain-storms-colder-temperatures",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 24, 10:48 PM ET",
-   "publishedAt": "2026-12-25T03:48:23.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/9e2d1d78-slot0-3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+   "summary": "Donald Trump excluded violent criminals from his Christmas greeting on Truth Social, saying crime is down 90% in Washington, D.C. and bashing blue states.",
+   "url": "https://www.foxnews.com/politics/trump-says-america-is-great-again-calling-out-blue-state-crime-christmas-post",
+   "source": "Fox News",
+   "time": "Dec 25, 11:48 AM ET",
+   "publishedAt": "2026-12-25T16:48:28.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-norad-call.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Gen Z's love affair with AI is hitting a wall",
+   "summary": "New research suggests that artificial intelligence is alienating some of the youngest members of the workforce, despite Gen Z’s reputation as technologically savvy. A global survey from UKG and Workplace Intelligence…",
+   "url": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/",
+   "source": "The Hill",
+   "time": "Dec 25, 11:43 AM ET",
+   "publishedAt": "2026-12-25T16:43:36.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/TheFeed_122426_Walker-Feldstein_AdobeStock.webp?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "GLP-1s could lower risk of obstructive sleep apnea: Study",
+   "summary": "In obstructive sleep apnea, the throat muscles relax and block the airway",
+   "url": "https://thehill.com/policy/healthcare/6302132-semaglutide-tirzepatide-sleep-apnea-study/",
+   "source": "The Hill",
+   "time": "Dec 25, 11:40 AM ET",
+   "publishedAt": "2026-12-25T16:40:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26077522789575-e1798216794240.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Holiday spending to cross $1 trillion this season",
+   "summary": "The staggering figure comes despite surveys finding roughly half of Americans plan to buy fewer gifts this holiday season.",
+   "url": "https://thehill.com/business/personal-finance/6302206-holiday-spending-increase-2026/",
+   "source": "The Hill",
+   "time": "Dec 25, 11:36 AM ET",
+   "publishedAt": "2026-12-25T16:36:31.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26356190933170-e1798216544464.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -288,39 +332,6 @@
    "publishedAt": "2026-12-25T16:00:09.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Washington eased its arms rules and left out the engine Germany wants to replace",
-   "summary": "Berlin has allocated funds to study alternatives to the American-engineered engine used in the Taurus Neo cruise missile to avoid U.S. export control restrictions.",
-   "url": "https://thehill.com/opinion/international/6300660-germany-taurus-missile-engine-study/",
-   "source": "The Hill",
-   "time": "Dec 25, 11:00 AM ET",
-   "publishedAt": "2026-12-25T16:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350373040210.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Netanyahu's outrageous behavior continues to incite riots",
-   "summary": "Many of the most radical West Bank settlers known as “the hilltop youth” were bussed in to Tel Aviv to join the protests.",
-   "url": "https://thehill.com/opinion/international/6297995-fake-blue-white-iran-strike-claims/",
-   "source": "The Hill",
-   "time": "Dec 25, 10:00 AM ET",
-   "publishedAt": "2026-12-25T15:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26354001734237.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Virginia’s former governor struck deal to have Confederate statues displayed again: Report",
-   "summary": "Former Virginia Gov. Glenn Youngkin (R) struck a deal on his last day in office to preserve two confederate statues which were previously removed so that they can be displayed again. On Jan. 16, Youngkin signed a…",
-   "url": "https://thehill.com/homenews/state-watch/6302170-youngkin-preserves-confederate-statues/",
-   "source": "The Hill",
-   "time": "Dec 25, 9:14 AM ET",
-   "publishedAt": "2026-12-25T14:14:25.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-1339096527.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -390,15 +401,27 @@
    "top": true
   },
   {
-   "cat": "politics",
-   "headline": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-   "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
-   "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
-   "source": "Fox News",
-   "time": "Dec 24, 6:39 PM ET",
-   "publishedAt": "2026-12-24T23:39:27.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/us-capitol-building.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+   "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+   "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:53.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/df51/live/64baff90-007f-11f2-9fe4-03042059f9c8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "King Charles says tech must not eclipse humanity, compassion",
+   "summary": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.",
+   "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+   "source": "CBS News",
+   "time": "Dec 25, 11:40 AM ET",
+   "publishedAt": "2026-12-25T16:40:49.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -459,17 +482,6 @@
   },
   {
    "cat": "world",
-   "headline": "Camilla misses U.K. royal family's Christmas Day service due to flu",
-   "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
-   "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
-   "source": "CBS News",
-   "time": "Dec 25, 10:03 AM ET",
-   "publishedAt": "2026-12-25T15:03:33.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Supply chain ‘chaos’: China warns US against signing export bill",
    "summary": "Beijing says the US export control bill risks creating chaos in international industrial and supply chains.",
    "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
@@ -524,26 +536,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-   "summary": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
-   "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-   "source": "CBS News",
-   "time": "Dec 25, 9:19 AM ET",
-   "publishedAt": "2026-12-25T14:19:27.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/2535e3f7-2c71-4cee-a6f5-8e38d42ad350/thumbnail/1200x630/d0fa743495e3d861bfc289f92ff9fe12/cbsn-fusion-pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
+   "summary": "Key TakeawaysApplied Optoelectronics fell 14% in a week while the S&P 500 rose 3%, as a chipmaker’s slower outlook and Congress’s chip export curbs hit AI hardware stocks, Credo included. Neither story changes Applied…",
+   "url": "https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-a-week-what-will-it-take-to-get-aaoi-stock-back-to-37?ref=yahoofinance&tlnk=yf-261225-2jpv2347&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 25, 11:51 AM ET",
+   "publishedAt": "2026-12-25T16:51:12.000Z",
+   "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1786873474/images/AAOI-stock_124541605e9/AAOI-stock_124541605e9.png?_i=AA",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "This 1 Stock Hasn’t Had a Down Year Since 2008",
-   "summary": "A humble uniform rental giant has outlasted recessions, a pandemic, and a bear market without a losing year. Now a pricey valuation and a federal lawsuit threaten the run, and the clock ticks down to Dec. 31.",
-   "url": "https://247wallst.com/investing/2026/12/25/this-1-stock-hasnt-had-a-down-year-since-2008/?.tsrc=rss",
+   "headline": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+   "summary": "The major market indexes have all dipped into correction territory over the last three months, hinting that caution is warranted.",
+   "url": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
    "source": "Yahoo Finance",
-   "time": "Dec 25, 10:23 AM ET",
-   "publishedAt": "2026-12-25T15:23:12.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2020/01/imageforentry21-w5c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+   "time": "Dec 25, 11:50 AM ET",
+   "publishedAt": "2026-12-25T16:50:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F505ac1cd7d02b91ed7ce1ca6ab23def368215700-8148x5432.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -555,17 +567,6 @@
    "publishedAt": "2026-12-25T15:16:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/mark-fleming-first-american.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Salesforce Stock Is Having Its Worst December Ever, Weeks After Record Revenue",
-   "summary": "Salesforce posted the biggest quarter in its history, then watched investors flee. Behind the selloff sit a debt-funded buyback, a softer forecast, and a survey of CIOs eyeing their software budgets. Is the market…",
-   "url": "https://247wallst.com/investing/2026/12/25/salesforce-stock-is-having-its-worst-december-ever-weeks-after-record-revenue/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 25, 10:03 AM ET",
-   "publishedAt": "2026-12-25T15:03:41.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2019/04/imageforentry11-mzv.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -668,13 +669,35 @@
   },
   {
    "cat": "viral",
-   "headline": "Conan O’Brien Finally Learned About The “Star Wars” Character Everyone Says He's Exactly Like, And His Reaction Is Priceless",
+   "headline": "26 Things That’ll Make You Think, “OK, That’s Really Smart”",
+   "summary": "Silly purchases that are a waste of money? Not in this post.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/melanie_aman/things-really-smart-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 12:01 PM ET",
+   "publishedAt": "2026-12-25T17:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/03/thumb/ecJXM64n7.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+   "summary": "OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.",
+   "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+   "source": "Mashable",
+   "time": "Dec 25, 11:54 AM ET",
+   "publishedAt": "2026-12-25T16:54:36.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/045Whs0l2tWG79EzpBIomjB/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Conan O’Brien Just Met Biddy Blas, The “Star Wars” Character Fans Are Constantly Comparing Him To, And His Reaction Is Too Good",
    "summary": "The crossover we didn't know we needed.View Entire Post ›",
    "url": "https://www.buzzfeed.com/annasgood/conan-obrien-biddy-blas-star-wars-character",
    "source": "BuzzFeed",
    "time": "Dec 25, 11:16 AM ET",
    "publishedAt": "2026-12-25T16:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/16/thumb/1p_BvMWOb.jpg?crop=2988%3A1992%3B6%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/18/thumb/P9c0403LQ.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -697,17 +720,6 @@
    "time": "Dec 25, 10:44 AM ET",
    "publishedAt": "2026-12-25T15:44:27.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/12/03/thumb/Rki520YBs.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "17 Times Directors Caught Actors Completely Off Guard For The Sake Of A Scene",
-   "summary": "\"Trust no one\" – you, after reading this.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hanifahrahman/actors-directors-caught-off-guard-fs-fs",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 10:34 AM ET",
-   "publishedAt": "2026-12-25T15:34:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2022-10/18/17/enhanced/23c274a1df74/original-936-1666112755-14.jpg?crop=1246%3A830%3B0%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -788,17 +800,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Is Sunrise on the Reaping streaming yet? New details about how to watch the latest Hunger Games movie",
-   "summary": "Is 'Sunrise on the Reaping' streaming yet? Find out how to watch the new 'Hunger Games' movie at home.",
-   "url": "https://mashable.com/entertainment/how-to-watch-hunger-games-sunrise-on-the-reaping",
-   "source": "Mashable",
-   "time": "Dec 25, 5:00 AM ET",
-   "publishedAt": "2026-12-25T10:00:27.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/024ybVnxCm71T6cLXxCLIUJ/hero-image.webp",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
    "cat": "youtube",
    "headline": "The creator economy is still wrestling with the fallout of YouTube’s redefined “view”",
    "summary": "Back in August, YouTube announced that it would begin counting a view from the “first frame” of a video. It took only a few weeks for the consequences of that change to manifest; by September, data from Agentio showed…",
@@ -844,6 +845,73 @@
   },
   {
    "cat": "movies",
+   "headline": "‘Harry Potter’ Review: HBO Delivers a Whimsical, Magical Reentry Into the Wizarding World",
+   "summary": "It’s been nearly 30 years since J.K. Rowling’s novel “Harry Potter and the Philosopher’s Stone” debuted in the U.K., and quickly became a global sensation. Just four years later, Warner Bros. launched the film series…",
+   "url": "https://variety.com/2026/tv/reviews/harry-potter-review-hbo-1236983071/",
+   "source": "Variety",
+   "time": "Dec 25, 11:57 AM ET",
+   "publishedAt": "2026-12-25T16:57:22.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/split-image-1000_67d84a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
+   "summary": "Scott, who followed in his father's Hollywood footsteps, has appeared in four of Clint's movies.",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/scott-eastwood-pays-tribute-father-clint-eastwood-death-1236782815/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 25, 11:43 AM ET",
+   "publishedAt": "2026-12-25T16:43:06.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Eastwood-family-getty-H-2026.png?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Doomsday’ Ties With ‘Brand New Day’ As Fastest To Half Billion At Domestic B.O. After $24M+ 2nd Best Christmas Eve; ‘Jumanji’ Leads Previews",
+   "summary": "CHRISTMAS DAY UPDATE: Disney/Marvel’s Avengers: Doomsday began unwrapping more cash before its Christmas week blitz with an estimated $24.7M yesterday, the second best haul for a movie on Christmas Eve after Star Wars…",
+   "url": "https://deadline.com/2026/12/box-office-doomsday-spider-man-brand-new-day-record-1237258127/",
+   "source": "Deadline",
+   "time": "Dec 25, 11:38 AM ET",
+   "publishedAt": "2026-12-25T16:38:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Scott Eastwood Thanks Fans for ‘Love and Support’ Following Dad Clint’s Death: ‘Our Family Can Feel It’",
+   "summary": "Scott Eastwood has spoken out publicly for the first time since his father, legendary actor and director Clint Eastwood, died Tuesday at 96. “Thanks for all the love and support, our family can feel it,” Eastwood wrote…",
+   "url": "https://variety.com/2026/film/news/clint-eastwood-son-scott-eastwood-tribute-1236983427/",
+   "source": "Variety",
+   "time": "Dec 25, 11:36 AM ET",
+   "publishedAt": "2026-12-25T16:36:57.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-72129563.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Harry Potter’: What The Critics Are Saying About HBO’s Big-Budget TV Adaptation Of J. K. Rowling’s Book Series",
+   "summary": "The reviews are coming in for the highly anticipated Harry Potter and the Philosopher’s Stone series adaptation, and it is clearly a mixed bag. The first two episodes dropped this morning on HBO Max. We’ll start off…",
+   "url": "https://deadline.com/2026/12/harry-potter-reviews-hbo-j-k-rowling-1237257396/",
+   "source": "Deadline",
+   "time": "Dec 25, 11:35 AM ET",
+   "publishedAt": "2026-12-25T16:35:25.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/09/dominic-mclaughlin.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "How HBO’s ‘Harry Potter’ Series Introduces Paapa Essiedu’s Professor Severus Snape",
+   "summary": "SPOILER ALERT! This post contains details from the first two episodes of HBO’s Harry Potter and the Philosopher’s Stone. Harry Potter and the Philosopher’s Stone takes its time getting viewers to Hogwarts School of…",
+   "url": "https://deadline.com/2026/12/hbo-harry-potter-series-introduces-paapa-essiedu-snape-1237257777/",
+   "source": "Deadline",
+   "time": "Dec 25, 11:30 AM ET",
+   "publishedAt": "2026-12-25T16:30:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/11/paapa-essiedu.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "HBO’s ‘Harry Potter’ TV Series Distinguishes Itself With Key Changes In Premiere Episode",
    "summary": "SPOILER ALERT! This post contains details from the premiere episode of HBO’s Harry Potter and the Philosopher’s Stone. HBO’s new Harry Potter television series is setting itself apart from the book and the original…",
    "url": "https://deadline.com/2026/12/hbo-harry-potter-tv-series-premiere-changes-differences-1237257764/",
@@ -877,17 +945,6 @@
   },
   {
    "cat": "movies",
-   "headline": "‘Wednesday’, ‘One Piece’, ‘Untamed’, ‘The Watcher’, ‘Forever’ Among 19 Netflix Series To Return In 2027",
-   "summary": "Nineteen Netflix scripted series are confirmed to deliver new seasons in 2027. Netflix revealed their returns in a promo spot released Dec. 25 and featured during the streamer’s NFL Christmas Gameday coverage. The list…",
-   "url": "https://deadline.com/2026/12/wednesday-one-piece-untamed-netflix-series-return-2027-1237258177/",
-   "source": "Deadline",
-   "time": "Dec 25, 10:00 AM ET",
-   "publishedAt": "2026-12-25T15:00:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/WEdnesday-One-Piece-Untamed.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Where to Stream NBA Christmas Day Games Online",
    "summary": "For the 19th consecutive year, the NBA has five games slated for Dec. 25.",
    "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-nba-christmas-games-2026-basketball-streaming-free-1236783879/",
@@ -896,29 +953,6 @@
    "publishedAt": "2026-12-25T14:35:00.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/basketball.jpg?crop=0px%2C148px%2C2399px%2C1342px&resize=1440%2C810",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
-   "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once…",
-   "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
-   "source": "Variety",
-   "time": "Dec 25, 8:00 AM ET",
-   "publishedAt": "2026-12-25T13:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
-   "summary": "Bridgerton fans have one more gift this Christmas Day. Netflix has set the release date for the show’s upcoming fifth season. Season 4 of the Shondaland regency era series — starring Hannah Dodd as Francesca Bridgerton…",
-   "url": "https://deadline.com/2026/12/bridgerton-season-5-release-date-netflix-1237257502/",
-   "source": "Deadline",
-   "time": "Dec 25, 8:00 AM ET",
-   "publishedAt": "2026-12-25T13:00:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Franchaela.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
   },
   {
    "cat": "movies",
@@ -933,47 +967,36 @@
   },
   {
    "cat": "movies",
-   "headline": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
-   "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. Wands at the ready! It’s time to head back to Hogwarts with HBO’s…",
-   "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+   "headline": "‘Bridgerton’ Season 5 First Look: Francesca and Michaela’s Love Story Gets May Release Date, All Episodes Dropping at Once",
+   "summary": "“Bridgerton” Season 5 is set to premiere May 13, 2027. And as a special treat for the ton that has been awaiting the return of Shonda Rhimes’ Netflix romance, the streamer will be dropping all eight episodes at once…",
+   "url": "https://variety.com/2026/tv/news/bridgerton-season-5-first-look-photos-may-release-date-francesca-1236982876/",
    "source": "Variety",
-   "time": "Dec 25, 6:00 AM ET",
-   "publishedAt": "2026-12-25T11:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg",
+   "time": "Dec 25, 8:00 AM ET",
+   "publishedAt": "2026-12-25T13:00:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Bridgerton-Season-5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘One-Punch Man’ Season 3 Part 2 Lands at Crunchyroll, Disney+, Hulu and Netflix as Viz Media Unveils International Streaming Plans (EXCLUSIVE)",
-   "summary": "“One-Punch Man,” the anime about a hero who can beat anyone with a single blow, has lined up its international streaming homes, with Crunchyroll, Disney+, Hulu and Netflix set to carry the second part of its third…",
-   "url": "https://variety.com/2026/tv/news/one-punch-man-season-3-part-2-streaming-homes-outside-japan-1236984228/",
-   "source": "Variety",
-   "time": "Dec 25, 4:00 AM ET",
-   "publishedAt": "2026-12-25T09:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/One-Punch-Man.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Millie Bobby Brown shares rare glimpse of kids with Jake Bongiovi in sweet family Christmas video",
+   "summary": "The Netflix star posted a video clip showing her life on the farm with her husband and their two adopted kids.",
+   "url": "https://pagesix.com/2026/12/25/celebrity-news/millie-bobby-brown-shares-rare-glimpse-of-kids-with-jake-bongiovi-in-sweet-family-christmas-video/",
+   "source": "Page Six",
+   "time": "Dec 25, 12:04 PM ET",
+   "publishedAt": "2026-12-25T17:04:01.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FMILLIE.jpg?quality%3D90%26strip%3Dall",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Scott Eastwood Thanks Fans For Outpouring Of Love Following Dad Clint’s Death",
-   "summary": "In his first public comment following the death of Hollywood icon Clint Eastwood, his son, actor Scott Eastwood, posted a message on Instagram on Christmas Eve. “Thanks for all the love and support, our family can feel…",
-   "url": "https://deadline.com/2026/12/scott-eastwood-reaction-clint-death-thanks-1237258526/",
-   "source": "Deadline",
-   "time": "Dec 25, 1:14 AM ET",
-   "publishedAt": "2026-12-25T06:14:40.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/ClintScottEastwood.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "When and Where to Watch ‘Harry Potter and the Philosopher’s Stone’ TV Reboot",
-   "summary": "The adaptation's inaugural season pulls from the first of seven 'Harry Potter' books.",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/where-to-watch-harry-potter-tv-series-2026-hbo-max-free-trial-1236783857/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 24, 9:56 PM ET",
-   "publishedAt": "2026-12-25T02:56:45.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/04/FotoJet-2026-04-02T152216.258.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "United Airlines Flight Attendant Helps Land Plane After Pilot Becomes Incapacitated",
+   "summary": "A United Airlines flight attendant sprang into action to help land a commercial airline safely after the pilot became incapacitated during Wednesday's trip from Massachusetts to Colorado, according to authorities…",
+   "url": "https://www.tmz.com/2026/12/25/pilot-becomes-incapacitated-united-airlines-flight-attendant-helps-land-plane-with-co-pilot/",
+   "source": "TMZ",
+   "time": "Dec 25, 11:27 AM ET",
+   "publishedAt": "2026-12-25T16:27:28.000Z",
+   "image": "https://imagez.tmz.com/image/d8/16by9/2026/12/25/d85a359100d64f7a9dfb48c521cf8eb4_xl.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1006,13 +1029,12 @@
    "time": "Dec 25, 10:58 AM ET",
    "publishedAt": "2026-12-25T15:58:38.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260611/1fbb9fe8-ab11-40dd-8551-3f400f5367f4_1781192469.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Jodie Turner-Smith Says Drug And Nonconsensual Sex Lawsuit Is Legally Defective",
-   "summary": "Jodie Turner-Smith is hitting back at three Jane Does' who named her and her brother in a lawsuit with claims of illegal drug use and nonconsensual sex — and she's now calling the suit legally defective. The actress…",
+   "headline": "Jodie Turner-Smith Says Drug And Nonconsensual Sex Lawsuit Are Legally Defective",
+   "summary": "Jodie Turner-Smith is hitting back at three Jane Does who named her and her brother in a lawsuit with claims of illegal drug use and nonconsensual sex — and she’s now arguing the claims against her are legally…",
    "url": "https://www.tmz.com/2026/12/25/jodie-turner-smith-says-drug-nonconsensual-sex-lawsuit-has-nothing-to-do-with-her/",
    "source": "TMZ",
    "time": "Dec 25, 10:27 AM ET",
@@ -1066,34 +1088,12 @@
   },
   {
    "cat": "celebs",
-   "headline": "Clint Eastwood’s son breaks silence on dad’s death: ‘Our family can feel it’",
-   "summary": "Scott shared a sweet photo of himself as a toddler perched on his famous dad's shoulders.",
-   "url": "https://pagesix.com/2026/12/25/celebrity-news/clint-eastwoods-son-scott-breaks-silence-on-dads-death/",
-   "source": "Page Six",
-   "time": "Dec 25, 9:40 AM ET",
-   "publishedAt": "2026-12-25T14:40:00.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fclint-eastwoods-son-breaks-silence-153047508.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Elderly Man Arrested For Murder in Colorado After 56 Years on the lam",
-   "summary": "A 75-year-old man was on the run for 56 years for allegedly sexually assaulting and murdering a teenage girl in Colorado -- but his luck finally ran out -- and now he's behind bars and charged with her slaying. The…",
-   "url": "https://www.tmz.com/2026/12/25/elderly-man-arrested-for-murder-in-colorado-after-five-decades/",
-   "source": "TMZ",
-   "time": "Dec 25, 9:23 AM ET",
-   "publishedAt": "2026-12-25T14:23:41.000Z",
-   "image": "https://imagez.tmz.com/image/f7/16by9/2026/12/25/f74987eab64e487d8f983baa759511f7_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Why Queen Camilla Abruptly Pulled Out of Royal Family's Christmas Walk",
    "summary": "Queen Camilla is prioritizing her health. On Christmas morning, Buckingham Palace confirmed that King Charles III's wife had to cancel her appearance alongside the royal family as the 79-year-old...",
    "url": "https://www.eonline.com/news/1439085/king-charles-wife-queen-camilla-battling-flu-cancels-christmas-appearance?cmpid=rss-syndicate-genericrss-us-top_stories",
    "source": "E! News",
    "time": "Dec 25, 8:46 AM ET",
-   "publishedAt": "2026-12-25T13:46:29.000Z",
+   "publishedAt": "2026-12-25T13:46:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20251231/dbe8d26d-ca28-40bd-a717-ede0d549cb9f_1767198845.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
@@ -1242,14 +1242,91 @@
   },
   {
    "cat": "sports",
-   "headline": "What Joe Mixon reportedly starting for Seahawks means for Emanuel Wilson",
-   "summary": "Is Joe Mixon really starting for the Seattle Seahawks vs. the Rams? Here's what it means in fantasy football for Emanuel Wilson.",
-   "url": "https://sports.yahoo.com/fantasy/articles/joe-mixon-reportedly-starting-seahawks-162414452.html",
+   "headline": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
+   "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
+   "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-for-bowls-playoffs-2026-27/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 12:01 PM ET",
+   "publishedAt": "2026-12-25T17:01:26.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/2bf6595c-8e5d-4bc2-a85d-ac73735c28b6/dakorien-moore-oregon-ducks-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Broncos' depth chart for today's game vs. Bills",
+   "summary": "Take a look at the Broncos' depth chart for today's game against the Bills.",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-depth-chart-todays-game-170040429.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 11:24 AM ET",
-   "publishedAt": "2026-12-25T16:24:14.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f000e87153ca8c0e5513d0ab2b700376b88dd1765587681c14fd5c64ac23b6ba/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2Fcc61435f4e62b8136dacc60e2c4841b7.jpg",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:40.000Z",
+   "image": "https://media.zenfs.com/en/denver_broncos_wire_usa_today_sports_articles_584/973e2139c85865bba5c913978b21e409.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Christmas Day Live Game Thread and Discussion",
+   "summary": "Join us live today to follow and discuss the Christmas Day slate of games.",
+   "url": "https://sports.yahoo.com/betting/articles/christmas-day-live-game-thread-170000184.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/215a844154082e7aa3fe05e19726bebb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026 Player Review #34 : Adrian Del Castillo",
+   "summary": "Overview Rating: 3.79 2026 stats: 64 games, 197 PAs, 6 doubles, 5 home runs, no triples, 24 RBI and 1-0 in SB attempts. He slashed .193/.246/.309 with an OPS of .556 and OPS+ of 54. He had 56 Ks, to 13 walks. Date of…",
+   "url": "https://sports.yahoo.com/mlb/articles/2026-player-review-34-adrian-170000289.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/65d7585949ab3aa823e8ab94dd709d63.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Should we care about the Falcons draft position?",
+   "summary": "With the Falcons winning another game and dropping to the 8th overall pick, many fans are frustrated over Atlanta's inability to \"properly tank\".",
+   "url": "https://sports.yahoo.com/nfl/articles/care-falcons-draft-position-170000940.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:00.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/0088b70c0d50e012f50b6aaac693c25f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Saratoga Catholic boys' basketball embraces tough schedule to bolster title ambitions",
+   "summary": "Saratoga Catholic boys' basketball is playing an ambitious schedule that coach Shea Bromirski is hoping will prepare the team for the Section 2 Class B playoffs.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/saratoga-catholic-boys-basketball-embraces-170000853.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 12:00 PM ET",
+   "publishedAt": "2026-12-25T17:00:00.000Z",
+   "image": "https://media.zenfs.com/en/albany_times_union_471/a77309e1e7a01eda6b8cd4ce73c2f443.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Packers vs. Bears picks, odds, prediction, time: Betting preview, best bets for Christmas Day NFL Week 16",
+   "summary": "Here's everything bettors need to know for Packers vs. Bears on Christmas Day in NFL Week 16",
+   "url": "https://www.cbssports.com/betting/news/packers-vs-bears-picks-odds-prediction-time-betting-preview-best-bets-for-christmas-day-nfl-week-16/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 11:55 AM ET",
+   "publishedAt": "2026-12-25T16:55:08.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/15/ad247b89-2bc2-4138-80bb-64d55f7d49d4/caleb-williams-bears.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Packers vs. Bears odds, spread, picks: 2026 NFL Christmas Day predictions by expert on 51-21 run",
+   "summary": "R.J. White reveals his picks for the Green Bay Packers vs. Chicago Bears in the 2026 Week 16 Christmas Day matchup",
+   "url": "https://www.cbssports.com/betting/news/packers-bears-odds-spread-picks-2026-nfl-christmas-day-predictions-best-bets/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 11:37 AM ET",
+   "publishedAt": "2026-12-25T16:37:14.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/03/f749773f-05d2-4224-9bec-86e1af2d7e87/jordan-love-green-bay-packers-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1276,50 +1353,6 @@
   },
   {
    "cat": "sports",
-   "headline": "How to watch Spurs vs. Knicks: NBA Christmas Day live stream, TV channel",
-   "summary": "San Antonio will spend Christmas Day at Madison Square Garden as it aims to continue its hot streak against New York. How to watch Spurs vs Knicks Date: Friday, December 25, 2026 Time: 12 PM EDT Channel: ESPN, ESPN…",
-   "url": "https://sports.yahoo.com/nba/articles/watch-spurs-vs-knicks-nba-161608948.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 11:16 AM ET",
-   "publishedAt": "2026-12-25T16:16:08.000Z",
-   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/75687c1eff56da3fcc048f109a7939fd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Where is Iowa women's basketball in the latest NET, WAB rankings?",
-   "summary": "As the heart of Big Ten play approaches, where does Iowa women's basketball fit in the latest NET and WAB rankings?",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/where-iowa-womens-basketball-latest-161534430.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 11:15 AM ET",
-   "publishedAt": "2026-12-25T16:15:34.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/86a4de17cf2ff59f01524248dc6e1a806f329c10e85b5261138f592cc436ab5f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawkeyes_wire_usa_today_articles_405%2F2e127ec2d2da103e791580fbbe606eef.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Former Arsenal star Aaron Ramsey emerges as Bristol City's top target to replace Michael Skubala after impressive start at Oxford",
-   "summary": "Aaron Ramsey has emerged as the leading candidate to become Bristol City's new head coach, with the Championship strugglers having already held talks with the former Arsenal midfielder. The 35-year-old has impressed in…",
-   "url": "https://sports.yahoo.com/college-sports/articles/former-arsenal-star-aaron-ramsey-161531195.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 11:15 AM ET",
-   "publishedAt": "2026-12-25T16:15:31.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/a836c1ba6758f7e9048b4aee8f890ef9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL DFS, Christmas Day: Top daily Fantasy picks, lineups, advice for Friday's three-game slate",
-   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the NFL Christmas Day schedule featuring Bears vs. Packers, Bills vs. Broncos and Rams vs. Seahawks",
-   "url": "https://www.cbssports.com/betting/news/nfl-dfs-christmas-day-2026-daily-fantasy-picks-lineups-draftkings-fanduel-contests/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 11:13 AM ET",
-   "publishedAt": "2026-12-25T16:13:25.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/d74550f8-579c-4958-865b-99d78cd611e6/blake-corum-los-angeles-rams-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "How To Bet Today's Best Games: Christmas Day In The NFL, NBA — Dec. 25",
    "summary": "Christmas Day is here, and the NFL and NBA come bearing gifts. See how to bet the eight-game holiday slate.",
    "url": "https://www.foxsports.com/stories/nfl/how-bet-todays-best-games-christmas-day-nfl-nba-dec-25",
@@ -1331,17 +1364,6 @@
   },
   {
    "cat": "sports",
-   "headline": "NBA DFS, Christmas Day 2026: Top DraftKings, FanDuel daily Fantasy basketball picks include Jaylen Brown",
-   "summary": "SportsLine's Mike McClure, a daily Fantasy pro with more than $2 million in winnings, gives optimal NBA DFS lineup advice for the five-game Christmas slate",
-   "url": "https://www.cbssports.com/betting/news/nba-dfs-christmas-day-2026-draftkings-fanduel-daily-fantasy-basketball-lineups-picks-draftkings-fanduel-contests/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 11:04 AM ET",
-   "publishedAt": "2026-12-25T16:04:25.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/9fcac60a-c51a-4aa9-bd5f-c274c7b2532d/jaylen-brown-philadelphia-76ers-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus When You Trade on Bears vs. Packers on Christmas Day",
    "summary": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus When You Trade on Bears vs. Packers on Christmas Day.",
    "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox70-unlocks-70-bonus-when-you-trade-bears-vs-packers-christmas-day",
@@ -1350,28 +1372,6 @@
    "publishedAt": "2026-12-25T16:00:28.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/bears-scaled.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026 NBA Christmas Day Odds: Spreads, Lines, What To Know For All 5 Games",
-   "summary": "The NBA dropped its Christmas Day schedule. See the early odds and what to know about each holiday game.",
-   "url": "https://www.foxsports.com/stories/nba/2026-nba-christmas-day-odds-spreads-lines-what-know-all-5-games",
-   "source": "FOX Sports",
-   "time": "Dec 25, 10:53 AM ET",
-   "publishedAt": "2026-12-25T15:53:27.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/steph-1225.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Knicks vs. Spurs odds, picks, NBA Christmas Day: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-   "summary": "New York and San Antonio face off in the NBA on Christmas Day, and you can make picks for the game at Polymarket",
-   "url": "https://www.cbssports.com/prediction/news/knicks-vs-spurs-odds-picks-nba-christmas-day-use-polymarket-promo-code-cbssports-up-to-70-bonus/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 10:46 AM ET",
-   "publishedAt": "2026-12-25T15:46:30.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/48c71c25-7535-4a01-b730-5a6e37207d92/jalen-brunson-knicks.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,366",
-   "change": "−0.66%",
+   "value": "$49,491",
+   "change": "−0.44%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,574",
-   "change": "−0.44%",
+   "value": "$1,576",
+   "change": "−0.24%",
    "dir": "down",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
+  "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+  "Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support”",
   "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
   "Best Kalshi promo code CBSSPORTS55: Earn $55 bonus for Packers vs. Bears, NFL Christmas Day, Week 16",
   "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-  "Scott Eastwood Shares Rare Clint Eastwood Photo After His Death",
   "Finland says it likely shot down an armed Russian cruise missile",
   "King Charles delivers Christmas message from his home for the first time",
-  "‘Bridgerton’ Season 5 Sets Premiere Date On Netflix",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
-  "\"It's amazing that no one got killed\": Neighbors react to a multi-family home explosion",
-  "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-  "WATCH: The stories that made us smile this holiday season",
-  "WATCH: Deck the screens: What to watch this Christmas weekend"
+  "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+  "Applied Optoelectronics Is Down 14% in a Week. What Will It Take to Get AAOI Stock Back to $37?",
+  "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+  "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post"
  ]
 }
