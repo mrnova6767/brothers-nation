@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-25T10:48:55.752Z",
+ "updated": "2026-12-25T11:27:27.999Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Camilla misses traditional service at Sandringham due to flu",
+   "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+   "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 6:20 AM ET",
+   "publishedAt": "2026-12-25T11:20:47.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Forgotten Christmas dishes that deserve a seat at your holiday table",
+   "summary": "Ambrosia salad, beef Wellington and molded Jell-O once anchored Southern Living Christmas menus. See the retro holiday recipes making a nostalgic comeback.",
+   "url": "https://www.foxnews.com/food-drink/forgotten-christmas-dishes-once-graced-american-holiday-dinner-tables",
+   "source": "Fox News",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:59.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/christmas-dinner-1964-black-and-white.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Fox News Digital's News Quiz: December 25, 2026",
+   "summary": "Challenge yourself with this week’s Fox News Digital News Quiz, covering Clint Eastwood, Hollywood movie trivia and an unusual airline incident.",
+   "url": "https://www.foxnews.com/lifestyle/news-quiz-december-25-2026",
+   "source": "Fox News",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:56.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fox-news-quiz-photo-2.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "MICHAEL RUIZ: JonBenét Ramsey’s ‘Santa Bill’ was an ‘interesting suspect,’ investigator says",
+   "summary": "Alex Baber says Bill McReynolds, the Ramseys' \"Santa Claus,\" initially intrigued him as a suspect in JonBenét Ramsey's murder, but DNA ruled him out.",
+   "url": "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-santa-bill-interesting-suspect-investigator-says",
+   "source": "Fox News",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:15.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/santa-bill-jonbenet-split.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "UK records its mildest Christmas Day morning on record",
@@ -14,48 +59,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
-   "summary": "Russian and Ukrainian attacks have killed and wounded civilians along the Ukraine front line, according to officials on both sides",
-   "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+   "headline": "Hundreds of flights cancelled as storm batters the East Coast",
+   "summary": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+   "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
    "source": "ABC News",
-   "time": "Dec 25, 5:38 AM ET",
-   "publishedAt": "2026-12-25T10:38:25.000Z",
-   "image": "https://s.abcnews.com/images/International/wirestory_b2d225c16d8643a3b0d788f915843cb0_16x9_1600.jpg",
+   "time": "Dec 25, 5:40 AM ET",
+   "publishedAt": "2026-12-25T10:40:32.000Z",
+   "image": "https://s.abcnews.com/images/US/rain-6-abc-gmh-261224_1798136560358_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Camilla to miss traditional service at Sandringham due to flu",
-   "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-   "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 5:32 AM ET",
-   "publishedAt": "2026-12-25T10:32:25.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "My Christmas wish is for my husband to be freed from the nightmare of Chinese prison",
-   "summary": "Chinese human rights lawyer Ding Jiaxi has spent years in prison for his role in the New Citizens Movement, as the UN calls his detention arbitrary.",
-   "url": "https://www.foxnews.com/opinion/christmas-wish-husband-freed-nightmare-chinese-prison",
-   "source": "Fox News",
-   "time": "Dec 25, 5:00 AM ET",
-   "publishedAt": "2026-12-25T10:00:46.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/sophie-luo-and-ding-jiaxi.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "The true spirit of Christmas shouldn’t just guide us during holiday season",
-   "summary": "The Christmas spirit doesn't have to end when the tree comes down. Daily Bible reading and morning prayer help one writer carry God's grace all year.",
-   "url": "https://www.foxnews.com/opinion/true-spirit-christmas-shouldnt-just-guide-us-during-holiday-season",
-   "source": "Fox News",
-   "time": "Dec 25, 5:00 AM ET",
-   "publishedAt": "2026-12-25T10:00:42.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/931/523/christmas-nativity.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -81,25 +92,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "The 26 best sports photos of 2026 - and the stories behind them",
-   "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-   "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
+   "headline": "Tribe out of tour after Christmas Eve eye surgery",
+   "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 25, 3:35 AM ET",
-   "publishedAt": "2026-12-25T08:35:33.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c727/live/ad3e1900-0048-11f2-83aa-1be806eb3ef7.jpg",
+   "time": "Dec 25, 4:43 AM ET",
+   "publishedAt": "2026-12-25T09:43:10.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Clint Eastwood's son breaks silence following legendary actor's death",
-   "summary": "Scott Eastwood broke his silence on social media on Christmas Eve after his father Clint Eastwood died at 96, thanking fans for the support his family has received.",
-   "url": "https://www.foxnews.com/entertainment/scott-eastwood-breaks-silence-clint-eastwood-death",
-   "source": "Fox News",
-   "time": "Dec 25, 1:21 AM ET",
-   "publishedAt": "2026-12-25T06:21:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/eastwood-family-clint-scott.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -136,24 +136,58 @@
   },
   {
    "cat": "orlando",
-   "headline": "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
-   "summary": "Cubans are ending a challenging year, facing shortages and a U.S. energy blockade that affects daily life.",
-   "url": "https://www.wesh.com/article/havana-cubans-face-blackouts-food-shortages-holidays/74793447",
+   "headline": "Top 5 coldest Christmas afternoons today as temperatures remain frigid",
+   "summary": "High temperatures remain in the 40s for many of our neighborhoods this afternoon.",
+   "url": "https://www.clickorlando.com/weather/2026/12/25/top-5-coldest-christmas-afternoons-as-temperatures-remain-frigid/",
+   "source": "WKMG News 6",
+   "time": "Dec 25, 6:17 AM ET",
+   "publishedAt": "2026-12-25T11:17:38.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b1ea2b24-1e02-49bd-a035-6d9bca482be9/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "UK royals will attend Christmas service before King Charles' broadcast; queen absent because of flu",
+   "summary": "King Charles III and other U.K. royals are expected at a festive church service at his countryside estate Friday, before the broadcast of his annual Christmas speech.",
+   "url": "https://www.wesh.com/article/king-charles-annual-christmas-broadcast-highgrove/74793396",
    "source": "WESH 2",
-   "time": "Dec 25, 5:45 AM ET",
-   "publishedAt": "2026-12-25T10:45:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/d24f1fa4-bc82-4018-b45e-6514c0135f27.jpg",
+   "time": "Dec 25, 6:10 AM ET",
+   "publishedAt": "2026-12-25T11:10:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/82b21d0d-477e-4318-94ac-d0091fec552c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "UK royal family expected to attend Christmas service before King Charles III's annual broadcast",
-   "summary": "King Charles III and other U.K. royals are expected at a festive church service at his countryside estate Friday, before the broadcast of his annual Christmas speech.",
-   "url": "https://www.wesh.com/article/king-charles-annual-christmas-broadcast-highgrove/74793396",
+   "headline": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+   "summary": "Megaspeed International, the cloud computing company at the center of chip smuggling allegations involving Nvidia, is set to face criminal charges in Singapore.",
+   "url": "https://www.wesh.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
    "source": "WESH 2",
-   "time": "Dec 25, 5:32 AM ET",
-   "publishedAt": "2026-12-25T10:32:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/82b21d0d-477e-4318-94ac-d0091fec552c.jpg",
+   "time": "Dec 25, 6:03 AM ET",
+   "publishedAt": "2026-12-25T11:03:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/59cb26e7-ea57-43e6-acb6-ae18ff5197df.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Christmas day weather will feature mostly cloudy skies and breezy conditions",
+   "summary": "A cold front is scheduled for Sunday bringing isolated showers, while next week looks dry with below-average temperatures.",
+   "url": "https://www.wftv.com/news/local/christmas-day-weather-will-feature-mostly-cloudy-skies-breezy-conditions/ORXZ7P4UQZGRTICC2HD7O6FCPA/",
+   "source": "WFTV 9",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:00.000Z",
+   "image": "https://www.wftv.com/resizer/v2/DSU7TMLTDJBUVBGTHW4TLUNSOM.PNG?auth=531adb78bf473addb4eab5d4611512f4f4560a02485cec9535929af114c0392f&smart=true&width=891&height=502",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Temps drop into the 30s and 40s on Christmas Day in Central Florida",
+   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
+   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-forecast/74793518",
+   "source": "WESH 2",
+   "time": "Dec 25, 5:54 AM ET",
+   "publishedAt": "2026-12-25T10:54:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/f8ef12fa-2eb6-412c-b9d5-62fe6a21439d.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -180,17 +214,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "'Detty December' turns the Nigerian city of Lagos into a global party destination",
-   "summary": "\"Detty December,\" a monthlong frenzy of parties, has turned Nigeria's economic capital into a hot spot for thousands of international visitors.",
-   "url": "https://www.wesh.com/article/detty-december-nigeria-lagos-global-party/74792881",
-   "source": "WESH 2",
-   "time": "Dec 25, 1:20 AM ET",
-   "publishedAt": "2026-12-25T06:20:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/6cb7f366-2169-4275-bc63-3ff4987bb0c7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
    "summary": "Orlando Health confirms a cyberattack caused its Dec. 21 outage while an employee sues the system over negligence.",
    "url": "https://www.wftv.com/news/local/orlando-health-confirms-cyberattack-nurse-sues-hospital-over-system-outage/Q2YA3WN7TFAV7KY2S4NCHEEGIY/",
@@ -198,8 +221,7 @@
    "time": "Dec 24, 11:41 PM ET",
    "publishedAt": "2026-12-25T04:41:29.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-25-2026%2Ft_04ef9a5edae540a987968a5358ee3753_name_NJC3PCEOYBEN3JITOP4IRPRO7A.jpg?auth=445458adeab9fd12cd09137b1ed12ca7f345bd6ea3310abd3a6275e89a8828fc&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -232,8 +254,7 @@
    "time": "Dec 24, 10:48 PM ET",
    "publishedAt": "2026-12-25T03:48:23.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/9e2d1d78-slot0-3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -247,26 +268,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Last-minute Christmas shoppers rush to Central Florida stores",
-   "summary": "With Christmas just hours away, last-minute shoppers rushed to stores across Central Florida on Christmas Eve to pick up gifts and groceries before the holiday.",
-   "url": "https://www.fox35orlando.com/video/fmc-i2mw277p1u97t5q1",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 24, 10:35 PM ET",
-   "publishedAt": "2026-12-25T03:35:38.000Z",
-   "image": "https://static-media.fox.com/fmcv3/prod/fts/80nzkdbvzrqvq3kc/35o0tv4rkefsr4py.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+   "summary": "President Donald Trump's marijuana rescheduling push suffered a setback as a DEA judge found the government failed its case, lawyer Patrick Philbin says.",
+   "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer",
+   "source": "Fox News",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:16.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/donald-trump-marijuana-drug-executive-order-oval-office-white-house-dc-001.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare",
-   "summary": "Ahead of Starship’s anticipated first Florida launch in early 2027, Cape Canaveral Mayor Pro Tem Kay Jackson urges residents to document their homes amid concerns about noise, vibrations and sonic booms, while the FAA…",
-   "url": "https://www.clickorlando.com/news/local/2026/12/25/could-spacexs-starship-damage-your-home-cape-canaveral-leader-urges-residents-to-prepare/",
-   "source": "WKMG News 6",
-   "time": "Dec 24, 9:16 PM ET",
-   "publishedAt": "2026-12-25T02:16:31.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/66a0a9a2-a57e-4331-ae01-8d8d6eea4429/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+   "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
+   "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+   "source": "NPR",
+   "time": "Dec 25, 5:56 AM ET",
+   "publishedAt": "2026-12-25T10:56:42.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -277,8 +298,7 @@
    "time": "Dec 24, 11:37 PM ET",
    "publishedAt": "2026-12-25T04:37:02.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -381,26 +401,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Radical city council goes too far for progressive mayor, guts police budget proposal days after chief’s murder",
-   "summary": "The Minneapolis City Council overrode Jacob Frey's veto to slash $10 million from police, putting roughly a third of MPD civilian staff at risk.",
-   "url": "https://www.foxnews.com/politics/radical-city-council-goes-too-far-progressive-mayor-forcing-10m-police-cuts-days-after-chiefs-murder",
-   "source": "Fox News",
-   "time": "Dec 24, 1:30 PM ET",
-   "publishedAt": "2026-12-24T18:30:18.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/minneapolis-city-council.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "summary": "Police say 51 Russians, including three this month, associated with $13bn Rooppur nuclear project have died since 2017.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 6:17 AM ET",
+   "publishedAt": "2026-12-25T11:17:31.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_6483-1798193449.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
-   "summary": "Ro Khanna says it's time for \"America's next New Deal,\" pitching a $25 minimum wage, Medicare for All and a billionaire tax as he weighs a 2028 run.",
-   "url": "https://www.foxnews.com/politics/ro-khanna-pushes-americas-next-new-deal-25-minimum-wage-weighs-presidential-bid-report",
-   "source": "Fox News",
-   "time": "Dec 24, 12:55 PM ET",
-   "publishedAt": "2026-12-24T17:55:54.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ro-khanna-thomas-massie-war-powers-resolution.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+   "summary": "Tensions mount as authorities reinforce border security over possible return of ousted PM from India.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 5:48 AM ET",
+   "publishedAt": "2026-12-25T10:48:41.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Photo-1.1-1798182319.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -412,6 +433,17 @@
    "publishedAt": "2026-12-25T10:38:01.000Z",
    "image": "https://s.france24.com/media/display/404370cc-0046-11f2-b1fc-c96e65c7c051/w:1024/p:16x9/2026-12-24T231836Z-909499058-RC2LEPARKXQX-RTRMADP-3-CONGO-FLOODS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+   "summary": "A viral photo of Israeli border police officers with a slumped Palestinian woman renews scrutiny of abusive posts.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 5:37 AM ET",
+   "publishedAt": "2026-12-25T10:37:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2b90a30ca6-1798017187.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -449,17 +481,6 @@
   },
   {
    "cat": "world",
-   "headline": "Israeli army probe finds it killed its own soldier in Gaza",
-   "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 4:54 AM ET",
-   "publishedAt": "2026-12-25T09:54:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e316c2af02-1798189420.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Catherine Pollard to become first female UN secretary general, but only temporarily",
    "summary": "The UN names its first female Secretary-General — but only for two months.",
    "url": "https://www.npr.org/2026/12/25/nx-s1-6088789/catherine-pollard-to-become-first-woman-un-secretary-general-temporarily",
@@ -471,15 +492,14 @@
   },
   {
    "cat": "world",
-   "headline": "Five questions on ousted PM Sheikh Hasina's planned return to Bangladesh",
+   "headline": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
    "summary": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a…",
    "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
    "source": "France 24",
    "time": "Dec 25, 4:42 AM ET",
    "publishedAt": "2026-12-25T09:42:12.000Z",
    "image": "https://s.france24.com/media/display/0d01956c-0042-11f2-8e52-93f4f5b28d02/w:1024/p:16x9/AP26337197460786.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -492,28 +512,6 @@
    "image": "https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "The language of Jesus, on the lips of Syria’s children",
-   "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
-   "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 4:28 AM ET",
-   "publishedAt": "2026-12-25T09:28:42.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Aramaic-scripts-Jubaadin-museum-1797854047.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Syrians celebrate Christmas amid instability",
-   "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 4:00 AM ET",
-   "publishedAt": "2026-12-25T09:00:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-clean-1798189219.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -536,6 +534,17 @@
    "publishedAt": "2026-12-25T00:22:28.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Trump’s farm bill lets farmers borrow nearly twice as much, just as their debt heads for $607 billion",
+   "summary": "The cap on a direct USDA operating loan jumps to $750,000 from $400,000, while farm income is forecast to fall nearly 15% after inflation.",
+   "url": "https://fortune.com/2026/12/25/trump-farm-bill-loan-limits-farm-debt-beef-labels/",
+   "source": "Fortune",
+   "time": "Dec 25, 5:42 AM ET",
+   "publishedAt": "2026-12-25T10:42:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2283454911.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -590,17 +599,6 @@
    "time": "Dec 25, 3:46 AM ET",
    "publishedAt": "2026-12-25T08:46:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2222819201.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The elderly may prefer robots over humans for their healthcare, Intel’s robotics chief says, but only if those robots have faces they can relate to",
-   "summary": "\"In that [robot] form, the patients felt no shame in expressing their answers,\" John Healy says.",
-   "url": "https://fortune.com/2026/12/25/elderly-prefer-robots-healthcare-intel-robotics-chief-if-faces/",
-   "source": "Fortune",
-   "time": "Dec 25, 3:29 AM ET",
-   "publishedAt": "2026-12-25T08:29:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/John-Healy-2.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -671,35 +669,57 @@
   },
   {
    "cat": "viral",
-   "headline": "Studies Show Most Adults Can’t Pass A Basic English Pronunciation Test. Can You Make It All The Way Through?",
-   "summary": "Is it eh-pih-TOME or ih-PIT-uh-mee?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/arsheenkaur44/basic-english-language-pronunciation-quiz-1",
+   "headline": "Is Your English Secretly British, American, Or Pure Chaos? Answer These 15 Questions To Find Out!",
+   "summary": "Which side of the Atlantic does your English *really* belong to? 🇬🇧🇺🇸View Entire Post ›",
+   "url": "https://www.buzzfeed.com/akbardhaka/is-your-english-secretly-british-american-or-pure-chaos-answ",
    "source": "BuzzFeed",
-   "time": "Dec 25, 5:31 AM ET",
-   "publishedAt": "2026-12-25T10:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/30/05/thumb/OxsGNhCYV.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 25, 6:21 AM ET",
+   "publishedAt": "2026-12-25T11:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/21/thumb/ueuw_kbLl.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "38 Storage And Organization Products From Amazon Our Readers Loved In 2026",
-   "summary": "You'll never know how much you needed a dedicated battery storage case until you actually have one.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/luciapeters/storage-and-organization-products-from-amazon-our",
+   "headline": "Only SERIOUS Disney Nerds Will Get 5/5 On This Character Quiz",
+   "summary": "Spin two wheels, then name a Disney or Pixar character who fits both. The harder they are to think of, the more points you score.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/andyneuenschwander/only-serious-disney-nerds-will-ace-this-character-quiz",
    "source": "BuzzFeed",
-   "time": "Dec 25, 5:31 AM ET",
-   "publishedAt": "2026-12-25T10:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/16/thumb/1l86BRX1u.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 25, 6:15 AM ET",
+   "publishedAt": "2026-12-25T11:15:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/04/thumb/8GWVLKkd8.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "27 Winter Shoes From DSW With Some Real “Yeah, You’ll Want To Add Me To Cart Immediately” Vibes",
-   "summary": "If you manage to get through this post without adding at least one pair to your cart, well, then you're stronger than me.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/cierracowan/winter-shoes-from-dsw-with-some-real-yeah-youll-want-to",
+   "headline": "38 Products That Are So Great You Might Get Emotional While Telling Your Friends About Them",
+   "summary": "No, I'm not crying. There's just always a speck of dust in my eye every time I talk about my Carhartt beanie.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hbraga/great-products-tell-everyone-about-2026",
    "source": "BuzzFeed",
-   "time": "Dec 25, 5:01 AM ET",
-   "publishedAt": "2026-12-25T10:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/01/thumb/uXGjDWxys.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 25, 6:01 AM ET",
+   "publishedAt": "2026-12-25T11:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/03/thumb/VCzhBtFjx.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 25, 2026",
+   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
+   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-25-2026",
+   "source": "Mashable",
+   "time": "Dec 25, 5:55 AM ET",
+   "publishedAt": "2026-12-25T10:55:57.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/05WWEawQ3cLqgkCowCkHUPC/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "From A Comforting Candle To An Icy Frozen Pond, Your Inner Winter Symbol Says A LOTTTTTTTTTTT About Who You Are At Your Core",
+   "summary": "Answer 10 questions to uncover your cold-weather alter ego.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/nocturnalsavannah/which-winter-symbol-truly-embodies-your-spirit",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 5:51 AM ET",
+   "publishedAt": "2026-12-25T10:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/13/thumb/oL9bDvPa_.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -737,17 +757,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Artificial review: Andrew Garfield enters his villain era",
-   "summary": "Luca Guadagnino makes Sam Altman a cult leader in \"Artificial,\" starring Andrew Garfield. Review.",
-   "url": "https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman",
-   "source": "Mashable",
-   "time": "Dec 25, 5:00 AM ET",
-   "publishedAt": "2026-12-25T10:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/02ZJGo5fQSF5WXjtlJ7SmvJ/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "My Oil Tycoon codes (December 2026)",
    "summary": "Here are the latest My Oil Tycoon codes for December 2026, offering free Crates with random items and resources to help expand your oil empire.",
    "url": "https://www.dexerto.com/roblox/my-oil-tycoon-codes-3439254/",
@@ -756,17 +765,6 @@
    "publishedAt": "2026-12-25T09:44:26.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/25/Roblox-My-Oil-Tycoon-Codes.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If Comfort Is At The Top Of Your Priority List, You’ll Be Thanking Your Lucky Stars For Coming Across This Post",
-   "summary": "Wedgie-free undies, bedsheets that stay in place all night long...I've died and gone to heaven.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/amberusher/comfort-priority-list-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 4:01 AM ET",
-   "publishedAt": "2026-12-25T09:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/15/thumb/VmKP5_DTO.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -844,6 +842,17 @@
    "publishedAt": "2026-12-23T21:24:26.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/tiktok-live.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Harry Potter’ Premiere Adds Flashback to Voldemort Killing Harry’s Parents, Ron and Hermione’s Home Lives and More New Scenes",
+   "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. Wands at the ready! It’s time to head back to Hogwarts with HBO’s…",
+   "url": "https://variety.com/2026/tv/news/harry-potter-premiere-voldemort-flashback-hermione-parents-1236983042/",
+   "source": "Variety",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/dominic-mclaughlin.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -967,15 +976,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win",
-   "summary": "'Werwulf,' 'Mr. Irrelevant' and 'The Angry Birds Movie 3' are among the newcomers for the holiday frame.",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 24, 4:27 PM ET",
-   "publishedAt": "2026-12-24T21:27:35.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/MCDJUOP_SP010-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "These How the Grinch Stole Christmas Secrets Are Pure Whobilation",
+   "summary": "Minus the whole setting-the-Christmas-tree-on-fire thing, is the Grinch actually the hero the world needs right now? Whoville’s scroogiest citizen may have had his wires crossed due to a traumatic...",
+   "url": "https://www.eonline.com/news/1411387/these-how-the-grinch-stole-christmas-secrets-will-make-your-heart-grow-three-sizes?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20241122/cr_1200x1200-241222161505-Grinch_Jim_Carrey_heart_shutterstock_editorial_5878979c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1099,15 +1108,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "Meet the New 'Summer House' Season 11 Cast Members — And See Who's Single",
-   "summary": "The countdown is on for a new season of Summer House, and some fresh faces are ready to bring some serious fun. On Monday, December 21, Bravo confirmed Kyle Cooke, Lindsay Hubbard, Ciara Miller, Carl Radke, Jesse…",
-   "url": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
-   "source": "Us Weekly",
-   "time": "Dec 24, 8:00 PM ET",
-   "publishedAt": "2026-12-25T01:00:03.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/summer-house-season-11.jpg?crop=0px%2C613px%2C1200px%2C678px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+   "cat": "tech",
+   "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "summary": "This holiday season, give the gift of repairability.",
+   "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+   "source": "Ars Technica",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:28.000Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2246315763-1152x648.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1231,37 +1240,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
-   "cat": "tech",
-   "headline": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-   "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful…",
-   "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-   "source": "The Verge",
-   "time": "Dec 24, 8:00 AM ET",
-   "publishedAt": "2026-12-24T13:00:00.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/star-wars-ahsoka-season-2-first-look-stills-01_a627b860.jpeg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
-  },
-  {
    "cat": "sports",
-   "headline": "CFB analyst names 5 landing spots for Texas A&M transfer RB",
-   "summary": "CFB analyst Mark Pszonak named five potential landing spots for Texas A&M transfer RB Rueben Owens.",
-   "url": "https://sports.yahoo.com/college-football/articles/cfb-analyst-names-5-landing-103537498.html",
+   "headline": "'Sometimes you tend to take it on your ego': Irfan Pathan on Ishan Kishan's fighting 82 vs Sri Lanka",
+   "summary": "Former India all-rounder Irfan Pathan has praised Ishan Kishan for his fighting knock of 82 against Sri Lanka, saying the innings would give the wicketkeeper-batter immense satisfaction. Kishan played a crucial role in…",
+   "url": "https://sports.yahoo.com/cricket/articles/sometimes-tend-ego-irfan-pathan-111500381.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 5:35 AM ET",
-   "publishedAt": "2026-12-25T10:35:37.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8034e3dd493181ea44c2d42ff60d514fffdcb60f871ff5df93ff1bc4ad3337b6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F4779e8d1aa33b1e5f858bbd96f8b48d2.jpg",
+   "time": "Dec 25, 6:15 AM ET",
+   "publishedAt": "2026-12-25T11:15:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/26d23f193f79603ed39743c32228f9b2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Bah, humbug!' How Sirianni insulted Zach Ertz, rain-soaked Eagles fans",
-   "summary": "The Eagles failed franchise icon Zach Ertz and their diehard fans who sat through a rainy Christmas Eve",
-   "url": "https://sports.yahoo.com/nfl/articles/bah-humbug-sirianni-insulted-zach-103053507.html",
+   "headline": "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
+   "summary": "Here's how to tune into this week's Christmas Day game between the Bills and Broncos.",
+   "url": "https://sports.yahoo.com/nfl/article/buffalo-bills-vs-denver-broncos-how-to-watch-the-christmas-day-nfl-game-111500490.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 5:30 AM ET",
-   "publishedAt": "2026-12-25T10:30:53.000Z",
-   "image": "https://media.zenfs.com/en/delaware-online-the-news-journal/02d45daa454113692efcf2650d6089bf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "time": "Dec 25, 6:15 AM ET",
+   "publishedAt": "2026-12-25T11:15:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1a3c3cda8d8b29ba78fa0e09a9ff1b0d8910f245a31ad46a3b71cdddffc2aa6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F06d86c63-6939-41d1-a615-f93843a5b1e8",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1269,32 +1268,54 @@
    "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 5:30 AM ET",
-   "publishedAt": "2026-12-25T10:30:50.000Z",
+   "time": "Dec 25, 6:10 AM ET",
+   "publishedAt": "2026-12-25T11:10:36.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bengals’ biggest offseason mistakes haunting them during playoff bid",
-   "summary": "Some of the obvious Bengals mistakes are holding them back right now.",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-biggest-offseason-mistakes-haunting-103046003.html",
+   "headline": "‘Earn a good living and also have the time to celebrate, rest and enjoy the place they call home’: Zohran Mamdani reveals impact of Knicks $382 million title run",
+   "summary": "The New York Knicks gave their city its first NBA championship in 53 years this summer, and Mayor Zohran Mamdani was right in the middle of the celebration. Now, as 2026 comes to a close, his office is putting a price…",
+   "url": "https://sports.yahoo.com/nba/articles/earn-good-living-time-celebrate-111001304.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 5:30 AM ET",
-   "publishedAt": "2026-12-25T10:30:46.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/781b5f6100c3ce462d12c32764ec0565cbc411679bdcf6e09cdb319b462e7e17/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcincinnati_bengals_wire_usa_today_sports_articles_393%2Fa4e40b4b3d99cb03291ffc47cf5b187f.jpg",
+   "time": "Dec 25, 6:10 AM ET",
+   "publishedAt": "2026-12-25T11:10:01.000Z",
+   "image": "https://media.zenfs.com/en/the_comeback_288/91285bccf84089d9355da5f9e286ce36.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL teams to clinch playoff spot: Updated 2026 playoff bracket with Broncos, Bears able to clinch in Week 16",
-   "summary": "Here's a look at where the playoff picture stands entering this week.",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-teams-clinch-playoff-spot-103001162.html",
+   "headline": "'Mum cried a lot' - Piero Hincapie opens up on early sacrifices before Arsenal move",
+   "summary": "Piero Hincapie has reflected on the early sacrifices behind his rise from beach football in Ecuador to North London. Speaking at a dinner hosted by Arsenal, the defender recalled his family's reaction when the Gunners…",
+   "url": "https://sports.yahoo.com/soccer/articles/mum-cried-lot-piero-hincapie-110659618.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 5:30 AM ET",
-   "publishedAt": "2026-12-25T10:30:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/11f05e0681249f3d4fcfa6b8d4870f78",
+   "time": "Dec 25, 6:06 AM ET",
+   "publishedAt": "2026-12-25T11:06:59.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/c8617ba8b90d2edc081603dce9ed5b0e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "bet365 Bonus Code: Bet $10, Get $200 in Bonus Bets Win or Lose with Promo Code FOX365",
+   "summary": "Claim the bet365 Sportsbook promo code which give you $200 in bonus bets.",
+   "url": "https://www.foxsports.com/stories/betting/bet365-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 25, 6:05 AM ET",
+   "publishedAt": "2026-12-25T11:05:39.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/08/16x9bet365.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Kalshi promo code FOX55: Trade $25 get up to $55 on December 2026",
+   "summary": "Use Kalshi promo code FOX55 to get up to $55 in bonuses. Learn how Kalshi works, where it’s legal, and how prediction markets differ from sportsbooks.",
+   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:10.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/03/1fd964ae-artboard-1-3.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1327,7 +1348,8 @@
    "time": "Dec 25, 12:51 AM ET",
    "publishedAt": "2026-12-25T05:51:41.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1350,28 +1372,6 @@
    "publishedAt": "2026-12-25T01:10:37.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/13/c85074cc-7682-4c5c-b51c-d62abcf257fe/imagn-chuba-hubbard-panthers.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Knicks, Karl-Anthony Towns agree to four-year, $220 million contract extension: Grading the deal",
-   "summary": "Despite trade rumors amid a disappointing season, this long-term deal looks like a rededication to the Knicks core",
-   "url": "https://www.cbssports.com/nba/news/knicks-karl-anthony-towns-contract-extension/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 7:49 PM ET",
-   "publishedAt": "2026-12-25T00:49:23.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/24/3f6c5cde-b37d-4cdc-9f5a-3c31c06e4e8b/kat-getty-1.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Meet The Broncos’ Nostradamus Who Correctly Predicted The Result Of Their First 14 Games",
-   "summary": "Rami Kanafani has predicted all 14 of the Denver Broncos games correctly.",
-   "url": "https://www.foxsports.com/stories/nfl/denver-broncos-fan-predicted-every-game-this-season",
-   "source": "FOX Sports",
-   "time": "Dec 24, 7:09 PM ET",
-   "publishedAt": "2026-12-25T00:09:39.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/59b41fac-nfl-16x9-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,520",
-   "change": "+4.60%",
+   "value": "$50,254",
+   "change": "+4.26%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,618",
-   "change": "+3.15%",
+   "value": "$1,608",
+   "change": "+2.99%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "Camilla to miss traditional service at Sandringham due to flu",
+  "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
+  "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+  "Fox News Digital's News Quiz: December 25, 2026",
+  "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
   "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "Five questions on ousted PM Sheikh Hasina's planned return to Bangladesh",
   "Trump refuses to rule out military action against Cuba",
-  "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
-  "Judge rules ICE agents who arrested man at airport violated his rights",
-  "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
+  "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
-  "UK records its mildest Christmas Day morning on record",
-  "Cubans find little to celebrate this holiday season as hardships mount with sanctions and blockade",
-  "At least 115 people killed in DR Congo after days of flooding in Kinshasa",
-  "4 Stocks With Over 50% Upside to Buy Before 2027, According to Wall Street"
+  "Camilla misses traditional service at Sandringham due to flu",
+  "Top 5 coldest Christmas afternoons today as temperatures remain frigid",
+  "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+  "Forgotten Christmas dishes that deserve a seat at your holiday table"
  ]
 }
