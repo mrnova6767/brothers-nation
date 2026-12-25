@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T04:46:12.169Z",
+ "updated": "2026-12-25T05:40:14.993Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "California encourages Colorado River states to follow its lead",
+   "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
+   "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+   "source": "NPR",
+   "time": "Dec 25, 12:01 AM ET",
+   "publishedAt": "2026-12-25T05:01:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
+   "summary": "The Philadelphia Eagles fell 17-13 to the Houston Texans as Tanner McKee threw 119 yards with no touchdowns and Saquon Barkley's season ended on IR.",
+   "url": "https://www.foxnews.com/outkick-sports/texans-top-injury-depleted-eagles-cj-stroud-throws-two-touchdowns-christmas-eve",
+   "source": "Fox News",
+   "time": "Dec 24, 11:46 PM ET",
+   "publishedAt": "2026-12-25T04:46:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Jaylin-Smith-Houston-Texans.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Hundreds of flights cancelled as Christmas Eve storm batters the East Coast",
@@ -58,17 +80,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
-   "summary": "The investors reportedly relinquished stakes in two companies connected to World Liberty Financial as congressional Democrats prepare to examine the deal.",
-   "url": "https://www.foxnews.com/world/uae-investors-exit-trump-family-crypto-venture-congressional-scrutiny-looms",
-   "source": "Fox News",
-   "time": "Dec 24, 10:10 PM ET",
-   "publishedAt": "2026-12-25T03:10:26.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/931/523/donald-trump-wh-april-2026.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Cross-country storm disrupts holiday travel with snow, heavy rain",
    "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
    "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
@@ -76,8 +87,7 @@
    "time": "Dec 24, 9:22 PM ET",
    "publishedAt": "2026-12-25T02:22:00.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/19/30b22ecc-dcdf-4a85-b78e-c88d65a9fbf9/thumbnail/1200x630/75c97ffcccc889af16f8e02376b8a771/ap26349745623930.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -125,15 +135,15 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-   "summary": "How much attention did you pay to what happened in the world between January and March 2026?",
-   "url": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 8:25 PM ET",
-   "publishedAt": "2026-12-25T01:25:04.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5bfe/live/88fc3710-f94b-11f1-a177-cdd300155b36.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Judge orders ICE to restore detainee locations after immigrants 'disappeared' from online tracker",
+   "summary": "U.S. Immigration and Customs Enforcement will be forced to reveal where it is holding thousands of detainees who are subject to final deportation orders, a judge ruled Thursday.",
+   "url": "https://www.wesh.com/article/judge-order-ice-restore-locations-immigrants-disappeared-online-tracker/74792449",
+   "source": "WESH 2",
+   "time": "Dec 25, 12:11 AM ET",
+   "publishedAt": "2026-12-25T05:11:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/841fc898-5369-4c26-a050-3fd855493098.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -225,17 +235,6 @@
    "publishedAt": "2026-12-25T03:35:38.000Z",
    "image": "https://static-media.fox.com/fmcv3/prod/fts/80nzkdbvzrqvq3kc/35o0tv4rkefsr4py.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "summary": "OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry.",
-   "url": "https://www.wesh.com/article/altman-warn-ai-turning-point-stronger-federal-oversight/74792430",
-   "source": "WESH 2",
-   "time": "Dec 24, 10:32 PM ET",
-   "publishedAt": "2026-12-25T03:32:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/633ef635-7845-467a-be1f-06e05335cf88.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -346,8 +345,7 @@
    "time": "Dec 24, 7:56 PM ET",
    "publishedAt": "2026-12-25T00:56:06.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/08d9eabb-4474-441c-b80b-94bd3f45f6ca/thumbnail/1200x630/09aa89bee8a42f10079a0976209a23ba/cbsn-fusion-trump-says-hell-sign-bill-to-tighten-ai-chip-export-restrictions-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -406,6 +404,41 @@
   },
   {
    "cat": "world",
+   "headline": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+   "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 11:58 PM ET",
+   "publishedAt": "2026-12-25T04:58:44.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-11T170956Z_729483036_RC2SJ6AALKZU_RTRMADP_3_MUSK-AI-1798158636.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+   "summary": "Beijing's embassy warns of 'resolute countermeasures' as Trump says he will sign a bill curbing AI chip sales to China.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 11:52 PM ET",
+   "publishedAt": "2026-12-25T04:52:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2de4ba4d57-1798169786.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas Eve flooding hits California’s Bay Area",
+   "summary": "Exceptionally high tides flooded streets across California’s Bay Area on Christmas Eve, prompting coastal flood warnings",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 24, 11:23 PM ET",
+   "publishedAt": "2026-12-25T04:23:51.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798172618.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
    "summary": "Cuba denounces Trinidad's decision to downgrade ties, calling it 'total submission' to US policy.",
    "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
@@ -417,40 +450,6 @@
   },
   {
    "cat": "world",
-   "headline": "Trump welcomes Russia-Ukraine Christmas ceasefire",
-   "summary": "US President Donald Trump says he has spoken with Ukrainian President and Russian President Vladimir Putin.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-trump-russia-ukraineceasefire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 10:58 PM ET",
-   "publishedAt": "2026-12-25T03:58:01.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798171092.jpg?resize=1620%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
-   "summary": "At least 115 people have been killed by flash floods in DR Congo’s capital, Kinshasa.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/cars-swept-away-by-flash-floods-in-dr-congo-amid-deadly-torrential-rains?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 10:45 PM ET",
-   "publishedAt": "2026-12-25T03:45:37.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798170328.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Floods kill at least 115 in DR Congo’s capital, affecting 5,600 households",
-   "summary": "Poor drainage exacerbates risks in Kinshasa, where rapid urbanisation leaves residents vulnerable to flash flooding.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 10:31 PM ET",
-   "publishedAt": "2026-12-25T03:31:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2dc6cd2c458-1798162125.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -458,7 +457,8 @@
    "time": "Dec 24, 10:16 PM ET",
    "publishedAt": "2026-12-25T03:16:22.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -671,46 +671,46 @@
   },
   {
    "cat": "viral",
-   "headline": "32 Hardworking Products That Deserve A Permanent Spot In Your Home",
-   "summary": "You might even consider them part of the family now.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/melanie_aman/hardworking-products-that-deserve-a-permanent-spot-in",
+   "headline": "It's Time For Your Christmas Pub Quiz, And Don't Blame Me If You Fail",
+   "summary": "Ho Ho Hoh my god this quiz is so hard...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bendzialdowski/christmas-trivia-quiz",
    "source": "BuzzFeed",
-   "time": "Dec 24, 11:31 PM ET",
-   "publishedAt": "2026-12-25T04:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/17/thumb/swEU8Ukla.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "time": "Dec 25, 12:34 AM ET",
+   "publishedAt": "2026-12-25T05:34:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/13/thumb/u7FkSQ--V.jpg?crop=2490%3A1660%3B5%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "My Mother Died Hiding An Enormous Secret. Years Later, A DNA Test Exposed The Truth.",
-   "summary": "\"If everyone who loved me was telling me to stay silent — and the silence had already lasted 38 years — what exactly were we all protecting?\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/katiedelimon/ancestry-dna-test-mom-secret-silence-2",
+   "headline": "26 Little Stocking Stuffers Perfect For You, Yourself, And You",
+   "summary": "Sometimes you have to put on your own Santa hat and get yourself a satin-lined beanie.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/little-stocking-stuffers-you-an",
    "source": "BuzzFeed",
-   "time": "Dec 24, 11:31 PM ET",
-   "publishedAt": "2026-12-25T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/CvXXKizTf.jpg?crop=800:533;0,61&resize=1250:830",
+   "time": "Dec 25, 12:31 AM ET",
+   "publishedAt": "2026-12-25T05:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/szZ7lDuil.jpg?crop=2988:1992;6,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "We Know Which \"Off Campus\" Character Is Your Soulmate Based On How You Answer These Questions",
-   "summary": "One of these hotties is into you... Find out which one! 💋View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hiddenpotato138/which-off-campus-hottie-is-your-soulmate-answer-t",
+   "headline": "Mariah Carey Has Been Serving Unforgettable Holiday Looks For Over 30 Years, And These Outfits Prove It",
+   "summary": "She's the queen of being festive.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/michelelbird/mariah-carey-best-holiday-outfits",
    "source": "BuzzFeed",
-   "time": "Dec 24, 11:21 PM ET",
-   "publishedAt": "2026-12-25T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/00/thumb/CHWMQPReX.jpg?crop=1245%3A830%3B2%2C0",
+   "time": "Dec 25, 12:31 AM ET",
+   "publishedAt": "2026-12-25T05:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/23/thumb/oMV0_9yUM.jpg?crop=2999%3A1999%3B0%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "20 Out-Of-Touch Celeb Moments That Came Across As Super Privileged Or Entitled",
-   "summary": "\"When I bought my first property, going abroad, the easyJet, coffee, gym, Netflix lifestyle didn't exist. I used to walk to work with a sandwich...I don't want to belittle those people who can't do it. But there are…",
-   "url": "https://www.buzzfeed.com/kristenharris1/out-of-touch-celeb-privilege-quotes-fs2",
+   "headline": "36 Products That Honestly Deserve Way More Attention So Why Not Take A Peek",
+   "summary": "This \"glow cushion\" skin tint and these vintage-style pillow covers might be your new favorite purchases.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/products-deserve-attention",
    "source": "BuzzFeed",
-   "time": "Dec 24, 11:16 PM ET",
-   "publishedAt": "2026-12-25T04:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-06/26/19/enhanced/2384d62e075d/original-832-1719430197-2.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 25, 12:01 AM ET",
+   "publishedAt": "2026-12-25T05:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/02/thumb/8OufVT2Pv.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -979,6 +979,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
+   "summary": "Brown said she turned to God after years of \"snorting my personality\" to escape past trauma.",
+   "url": "https://pagesix.com/2026/12/25/celebrity-news/cherry-pie-star-bobbie-jean-brown-says-people-were-repulsed-after-she-traded-hollywood-excess-for-jesus/",
+   "source": "Page Six",
+   "time": "Dec 25, 12:09 AM ET",
+   "publishedAt": "2026-12-25T05:09:29.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hollywood-star-max-gc-153034532.jpg?w%3D675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "How to watch the new ‘Harry Potter’ series premiere for free: Release time, cast",
    "summary": "\"The Boy Who Lived\" lives again.",
    "url": "https://pagesix.com/2026/12/24/entertainment/how-to-watch-the-new-harry-potter-series-premiere-for-free/",
@@ -1008,17 +1019,6 @@
    "time": "Dec 24, 10:06 PM ET",
    "publishedAt": "2026-12-25T03:06:43.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fkhloekardashian_1798164111_4059616646428958565_208560325-copy.jpg?w%3D768",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "How Dakota Johnson and MGK are set to celebrate their first holiday as a couple",
-   "summary": "The rocker is reportedly planning to include his actress girlfriend in a longstanding family Christmas tradition.",
-   "url": "https://pagesix.com/2026/12/24/celebrity-news/how-dakota-johnson-and-mgk-are-set-to-celebrate-their-first-holiday-as-a-couple/",
-   "source": "Page Six",
-   "time": "Dec 24, 9:24 PM ET",
-   "publishedAt": "2026-12-25T02:24:17.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FBGUS_3732754_001.jpg?w%3D687",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1100,14 +1100,14 @@
   },
   {
    "cat": "celebs",
-   "headline": "What Kourtney Kardashian, Travis Barker Got Alabama Barker for B-Day",
-   "summary": "Alabama Barker's 21st birthday is no small thing. That's why her dad Travis Barker and stepmom Kourtney Kardashian went all out to celebrate the special milestone, surprising the influencer with...",
-   "url": "https://www.eonline.com/news/1439081/kourtney-kardashian-travis-barkers-21st-birthday-gifts-to-alabama-barker?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 5:44 PM ET",
-   "publishedAt": "2026-12-24T22:44:22.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261221/323d4cd3-fc9a-48a9-86e3-2f40f0889a26_1797861540.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "headline": "Police Address NHL Star's Death, Brittany Mahomes' Holiday Pics, Us Top Stories",
+   "summary": "Get a rundown of Us‘ top stories making headlines in celebrity news, sports and entertainment on December 24, 2026. Here are the key takeaways: • Finnish authorities confirmed that the cause of death of late NHL goalie…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/police-address-antti-niemis-death-and-more-top-us-stories/",
+   "source": "Us Weekly",
+   "time": "Dec 24, 6:00 PM ET",
+   "publishedAt": "2026-12-24T23:00:19.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Police-Address-Antti-Niemis-Death-Brittany-Mahomes-Holiday-Pics-and-More-Top-Us-Stories.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1243,35 +1243,24 @@
   },
   {
    "cat": "sports",
-   "headline": "Jerry Jones defends his willingness to pay coaches, while also floating a performance-based system",
-   "summary": "The fact that Cowboys owner and G.M.",
-   "url": "https://sports.yahoo.com/nfl/articles/jerry-jones-defends-willingness-pay-043801250.html",
+   "headline": "Time off, training or a BBQ? How sports coaches spend Christmas",
+   "summary": "The bosses of the Saints, the Cobblers and Steelbacks talk about how they spend the festive period.",
+   "url": "https://sports.yahoo.com/college-sports/articles/time-off-training-bbq-sports-053244684.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 11:38 PM ET",
-   "publishedAt": "2026-12-25T04:38:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2391b00ce96b4f1fe7ec356df8b02e96a88c80ccffee3b3db3bc568671137875/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F7ba06e70950b3ed08a080a5d1b905319.jpg",
+   "time": "Dec 25, 12:32 AM ET",
+   "publishedAt": "2026-12-25T05:32:44.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/53ebe9fc7e91b283436a522c65805192.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Marvin Harrison Jr. returns to Philly to break Eagles' hearts",
-   "summary": "Philadelphia native Marvin Harrison Jr. returned home and caught the game-winning touchdown in Houston's 17-13 victory over the Eagles",
-   "url": "https://sports.yahoo.com/nfl/articles/marvin-harrison-jr-returns-philly-043451854.html",
+   "headline": "Texans report card: Grading Houston's win over the Philadelphia Eagles on Christmas Eve",
+   "summary": "The Houston Texans snapped a three-game losing streak by beating the Philadelphia Eagles on the road on Christmas Eve. How the team graded out.",
+   "url": "https://sports.yahoo.com/nfl/articles/texans-report-card-grading-houstons-053131073.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 11:34 PM ET",
-   "publishedAt": "2026-12-25T04:34:51.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d6a0fcc94c98d166ec99c2e8d461399da22f0f0daee515ab5816798a4eb666f3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fphiladelphia_eagles_wire_usa_today_sports_articles_352%2Ffea9846b077cd6d539671e6f57e8c89e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Thursday Night Football: Texans score late to beat Eagles 17-13",
-   "summary": "C.J. Stroud threw a 29-yard touchdown to Marvin Harrison Jr. with 46 seconds left.",
-   "url": "https://sports.yahoo.com/nfl/articles/thursday-night-football-texans-score-043435016.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 24, 11:34 PM ET",
-   "publishedAt": "2026-12-25T04:34:35.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/500b8c8ed38f7221f13ae670188bc8e484182e663ffd1600cad27d6b9aba6d2f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fd2badd1f12c8679a8c04bb4b0f842620.jpg",
+   "time": "Dec 25, 12:31 AM ET",
+   "publishedAt": "2026-12-25T05:31:31.000Z",
+   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/da7882d07d1a9e9ab32be867ec2d5c2a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1280,20 +1269,31 @@
    "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 11:30 PM ET",
-   "publishedAt": "2026-12-25T04:30:47.000Z",
+   "time": "Dec 25, 12:31 AM ET",
+   "publishedAt": "2026-12-25T05:31:02.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Instant analysis of Eagles' heartbreaking 17-13 loss to Texans",
-   "summary": "Instant analysis of the Eagles' 17-13 loss to the Texans after Philadelphia surrendered another fourth-quarter lead on Christmas Eve",
-   "url": "https://sports.yahoo.com/nfl/articles/instant-analysis-eagles-heartbreaking-17-043030598.html",
+   "headline": "What time are the NFL games today? Full TV schedule, channels, live streams for Christmas Day tripleheader",
+   "summary": "Here's your guide to the 2026 NFL Christmas slate, including TV schedule, streaming and more.",
+   "url": "https://sports.yahoo.com/nfl/articles/time-nfl-games-today-full-053001782.html",
    "source": "Yahoo Sports",
-   "time": "Dec 24, 11:30 PM ET",
-   "publishedAt": "2026-12-25T04:30:30.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5b147b47e6211c38bc56c09a6147bbc9ed35a14eab4930218a763cf754e5e648/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fphiladelphia_eagles_wire_usa_today_sports_articles_352%2Ff6723eb6f35ac6df5c430b06c662650b.jpg",
+   "time": "Dec 25, 12:30 AM ET",
+   "publishedAt": "2026-12-25T05:30:01.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/24d9b44ae3ee13ff5d4eb607e74f086a",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Celtics lose player for Christmas game vs. Heat after procedure",
+   "summary": "The Boston Celtics will be down a body for their Christmas Day showdown against the Miami Heat , though the injury isn’t one that will keep anyone up at night. Celtics center Amari Williams has been ruled out of…",
+   "url": "https://sports.yahoo.com/nba/articles/celtics-lose-player-christmas-game-052735717.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 12:27 AM ET",
+   "publishedAt": "2026-12-25T05:27:35.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/2810b111a9e67723333c83416c681848.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,539.10",
+   "value": "50,539.15",
    "change": "+0.86%",
    "dir": "up",
    "note": "Dec 24"
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,325",
-   "change": "+4.61%",
+   "value": "$49,709",
+   "change": "+4.89%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,565",
-   "change": "+2.22%",
+   "value": "$1,574",
+   "change": "+2.37%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
+  "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+  "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
   "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
   "Judge rules ICE agents who arrested man at airport violated his rights",
   "Arrest made after shooting leaves juvenile in critical condition, Orlando police say",
-  "Trump welcomes Russia-Ukraine Christmas ceasefire",
   "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
-  "Cross-country storm disrupts holiday travel with snow, heavy rain",
+  "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
   "Urgent Christmas Eve spacewalk begins space station repair",
-  "Trump says he'll sign bill to tighten AI chip export restrictions",
+  "California encourages Colorado River states to follow its lead",
   "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
   "Epstein survivor calls DOJ exposure of victims' information a 'secondary crime'",
-  "Cars swept away by flash floods in DR Congo amid deadly torrential rains",
   "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says"
  ]
 }
