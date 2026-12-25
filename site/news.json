@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-25T07:47:57.498Z",
+ "updated": "2026-12-25T08:40:29.028Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "BBC Sport's big cricket quiz of the year",
+   "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+   "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 3:25 AM ET",
+   "publishedAt": "2026-12-25T08:25:35.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c4d4/live/dffea820-fe16-11f1-946f-6352b676968a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Royal Family to attend traditional service at Sandringham",
+   "summary": "The royals will greet crowds as they gather to attend the annual service at the Norfolk estate.",
+   "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 2:49 AM ET",
+   "publishedAt": "2026-12-25T07:49:35.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e766/live/7429c120-ffab-11f1-942a-a1fbc94268d0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Clint Eastwood's son breaks silence following legendary actor's death",
@@ -88,7 +110,8 @@
    "time": "Dec 24, 11:04 PM ET",
    "publishedAt": "2026-12-25T04:04:51.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dj-diesel-shaquille-oneal-performs-atlanta-scaled.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -111,29 +134,6 @@
    "publishedAt": "2026-12-25T03:21:59.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/Thumb-q8jvlw.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "A huge dinner, secret Santa and... penguins: How I'm spending Christmas in Antarctica",
-   "summary": "Milly Dunne, 28, is spending Christmas on the Rothera Research Station in Antarctica.",
-   "url": "https://www.bbc.co.uk/news/articles/cr3wg7yq36x7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 9:05 PM ET",
-   "publishedAt": "2026-12-25T02:05:23.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1887/live/154308b0-f984-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
-   "summary": "Emma Heming Willis is calling for a national dementia registry modeled on those for other diseases, saying her husband Bruce Willis’ battle with frontotemporal dementia (FTD) has underscored the need for a federal…",
-   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
-   "source": "NBC News",
-   "time": "Dec 24, 9:00 PM ET",
-   "publishedAt": "2026-12-25T02:00:00.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-08/250830-bruce-willis-emma-heming-mn-1700-5d358a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -222,8 +222,7 @@
    "time": "Dec 24, 10:48 PM ET",
    "publishedAt": "2026-12-25T03:48:23.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/9e2d1d78-slot0-3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -405,6 +404,40 @@
   },
   {
    "cat": "world",
+   "headline": "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
+   "summary": "China on Friday urged the US to cease all threats of force against Cuba and said it would \"firmly support\" the island in safeguarding its national sovereignty. The comments came after US President Donald Trump said he…",
+   "url": "https://www.france24.com/en/americas/20261225-china-urges-us-to-cease-threats-of-force-against-cuba-as-trump-weighs-military-action",
+   "source": "France 24",
+   "time": "Dec 25, 3:22 AM ET",
+   "publishedAt": "2026-12-25T08:22:34.000Z",
+   "image": "https://s.france24.com/media/display/dcb6fd36-003a-11f2-950a-dda51d11c6f2/w:1024/p:16x9/AFP-20260825-C6GT3LG-v1-HighRes-CubaDailyLife.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Christmas is becoming a luxury for too many Africans",
+   "summary": "Despite economic growth, African families are struggling to put food on the table and reunite with loved ones.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/25/christmas-is-becoming-a-luxury-for-too-many-africans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 3:06 AM ET",
+   "publishedAt": "2026-12-25T08:06:18.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2cdc03d3ce6-1798102019.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Japan boosts five-year spending on US troops to record $10.25bn",
+   "summary": "Tokyo commits to hosting US troops amid rising regional tensions, raising its contribution by 51 percent.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 2:47 AM ET",
+   "publishedAt": "2026-12-25T07:47:58.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-01-10T230809Z_967780653_RC2BD4AB012J_RTRMADP_3_JAPAN-DEFENCE-WOMEN-1798179193.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
    "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
    "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
@@ -427,30 +460,7 @@
   },
   {
    "cat": "world",
-   "headline": "Peru landslide death toll climbs to 64 as rescue operations continue",
-   "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 1:55 AM ET",
-   "publishedAt": "2026-12-25T06:55:02.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-   "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 1:47 AM ET",
-   "publishedAt": "2026-12-25T06:47:54.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c3f66a804-1795964774.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
+   "headline": "Ukraine war live: four wounded in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
    "summary": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in…",
    "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
    "source": "France 24",
@@ -527,17 +537,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Trump says weighing whether Cuba military action necessary",
-   "summary": "US President Donald Trump said Thursday he would decide in the \"next couple of weeks\" whether launching military operations against Cuba was necessary, dampening expectations of a year-end intervention.",
-   "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
-   "source": "France 24",
-   "time": "Dec 24, 4:29 PM ET",
-   "publishedAt": "2026-12-24T21:29:40.000Z",
-   "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
    "cat": "money",
    "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
    "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
@@ -601,7 +600,8 @@
    "time": "Dec 24, 4:03 PM ET",
    "publishedAt": "2026-12-24T21:03:00.000Z",
    "image": "https://images.mktw.net/im-29429589",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -671,47 +671,69 @@
   },
   {
    "cat": "viral",
-   "headline": "Reviewers In Their 30s And 40s Are Very, *Very* Fond Of These 27 Products",
-   "summary": "Auntie is in fact *too* old to still be dealing with uncomfortable shoes, neck pain, and grown-out roots.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/amberusher/reviewers-30s-40s-love-these-products-december-2026-an",
+   "headline": "51 Things That Are So Good, You’ll Wanna Use Them Until They Turn Into Dust",
+   "summary": "Adding a tongue scraper to your hygiene routine is truly groundbreaking. Trust me.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/things-so-good-use-til-turn-dust-december-2026-an",
    "source": "BuzzFeed",
-   "time": "Dec 25, 2:01 AM ET",
-   "publishedAt": "2026-12-25T07:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/16/thumb/rpUtCVGPF.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "time": "Dec 25, 3:01 AM ET",
+   "publishedAt": "2026-12-25T08:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/23/16/thumb/2S5ildoMz.jpg?crop=2988:1992;6,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "We’ve Got The Best Of Both Worlds – 20 Beauty Products That Combine Skincare *And* Makeup",
-   "summary": "Chill it out, take it slow, then your rock out the show. The show in question: your skincare/makeup routine.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/samanthawieder/skincare-and-makeup-december-2026-an",
+   "headline": "Take A Break From The Wrapping Paper And Solve These 5 Puzzles In 43 Moves",
+   "summary": "Gridlock Shuffle #43 · Dec 25, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-25-2026",
    "source": "BuzzFeed",
-   "time": "Dec 25, 1:01 AM ET",
-   "publishedAt": "2026-12-25T06:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/01/21/thumb/ewQqxY0I9.jpg?crop=2999:1999;0,0&resize=1250:830",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/14/thumb/0uebv9Q4C.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "I'll Eat My Stocking If You Get 100% On This Christmas Pub Quiz",
-   "summary": "Ho Ho Hoh my god this quiz is so hard...View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bendzialdowski/christmas-trivia-quiz",
+   "headline": "If You Can Sort These 16 Famous Characters, You're Officially The Christmas Day Trivia Champion",
+   "summary": "Think your family has the best pop culture knowledge? There's only one way to settle it.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/syd_mills/fandom-4x4-daily-vol-120",
    "source": "BuzzFeed",
-   "time": "Dec 25, 12:34 AM ET",
-   "publishedAt": "2026-12-25T05:34:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/13/thumb/dblndEZWj.jpg?crop=2490%3A1660%3B5%2C0",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/21/thumb/pVS40lPn3d.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "26 Little Stocking Stuffers Perfect For You, Yourself, And You",
-   "summary": "Sometimes you have to put on your own Santa hat and get yourself a satin-lined beanie.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/little-stocking-stuffers-you-an",
+   "headline": "Santa Is HOPING You Can Crush This Word Game Challenge — Are You About To Let The Jolly Man Down?",
+   "summary": "How many words can you make from F, G, I, P, S, and T?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-december-25-2026",
    "source": "BuzzFeed",
-   "time": "Dec 25, 12:31 AM ET",
-   "publishedAt": "2026-12-25T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/szZ7lDuil.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/15/thumb/d0h-uhsmU.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Pick up Windows 11 Pro for $9.97 while you can",
+   "summary": "Get a lifetime Microsoft Windows 11 Pro license for one compatible PC for $9.97 through Jan. 3.",
+   "url": "https://mashable.com/tech/dec-25-microsoft-windows-11-pro-deal",
+   "source": "Mashable",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/043GQhuGcSTgKofA946GR8m/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Lean into the New Year with this $49.97 five-tool AI bundle for work tasks and after-hours projects",
+   "summary": "Get the Lifetime AI Software Stack Bundle for $49.97 through Jan. 3, with five tools for AI chat, dictation, prompts, and media creation.",
+   "url": "https://mashable.com/life/dec-25-the-lifetime-ai-software-stack-bundle",
+   "source": "Mashable",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03Fo8zQCM3Zjcic1DRixePD/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -733,28 +755,6 @@
    "time": "Dec 24, 10:00 PM ET",
    "publishedAt": "2026-12-25T03:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/02EEG8dhL61cp0qae4He1FW/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Wordle today: Answer, hints for December 25, 2026",
-   "summary": "Here's the answer for \"Wordle\" #2015 on December 25 as well as a few hints, tips, and clues to help you solve it yourself.",
-   "url": "https://mashable.com/entertainment/wordle-today-answer-december-25-2026",
-   "source": "Mashable",
-   "time": "Dec 24, 10:00 PM ET",
-   "publishedAt": "2026-12-25T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01Zup4jFx4aVoSC6wPGrsDa/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Hurdle hints and answers for December 25, 2026",
-   "summary": "Hints and answers to today's Hurdle all in one place.",
-   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-25-2026",
-   "source": "Mashable",
-   "time": "Dec 24, 10:00 PM ET",
-   "publishedAt": "2026-12-25T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00oViFw7C7MyJHGvAVE2G9Z/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -881,7 +881,7 @@
   {
    "cat": "movies",
    "headline": "Please Stop Messing With ‘Fairytale of New York’",
-   "summary": "Most holiday covers are chill, but it’s time to go Scrooge on this trend.",
+   "summary": "Most holiday covers are chill, but it’s time to go Scrooge on this recent trend.",
    "url": "https://www.hollywoodreporter.com/music/music-news/fairytale-of-new-york-best-christmas-holiday-song-pogues-1236783842/",
    "source": "The Hollywood Reporter",
    "time": "Dec 24, 8:16 PM ET",
@@ -976,6 +976,28 @@
    "publishedAt": "2026-12-24T20:15:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-alastair-stout-dominic-mclaughlin-Christmas.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Santa's Elf In 'Home Alone' 'Memba Her?!",
+   "summary": "Actress Sandra Macat was in her late 20s when she played Santa's Elf in the 1990 Christmas classic \"Home Alone.\" Sandra hit the big screen with Macaulay Culkin, Joe Pesci, Daniel Stern and Catherine O'Hara. Guess what…",
+   "url": "https://www.tmz.com/2026/12/25/sandra-macat-as-santas-elf-in-home-alone/",
+   "source": "TMZ",
+   "time": "Dec 25, 3:01 AM ET",
+   "publishedAt": "2026-12-25T08:01:29.000Z",
+   "image": "https://imagez.tmz.com/image/d6/16by9/2026/12/08/d62eb72412c14d7cbec4749b8cb42b29_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Bah, Humbug! The Worst Christmas Movies of All-Time",
+   "summary": "From ho-ho-ho to no-no-no. We here at E! News love the holidays. The time spent with family. The seasonal beverages. The twinkling lights. The food. And, of course, the movies. There's nothing we...",
+   "url": "https://www.eonline.com/news/1098604/bah-humbug-the-worst-christmas-movies-of-all-time?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20211120/rs_1200x1200-211220035925-1200-Last-Christmas-Henry-Golding-Emilia-Clark-2-movies-122021.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1086,28 +1108,6 @@
    "publishedAt": "2026-12-25T00:43:48.000Z",
    "image": "https://imagez.tmz.com/image/d9/16by9/2026/12/24/d9e85ccf433446c4861f47aa31ba1b45_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lizzo Unveils Before-and-After Photos of Hair Transplant",
-   "summary": "Lizzo doesn't mind sharing the truth about her hair transplant. The \"Turth Hurts\" singer got candid about her struggles with traction alopecia—a form of hair loss caused by prolonged tension on...",
-   "url": "https://www.eonline.com/news/1439083/lizzo-unveils-before-after-hair-transplant-photos-see-results?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 7:24 PM ET",
-   "publishedAt": "2026-12-25T00:24:42.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/00a67996-7e50-4aa2-9418-43fd406fdf18_1798155781.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Jake Paul Addresses Boxing Future After Shocking Knockout Loss to Cedric Doumbe",
-   "summary": "Jake Paul is seemingly downplaying a pledge to retire from boxing following a knockout loss in his Christmas Eve fight against Cédric Doumbé. The YouTuber, 29, was put on the spot in a post-match interview with Doumbé…",
-   "url": "https://www.usmagazine.com/sports/news/jake-paul-addresses-retirement-pledge-after-boxing-knockout/",
-   "source": "Us Weekly",
-   "time": "Dec 24, 7:11 PM ET",
-   "publishedAt": "2026-12-25T00:11:56.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2310577504-Jake-Paul-Addresses-Retirement-Pledge-After-Knockout-Boxing-Loss-e1798156485870.jpg?crop=244px%2C0px%2C1557px%2C881px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1243,13 +1243,13 @@
   },
   {
    "cat": "sports",
-   "headline": "Arshdeep Singh breaks Tim Southee's record, leaves Shaheen Afridi way behind",
-   "summary": "Arshdeep Singh picked up two wickets in the third over of Sri Lanka's innings, removing captain Kusal Mendis and Sineth Jayawardena. The double strike took his tally to 67 wickets in the first six overs of T20Is…",
-   "url": "https://sports.yahoo.com/cricket/articles/arshdeep-singh-breaks-tim-southees-074200062.html",
+   "headline": "Jack Draper pulls out of Australian Open in fresh injury comeback plan",
+   "summary": "The 25-year-old is not ready to ramp up the intensity in his comeback for the sport’s first grand slam in Melbourne, with a gentler approach in Europe preferred",
+   "url": "https://sports.yahoo.com/tennis/articles/jack-draper-pulls-australian-open-083227083.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 2:42 AM ET",
-   "publishedAt": "2026-12-25T07:42:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/4b92c2e25a46a5fe298f13e707d884f8.jpg",
+   "time": "Dec 25, 3:32 AM ET",
+   "publishedAt": "2026-12-25T08:32:27.000Z",
+   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/c186da6eb88e56316a9af2f8586ef48a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1258,43 +1258,54 @@
    "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 2:40 AM ET",
-   "publishedAt": "2026-12-25T07:40:40.000Z",
+   "time": "Dec 25, 3:30 AM ET",
+   "publishedAt": "2026-12-25T08:30:50.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "‘Have You Not Heard? Al Michaels Makes the Graphics Now’ — NFL Fans Get Their Jokes off on Prime Video After Bizarre ‘Glitch’ During Texans-Eagles",
-   "summary": "ESPN “SportsCenter” anchor Randy Scott spotted a big problem with a Prime Video graphic on Thursday night, when the Texans-Eagles broadcast put up a list of NFC teams and their chances at the No. 1 seed.",
-   "url": "https://sports.yahoo.com/nfl/articles/not-heard-al-michaels-makes-073511979.html",
+   "headline": "Falcons’ Kevin Stefanski keeps it blunt on preparing for Buccaneers amid Bucky Irving drama",
+   "summary": "The Atlanta Falcons are preparing for another divisional battle against the Tampa Bay Buccaneers, but uncertainty surrounding Bucky Irving has added another storyline to the matchup. Tampa Bay’s running back situation…",
+   "url": "https://sports.yahoo.com/nfl/articles/falcons-kevin-stefanski-keeps-blunt-082545033.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 2:35 AM ET",
-   "publishedAt": "2026-12-25T07:35:11.000Z",
-   "image": "https://media.zenfs.com/en/pro_football_network_512/7568a4a29043ed597113835e65e7f45a.jpg",
+   "time": "Dec 25, 3:25 AM ET",
+   "publishedAt": "2026-12-25T08:25:45.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/528ca664e81635f5f4fd2b2206734950.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Three receptions for Dallas Goedert in return to action",
-   "summary": "Dallas Goedert posted a 3-39-0 line in his return from a shoulder injury in Week 16 against Houston.",
-   "url": "https://sports.yahoo.com/nfl/articles/three-receptions-dallas-goedert-return-073240263.html",
+   "headline": "SA vs ENG Boxing Day Test predicted playing XI at Centurion: Jamie Smith back in frame as Asa Tribe falls ill",
+   "summary": "South Africa vs England Boxing Day Test predicted XI at Centurion: Asa Tribe misses training with illness as Jamie Smith returns to the fold. Full update.",
+   "url": "https://sports.yahoo.com/cricket/articles/sa-vs-eng-boxing-day-082352290.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 2:32 AM ET",
-   "publishedAt": "2026-12-25T07:32:40.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b28bc6f9a1aa9dbbf8fc103b412ac73b558a556c137ad015e9f5a0733ea1d30e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F65a3b972017a17728c5a33b6e4946952.jpg",
+   "time": "Dec 25, 3:23 AM ET",
+   "publishedAt": "2026-12-25T08:23:52.000Z",
+   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/77d2ab8514a10164b4b5f0071543809e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "DeMeco Ryans gets special win as Texans beat Eagles for first time in franchise history",
-   "summary": "Ryans spent six seasons with Houston and four with Philadelphia as a player. Thursday was their first meeting since he became Texans coach.",
-   "url": "https://sports.yahoo.com/nfl/articles/demeco-ryans-gets-special-win-073048772.html",
+   "headline": "Real Madrid rule out youngster’s January return despite Serie A loan uncertainty – report",
+   "summary": "According to AS, Real Madrid have no intention of bringing Franco Mastantuono back from Fiorentina during the January transfer window, despite growing uncertainty surrounding the Argentine’s loan sp...",
+   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-rule-youngster-january-082200216.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 2:30 AM ET",
-   "publishedAt": "2026-12-25T07:30:48.000Z",
-   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/7c126bfe9568f1d83f63a219fa040f5f.jpg",
+   "time": "Dec 25, 3:22 AM ET",
+   "publishedAt": "2026-12-25T08:22:00.000Z",
+   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/ad231a74ef48cf5d1e1df2b76dcd228d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX70: Deposit $10, Earn Up to $70",
+   "summary": "Use Polymarket promo code FOX70 to deposit $10 and earn up to $70: $10 per day for seven days when you meet the daily trading requirement. New users only. 18+.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 25, 3:00 AM ET",
+   "publishedAt": "2026-12-25T08:00:48.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1361,17 +1372,6 @@
    "publishedAt": "2026-12-25T00:09:39.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/59b41fac-nfl-16x9-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Texans vs. Eagles",
-   "summary": "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Texans vs. Eagles.",
-   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-claim-55-bonus-when-trading-texans-vs-eagles",
-   "source": "FOX Sports",
-   "time": "Dec 24, 6:30 PM ET",
-   "publishedAt": "2026-12-24T23:30:24.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/tmckee-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,539.15",
+   "value": "50,539.10",
    "change": "+0.86%",
    "dir": "up",
    "note": "Dec 24"
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,567",
-   "change": "+3.75%",
+   "value": "$49,831",
+   "change": "+3.58%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,569",
-   "change": "+1.21%",
+   "value": "$1,584",
+   "change": "+1.04%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "Peru landslide death toll climbs to 64 as rescue operations continue",
+  "China urges US to 'cease threats of force' against Cuba as Trump weighs military action",
   "Cross-country storm disrupts holiday travel with snow, heavy rain",
   "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
   "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
   "Judge rules ICE agents who arrested man at airport violated his rights",
-  "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
-  "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
+  "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
-  "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
-  "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
-  "Life After Lou’s music and art show pays tribute to Uncle Lou’s DIY legacy",
-  "Clint Eastwood's son breaks silence following legendary actor's death"
+  "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+  "BBC Sport's big cricket quiz of the year",
+  "Christmas is becoming a luxury for too many Africans",
+  "Royal Family to attend traditional service at Sandringham",
+  "Japan boosts five-year spending on US troops to record $10.25bn"
  ]
 }
