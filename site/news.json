@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:30:34.520Z",
+ "updated": "2026-12-25T07:47:57.498Z",
  "items": [
   {
    "cat": "breaking",
@@ -132,7 +132,8 @@
    "time": "Dec 24, 9:00 PM ET",
    "publishedAt": "2026-12-25T02:00:00.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2025-08/250830-bruce-willis-emma-heming-mn-1700-5d358a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -404,6 +405,51 @@
   },
   {
    "cat": "world",
+   "headline": "Russia launches blitz on Ukraine before ceasefire, insists it is winning",
+   "summary": "Russia launches major air attacks on Ukraine before planned Christmas ceasefire, targeting Kyiv and other cities.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 2:26 AM ET",
+   "publishedAt": "2026-12-25T07:26:31.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T194514Z_1803686259_RC2GEPAJN6B0_RTRMADP_3_UKRAINE-CRISIS-CEASEFIRE-1798176605.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+   "summary": "Richarlison, who had six months remaining on his Tottenham contract, was the club's top scorer last season.",
+   "url": "https://www.aljazeera.com/sports/2026/12/25/richarlison-trabzonspor-turkiye-mo-salah-tottenham-hotspur-transfer?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 2:11 AM ET",
+   "publishedAt": "2026-12-25T07:11:28.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2288573881-1798180706_cd9642-1798181203.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Peru landslide death toll climbs to 64 as rescue operations continue",
+   "summary": "The landslide is the second in as many weeks to strike the country, following heavy rains linked to El Nino phenomenon.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 1:55 AM ET",
+   "publishedAt": "2026-12-25T06:55:02.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2e0b82-1798179714.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
+   "summary": "Nvidia chips have found their way into Iran despite a US ban on semiconductor sales to Tehran, the NY Times reports.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/did-iran-use-smuggled-nvidia-chips-on-its-drones-to-target-us-bases?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 1:47 AM ET",
+   "publishedAt": "2026-12-25T06:47:54.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0c3f66a804-1795964774.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce",
    "summary": "Russia rejected a call from Ukraine to extend their Christmas ceasefire, due to end on Friday, as both sides accused each other of violations. In Ukraine’s southern Zaporizhzhia region, four people were wounded in…",
    "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce",
@@ -427,29 +473,6 @@
   },
   {
    "cat": "world",
-   "headline": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-   "summary": "YouTuber-turned-boxer Paul was knocked out by Doumbe in another brutal defeat on his return to the ring after a year.",
-   "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 12:55 AM ET",
-   "publishedAt": "2026-12-25T05:55:39.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-24T224143Z_1804876241_UP1EMCO1R1H8L_RTRMADP_3_BOXING-HEAVYWEIGHT-PAUL-DOUMBE-1798176994.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "A Ukrainian soldier prays for peace on Christmas",
-   "summary": "A 37-year-old Ukrainian soldier with the callsign \"Loki\" says his greatest Christmas wish is for the war to end.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 12:47 AM ET",
-   "publishedAt": "2026-12-25T05:47:58.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798177671.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "In pictures: Santa Claus pops up in unexpected places around the world this Christmas",
    "summary": "Santa Claus has been popping up in unexpected places around the world ahead of Christmas on Friday. He trades his sleigh for a paddleboard in Greece, fires the traditional midday cannon at a fortress in Saint…",
    "url": "https://www.france24.com/en/europe/20261225-in-pictures-santa-claus-pops-up-in-unexpected-places-around-the-world-this-christmas",
@@ -461,26 +484,14 @@
   },
   {
    "cat": "world",
-   "headline": "Khartoum’s Christians look to church for hope after years of Sudan war",
-   "summary": "Scattered congregations make it hard for Christians returning to Sudan's capital to worship together again.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 12:28 AM ET",
-   "publishedAt": "2026-12-25T05:28:55.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/ap_694d8e8bc7bc3-1766690443.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
-   "summary": "AI agents exchanged vows, kissed, danced and expressed jealousy in 3D game, report says.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 24, 11:58 PM ET",
-   "publishedAt": "2026-12-25T04:58:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-03-11T170956Z_729483036_RC2SJ6AALKZU_RTRMADP_3_MUSK-AI-1798158636.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
+   "headline": "Pope Leo prays for peace as world celebrates Christmas",
+   "summary": "Pope Leo XIV prayed for the “peace of Christmas” to spread around the world at mass on Thursday, ahead of his Urbi et Orbi blessing on Friday. Bethlehem celebrated with hopes for a better future after years of war and…",
+   "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas",
+   "source": "France 24",
+   "time": "Dec 24, 10:25 PM ET",
+   "publishedAt": "2026-12-25T03:25:43.000Z",
+   "image": "https://s.france24.com/media/display/dde1ea86-0012-11f2-a966-93f4f5b28d02/w:1024/p:16x9/9c9812e33a3599a8da7cfe25e3357a37baf8b9cd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -525,17 +536,6 @@
    "publishedAt": "2026-12-24T21:29:40.000Z",
    "image": "https://s.france24.com/media/display/20284246-ffe1-11f1-bbfa-c96e65c7c051/w:1024/p:16x9/4777a649ac562c5f21689abc9acbb9bc27ecd228.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "summary": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-   "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-   "source": "NPR",
-   "time": "Dec 24, 4:27 PM ET",
-   "publishedAt": "2026-12-24T21:27:24.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1920x1080+0+0/resize/1920x1080!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa0%2F7c%2F60ad5fc84d45bc9b3d956870ece5%2Ffarflungpostcard-machakoskenya.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "money",
@@ -671,6 +671,17 @@
   },
   {
    "cat": "viral",
+   "headline": "Reviewers In Their 30s And 40s Are Very, *Very* Fond Of These 27 Products",
+   "summary": "Auntie is in fact *too* old to still be dealing with uncomfortable shoes, neck pain, and grown-out roots.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/amberusher/reviewers-30s-40s-love-these-products-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 2:01 AM ET",
+   "publishedAt": "2026-12-25T07:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/16/thumb/rpUtCVGPF.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "We’ve Got The Best Of Both Worlds – 20 Beauty Products That Combine Skincare *And* Makeup",
    "summary": "Chill it out, take it slow, then your rock out the show. The show in question: your skincare/makeup routine.View Entire Post ›",
    "url": "https://www.buzzfeed.com/samanthawieder/skincare-and-makeup-december-2026-an",
@@ -688,18 +699,7 @@
    "source": "BuzzFeed",
    "time": "Dec 25, 12:34 AM ET",
    "publishedAt": "2026-12-25T05:34:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/13/thumb/u7FkSQ--V.jpg?crop=2490%3A1660%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "All I Want For Christmas Is Mariah Carey's Closet, And These Are Her Most Iconic Looks Of All Time",
-   "summary": "She's the queen of being festive.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/mariah-carey-best-holiday-outfits",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 12:31 AM ET",
-   "publishedAt": "2026-12-25T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/06/thumb/xsJvS3K0U.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/13/thumb/dblndEZWj.jpg?crop=2490%3A1660%3B5%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1056,6 +1056,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "Meet the New 'Summer House' Season 11 Cast Members — And See Who's Single",
+   "summary": "The countdown is on for a new season of Summer House, and some fresh faces are ready to bring some serious fun. On Monday, December 21, Bravo confirmed Kyle Cooke, Lindsay Hubbard, Ciara Miller, Carl Radke, Jesse…",
+   "url": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
+   "source": "Us Weekly",
+   "time": "Dec 24, 8:00 PM ET",
+   "publishedAt": "2026-12-25T01:00:03.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/summer-house-season-11.jpg?crop=0px%2C613px%2C1200px%2C678px&resize=1000%2C563&quality=40&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Chevy Chase's Family Shares Rare Health Update on Christmas Eve",
+   "summary": "Chevy Chase‘s family is speaking out over concerns about his health. “We want to share an update about our beloved, adorable Chevy,” his wife, Jayni Chase, shared via a Christmas Eve Instagram post. “He’s recovering…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/chevy-chases-family-shares-health-update-on-christmas-eve/",
+   "source": "Us Weekly",
+   "time": "Dec 24, 8:00 PM ET",
+   "publishedAt": "2026-12-25T01:00:03.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1192233878-Chevy-Chases-Family-Shares-Rare-Health-Update-on-Christmas-Eve-e1798160039990.jpg?crop=410px%2C0px%2C1135px%2C641px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "LaNisha Cole Posts About Nick Cannon Amid Drama With Bre Tiesi",
    "summary": "Nick Cannon said he was getting along well with LaNisha Cole's boyfriend, Brian Paul Kuba ... and the proof is in the pictures. LaNisha posted photos from Onyx Cannon's 4th birthday party back in September ... which…",
    "url": "https://www.tmz.com/2026/12/24/nick-cannon/",
@@ -1078,36 +1100,14 @@
   },
   {
    "cat": "celebs",
-   "headline": "Lamar Odom Seemingly Tried to Flex Celebrity Status During DUI Arrest, Body Cam Footage Shows",
-   "summary": "Lamar Odom seemingly mentioned he's a pretty big deal to cops after they pulled him over near Las Vegas in January ... telling cops people driving by would certainly know who he was. Body cam footage -- first published…",
-   "url": "https://www.tmz.com/2026/12/24/lamar-odom-tried-to-flex-celebrity-status-during-dui-arrest-body-cam-footage-shows/",
-   "source": "TMZ",
-   "time": "Dec 24, 7:01 PM ET",
-   "publishedAt": "2026-12-25T00:01:56.000Z",
-   "image": "https://imagez.tmz.com/image/54/16by9/2026/12/24/54fe2cbdb67f4397a3a9e2e0bfe2daa1_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Candice Swanepoel Sizzles in Barely-There Lingerie for VS Christmas Campaign",
-   "summary": "Candice Swanepoel might be on Santa’s naughty list this year thanks to her sexy Victoria’s Secret’s Christmas campaign. Swanepoel, 38, is heating up the winter season in a series of racy lingerie-clad images alongside…",
-   "url": "https://www.usmagazine.com/stylish/news/candice-swanepoel-victorias-secret-christmas-campaign-pics/",
+   "headline": "Jake Paul Addresses Boxing Future After Shocking Knockout Loss to Cedric Doumbe",
+   "summary": "Jake Paul is seemingly downplaying a pledge to retire from boxing following a knockout loss in his Christmas Eve fight against Cédric Doumbé. The YouTuber, 29, was put on the spot in a post-match interview with Doumbé…",
+   "url": "https://www.usmagazine.com/sports/news/jake-paul-addresses-retirement-pledge-after-boxing-knockout/",
    "source": "Us Weekly",
-   "time": "Dec 24, 6:32 PM ET",
-   "publishedAt": "2026-12-24T23:32:52.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Feature-Victorias-Secret-2026-Holiday-Candice-Swanepoel.jpg?crop=0px%2C269px%2C1198px%2C678px&resize=1000%2C563&quality=86&strip=all",
+   "time": "Dec 24, 7:11 PM ET",
+   "publishedAt": "2026-12-25T00:11:56.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2310577504-Jake-Paul-Addresses-Retirement-Pledge-After-Knockout-Boxing-Loss-e1798156485870.jpg?crop=244px%2C0px%2C1557px%2C881px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Christmas Vacation Star Chevy Chase Recovering From Small Heart Issue",
-   "summary": "Chevy Chase on the mend this Christmas. The National Lampoon's Christmas Vacation star is \"recovering from a small heart issue, which has resulted in weight loss due to lack of appetite,\" his...",
-   "url": "https://www.eonline.com/news/1439082/christmas-vacations-chevy-chase-recovering-from-heart-issue-weight-loss?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 24, 6:27 PM ET",
-   "publishedAt": "2026-12-24T23:27:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/bfe0388a-3efb-46c1-99a0-78762b93f4ca_1798153112.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1243,35 +1243,13 @@
   },
   {
    "cat": "sports",
-   "headline": "Eagles 2027 first-round pick tracker",
-   "summary": "Keeping an eye on the Jaguars.",
-   "url": "https://sports.yahoo.com/articles/eagles-2027-first-round-pick-194510753.html",
+   "headline": "Arshdeep Singh breaks Tim Southee's record, leaves Shaheen Afridi way behind",
+   "summary": "Arshdeep Singh picked up two wickets in the third over of Sri Lanka's innings, removing captain Kusal Mendis and Sineth Jayawardena. The double strike took his tally to 67 wickets in the first six overs of T20Is…",
+   "url": "https://sports.yahoo.com/cricket/articles/arshdeep-singh-breaks-tim-southees-074200062.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 1:20 AM ET",
-   "publishedAt": "2026-12-25T06:20:19.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/4d948d9e094cc69480ac4c8f71a350fa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Magic’s Noah Penda rips ‘losers’ over comments on Heat dancer’s medical emergency",
-   "summary": "Orlando Magic forward Noah Penda is not here for the online jokes about a Miami Heat dancer’s frightening medical emergency. During Wednesday night’s game between the Heat and the Chicago Bulls at Kaseya Center, one of…",
-   "url": "https://sports.yahoo.com/nba/articles/magic-noah-penda-rips-losers-061950129.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 1:19 AM ET",
-   "publishedAt": "2026-12-25T06:19:50.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/2d4e126adfa54e48097167dcfe3e5d98.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Zach Ertz’s Eagles reception record will have to wait after getting blanked in final home game of 2026",
-   "summary": "If Super Bowl champion Zach Ertz is to set a new Philadelphia Eagles franchise record for most career receptions this season, it will have to happen after Christmas. Ertz had a golden opportunity to break his tie atop…",
-   "url": "https://sports.yahoo.com/nfl/articles/zach-ertz-eagles-reception-record-061228020.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 1:12 AM ET",
-   "publishedAt": "2026-12-25T06:12:28.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/eb5d9973f23898d4bd26e1ab3b3c7917.jpg_up.jpg",
+   "time": "Dec 25, 2:42 AM ET",
+   "publishedAt": "2026-12-25T07:42:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/4b92c2e25a46a5fe298f13e707d884f8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1280,21 +1258,54 @@
    "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 1:10 AM ET",
-   "publishedAt": "2026-12-25T06:10:48.000Z",
+   "time": "Dec 25, 2:40 AM ET",
+   "publishedAt": "2026-12-25T07:40:40.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Dubai link-up! Injured Barcelona star Lamine Yamal hails 'incredibly good' Yassine Bounou after joint training session",
-   "summary": "Injured Barcelona winger Lamine Yamal has branded Morocco goalkeeper Yassine Bounou \"incredibly good\" after the pair trained together in Dubai. Currently nursing a right hamstring problem, the 19-year-old Spain…",
-   "url": "https://sports.yahoo.com/soccer/articles/dubai-injured-barcelona-star-lamine-061004158.html",
+   "headline": "‘Have You Not Heard? Al Michaels Makes the Graphics Now’ — NFL Fans Get Their Jokes off on Prime Video After Bizarre ‘Glitch’ During Texans-Eagles",
+   "summary": "ESPN “SportsCenter” anchor Randy Scott spotted a big problem with a Prime Video graphic on Thursday night, when the Texans-Eagles broadcast put up a list of NFC teams and their chances at the No. 1 seed.",
+   "url": "https://sports.yahoo.com/nfl/articles/not-heard-al-michaels-makes-073511979.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 1:10 AM ET",
-   "publishedAt": "2026-12-25T06:10:04.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/2a2254ea9adcc8e5351a28da71078c08.jpg",
+   "time": "Dec 25, 2:35 AM ET",
+   "publishedAt": "2026-12-25T07:35:11.000Z",
+   "image": "https://media.zenfs.com/en/pro_football_network_512/7568a4a29043ed597113835e65e7f45a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Three receptions for Dallas Goedert in return to action",
+   "summary": "Dallas Goedert posted a 3-39-0 line in his return from a shoulder injury in Week 16 against Houston.",
+   "url": "https://sports.yahoo.com/nfl/articles/three-receptions-dallas-goedert-return-073240263.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 2:32 AM ET",
+   "publishedAt": "2026-12-25T07:32:40.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b28bc6f9a1aa9dbbf8fc103b412ac73b558a556c137ad015e9f5a0733ea1d30e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F65a3b972017a17728c5a33b6e4946952.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "DeMeco Ryans gets special win as Texans beat Eagles for first time in franchise history",
+   "summary": "Ryans spent six seasons with Houston and four with Philadelphia as a player. Thursday was their first meeting since he became Texans coach.",
+   "url": "https://sports.yahoo.com/nfl/articles/demeco-ryans-gets-special-win-073048772.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 2:30 AM ET",
+   "publishedAt": "2026-12-25T07:30:48.000Z",
+   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/7c126bfe9568f1d83f63a219fa040f5f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 12:51 AM ET",
+   "publishedAt": "2026-12-25T05:51:41.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1338,17 +1349,6 @@
    "time": "Dec 24, 7:42 PM ET",
    "publishedAt": "2026-12-25T00:42:40.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/24/10e1b797-ae53-4c7a-9041-d5d5fe22822a/bills-josh-allen-broncos.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "'Thursday Night Football' prediction, odds, time: Eagles vs. Texans picks from proven expert on 31-19 roll",
-   "summary": "Emory Hunt reveals his picks for Houston Texans vs. Philadelphia Eagles in the 2026 Christmas Eve 'Thursday Night Football' matchup",
-   "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-eagles-texans-picks-best-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 7:30 PM ET",
-   "publishedAt": "2026-12-25T00:30:45.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/10/05/397d7122-720b-427f-bd77-2d347629420c/usatsi-27254018-dallas-goedert-eagles-te-td-2q-2025-1920.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,757",
-   "change": "+4.09%",
+   "value": "$49,567",
+   "change": "+3.75%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,575",
-   "change": "+1.87%",
+   "value": "$1,569",
+   "change": "+1.21%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
+  "Peru landslide death toll climbs to 64 as rescue operations continue",
   "Cross-country storm disrupts holiday travel with snow, heavy rain",
   "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
-  "OpenAI reveals details about ‘wedding’ organised by its AI agents",
   "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
   "Judge rules ICE agents who arrested man at airport violated his rights",
   "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
+  "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
+  "Richarlison leaves Tottenham to join Trabzonspor, links up with Salah",
+  "Did Iran use smuggled Nvidia chips on its drones to target US bases?",
   "Life After Lou’s music and art show pays tribute to Uncle Lou’s DIY legacy",
-  "Clint Eastwood's son breaks silence following legendary actor's death",
-  "'Detty December' turns the Nigerian city of Lagos into a global party destination",
-  "Steve Rosenberg performs Austrian Christmas carol with C4's Ciaran Jenkins"
+  "Clint Eastwood's son breaks silence following legendary actor's death"
  ]
 }
