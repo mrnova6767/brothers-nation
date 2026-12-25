@@ -1,16 +1,49 @@
 {
- "updated": "2026-12-25T11:27:27.999Z",
+ "updated": "2026-12-25T12:00:23.867Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Ignore talk of a divided country, Archbishop of Canterbury says",
+   "summary": "Dame Sarah Mullally uses her Christmas Day sermon to encourage people to tell a more \"inspiring\" story about ourselves.",
+   "url": "https://www.bbc.co.uk/news/articles/crgjj73p2pvvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 6:58 AM ET",
+   "publishedAt": "2026-12-25T11:58:57.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/40c0/live/35f14e50-005a-11f2-a018-bd4753dcd909.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Pope urges world to 'wake up' amid humanitarian crises and tech advances in Christmas address",
+   "summary": "Pope Leo XIV used his annual Urbi et Orbi Christmas address from St. Peter’s Basilica to call for a renewed awakening of conscience amid rapid technological advancements and global instability.",
+   "url": "https://www.foxnews.com/faith-values/pope-urges-world-wake-up-amid-humanitarian-crises-tech-advances-christmas-address",
+   "source": "Fox News",
+   "time": "Dec 25, 6:43 AM ET",
+   "publishedAt": "2026-12-25T11:43:40.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/pope-christmas-2026.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Camilla misses traditional service at Sandringham due to flu",
    "summary": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
    "url": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 25, 6:20 AM ET",
-   "publishedAt": "2026-12-25T11:20:47.000Z",
+   "time": "Dec 25, 6:27 AM ET",
+   "publishedAt": "2026-12-25T11:27:05.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8a9b/live/08c6f660-004f-11f2-a018-bd4753dcd909.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "summary": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+   "source": "NBC News",
+   "time": "Dec 25, 6:20 AM ET",
+   "publishedAt": "2026-12-25T11:20:31.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481254003-ad5532.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -34,17 +67,6 @@
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fox-news-quiz-photo-2.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "MICHAEL RUIZ: JonBenét Ramsey’s ‘Santa Bill’ was an ‘interesting suspect,’ investigator says",
-   "summary": "Alex Baber says Bill McReynolds, the Ramseys' \"Santa Claus,\" initially intrigued him as a suspect in JonBenét Ramsey's murder, but DNA ruled him out.",
-   "url": "https://www.foxnews.com/us/michael-ruiz-jonbenet-ramsey-santa-bill-interesting-suspect-investigator-says",
-   "source": "Fox News",
-   "time": "Dec 25, 6:00 AM ET",
-   "publishedAt": "2026-12-25T11:00:15.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/santa-bill-jonbenet-split.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -92,17 +114,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Tribe out of tour after Christmas Eve eye surgery",
-   "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 4:43 AM ET",
-   "publishedAt": "2026-12-25T09:43:10.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/41a1/live/331dc880-0045-11f2-9009-1d72067ed471.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Cross-country storm disrupts holiday travel with snow, heavy rain",
    "summary": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
    "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
@@ -124,15 +135,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "California encourages Colorado River states to follow its lead",
-   "summary": "California says it can cover a huge water deficit for the seven states squabbling over the Colorado River – at least for a couple of years. Can its long-term strategy work upstream?",
-   "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
-   "source": "NPR",
-   "time": "Dec 25, 12:01 AM ET",
-   "publishedAt": "2026-12-25T05:01:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F26%2F63%2F4e0370bf4909aae6f31cdff14add%2Fap22346694223115.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "orlando",
+   "headline": "Central Florida wakes up to frigid Christmas Day as temps struggle to reach 50 degrees",
+   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
+   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-below-average-highs/74793539",
+   "source": "WESH 2",
+   "time": "Dec 25, 6:30 AM ET",
+   "publishedAt": "2026-12-25T11:30:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/dcf117f1-40b2-4986-84e0-7181c632bcdc.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Temps drop into the 30s and 40s on Christmas Day in Central Florida",
+   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
+   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-forecast/74793518",
+   "source": "WESH 2",
+   "time": "Dec 25, 6:28 AM ET",
+   "publishedAt": "2026-12-25T11:28:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/0ea9b2fe-cf93-4031-a814-e490e81a14bc/c320aaf5-c2b4-4e23-b2e6-7f2b2621155f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -158,18 +180,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
-   "summary": "Megaspeed International, the cloud computing company at the center of chip smuggling allegations involving Nvidia, is set to face criminal charges in Singapore.",
-   "url": "https://www.wesh.com/article/nvidia-chip-smuggling-case-megaspeed-singapore-charges/74793524",
-   "source": "WESH 2",
-   "time": "Dec 25, 6:03 AM ET",
-   "publishedAt": "2026-12-25T11:03:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/59cb26e7-ea57-43e6-acb6-ae18ff5197df.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
    "headline": "Christmas day weather will feature mostly cloudy skies and breezy conditions",
    "summary": "A cold front is scheduled for Sunday bringing isolated showers, while next week looks dry with below-average temperatures.",
    "url": "https://www.wftv.com/news/local/christmas-day-weather-will-feature-mostly-cloudy-skies-breezy-conditions/ORXZ7P4UQZGRTICC2HD7O6FCPA/",
@@ -178,17 +188,6 @@
    "publishedAt": "2026-12-25T11:00:00.000Z",
    "image": "https://www.wftv.com/resizer/v2/DSU7TMLTDJBUVBGTHW4TLUNSOM.PNG?auth=531adb78bf473addb4eab5d4611512f4f4560a02485cec9535929af114c0392f&smart=true&width=891&height=502",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Temps drop into the 30s and 40s on Christmas Day in Central Florida",
-   "summary": "Central Florida wakes up to a chilly Christmas Day, with morning temperatures in the 30s and 40s, breezy conditions and highs struggling to reach the 60s.",
-   "url": "https://www.wesh.com/article/central-florida-christmas-weather-cold-temperatures-forecast/74793518",
-   "source": "WESH 2",
-   "time": "Dec 25, 5:54 AM ET",
-   "publishedAt": "2026-12-25T10:54:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/f8ef12fa-2eb6-412c-b9d5-62fe6a21439d.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -221,7 +220,8 @@
    "time": "Dec 24, 11:41 PM ET",
    "publishedAt": "2026-12-25T04:41:29.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-25-2026%2Ft_04ef9a5edae540a987968a5358ee3753_name_NJC3PCEOYBEN3JITOP4IRPRO7A.jpg?auth=445458adeab9fd12cd09137b1ed12ca7f345bd6ea3310abd3a6275e89a8828fc&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -254,7 +254,8 @@
    "time": "Dec 24, 10:48 PM ET",
    "publishedAt": "2026-12-25T03:48:23.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/9e2d1d78-slot0-3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -280,6 +281,28 @@
   },
   {
    "cat": "politics",
+   "headline": "Tom Cotton plays the long game as GOP looks beyond Trump",
+   "summary": "Sen. Tom Cotton (R-Ark.) has emerged as an important independent conservative voice in the Senate, seeking to create some political distance from President Trump as GOP lawmakers start to think more seriously about the…",
+   "url": "https://thehill.com/homenews/senate/6295816-cotton-shaping-post-trump-republicanism/",
+   "source": "The Hill",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/07/cottontom_072826gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Ranking the Top 8 potential Democratic candidates for president",
+   "summary": "Rep. Alexandria Ocasio-Cortez (D-N.Y.) is out of the Democratic race for the White House, and the race to be the Democratic nominee in 2028 is wide open. If anything, Ocasio-Cortez’s decision to run for a New York…",
+   "url": "https://thehill.com/homenews/campaign/6301557-ocasio-cortez-outters-democratic-primary/",
+   "source": "The Hill",
+   "time": "Dec 25, 6:00 AM ET",
+   "publishedAt": "2026-12-25T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2028-Dem-Rankings_Parnes_Illo_CJ-Adobe.png?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
    "summary": "President Trump said that he will sign legislation that would restrict China's access to computing chips but will also use presidential discretion as allowed by the bill to decide which chips to sell.",
    "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
@@ -298,7 +321,8 @@
    "time": "Dec 24, 11:37 PM ET",
    "publishedAt": "2026-12-25T04:37:02.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -335,17 +359,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump on Cuba's leadership: 'If they don't behave, they're not going to be around too long'",
-   "summary": "President Trump issued a warning Thursday to Cuba and its leaders, telling reporters that if they didn’t “behave, they’re not going to be around too long,” amid reports that the Pentagon is weighing multiple avenues…",
-   "url": "https://thehill.com/homenews/administration/6302035-trump-warns-cuba-military-action/",
-   "source": "The Hill",
-   "time": "Dec 24, 9:05 PM ET",
-   "publishedAt": "2026-12-25T02:05:23.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358810075290-e1798163608865.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Cuban ambassador on talks with U.S., potential military action",
    "summary": "Ernesto Soberón Guzmán, Cuban ambassador to the United Nations, speaks with Matt Gutman about the increasing tension between his country and the U.S. and the potential for U.S. military action.",
    "url": "https://www.cbsnews.com/video/cuban-ambassador-on-talks-with-us-potential-military-action/",
@@ -369,17 +382,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump signs documents imposing 100 percent tariff on anthracite coal",
-   "summary": "President Trump announced Thursday night that he has signed the documents to approve a 100 percent tariff on the imports of a type of coal used in steelmaking. Trump initially announced the decision to impose the…",
-   "url": "https://thehill.com/policy/energy-environment/6301977-trump-signs-anthracite-coal-tariffs/",
-   "source": "The Hill",
-   "time": "Dec 24, 7:38 PM ET",
-   "publishedAt": "2026-12-25T00:38:42.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/06/AP26162754760149-e1781371178834.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
    "summary": "Congress fails to pass the annual defense bill for the first time in 65 years as the war in Iran divides lawmakers, leaving troops with a 3% pay raise.",
    "url": "https://www.foxnews.com/politics/hitchhikers-guide-stalled-defense-bill-why-congress-cant-be-recalled-pass-it",
@@ -399,6 +401,51 @@
    "publishedAt": "2026-12-24T19:00:20.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/blue-room-christmas-tree-1.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Santa visits war-torn Goma, DRC",
+   "summary": "Meanwhile, in conflict-ravaged eastern Democratic Republic of the Congo, residents of Goma were treated to some Christmas cheer as Santa Claus made a special visit to the city to distribute gifts. Laurent Berstecher…",
+   "url": "https://www.france24.com/en/santa-visits-war-torn-goma-drc",
+   "source": "France 24",
+   "time": "Dec 25, 6:37 AM ET",
+   "publishedAt": "2026-12-25T11:37:59.000Z",
+   "image": "https://s.france24.com/media/display/796f2aa2-0056-11f2-bad0-b345180e84f4/w:1024/p:16x9/EN-20261225-121029-121159-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Kyiv, Moscow trade blame over ceasefire violations",
+   "summary": "A temporary US-brokered Christmas truce on Thursday was largely holding between Kyiv and Moscow, despite each accusing the other of violations along the front line. The 48-hour ceasefire is the first of three planned…",
+   "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations",
+   "source": "France 24",
+   "time": "Dec 25, 6:33 AM ET",
+   "publishedAt": "2026-12-25T11:33:43.000Z",
+   "image": "https://s.france24.com/media/display/019b45ec-0056-11f2-ba7c-216aed18483f/w:1024/p:16x9/EN-20261225-120148-120328-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+   "summary": "Gaza's small Christian community prays for normal life as dozens gather at Holy Family Church amid Israeli attacks.",
+   "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 6:32 AM ET",
+   "publishedAt": "2026-12-25T11:32:57.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2e48e189a9-1798195425.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Camilla misses U.K. royal family's Christmas Day service due to flu",
+   "summary": "The traditional Christmas Day service was at St. Mary Magdalene Church on the king's private Sandringham Estate in Norfolk, eastern England.",
+   "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+   "source": "CBS News",
+   "time": "Dec 25, 6:31 AM ET",
+   "publishedAt": "2026-12-25T11:31:32.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/ad07b477-8180-4331-885e-69a66305a6bf/thumbnail/1200x630g2/bd615afb88e097c5d74ce3b7eb24a133/gettyimages-2311638548.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -458,17 +505,6 @@
   },
   {
    "cat": "world",
-   "headline": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
-   "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
-   "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 5:04 AM ET",
-   "publishedAt": "2026-12-25T10:04:12.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
    "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
    "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
@@ -492,29 +528,6 @@
   },
   {
    "cat": "world",
-   "headline": "What to know as ex-PM Hasina defies death sentence to plan return to Bangladesh",
-   "summary": "An aide to Bangladesh's ousted prime minister Sheikh Hasina said Wednesday that she was planning to return to her country by Saturday night through a land border. Hasina postponed a previous plan mid-December, citing a…",
-   "url": "https://www.france24.com/en/asia-pacific/20261225-ousted-pm-sheikh-hasina-plans-to-return-to-bangladesh-by-saturday-despite-death-sentence",
-   "source": "France 24",
-   "time": "Dec 25, 4:42 AM ET",
-   "publishedAt": "2026-12-25T09:42:12.000Z",
-   "image": "https://s.france24.com/media/display/0d01956c-0042-11f2-8e52-93f4f5b28d02/w:1024/p:16x9/AP26337197460786.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Trump refuses to rule out military action against Cuba",
-   "summary": "Tensions between the United States and Cuba are escalating, as President Donald Trump has refused to rule out military action against the Caribbean island. Asked whether toppling the Cuban government was a US goal…",
-   "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba",
-   "source": "France 24",
-   "time": "Dec 25, 4:37 AM ET",
-   "publishedAt": "2026-12-25T09:37:54.000Z",
-   "image": "https://s.france24.com/media/display/4d987214-0045-11f2-aaba-216aed18483f/w:1024/p:16x9/EN-20261225-100948-101145-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Christmas Eve storms bring flight chaos and flood warnings to US",
    "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
    "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
@@ -525,15 +538,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
-   "summary": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
-   "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 24, 7:22 PM ET",
-   "publishedAt": "2026-12-25T00:22:28.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4f34/live/43824a60-ffe2-11f1-857b-116d6e26972c.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 25, 6:30 AM ET",
+   "publishedAt": "2026-12-25T11:30:00.000Z",
+   "image": "https://images.mktw.net/im-88436405",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -657,19 +670,41 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
-   "summary": "OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together “FOREVER.”",
-   "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 24, 4:03 PM ET",
-   "publishedAt": "2026-12-24T21:03:00.000Z",
-   "image": "https://images.mktw.net/im-29429589",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "Not To Brag, But I Have A Crystal Ball With The Power To Tell Me What Word Will Define Your 2027, But You Have To Answer A Few Of My Questions First",
+   "summary": "2027, show me something good!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bellaarnold/2027-word-describes-you",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 6:31 AM ET",
+   "publishedAt": "2026-12-25T11:31:05.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/00/thumb/m2EWEk2wC.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Is Your English Secretly British, American, Or Pure Chaos? Answer These 15 Questions To Find Out!",
+   "headline": "30 Pieces Of Decor For Anyone Trying To Update Their Home’s Vibes For Cheap",
+   "summary": "Who says a home makeover has to come with a terrifying credit-card bill?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/dayshavedewi/pieces-of-decor-for-anyone-trying-to-update-their-homes",
+   "source": "BuzzFeed",
+   "time": "Dec 25, 6:31 AM ET",
+   "publishedAt": "2026-12-25T11:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/VXChHHOrW.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Why Do Some Ultra-Wealthy Men Seek New Partners After Decades of Marriage?",
+   "summary": "A Reddit post questioning why wealthy, successful men leave longtime wives has sparked a debate about power, entitlement and relationships. The discussion explores whether fame and money change people’s expectations or…",
+   "url": "https://dailydot.com/successful-men-leaving-longtime-partners-wealth-power/",
+   "source": "The Daily Dot",
+   "time": "Dec 25, 6:30 AM ET",
+   "publishedAt": "2026-12-25T11:30:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/successful-men-longtime-partners-wealth-power-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Everyone's English Is Either British, American, Or Chaotic — What's Yours?",
    "summary": "Which side of the Atlantic does your English *really* belong to? 🇬🇧🇺🇸View Entire Post ›",
    "url": "https://www.buzzfeed.com/akbardhaka/is-your-english-secretly-british-american-or-pure-chaos-answ",
    "source": "BuzzFeed",
@@ -680,24 +715,13 @@
   },
   {
    "cat": "viral",
-   "headline": "Only SERIOUS Disney Nerds Will Get 5/5 On This Character Quiz",
+   "headline": "Spin A Wheel And Name A Disney Character That Matches In This Addictive Game",
    "summary": "Spin two wheels, then name a Disney or Pixar character who fits both. The harder they are to think of, the more points you score.View Entire Post ›",
    "url": "https://www.buzzfeed.com/andyneuenschwander/only-serious-disney-nerds-will-ace-this-character-quiz",
    "source": "BuzzFeed",
    "time": "Dec 25, 6:15 AM ET",
    "publishedAt": "2026-12-25T11:15:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/04/thumb/8GWVLKkd8.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "38 Products That Are So Great You Might Get Emotional While Telling Your Friends About Them",
-   "summary": "No, I'm not crying. There's just always a speck of dust in my eye every time I talk about my Carhartt beanie.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hbraga/great-products-tell-everyone-about-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 6:01 AM ET",
-   "publishedAt": "2026-12-25T11:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/03/thumb/VCzhBtFjx.jpg?crop=1245%3A830%3B2%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/04/thumb/hkM0YERmP.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -710,17 +734,6 @@
    "publishedAt": "2026-12-25T10:55:57.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/05WWEawQ3cLqgkCowCkHUPC/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "From A Comforting Candle To An Icy Frozen Pond, Your Inner Winter Symbol Says A LOTTTTTTTTTTT About Who You Are At Your Core",
-   "summary": "Answer 10 questions to uncover your cold-weather alter ego.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/nocturnalsavannah/which-winter-symbol-truly-embodies-your-spirit",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 5:51 AM ET",
-   "publishedAt": "2026-12-25T10:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/13/thumb/oL9bDvPa_.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -786,17 +799,6 @@
    "time": "Dec 24, 7:37 PM ET",
    "publishedAt": "2026-12-25T00:37:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD370.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Are You Certain You Can Afford All Four?’: TikToker Says Older Woman Made Assumptions About Her While Furniture Shopping",
-   "summary": "A TikTok video posted by @kellybrooke.m details an incident she experienced at a consignment store with an older woman who rage-baited her while she was shopping for furniture for her apartment. She said the woman…",
-   "url": "https://dailydot.com/are-you-certain-you-can-afford-all-four-tiktoker-says-older-woman-made-assumptions-about-her-while-furniture-shopping/",
-   "source": "The Daily Dot",
-   "time": "Dec 24, 6:59 PM ET",
-   "publishedAt": "2026-12-24T23:59:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-24T150808.169.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -977,6 +979,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "How Brad Pitt is coping with holiday heartache — and why he ‘hasn’t given up hope’ of reconciling with his kids",
+   "summary": "Pitt has had a strained relationship with his children in the years since his split from Jolie in 2016, with several of them dropping his last name.",
+   "url": "https://pagesix.com/2026/12/25/celebrity-news/how-brad-pitt-is-coping-with-holiday-heartache-and-why-he-hasnt-given-up-hope-of-reconciling-with-his-kids/",
+   "source": "Page Six",
+   "time": "Dec 25, 6:58 AM ET",
+   "publishedAt": "2026-12-25T11:58:00.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fparis-france-brad-pitt-girlfriend-151022940.jpg?w%3D683",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Prince William and Kate Middleton enjoy Christmas Day with royal family as Harry and Meghan return to US",
+   "summary": "The family stepped out to celebrate Christmas on Friday.",
+   "url": "https://pagesix.com/2026/12/25/royal-family/prince-william-kate-middleton-enjoy-christmas-with-royal-family-as-harry-meghan-return-to-us/",
+   "source": "Page Six",
+   "time": "Dec 25, 6:34 AM ET",
+   "publishedAt": "2026-12-25T11:34:03.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbritains-king-charles-william-prince-153048257.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "These How the Grinch Stole Christmas Secrets Are Pure Whobilation",
    "summary": "Minus the whole setting-the-Christmas-tree-on-fire thing, is the Grinch actually the hero the world needs right now? Whoville’s scroogiest citizen may have had his wires crossed due to a traumatic...",
    "url": "https://www.eonline.com/news/1411387/these-how-the-grinch-stole-christmas-secrets-will-make-your-heart-grow-three-sizes?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1050,28 +1074,6 @@
    "time": "Dec 25, 12:09 AM ET",
    "publishedAt": "2026-12-25T05:09:29.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fphoto-hollywood-star-max-gc-153034532.jpg?w%3D675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "How to watch the new ‘Harry Potter’ series premiere for free: Release time, cast",
-   "summary": "\"The Boy Who Lived\" lives again.",
-   "url": "https://pagesix.com/2026/12/24/entertainment/how-to-watch-the-new-harry-potter-series-premiere-for-free/",
-   "source": "Page Six",
-   "time": "Dec 24, 11:00 PM ET",
-   "publishedAt": "2026-12-25T04:00:00.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F153028383.jpg?quality%3D90%26strip%3Dall",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Taylor Sheridan reveals intruder with assault rifle stormed his ranch, leading to ‘old-fashioned standoff’",
-   "summary": "Yellowstone co-creator Taylor Sheridan revealed an intruder armed with an AR-15 walked onto his Wyoming ranch, sparking an 8-to-1 standoff.",
-   "url": "https://pagesix.com/2026/12/24/entertainment/taylor-sheridan-reveals-intruder-with-assault-rifle-stormed-his-ranch/",
-   "source": "Page Six",
-   "time": "Dec 24, 10:46 PM ET",
-   "publishedAt": "2026-12-25T03:46:17.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Far-15-rifle-studio-setting-153035763.jpg?w%3D1024",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1241,59 +1243,91 @@
   },
   {
    "cat": "sports",
-   "headline": "'Sometimes you tend to take it on your ego': Irfan Pathan on Ishan Kishan's fighting 82 vs Sri Lanka",
-   "summary": "Former India all-rounder Irfan Pathan has praised Ishan Kishan for his fighting knock of 82 against Sri Lanka, saying the innings would give the wicketkeeper-batter immense satisfaction. Kishan played a crucial role in…",
-   "url": "https://sports.yahoo.com/cricket/articles/sometimes-tend-ego-irfan-pathan-111500381.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 6:15 AM ET",
-   "publishedAt": "2026-12-25T11:15:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/26d23f193f79603ed39743c32228f9b2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
-   "summary": "Here's how to tune into this week's Christmas Day game between the Bills and Broncos.",
-   "url": "https://sports.yahoo.com/nfl/article/buffalo-bills-vs-denver-broncos-how-to-watch-the-christmas-day-nfl-game-111500490.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 6:15 AM ET",
-   "publishedAt": "2026-12-25T11:15:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1a3c3cda8d8b29ba78fa0e09a9ff1b0d8910f245a31ad46a3b71cdddffc2aa6a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F06d86c63-6939-41d1-a615-f93843a5b1e8",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
    "headline": "How Todd Monken is excited to see Shedeur Sanders play Sunday in what he hopes will be the start of ‘a long journey together’",
    "summary": "Browns coach Todd Monken expressed confidence in Shedeur Sanders ahead of Sunday's game against Baltimore, calling it the start of a long journey together.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-excited-see-shedeur-223932743.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 6:10 AM ET",
-   "publishedAt": "2026-12-25T11:10:36.000Z",
+   "time": "Dec 25, 6:50 AM ET",
+   "publishedAt": "2026-12-25T11:50:48.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/248005d88d1461c3689eec267b0cd1ed.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "‘Earn a good living and also have the time to celebrate, rest and enjoy the place they call home’: Zohran Mamdani reveals impact of Knicks $382 million title run",
-   "summary": "The New York Knicks gave their city its first NBA championship in 53 years this summer, and Mayor Zohran Mamdani was right in the middle of the celebration. Now, as 2026 comes to a close, his office is putting a price…",
-   "url": "https://sports.yahoo.com/nba/articles/earn-good-living-time-celebrate-111001304.html",
+   "headline": "Patrick Mahomes sounds off on elbow injury playing a role in Chiefs’ loss vs. Patriots",
+   "summary": "There have been a lot of questions asked about Patrick Mahomes after his poor display against the New England Patriots, and he has now addressed the injury he had going into the game. Patrick Mahomes was abysmal…",
+   "url": "https://sports.yahoo.com/nfl/articles/patrick-mahomes-sounds-off-elbow-115015039.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 6:10 AM ET",
-   "publishedAt": "2026-12-25T11:10:01.000Z",
-   "image": "https://media.zenfs.com/en/the_comeback_288/91285bccf84089d9355da5f9e286ce36.jpg",
+   "time": "Dec 25, 6:50 AM ET",
+   "publishedAt": "2026-12-25T11:50:15.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/4282aa537b9cfed4ae41fa60cfcadeea.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Mum cried a lot' - Piero Hincapie opens up on early sacrifices before Arsenal move",
-   "summary": "Piero Hincapie has reflected on the early sacrifices behind his rise from beach football in Ecuador to North London. Speaking at a dinner hosted by Arsenal, the defender recalled his family's reaction when the Gunners…",
-   "url": "https://sports.yahoo.com/soccer/articles/mum-cried-lot-piero-hincapie-110659618.html",
+   "headline": "NFL DFS, Christmas Day: Top daily Fantasy picks, lineups, advice for Friday's three-game slate",
+   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the NFL Christmas Day schedule featuring Bears vs. Packers, Bills vs. Broncos and Rams vs. Seahawks",
+   "url": "https://www.cbssports.com/betting/news/nfl-dfs-christmas-day-2026-daily-fantasy-picks-draftkings-fanduel-lineups-friday/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 6:46 AM ET",
+   "publishedAt": "2026-12-25T11:46:56.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/d74550f8-579c-4958-865b-99d78cd611e6/blake-corum-los-angeles-rams-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "“He Has No Business in Football,” “He Lost All Credibility”: NFL Fans React As Mike McDaniel Lands New Job for Christmas 17 Days After Chargers Fired Him",
+   "summary": "Mike McDaniel has landed a new gig just 17 days after leaving Inglewood. On Thursday, reports emerged that the former Los Angeles Chargers offensive coordinator would be a desk analyst for Netflix’s NFL Christmas Day…",
+   "url": "https://sports.yahoo.com/nfl/articles/no-business-football-lost-credibility-114347767.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 6:06 AM ET",
-   "publishedAt": "2026-12-25T11:06:59.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/c8617ba8b90d2edc081603dce9ed5b0e.jpg",
+   "time": "Dec 25, 6:43 AM ET",
+   "publishedAt": "2026-12-25T11:43:47.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/db9d843069c8357a088d2aeef2232cf7.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tottenham in transfer battle with Chelsea for Espanyol striker Roberto Fernandez",
+   "summary": "Tottenham Hotspur are interested in signing Espanyol star Roberto Fernandez.The 24-year-old has been making waves in La Liga with his impressive displays this season.He has already fired in nine goals...",
+   "url": "https://sports.yahoo.com/soccer/articles/tottenham-transfer-battle-chelsea-espanyol-114100409.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 6:41 AM ET",
+   "publishedAt": "2026-12-25T11:41:00.000Z",
+   "image": "https://media.zenfs.com/en/football_today_articles_719/c0626616a88e61a3a38c65a49dd4b030.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "‘I’d be stunned if it happens’: NFL insider does not see a team bringing back Aaron Rodgers",
+   "summary": "Aaron Rodgers’ NFL career appeared to end in spectacular fashion last month, when he ripped Pittsburgh Steelers head coach Mike McCarthy on national television and was released. Nobody has signed him since, and the…",
+   "url": "https://sports.yahoo.com/nfl/articles/d-stunned-happens-nfl-insider-114001526.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 6:40 AM ET",
+   "publishedAt": "2026-12-25T11:40:01.000Z",
+   "image": "https://media.zenfs.com/en/the_comeback_288/2b399a4b6d10cf78c17a6b59252f7565.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NBA DFS, Christmas Day 2026: Top DraftKings, FanDuel daily Fantasy basketball picks include Nikola Jokic",
+   "summary": "SportsLine's Mike McClure, a daily Fantasy pro with more than $2 million in winnings, gives optimal NBA DFS lineup advice for the five-game Christmas slate",
+   "url": "https://www.cbssports.com/betting/news/nba-dfs-christmas-day-2026-draftkings-fanduel-daily-fantasy-basketball-lineups-picks-draftkings-fanduel/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 6:30 AM ET",
+   "publishedAt": "2026-12-25T11:30:42.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/18/b45aaf25-257c-423a-9e4d-3458c6233bbe/jokic-imagn.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Lakers vs. 76ers prediction, odds, time: 2026 NBA picks for Christmas Day from proven model",
+   "summary": "SportsLine's model reveals its Philadelphia 76ers vs. Los Angeles Lakers NBA best bets on Christmas Day as LeBron James makes his return to Los Angeles",
+   "url": "https://www.cbssports.com/betting/news/lakers-76ers-prediction-odds-time-2026-christmas-day-nba-picks-lebron-james-return-to-los-angeles/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 6:25 AM ET",
+   "publishedAt": "2026-12-25T11:25:54.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/02/64e497c1-87d8-4fff-8093-3508c022603c/lebron-james-philadelphia-76ers-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1338,40 +1372,6 @@
    "publishedAt": "2026-12-25T08:00:48.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 12:51 AM ET",
-   "publishedAt": "2026-12-25T05:51:41.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy football rankings Week 16: Dave Richard's start/sit calls give Rhamondre Stevenson a green light",
-   "summary": "Rhamondre Stevenson draws a favorable matchup, while Anthony Richardson and Breece Hall are risky semifinal options",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-2026-week-16-dave-richards-tough-startsit-calls/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 8:11 PM ET",
-   "publishedAt": "2026-12-25T01:11:24.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/01/22/fd909cfc-29e1-4869-a117-b6c606791869/rhamondre.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
-   "summary": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
-   "source": "CBS Sports",
-   "time": "Dec 24, 8:10 PM ET",
-   "publishedAt": "2026-12-25T01:10:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/13/c85074cc-7682-4c5c-b51c-d62abcf257fe/imagn-chuba-hubbard-panthers.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,254",
-   "change": "+4.26%",
+   "value": "$50,332",
+   "change": "+4.27%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,608",
-   "change": "+2.99%",
+   "value": "$1,609",
+   "change": "+3.00%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "Buffalo Bills vs. Denver Broncos: How to watch the Christmas Day NFL game",
-  "Former Nvidia customer Megaspeed to face criminal charges in Singapore",
+  "Camilla misses U.K. royal family's Christmas Day service due to flu",
   "Fox News Digital's News Quiz: December 25, 2026",
   "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
   "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-  "Trump refuses to rule out military action against Cuba",
-  "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+  "Orlando Health confirms cyberattack, nurse sues hospital over system outage",
+  "Judge rules ICE agents who arrested man at airport violated his rights",
+  "Orlando weather forecast: Temperatures plunge across Central Florida in time for Christmas",
   "Trump says he'll sign bill to tighten AI chip export restrictions",
-  "Camilla misses traditional service at Sandringham due to flu",
-  "Top 5 coldest Christmas afternoons today as temperatures remain frigid",
-  "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
-  "Forgotten Christmas dishes that deserve a seat at your holiday table"
+  "Ignore talk of a divided country, Archbishop of Canterbury says",
+  "Santa visits war-torn Goma, DRC",
+  "Kyiv, Moscow trade blame over ceasefire violations",
+  "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty"
  ]
 }
