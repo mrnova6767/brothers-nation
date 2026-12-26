@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-26T21:56:08.150Z",
+ "updated": "2026-12-26T22:20:40.789Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Four killed, including three children, in stabbing in Florida apartment",
+   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
+   "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
+   "source": "ABC News",
+   "time": "Dec 26, 5:10 PM ET",
+   "publishedAt": "2026-12-26T22:10:19.000Z",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "How the death of bowl season stole another holiday tradition from college football fans",
+   "summary": "Merry Christmas leftovers and Twilight Week bowl games go hand in hand, from the Pop-Tarts Bowl toaster ritual to mayo dumped on a winning coach's head.",
+   "url": "https://www.foxnews.com/outkick-sports/death-bowl-season-stole-another-holiday-tradition-college-football-fans",
+   "source": "Fox News",
+   "time": "Dec 26, 5:10 PM ET",
+   "publishedAt": "2026-12-26T22:10:10.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pop-tarts-mascot-sign.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Powerful storm heads towards the Northeast this weekend",
+   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
+   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
+   "source": "ABC News",
+   "time": "Dec 26, 5:02 PM ET",
+   "publishedAt": "2026-12-26T22:02:34.000Z",
+   "image": "https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Iran live updates: Iran-backed group in Iraq appears to threaten US embassy",
+   "summary": "President Donald Trump told Axios on Wednesday that he is \"thinking\" about resuming operations, but \"nothing urgent. Nothing quick.\"",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "source": "ABC News",
+   "time": "Dec 26, 4:57 PM ET",
+   "publishedAt": "2026-12-26T21:57:41.000Z",
+   "image": "https://s.abcnews.com/images/International/us-embassy-baghdad-gty-jt-260311_1773265001107_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "This week on \"Sunday Morning\" (Dec. 27)",
@@ -10,30 +54,7 @@
    "time": "Dec 26, 4:55 PM ET",
    "publishedAt": "2026-12-26T21:55:50.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/445d2f74-6403-41b9-9bf0-a4b0e0ec69af/thumbnail/1200x630/9a82e14afb42c470e47d4b6c0f099a90/visual-passage-sun.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Powerful storm heads toward the Northeast this weekend",
-   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-   "source": "ABC News",
-   "time": "Dec 26, 4:51 PM ET",
-   "publishedAt": "2026-12-26T21:51:06.000Z",
-   "image": "https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
-   "summary": "President Donald Trump told Axios on Wednesday that he is \"thinking\" about resuming operations, but \"nothing urgent. Nothing quick.\"",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "source": "ABC News",
-   "time": "Dec 26, 4:48 PM ET",
-   "publishedAt": "2026-12-26T21:48:27.000Z",
-   "image": "https://s.abcnews.com/images/International/Oman-DB-261224_1798113341628_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -92,17 +113,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
-   "summary": "Author J.K. Rowling gave the new HBO \"Harry Potter\" series a Christmas Day family verdict, calling Dominic McLaughlin and Arabella Stanton outstanding.",
-   "url": "https://www.foxnews.com/media/jk-rowling-gushes-hbo-harry-potter-reboot-shuts-down-casting-backlash-christmas-x-spree",
-   "source": "Fox News",
-   "time": "Dec 26, 3:56 PM ET",
-   "publishedAt": "2026-12-26T20:56:01.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/JK-Rowling-and-Harry-Potter.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Heavy rain and strong winds sweep in on Boxing Day",
    "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
    "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
@@ -124,15 +134,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "US Navy warship spotted near Cuba",
-   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-   "source": "ABC News",
-   "time": "Dec 26, 2:27 PM ET",
-   "publishedAt": "2026-12-26T19:27:14.000Z",
-   "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "cat": "orlando",
+   "headline": "Orlando Health says cyberattack contained",
+   "summary": "Orlando Health says it is actively defending some of its systems against Artex, an AI-enabled hacking tool, after taking certain systems offline to protect patients and employees.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
+   "source": "WKMG News 6",
+   "time": "Dec 26, 4:54 PM ET",
+   "publishedAt": "2026-12-26T21:54:13.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/04ef5fe1-51d2-4c71-aeef-859f1606ca92/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
    "top": true
   },
   {
@@ -248,17 +258,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Frosty start to the weekend: Here’s how long the cool weather sticks around",
-   "summary": "A chilly start gives way to a brief warm-up Sunday before cooler-than-normal temperatures return next week.",
-   "url": "https://www.clickorlando.com/weather/2026/12/26/frosty-start-to-the-weekend-heres-how-long-the-cool-weather-sticks-around/",
-   "source": "WKMG News 6",
-   "time": "Dec 26, 7:22 AM ET",
-   "publishedAt": "2026-12-26T12:22:17.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/6121dbf6-6e23-4e90-8e2e-c2d3b0061e17/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Girls Rock Fest starts the new year right with crucial Central Florida sounds",
    "summary": "Proceeds go toward funding Orlando Girls Rock Camp’s work — and with graduates like Catnap, S.M.O.P. (both playing on the day) and many others already making waves … the numbers speak for themselves.",
    "url": "https://www.orlandoweekly.com/music/live-music-picks-previews/girls-rock-fest-starts-the-new-year-right-with-crucial-central-florida-sounds/",
@@ -267,6 +266,28 @@
    "publishedAt": "2026-12-25T09:22:00.000Z",
    "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/07/Double-Bubble-at-indies-by-Jim-Leatherman_0223.jpeg?fit=1000%2C665&ssl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Cornyn launches a Substack as he prepares to exit Senate",
+   "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we…",
+   "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+   "source": "The Hill",
+   "time": "Dec 26, 5:00 PM ET",
+   "publishedAt": "2026-12-26T22:00:15.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273658561397-e1797965987388.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+   "summary": "The end of the Republican majority also marks the end of a Louisiana duo at the helm of the House GOP: the philosophical and unlikely Speaker Mike Johnson and the skillful Majority Leader Steve Scalise. Following a…",
+   "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+   "source": "The Hill",
+   "time": "Dec 26, 5:00 PM ET",
+   "publishedAt": "2026-12-26T22:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/JohnsonScalise_Brooks_illo_SamanthaWong_GregNash.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -292,17 +313,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-   "summary": "Trump ally Steve Bannon weighed in on a potential U.S. military operation in Cuba Saturday, telling the president to focus on ending other outstanding conflicts first before pivoting. The former chief strategist to…",
-   "url": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
-   "source": "The Hill",
-   "time": "Dec 26, 4:14 PM ET",
-   "publishedAt": "2026-12-26T21:14:55.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26068478351148-e1793987420882.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
    "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
    "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
@@ -311,17 +321,6 @@
    "publishedAt": "2026-12-26T20:01:47.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/8f0a956e-672a-4877-ac0d-8adc901bd277/thumbnail/1200x630/4477f8a1173418989d3c84a043d32cc4/screenshot-2026-12-26-at-2-45-19-pm.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Carville says Rubio has 'more skill' than he thought",
-   "summary": "Democratic strategist James Carville praised Secretary of State Marco Rubio saying he has “more skill” than Carville predicted, while weighing in on who the Republican presidential nominee in 2028 could be. “You know…",
-   "url": "https://thehill.com/homenews/campaign/6302754-carville-praises-rubio-skill/",
-   "source": "The Hill",
-   "time": "Dec 26, 3:00 PM ET",
-   "publishedAt": "2026-12-26T20:00:17.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/01/AP18141477963624-e1768493180494.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -402,6 +401,17 @@
   },
   {
    "cat": "world",
+   "headline": "Halal butchery in France faces online Islamophobic attacks",
+   "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:44 PM ET",
+   "publishedAt": "2026-12-26T21:44:53.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798321475.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
@@ -410,6 +420,17 @@
    "publishedAt": "2026-12-26T21:38:10.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:37 PM ET",
+   "publishedAt": "2026-12-26T21:37:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/hezbollah-horizontal-thumb-1798320988.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -447,17 +468,6 @@
   },
   {
    "cat": "world",
-   "headline": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
-   "summary": "Mexican government has stepped up drug enforcement operations as Trump administration pushes for militarised approach.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 3:47 PM ET",
-   "publishedAt": "2026-12-26T20:47:28.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2011/06/2011610462514734_20.jpeg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
    "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
    "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
@@ -477,17 +487,6 @@
    "publishedAt": "2026-12-26T20:33:37.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Iraq on high alert after Kataib Hezbollah threatens US embassy",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iraq-on-high-alert-after-kataib-hezbollah-threatens-us-embassy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 3:22 PM ET",
-   "publishedAt": "2026-12-26T20:22:46.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/iraq-high-alert-horizontal-thumb-1798316443.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -565,7 +564,8 @@
    "time": "Dec 26, 4:04 PM ET",
    "publishedAt": "2026-12-26T21:04:40.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304303&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -668,13 +668,24 @@
   },
   {
    "cat": "viral",
-   "headline": "Experts Are Warning That The Internet Will Probably Shut Down Indefinitely At Some Point — Here Are The Crucial Steps You Can Take To Protect Yourself",
+   "headline": "20 Home Products From Etsy You’ll Probably Want Now That You’ve Learned They Exist",
+   "summary": "The \"Birth of Miss Piggy\" wall art is a need, not a want.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/home-products-etsy-want-now-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 5:01 PM ET",
+   "publishedAt": "2026-12-26T22:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-06/15/14/thumb/Sq5dFV5N0.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"You Need Backup\": Experts Keep Warning That The Internet Is Going Go Down In A Big Way — And People Need To Be Ready",
    "summary": "Read this article now. You won’t be able to if your internet is down.View Entire Post ›",
    "url": "https://www.buzzfeed.com/geoffwilliams/experts-warn-what-to-do-internet-go-down",
    "source": "BuzzFeed",
    "time": "Dec 26, 4:37 PM ET",
    "publishedAt": "2026-12-26T21:37:21.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/18/subbuzz/9YqAoDQqw.jpg?crop=6351%3A4234%3B1581%2C247",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/21/thumb/UettszapV.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -696,18 +707,7 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 4:31 PM ET",
    "publishedAt": "2026-12-26T21:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/07/01/thumb/7wrf3H3uP.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "My Husband Divorced Me At 60 To Have Kids With A Younger Woman. Here's What I Discovered After He Left.",
-   "summary": "“I got to choose my own ending with care and courage. I did it.”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/virginiadeluca/divorce-husband-left-me-for-younger-woman-picking-up-the",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 4:23 PM ET",
-   "publishedAt": "2026-12-26T21:23:39.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/21/thumb/fdKCu9cJ5.png?crop=800:533;0,0&resize=1250:830",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/17/20/thumb/Jsrqk-_nZ.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -933,6 +933,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
+   "summary": "Jessica Simpson and her estranged husband, Eric Johnson, reunited for Christmas ... putting their split aside for their kids. Taking to his Instagram, Jessica's dad Joe Simpson shared photos of Jessica, Eric, their 3…",
+   "url": "https://www.tmz.com/2026/12/26/jessica-simpson-eric-johnson-reunite-family-christmas/",
+   "source": "TMZ",
+   "time": "Dec 26, 5:10 PM ET",
+   "publishedAt": "2026-12-26T22:10:34.000Z",
+   "image": "https://imagez.tmz.com/image/00/16by9/2026/12/26/0063cc9ab8394fea97cce88e94108cef_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Old Navy’s Sale Is Too Good to Be True—$19 Jeans, $6 PJs & $14 Fleece",
+   "summary": "If the holidays left you feeling broke but you're still in a shopping mood, Old Navy is the perfect place to indulge in some guilt-free retail therapy. With up to an extra 75% off hundreds of sale...",
+   "url": "https://www.eonline.com/news/1439101/best-old-navy-boxing-day-deals-s19-jeans-s6-pjs-s14-fleece?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 26, 5:00 PM ET",
+   "publishedAt": "2026-12-26T22:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/98c2c729-fc6e-4920-852e-6c04a482274b_1798312706.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
    "summary": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar. The sweeping move comes amid the criminal probe being…",
    "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas/",
@@ -1010,17 +1032,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Bath & Body Works’ Semi-Annual Sale Has $7.99 3-Wick Candles & More",
-   "summary": "1999 is on the line! Because Bath & Body Works is throwing is back during their Semi-Annual Sale with nostalgic scents, and prices to match! We're talking $7.99 3-wick candles, $2.99 foaming hand...",
-   "url": "https://www.eonline.com/news/1439098/bath-body-works-semi-annual-sale-s7-99-3-wick-candles-more?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 26, 3:00 PM ET",
-   "publishedAt": "2026-12-26T20:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/3e355bf8-b3d3-4c03-993d-b19441fddecb_1798309131.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Florida Apartment Stabbing Leaves 3 Children, 1 Woman Dead",
    "summary": "A Florida apartment complex was the site of horrific murders ... after a man allegedly stabbed 3 children and a woman to death. It all went down in the Marisol Vista Apartments in St. Petersburg ... where a man called…",
    "url": "https://www.tmz.com/2026/12/26/multiple-children-woman-dead-after-florida-apartment-stabbing/",
@@ -1041,17 +1052,6 @@
    "publishedAt": "2026-12-26T19:53:25.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fhttps-www-instagram-com-p-153099940.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Seattle Seahawks' Mascot Lands on Fan's Head, Sinks Talons Into Beanie",
-   "summary": "This is the moment a Seahawks fan got face-to-face with an unexpected team member ... as the team's live hawk mascot landed on his head. It all went down before Seattle's Christmas game against the Los Angeles Rams…",
-   "url": "https://www.tmz.com/2026/12/26/seahawks-live-hawk-mascot-lands-on-fan-head-during-nfl-game/",
-   "source": "TMZ",
-   "time": "Dec 26, 2:01 PM ET",
-   "publishedAt": "2026-12-26T19:01:21.000Z",
-   "image": "https://imagez.tmz.com/image/97/16by9/2026/12/26/974e9edd641746779678ddd7978bdff4_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1198,57 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Giants rule out CBs Deonte Banks, Paulson Adebo",
-   "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-rule-cbs-deonte-banks-214401300.html",
+   "headline": "Richa Ghosh scripts history, becomes second-youngest Indian to play 100 T20Is in women's cricket",
+   "summary": "Richa Ghosh marked her 100th T20I for India against South Africa in Benoni on Saturday, receiving a cap from Shafali Verma as India’s sixth woman to reach the milestone. After winning the toss, Smriti Mandhana chose to…",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/richa-ghosh-scripts-history-becomes-221700716.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:44 PM ET",
-   "publishedAt": "2026-12-26T21:44:01.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/a7baaa46d4d93f26bc4e533da3e15869d07becddb0571d937cdaf78bbdd782c5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F62f216a51eb091bec4a9bdfe15b6f4ff.jpg",
+   "time": "Dec 26, 5:17 PM ET",
+   "publishedAt": "2026-12-26T22:17:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/fbde1b68ea2daed5984d087c91f21b99.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
-   "summary": "(AP) — A photo published by The Denver Post suggests that Broncos wide receiver Pat Bryant may have been down by contact before his fumble sealed Denver's 24-20 loss to the Buffalo Bills on Christmas Day.The image was…",
-   "url": "https://sports.yahoo.com/nfl/articles/denver-post-photo-fuels-doubt-214335342.html",
+   "headline": "Man City beat Newcastle despite Donnarumma howler",
+   "summary": "Manchester City overcame another glaring error from goalkeeper Gianluigi Donnarumma to beat Newcastle 2-1 on Saturday and reduce Arsenal's Premier League lead to three points.But City also needed a moment of redemption…",
+   "url": "https://sports.yahoo.com/soccer/articles/man-city-beat-newcastle-despite-221337260.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:43 PM ET",
-   "publishedAt": "2026-12-26T21:43:35.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c2c1da7f3be001e188f45e1df973f83df5e2d0d4fd15f62ef47654c790dc1eaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F7e30561bbfe5bb117326e0332050f4e1.jpg",
+   "time": "Dec 26, 5:13 PM ET",
+   "publishedAt": "2026-12-26T22:13:37.000Z",
+   "image": "https://media.zenfs.com/en/afp.com/1a0e636af49dc2ddb6a38a1e0f8e33d4.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "How Bills’ Josh Allen joined Tom Brady, Aaron Rodgers in NFL history during win vs. Broncos",
-   "summary": "Buffalo Bills star quarterback Josh Allen added another accomplishment to his NFL resume during Friday’s Christmas Day victory over the Denver Broncos , joining legendary quarterbacks Tom Brady and Aaron Rodgers in the…",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-josh-allen-joined-tom-214259403.html",
+   "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
+   "summary": "How Newcastle and Man City players rated following their Premier League match.",
+   "url": "https://sports.yahoo.com/soccer/articles/cool-haaland-hapless-donnarumma-newcastle-220008349.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:42 PM ET",
-   "publishedAt": "2026-12-26T21:42:59.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/30a1485172dc7ae3efcf4a3a4da844b6.jpg_up.jpg",
+   "time": "Dec 26, 5:12 PM ET",
+   "publishedAt": "2026-12-26T22:12:36.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/9e460567af152f937ab69453d4f3eb80.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Saints share last-minute roster moves, put starter on season-ending IR",
-   "summary": "The New Orleans Saints announced a series of last-minute roster moves, with a starting defensive back going on season-ending injured reserve.",
-   "url": "https://sports.yahoo.com/nfl/articles/saints-share-last-minute-roster-214224123.html",
+   "headline": "Everything Greg Gard said about Jalen Brown, latest win",
+   "summary": "Greg Gard gave his thoughts on a strong defensive performance in the team’s latest win.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/everything-greg-gard-said-jalen-221124055.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:42 PM ET",
-   "publishedAt": "2026-12-26T21:42:24.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ec713d576f7a177571bbd5aabfbb93e4029483b34cdefdb6ef7ab38f93676f4f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_orleans_saints_wire_usa_today_sports_articles_211%2Fb05eacc9c5c3a88ef09c4c64d7181c83.jpg_up.jpg",
+   "time": "Dec 26, 5:11 PM ET",
+   "publishedAt": "2026-12-26T22:11:24.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/63a8f43503f2a8cb0d4802037cc41ed3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Giants injury report: 4 ruled out vs. Lions in Week 16",
-   "summary": "The New York Giants ruled out four players ahead of the Week 16 matchup against the Detroit Lions.",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-injury-report-4-ruled-214216834.html",
+   "headline": "Arizona Cardinals activate Andrew Wingard for return",
+   "summary": "Arizona Cardinals are activating their veteran safety",
+   "url": "https://sports.yahoo.com/nfl/articles/arizona-cardinals-activate-andrew-wingard-221041460.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:42 PM ET",
-   "publishedAt": "2026-12-26T21:42:16.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c151239adc25718a67b1dedc7843fed472100a160056cf79503591b2e95d5035/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_york_giants_wire_usa_today_sports_articles_591%2F139906d313b5d4f43e984fb88b1ca1f6.png",
+   "time": "Dec 26, 5:10 PM ET",
+   "publishedAt": "2026-12-26T22:10:41.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/10206f47cb19ed6c1fa0ed2992f79e68.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,202",
-   "change": "−0.96%",
+   "value": "$49,231",
+   "change": "−1.78%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,573",
-   "change": "−0.71%",
+   "value": "$1,574",
+   "change": "−1.57%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "This week on \"Sunday Morning\" (Dec. 27)",
+  "Orlando Health says cyberattack contained",
   "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+  "U.S. Navy warship spotted off Cuba as fears of a strike grow",
   "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bengals-Colts, Vikings-Commanders, NFL, UCF-Minnesota, CFB",
   "Florida Apartment Stabbing Leaves 3 Children, 1 Woman Dead",
   "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-  "US Navy warship spotted near Cuba",
   "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
   "A look back at 2026: The news you clicked on the most!",
-  "Powerful storm heads toward the Northeast this weekend",
-  "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
-  "Pedestrian killed Christmas night in DeBary was struck by 2 vehicles, sheriff's office says",
-  "EPA sensors may have missed Iowa lead azide plume, scientists say"
+  "How the death of bowl season stole another holiday tradition from college football fans",
+  "Powerful storm heads towards the Northeast this weekend",
+  "Cornyn launches a Substack as he prepares to exit Senate",
+  "Johnson, Scalise mark end of an unusual era in House GOP leadership"
  ]
 }
