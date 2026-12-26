@@ -1,17 +1,50 @@
 {
- "updated": "2026-12-26T04:10:13.156Z",
+ "updated": "2026-12-26T04:51:39.143Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+   "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+   "source": "CBS News",
+   "time": "Dec 25, 11:48 PM ET",
+   "publishedAt": "2026-12-26T04:48:10.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/25/3094d31c-59e2-4d38-a8aa-2b9136124fe3/thumbnail/1200x630/6179bf0d00d9eca42a0835c7d00effa8/gettyimages-2310718160.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+   "summary": "Sam Darnold hit Jaxon Smith-Njigba for a fourth-quarter Seattle Seahawks touchdown after a gutsy Rams 4th-and-1 gamble by Matt Stafford backfired.",
+   "url": "https://www.foxnews.com/outkick-sports/seahawks-verge-playoff-spot-beating-division-rival-rams",
+   "source": "Fox News",
+   "time": "Dec 25, 11:39 PM ET",
+   "publishedAt": "2026-12-26T04:39:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jsn.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "US warship spotted headed for Cuba",
    "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
    "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
    "source": "ABC News",
-   "time": "Dec 25, 10:40 PM ET",
-   "publishedAt": "2026-12-26T03:40:46.000Z",
+   "time": "Dec 25, 11:23 PM ET",
+   "publishedAt": "2026-12-26T04:23:55.000Z",
    "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+   "summary": "Kim Jong Un marked the opening of the Samjiyon ski resort with his wife and daughter Kim Ju Ae, as state media touted a \"level of civilized life.\"",
+   "url": "https://www.foxnews.com/world/kim-jong-un-touts-civilized-life-new-ski-resort-opening-near-chinese-border",
+   "source": "Fox News",
+   "time": "Dec 25, 11:11 PM ET",
+   "publishedAt": "2026-12-26T04:11:58.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kim-jong-un-samjiyon-ski-resort-opening.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -34,28 +67,6 @@
    "time": "Dec 25, 10:10 PM ET",
    "publishedAt": "2026-12-26T03:10:07.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joe-brady-josh-allen-buffalo-bills-fox-news_.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-   "summary": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
-   "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
-   "source": "Fox News",
-   "time": "Dec 25, 9:59 PM ET",
-   "publishedAt": "2026-12-26T02:59:16.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jonathan-heiser.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
-   "summary": "John Rocker and Jose Canseco traded barbs on X Christmas Day, and the AI bot Grok didn't hesitate to pick a winner in their cage fight question.",
-   "url": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x",
-   "source": "Fox News",
-   "time": "Dec 25, 9:07 PM ET",
-   "publishedAt": "2026-12-26T02:07:32.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rocker-canseco.png?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -94,17 +105,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Stolen semi-truck sends nearly two-dozen police vehicles on chase across Tennessee",
-   "summary": "A stolen big rig raced across multiple counties in Tennessee on Christmas Eve with nearly two dozen police vehicles in pursuit. Matt Gutman reports.",
-   "url": "https://www.cbsnews.com/video/stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee/",
-   "source": "CBS News",
-   "time": "Dec 25, 7:51 PM ET",
-   "publishedAt": "2026-12-26T00:51:06.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5164b53a-f5f7-4279-9860-ff1f11a89b4c/thumbnail/1200x630/f3baa0606b6ec8996c9de8e539b71a34/cbsn-fusion-stolen-semi-truck-sends-nearly-two-dozen-police-vehicles-on-chase-across-tennessee-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
    "summary": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
    "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
@@ -112,6 +112,17 @@
    "time": "Dec 25, 7:28 PM ET",
    "publishedAt": "2026-12-26T00:28:48.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-tractor-trailer-police-chase-vl-314p-a51f75.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Suspect arrested in high-speed semi-truck chase",
+   "summary": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured…",
+   "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
+   "source": "NBC News",
+   "time": "Dec 25, 7:17 PM ET",
+   "publishedAt": "2026-12-26T00:17:07.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798244223138_nn_jki_semitruck_chase_261225_S3_1920x1080-6juw3v.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
@@ -126,15 +137,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
-   "summary": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
-   "url": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 7:07 PM ET",
-   "publishedAt": "2026-12-26T00:07:34.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5ef4/live/89e1fd00-00bb-11f2-b755-e53e6ec8069f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Russian missiles and drones pummel Ukraine as Christmas truce ends",
+   "summary": "Russia resumed ballistic missile and drone assaults on Ukraine early Saturday, just hours after a two-day Christmas ceasefire elapsed.",
+   "url": "https://www.wesh.com/article/russian-missiles-drones-ukraine-christmas-truce-ends/74795279",
+   "source": "WESH 2",
+   "time": "Dec 25, 11:34 PM ET",
+   "publishedAt": "2026-12-26T04:34:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/14e213b7-d14e-4eb6-9ec2-78d90487f9ba.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -159,17 +170,6 @@
    "image": "https://kubrick.htvapps.com/vidthumb/1eadf51f-8955-47d5-a2c6-0fc268131011/60762e6a-0721-4e60-b482-1118cac1173c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "'Griswold Kissimmee' home has 100,000 Christmas lights",
-   "summary": "There are 102,340 lights; it took Suarez 195 hours, or eight days and three hours, to put it all up.",
-   "url": "https://www.wesh.com/article/griswold-kissimmee-home-100000-christmas-lights/74794818",
-   "source": "WESH 2",
-   "time": "Dec 25, 10:17 PM ET",
-   "publishedAt": "2026-12-26T03:17:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/087c407e-6215-47da-9e5a-9fbd5c79d9c8/b1032724-aca0-41b9-a140-497f25728c20.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -272,6 +272,17 @@
   },
   {
    "cat": "politics",
+   "headline": "US Navy warship spotted off the coast of Cuba",
+   "summary": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video…",
+   "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
+   "source": "The Hill",
+   "time": "Dec 25, 11:09 PM ET",
+   "publishedAt": "2026-12-26T04:09:33.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
    "summary": "The Department of Justice says Rep. Robert Garcia visited its Epstein files room twice, calling his records push \"performative political theatre.\"",
    "url": "https://www.foxnews.com/politics/doj-exposes-rep-robert-garcia-epstein-files-claim-democrat-looked-records-twice-11-months",
@@ -349,17 +360,6 @@
   },
   {
    "cat": "politics",
-   "headline": "LinkedIn founder warns of 'cybersecurity apocalypse' in 2027",
-   "summary": "LinkedIn founder Reid Hoffman warned of a potential “cybersecurity apocalypse” in the next year as federal agencies urge businesses to update their cyber infrastructure to meet the threat of growing AI-enabled digital…",
-   "url": "https://thehill.com/policy/technology/6302428-hoffman-warns-ai-cybersecurity-apocalypse/",
-   "source": "The Hill",
-   "time": "Dec 25, 5:54 PM ET",
-   "publishedAt": "2026-12-25T22:54:39.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2151647511-e1718891082940.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
    "summary": "Tim Anderson says the GOP must break from Donald Trump after midterm losses, warning that tariffs and silence on Iran drove voters to reject the ticket.",
    "url": "https://www.foxnews.com/politics/beyond-trump-how-conservatives-defining-gops-roadmap-back-power",
@@ -404,15 +404,25 @@
   },
   {
    "cat": "world",
-   "headline": "Russia airstrikes leave much of Kyiv without water after Christmas ceasefire ends",
+   "headline": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+   "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 11:19 PM ET",
+   "publishedAt": "2026-12-26T04:19:01.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 25, 11:09 PM ET",
-   "publishedAt": "2026-12-26T04:09:18.000Z",
+   "time": "Dec 25, 11:14 PM ET",
+   "publishedAt": "2026-12-26T04:14:53.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -460,17 +470,6 @@
   },
   {
    "cat": "world",
-   "headline": "Fire engulfs commercial stores in the Philippines as fireworks explode",
-   "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 10:30 PM ET",
-   "publishedAt": "2026-12-26T03:30:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255756.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
    "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
    "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
@@ -489,7 +488,8 @@
    "time": "Dec 25, 8:29 PM ET",
    "publishedAt": "2026-12-26T01:29:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -802,6 +802,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
+   "summary": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
+   "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 25, 11:25 PM ET",
+   "publishedAt": "2026-12-26T04:25:15.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2024/05/Bozoma-Saint-John-Makers-Conference-GettyImages-2046705653-H-2024.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
    "summary": "You might want to forgo that romantic fire to top off your Christmas; a mandatory wood burning ban has been extended through 11:59 p.m. tonight. The Los Angeles Times reports that the no-burn day alert was initially…",
    "url": "https://deadline.com/2026/12/mandatory-wood-burning-ban-in-la-county-through-christmas-1237258704/",
@@ -886,7 +897,8 @@
    "time": "Dec 25, 4:33 PM ET",
    "publishedAt": "2026-12-25T21:33:15.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/Tom-Grossman-obit-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -920,17 +932,6 @@
    "publishedAt": "2026-12-25T21:15:09.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/02/GettyImages-1137745423.jpg?crop=0px%2C322px%2C3000px%2C1679px&resize=1440%2C810",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Harry Potter’ Star Nick Frost on Reimagining Hagrid, His 7’5” Body Double and Finding the Right ‘You’re a Wizard, Harry’ Delivery",
-   "summary": "SPOILER ALERT: This story contains plot details from the first two episodes of “Harry Potter and the Philosopher’s Stone,” now streaming on HBO Max. In the first episode of HBO’s “Harry Potter” series, Nick Frost’s…",
-   "url": "https://variety.com/2026/tv/news/nick-frost-harry-potter-hagrid-body-double-youre-a-wizard-1236981679/",
-   "source": "Variety",
-   "time": "Dec 25, 4:00 PM ET",
-   "publishedAt": "2026-12-25T21:00:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/nick-frost.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1198,80 +1199,91 @@
   },
   {
    "cat": "sports",
-   "headline": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
-   "summary": "Aday Mara added 13 points and 10 rebounds off the bench for the Thunder.",
-   "url": "https://sports.yahoo.com/nba/articles/thunder-beat-timberwolves-114-107-035731747.html",
+   "headline": "Two catches in Week 16 for Tyler Higbee",
+   "summary": "Los Angeles Rams TE Tyler Higbee bottled up by Seattle",
+   "url": "https://sports.yahoo.com/nfl/articles/two-catches-week-16-tyler-044305608.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:57 PM ET",
-   "publishedAt": "2026-12-26T03:57:31.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3330463f51c43e31adad7d409f284cc54e464746c4316404c1e196d52c5a2e44/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fe9dbafc3684cfbd82f7d46c4b859c99a.jpg",
+   "time": "Dec 25, 11:43 PM ET",
+   "publishedAt": "2026-12-26T04:43:05.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a65e51be530165435fe6f4d88e3aa45da665fabb08f90c294b1074c637f68d88/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Ff6ce8e953b277da60be5a0875645f72c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Daniel Jones receives brutal Christmas news ahead of first Falcons start",
-   "summary": "Daniel Jones will make his first start for Atlanta without two of the Falcons' most important offensive weapons.",
-   "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-receives-brutal-christmas-035513630.html",
+   "headline": "Seahawks playoff picture: What Seattle needs to make the playoffs after Christmas win",
+   "summary": "The Seahawks played in a huge game on Christmas night. How did it impact the NFC Wild Card standings?",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-playoff-picture-seattle-needs-044207179.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:55 PM ET",
-   "publishedAt": "2026-12-26T03:55:13.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/114d36a93113c689691363aaac990527",
+   "time": "Dec 25, 11:42 PM ET",
+   "publishedAt": "2026-12-26T04:42:07.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/9f216ad98c5b661857e77f6b2a866375.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jake Paul Explains “Sorry, Daddy” Remark to Cedric Doumbé After Knockout Defeat",
-   "summary": "On Christmas Eve, YouTuber-turned-boxer Jake Paul returned to the squared circle to face kickboxing legend Cedric Doumbé in Dubai. The build-up to the fight was filled with drama and theatrics, featuring trash talk…",
-   "url": "https://sports.yahoo.com/boxing/articles/jake-paul-explains-sorry-daddy-035449269.html",
+   "headline": "Seahawks put a lump of coal in Rams stockings, win 20-13 on Christmas",
+   "summary": "The Seahawks were clearly on the \"Nice List\" this year",
+   "url": "https://sports.yahoo.com/nfl/articles/seahawks-put-lump-coal-rams-044155790.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:54 PM ET",
-   "publishedAt": "2026-12-26T03:54:49.000Z",
-   "image": "https://media.zenfs.com/en/last_word_on_sports_293/07de9d27fc322c5c173e3063c76e75a5.jpg",
+   "time": "Dec 25, 11:41 PM ET",
+   "publishedAt": "2026-12-26T04:41:55.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/8f292cabf720f9a13826cf4433de52b72d4c2e3361b53f5f3f6ee8878987bd2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fseattle_seahawks_wire_usa_today_sports_articles_798%2F93e8f9a74a8fa6b25dd26fd9f6f1edc6.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Steve Kerr praises ‘hell of a trade’ that Warriors should have made",
-   "summary": "The Nuggets trade for Kris Dunn, Derrick Jones Jr. and Rui Hachimura would have also been a great pick up for the Warriors.",
-   "url": "https://sports.yahoo.com/nba/articles/steve-kerr-praises-hell-trade-035146588.html",
+   "headline": "Here’s where the Vikings are in the NFC North race after Week 15",
+   "summary": "The Vikings didn’t play on Christmas, but two NFC North teams did.",
+   "url": "https://sports.yahoo.com/nfl/articles/where-vikings-nfc-north-race-044146028.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:51 PM ET",
-   "publishedAt": "2026-12-26T03:51:46.000Z",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/175abb4259e3b0d89be2a7083a646b39.jpg",
+   "time": "Dec 25, 11:41 PM ET",
+   "publishedAt": "2026-12-26T04:41:46.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/5b929cec04f4c3c698a4975dba1810a7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Fastest to 100 Test wickets in cricket history: Where Kyle Jamieson ranks after matching Richard Hadlee",
-   "summary": "Kyle Jamieson dismissed Travis Head at the MCG to reach 100 Test wickets in 25 matches, equalling Sir Richard Hadlee. See where he ranks in cricket history.",
-   "url": "https://sports.yahoo.com/cricket/articles/fastest-100-test-wickets-cricket-035003527.html",
+   "headline": "Can Packers still make the playoffs after losing to Bears on Christmas?",
+   "summary": "While Green Bay Packers star Micah Parsons continued to shine, Matt LaFleur saw his job security take a hit. And now the Packers face this question: Can they still make the playoffs after losing to the Bears on…",
+   "url": "https://sports.yahoo.com/nfl/articles/packers-still-playoffs-losing-bears-043800949.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:50 PM ET",
-   "publishedAt": "2026-12-26T03:50:03.000Z",
-   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/403f529a86e98cd40796a6ec99022c93",
+   "time": "Dec 25, 11:38 PM ET",
+   "publishedAt": "2026-12-26T04:38:00.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/4638234720d83a19b4b2d810773b104e.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bears Keep Finding New Ways To Win, And It's What Makes Them Dangerous",
-   "summary": "The Chicago Bears held off the Green Bay Packers, 21-19, on Friday at Soldier Field to improve to 12-3 and clinch a playoff berth for the second straight season.",
-   "url": "https://www.foxsports.com/stories/nfl/bears-keep-finding-ways-win-nfc-north-within-reach",
-   "source": "FOX Sports",
-   "time": "Dec 25, 8:47 PM ET",
-   "publishedAt": "2026-12-26T01:47:25.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "headline": "Konata Mumpfield busy in loss to Seattle",
+   "summary": "Los Angeles Rams WR Konata Mumpfield targeted 12 times against Seahawks",
+   "url": "https://sports.yahoo.com/nfl/articles/konata-mumpfield-busy-loss-seattle-043621986.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 11:36 PM ET",
+   "publishedAt": "2026-12-26T04:36:21.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/5de6b168ca27ad5072ae2c633f9ff62569cd42c208a010ba0add4aab16d8e903/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fe3c524df6fadebaef5e1123073dfcacb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
-   "summary": "Here's what the NFL playoff picture looks like amid the Week 16 action.",
-   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
-   "source": "FOX Sports",
-   "time": "Dec 25, 8:02 PM ET",
-   "publishedAt": "2026-12-26T01:02:42.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "headline": "LeBron James Makes Emotional Bronny Admission After Historic Lakers Homecoming",
+   "summary": "LeBron James revealed why competing against his son on Christmas Day meant more to him than another historic basketball accomplishment.",
+   "url": "https://sports.yahoo.com/nba/articles/lebron-james-makes-emotional-bronny-043537658.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 11:35 PM ET",
+   "publishedAt": "2026-12-26T04:35:37.000Z",
+   "image": "https://media.zenfs.com/en/heavy_214/987b9504fdd9053ebe7a5a50430e358f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in return to LA",
+   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
+   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 11:01 PM ET",
+   "publishedAt": "2026-12-26T04:01:55.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1316,18 +1328,6 @@
    "publishedAt": "2026-12-26T00:05:55.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/16/e7f24201-be3a-4576-b523-0ad579f08af6/josh-allen-james-cook-bills.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Seahawks vs. Rams on Christmas Evening",
-   "summary": "Claim a $55 Bonus with promo code FOX55 for Seahawks vs. Rams on Christmas Evening.",
-   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-claim-55-bonus-when-trading-seahawks-vs-rams-christmas-evening",
-   "source": "FOX Sports",
-   "time": "Dec 25, 7:00 PM ET",
-   "publishedAt": "2026-12-26T00:00:41.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/a3a7a9a9-9f1f5273-matt-scaled-e1798143093514.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,812",
-   "change": "−1.01%",
+   "value": "$48,918",
+   "change": "−0.83%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,558",
-   "change": "−0.51%",
+   "value": "$1,556",
+   "change": "−0.48%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Russia airstrikes leave much of Kyiv without water after Christmas ceasefire ends",
   "US warship spotted headed for Cuba",
   "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
   "Frost advisories and freeze warnings for Central Florida",
   "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
+  "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-  "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Seahawks vs. Rams on Christmas Evening",
+  "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
   "Influencer Sbahle Mpisane found stabbed to death aged 33",
-  "MahamaCares: After US aid cuts, Ghana looks within",
-  "Rescuers search for survivors after deadly Ecuador landslides",
-  "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
-  "Fire engulfs commercial stores in the Philippines as fireworks explode"
+  "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+  "Seahawks put themselves on verge of playoff spot by beating division rival Rams",
+  "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+  "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border"
  ]
 }
