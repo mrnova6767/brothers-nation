@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T08:25:57.770Z",
+ "updated": "2026-12-26T09:03:38.931Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+   "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 3:53 AM ET",
+   "publishedAt": "2026-12-26T08:53:15.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "Watch: Thousands gather on beaches for Christmas Day swims",
@@ -21,17 +33,6 @@
    "time": "Dec 26, 3:08 AM ET",
    "publishedAt": "2026-12-26T08:08:05.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a882/live/2bfe0a40-0105-11f2-9db5-ed6319a9baa4.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "From backstabbing to books - Rachel Duffy a year on from Traitors win",
-   "summary": "The mother-of-three wants to encourage other women and says that if you have ambition and drive, \"you can achieve anything you want\".",
-   "url": "https://www.bbc.co.uk/news/articles/c6qjjrdg0qpwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 2:43 AM ET",
-   "publishedAt": "2026-12-26T07:43:55.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6cf8/live/b8fd9c10-fdf1-11f1-aeca-836e7cd560a6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -402,6 +403,41 @@
   },
   {
    "cat": "world",
+   "headline": "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+   "summary": "Empty display shelves were seen in stores in the Netherlands after a court banned the sale of Meta’s smart glasses.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/dutch-court-bans-sales-of-meta-smart-glasses-amid-growing-privacy-concerns?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 3:46 AM ET",
+   "publishedAt": "2026-12-26T08:46:41.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798274697.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 3:34 AM ET",
+   "publishedAt": "2026-12-26T08:34:20.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "summary": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Niño weather phenomenon, government officials said on Friday.",
+   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+   "source": "France 24",
+   "time": "Dec 26, 3:25 AM ET",
+   "publishedAt": "2026-12-26T08:25:23.000Z",
+   "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
    "summary": "Sudan's foreign minister calls for immediate international intervention to prevent further escalation.",
    "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
@@ -480,24 +516,13 @@
   },
   {
    "cat": "world",
-   "headline": "Wembanyama inspires Spurs win as LeBron and son Bronny make NBA history",
-   "summary": "Wembanyama scores 41 of San Antonio's 93 points as the Jameses become first father and son to face off in NBA.",
-   "url": "https://www.aljazeera.com/sports/2026/12/26/lebron-james-bronny-father-son-lakers-76ers-wembanyama-spurs-nba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 2:04 AM ET",
-   "publishedAt": "2026-12-26T07:04:22.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261225__2311699301__v1__HighRes__SanAntonioSpursVNewYorkKnicks-1798266495_122d27-1798266690.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Ukraine war live: Russian missiles strike Kyiv as Christmas truce ends",
-   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali…",
+   "headline": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take…",
    "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
    "source": "France 24",
    "time": "Dec 26, 1:05 AM ET",
    "publishedAt": "2026-12-26T06:05:34.000Z",
-   "image": "https://s.france24.com/media/display/eaf84820-00f1-11f2-843f-b345180e84f4/w:1024/p:16x9/2026-12-25T172521Z-1751222365-RC22FPAF9LCN-RTRMADP-3-UKRAINE-CRISIS-BLACKOUT-KYIV.jpg",
+   "image": "https://s.france24.com/media/display/96e0357c-010a-11f2-a27d-93f4f5b28d02/w:1024/p:16x9/Kyiv-BoxingDay.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -509,30 +534,18 @@
    "time": "Dec 26, 12:23 AM ET",
    "publishedAt": "2026-12-26T05:23:39.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Ukrainian mother determined to keep holiday spirit despite war",
-   "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
-   "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-   "source": "CBS News",
-   "time": "Dec 26, 12:15 AM ET",
-   "publishedAt": "2026-12-26T05:15:20.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Japan's defence minister admits communication failures in soldier's death",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 12:10 AM ET",
-   "publishedAt": "2026-12-26T05:10:00.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Meet the 16-year-old and two retirees who became unlikely best friends searching Oregon’s woods for vanishing porcupines",
+   "summary": "A museum's trail cameras brought them together. Now they spend weekends in the woods helping Oregon track a species in decline.",
+   "url": "https://fortune.com/2026/12/26/oregon-animal-study-porcupines-desert-museum-wildlife-trail-cameras/",
+   "source": "Fortune",
+   "time": "Dec 26, 3:00 AM ET",
+   "publishedAt": "2026-12-26T08:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/IMG_0344-rotated-e1797350356388.jpeg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -656,15 +669,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Amazon now lists nearly 200,000 cars from 35 brands—and it doesn’t own any of them",
-   "summary": "Dealers set the prices and close the sales. Amazon, which has expanded from 48 cities to more than 150, says it makes its money on advertising.",
-   "url": "https://fortune.com/2026/12/25/amazon-autos-35-brands-car-dealers-advertising/",
-   "source": "Fortune",
-   "time": "Dec 25, 7:28 AM ET",
-   "publishedAt": "2026-12-25T12:28:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2208317443.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "Just 30 Clothing Pieces You’ll Wear All Winter — And Probably Many Winters In The Future",
+   "summary": "These pieces are ready to survive more than one season of cold, questionable weather.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/ashleyachenbach/clothing-pieces-youll-wear-all-winter-and-probably",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 4:01 AM ET",
+   "publishedAt": "2026-12-26T09:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/22/thumb/7FBac-Drv.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "I Have A Big Butt. After Years Of Buying The Wrong Underwear, Here Are My Five Favorite Pairs",
+   "summary": "No matter what your size, you deserve to put your fanny in some lovely undies.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/laureng88/i-have-a-big-butt-after-years-of-buying-the-wrong-underwear",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 3:31 AM ET",
+   "publishedAt": "2026-12-26T08:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/23/thumb/EEIkOOADo.png?crop=800:533;0,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -686,28 +710,6 @@
    "time": "Dec 26, 3:00 AM ET",
    "publishedAt": "2026-12-26T08:00:07.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/EsJHJq6mT.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Still In Your Pajamas? Perfect, Because Today's Jigsaw Sudoku Is Waiting For You",
-   "summary": "Jigsaw Sudoku #26 · Dec 26, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-26-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 3:00 AM ET",
-   "publishedAt": "2026-12-26T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/au8t_JLdV.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Still In A Food Coma? These 5 Word Puzzles Will Tell You Whether Your Brain Is Actually Awake Yet",
-   "summary": "Wordwich #68 · Dec 26, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/wordwich-december-26-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 3:00 AM ET",
-   "publishedAt": "2026-12-26T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/BYvBkj-ie.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -933,13 +935,46 @@
   },
   {
    "cat": "celebs",
-   "headline": "Anya Taylor-Joy Rocks Underwear Fashion In Cold New York City",
-   "summary": "The season of giving is raising eyebrows with see-through style by Anya Taylor-Joy! Test your skills and see if you've got what it takes to track down the sneaky switches made to these two fashion photos! Earlier this…",
-   "url": "https://www.tmz.com/2026/12/26/anya-taylor-joy-underwear-dress-in-nyc/",
+   "headline": "'Members Only' Star Ro-Mina Ustayev Asking For More Child Support",
+   "summary": "Ro-Mina Ustayev -- one of the stars of the Netflix reality show \"Members Only: Palm Beach\" -- says her estranged husband should fork over more dough for child support than usual ... because he's got money in the bank…",
+   "url": "https://www.tmz.com/2026/12/26/ro-mina-ustayev-wants-higher-than-average-child-support/",
    "source": "TMZ",
-   "time": "Dec 26, 3:01 AM ET",
-   "publishedAt": "2026-12-26T08:01:13.000Z",
-   "image": "https://imagez.tmz.com/image/cb/16by9/2026/12/22/cbc0bb1336bc459693f79b4cf12d160a_xl.jpg",
+   "time": "Dec 26, 4:00 AM ET",
+   "publishedAt": "2026-12-26T09:00:54.000Z",
+   "image": "https://imagez.tmz.com/image/36/16by9/2026/12/21/36220edf974b4ea18c9745cfb7153703_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Sexy Stockings Guess Who",
+   "summary": "Stockings are in full effect this winter with Kourtney Kardashian, Cindy Kimberly and Brie Bella proving hosiery is having a hot-girl moment! Put your celeb skills on the line and see if you've got what it takes to…",
+   "url": "https://www.tmz.com/2026/12/26/guess-who-sexy-stockings/",
+   "source": "TMZ",
+   "time": "Dec 26, 4:00 AM ET",
+   "publishedAt": "2026-12-26T09:00:51.000Z",
+   "image": "https://imagez.tmz.com/image/40/16by9/2026/12/11/409f5467961b4c9f84defb5bc94ae14e_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Red vs. Green Bikini Babes -- Alix Earle, Kylie Jenner, More",
+   "summary": "Rubi Rose, Alix Earle, Kylie Jenner and Emily Ratajkowski are just a few of the bikini babes bringing the festive fire in these red-hot and green-goddess looks! Forget the mistletoe ... Check out the gallery 'cuz these…",
+   "url": "https://www.tmz.com/2026/12/26/alix-earle-kylie-jenner-hot-bikini-pictures/",
+   "source": "TMZ",
+   "time": "Dec 26, 3:45 AM ET",
+   "publishedAt": "2026-12-26T08:45:48.000Z",
+   "image": "https://imagez.tmz.com/image/37/16by9/2026/12/08/370fc19b210f443e8044a8116bddb4b3_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Stars and Scars -- You Be the Judge",
+   "summary": "We lost a true Hollywood icon in Clint Eastwood, Britney Spears jumped to Justin Timberlake's defense, plus ... Jake Paul went down hard and the Avengers set box office records. So, we gotta ask ...",
+   "url": "https://www.tmz.com/2026/12/26/polls-you-be-the-judge/",
+   "source": "TMZ",
+   "time": "Dec 26, 3:25 AM ET",
+   "publishedAt": "2026-12-26T08:25:15.000Z",
+   "image": "https://imagez.tmz.com/image/d3/16by9/2026/12/25/d39d08a6fbd844c5819163d56a0980ae_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
@@ -996,39 +1031,6 @@
    "publishedAt": "2026-12-25T23:53:06.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bozoma-Saint-John-.jpeg?crop=0px%2C361px%2C1500px%2C848px&resize=1000%2C563&quality=40&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Miami Heat dancer Kamalia Soleil Breaks Silence After Collapsing During Halftime Show",
-   "summary": "Miami Heat dancer Kamalia Soleil says she's on the mend after collapsing this week during a halftime performance. Kamalia posted a lengthy statement on social media thanking folks for their concerns and prayers…",
-   "url": "https://www.tmz.com/2026/12/25/miami-heat-dancer-kamalia-soleil-talks-medical-emergency/",
-   "source": "TMZ",
-   "time": "Dec 25, 6:03 PM ET",
-   "publishedAt": "2026-12-25T23:03:57.000Z",
-   "image": "https://imagez.tmz.com/image/51/16by9/2026/12/25/51684055190041dcbc73a2a064b8ade9_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Olympic Track Star Clarence Munyai Dead at 28",
-   "summary": "Track star Clarence Munyai, who competed for South Africa at the Olympics, is dead. The sprinter's family announced his death Friday ... but the cause and manner of death remain unclear. Clarence ran the 200-meter dash…",
-   "url": "https://www.tmz.com/2026/12/25/clarence-munyai-dead/",
-   "source": "TMZ",
-   "time": "Dec 25, 5:52 PM ET",
-   "publishedAt": "2026-12-25T22:52:40.000Z",
-   "image": "https://imagez.tmz.com/image/c2/16by9/2026/12/25/c2d70f449e7641a188cb7fd9bc3176ab_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Millie Bobby Brown Shares Video From First Family Christmas Since Adopting Son",
-   "summary": "Millie Bobby Brown and Jake Bongiovi are sharing a rare glimpse at their growing family ... posting video from their first holiday season as a family of four. The \"Stranger Things\" star shared a video Friday showing…",
-   "url": "https://www.tmz.com/2026/12/25/millie-bobby-brown-family-christmas-video/",
-   "source": "TMZ",
-   "time": "Dec 25, 5:43 PM ET",
-   "publishedAt": "2026-12-25T22:43:22.000Z",
-   "image": "https://imagez.tmz.com/image/9e/16by9/2026/12/25/9e3d4d253dee485a87f761b416f1196f_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1197,57 +1199,24 @@
   },
   {
    "cat": "sports",
-   "headline": "Where to watch Islanders vs. Bruins today: Channel, live stream, time, TV schedule for Saturday NHL game",
-   "summary": "The Isles and Bruins face off for the second time this week. Here's when and where to tune in.",
-   "url": "https://sports.yahoo.com/nhl/articles/where-watch-islanders-vs-bruins-082002858.html",
+   "headline": "David Adelman on DeMar DeRozan's potential return: 'No current plan, just conversations'",
+   "summary": "Adelman clarified that DeMar DeRozan didn’t sub himself out of the game in Los Angeles, as NBA insider Chris Haynes initially reported. Adelman",
+   "url": "https://sports.yahoo.com/nba/articles/david-adelman-demar-derozans-potential-085054052.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 3:20 AM ET",
-   "publishedAt": "2026-12-26T08:20:02.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/1f1a94e8b0983afa40a7c7ee9e753eab",
+   "time": "Dec 26, 3:50 AM ET",
+   "publishedAt": "2026-12-26T08:50:54.000Z",
+   "image": "",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Arsenal eyeing Espanyol striker Roberto Fernandez",
-   "summary": "Arsenal are monitoring Espanyol striker Roberto Fernandez ahead of next month’s winter transfer window, according to The Athletic. Gunners manager Mikel Arteta primarily wants a left-winger to augme...",
-   "url": "https://sports.yahoo.com/soccer/articles/arsenal-eyeing-espanyol-striker-roberto-081900336.html",
+   "headline": "“Disrespectful to the QB Position”: Ex-Chargers Player Makes Bo Nix and Shedeur Sanders Comparison as Broncos Lose to Bills",
+   "summary": "Bo Nix drew criticism from former Los Angeles Chargers player Breiden Fehoko after the Denver Broncos were beaten 24-20 by the Buffalo Bills. Fehoko called Nix’s performance “disrespectful to the QB position.",
+   "url": "https://sports.yahoo.com/college-football/articles/disrespectful-qb-position-ex-chargers-084651940.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 3:19 AM ET",
-   "publishedAt": "2026-12-26T08:19:00.000Z",
-   "image": "https://media.zenfs.com/en/sportsview_articles_932/48910a3b606cfcdf63f13563fdff83fb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "“Did You Just Type Out Some Nonsense”: Fans Troll Colin Cowherd as His Bold Bo Nix Prediction Falls Flat Thanks to Josh Allen and Bills",
-   "summary": "Right after Josh Allen secured a dramatic 24-20 Buffalo Bills’ victory against Bo Nix’s Denver Broncos, NFL fans got back at analyst Colin Cowherd for his bold prediction. As Denver reclaimed a 20-17 lead after Wil…",
-   "url": "https://sports.yahoo.com/college-football/articles/did-just-type-nonsense-fans-081301528.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 3:13 AM ET",
-   "publishedAt": "2026-12-26T08:13:01.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/bad1a9700e27808326e9c34821fa3772.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "☀️ Di Gre back, ADL wants Inzaghi, Forbs volunteers! Morning news",
-   "summary": "Christmas is over, but Serie A still has a few days to go before returning to action.The transfer window is looming, and the big clubs in our league are focused on it. Here are the morning's biggest s...",
-   "url": "https://sports.yahoo.com/soccer/articles/di-gre-back-adl-wants-081100168.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 3:11 AM ET",
-   "publishedAt": "2026-12-26T08:11:00.000Z",
-   "image": "https://media.zenfs.com/en/onefootball_articles_802/b07e67fb9b63cd9afa7e9f51fa1fc66e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Real Madrid fringe star wants to stay at club; determined to turn his situation around – Romano",
-   "summary": "According to Fabrizio Romano, Trent Alexander-Arnold has no intention of leaving Real Madrid in the upcoming January transfer window.Despite his lack of prominence in Jose Mourinho’s plans this seas...",
-   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-fringe-star-wants-080800832.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 3:08 AM ET",
-   "publishedAt": "2026-12-26T08:08:00.000Z",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/b2e4d6bc858bdd4344345c798f6d143c.jpg",
+   "time": "Dec 26, 3:46 AM ET",
+   "publishedAt": "2026-12-26T08:46:51.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/df4baa4bfccf6936965e1dbc34a2fff9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1259,8 +1228,7 @@
    "time": "Dec 26, 1:53 AM ET",
    "publishedAt": "2026-12-26T06:53:17.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1293,8 +1261,7 @@
    "time": "Dec 26, 12:50 AM ET",
    "publishedAt": "2026-12-26T05:50:12.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/jsnlfg.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1295,39 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
+   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 7:59 PM ET",
+   "publishedAt": "2026-12-26T00:59:37.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Vikings vs. Commanders prediction, odds, time: NFL Week 16 Saturday picks from proven model",
+   "summary": "SportsLine's model reveals its Washington Commanders vs. Minnesota Vikings picks for their matchup on Saturday",
+   "url": "https://www.cbssports.com/betting/news/vikings-commanders-prediction-odds-time-nfl-week-16-saturday-picks/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 7:54 PM ET",
+   "publishedAt": "2026-12-26T00:54:50.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/02/c3ac3ef1-afa4-4580-aa3d-6ebc3f5c44b8/jayden-daniels-washington-commanders.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
+   "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
+   "url": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 7:20 PM ET",
+   "publishedAt": "2026-12-26T00:20:14.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/1f2dac99-d441-4767-8c01-54750071bda9/bears.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,114",
-   "change": "−1.14%",
+   "value": "$49,084",
+   "change": "−1.81%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,566",
-   "change": "−0.76%",
+   "value": "$1,567",
+   "change": "−1.63%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "'It felt like the backyard' - LeBron and Bronny make father-son history",
+  "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
+  "Boko Haram kills 56 Chad soldiers near Niger border, army says",
   "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-  "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
   "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-  "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
   "Hilary Swank announces the birth of her third child",
-  "At least 14 elderly killed in retirement home fire in southern Brazil",
   "US warship spotted headed for Cuba",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+  "El Nino-linked landslides kill at least 17 in Ecuador",
   "Watch: Thousands gather on beaches for Christmas Day swims",
-  "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-  "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
-  "From backstabbing to books - Rachel Duffy a year on from Traitors win"
+  "Meet the 16-year-old and two retirees who became unlikely best friends searching Oregon’s woods for vanishing porcupines",
+  "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’"
  ]
 }
