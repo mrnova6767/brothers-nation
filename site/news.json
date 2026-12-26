@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T06:05:51.225Z",
+ "updated": "2026-12-26T06:58:40.339Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Who am I? Plus today's other quizzes",
+   "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 1:27 AM ET",
+   "publishedAt": "2026-12-26T06:27:25.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
@@ -43,7 +54,8 @@
    "time": "Dec 25, 11:23 PM ET",
    "publishedAt": "2026-12-26T04:23:55.000Z",
    "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -122,17 +134,6 @@
    "time": "Dec 25, 7:28 PM ET",
    "publishedAt": "2026-12-26T00:28:48.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-tractor-trailer-police-chase-vl-314p-a51f75.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Suspect arrested in high-speed semi-truck chase",
-   "summary": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured…",
-   "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
-   "source": "NBC News",
-   "time": "Dec 25, 7:17 PM ET",
-   "publishedAt": "2026-12-26T00:17:07.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798244223138_nn_jki_semitruck_chase_261225_S3_1920x1080-6juw3v.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
@@ -403,13 +404,58 @@
   },
   {
    "cat": "world",
-   "headline": "North Korea’s leader attends opening of ski resort with daughter in tow",
-   "summary": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+   "headline": "War and inflation define uncertain future prospects for Iranians",
+   "summary": "Job losses, energy crises, and food shortages amplify hardships for Iranians caught in a cycle of economic instability.",
+   "url": "https://www.aljazeera.com/news-analysis/2026/12/26/war-and-inflation-define-uncertain-future-prospects-for-iranians?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 26, 12:32 AM ET",
-   "publishedAt": "2026-12-26T05:32:04.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f3e8e4334-1798258318.jpg?resize=1920%2C1440",
+   "time": "Dec 26, 1:26 AM ET",
+   "publishedAt": "2026-12-26T06:26:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2ebb43be69-1798224707.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "17 people killed in landslides and floods in Ecuador",
+   "summary": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 1:13 AM ET",
+   "publishedAt": "2026-12-26T06:13:54.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798265623.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Government versus Hezbollah: Can Lebanon’s political system change?",
+   "summary": "The Lebanese political system could once again be in a period of transition, analysts say.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/government-versus-hezbollah-can-lebanons-political-system-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 1:09 AM ET",
+   "publishedAt": "2026-12-26T06:09:11.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b279525-1797756197.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
+   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired on Friday night. Explosions rocked the Ukrainian capital and residents were urged to take shelter, Kyiv Mayor Vitali…",
+   "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+   "source": "France 24",
+   "time": "Dec 26, 1:05 AM ET",
+   "publishedAt": "2026-12-26T06:05:34.000Z",
+   "image": "https://s.france24.com/media/display/eaf84820-00f1-11f2-843f-b345180e84f4/w:1024/p:16x9/2026-12-25T172521Z-1751222365-RC22FPAF9LCN-RTRMADP-3-UKRAINE-CRISIS-BLACKOUT-KYIV.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Clarence Munyai, South Africa’s men’s 200m record holder, dies at 28",
+   "summary": "Munyai had set the South African 200m record of 19.69 seconds in Pretoria in March 2018, a mark that remains unbeaten.",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/clarence-munyai-south-africa-athletics-men-200m-record-holder-dead?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 12:47 AM ET",
+   "publishedAt": "2026-12-26T05:47:52.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-23T082832Z_989662492_MT1USATODAY29037871_RTRMADP_3_SPORTS-2026-ENHANCED-GAMES-1798262239_c143dd-1798262324.jpg?resize=1200%2C630&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -422,18 +468,6 @@
    "publishedAt": "2026-12-26T05:23:39.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "US warship spotted near Cuba as military tensions escalate",
-   "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 12:16 AM ET",
-   "publishedAt": "2026-12-26T05:16:38.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
   },
   {
    "cat": "world",
@@ -459,17 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
-   "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 12:01 AM ET",
-   "publishedAt": "2026-12-26T05:01:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798261251.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -478,17 +501,6 @@
    "publishedAt": "2026-12-26T04:59:12.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Eisenkot to restore regular briefings for opposition head Netanyahu",
-   "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 11:53 PM ET",
-   "publishedAt": "2026-12-26T04:53:51.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f3b44672c-1798257476.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -510,8 +522,7 @@
    "time": "Dec 25, 8:29 PM ET",
    "publishedAt": "2026-12-26T01:29:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -525,15 +536,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
-   "summary": "Qatari broadcaster Al Jazeera \"strongly condemned\" Islamabad's decision to stop its operations in the country on Friday, describing the ban as undermining \"the independence of journalism\". Pakistan's information…",
-   "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
-   "source": "France 24",
-   "time": "Dec 25, 5:07 PM ET",
-   "publishedAt": "2026-12-25T22:07:57.000Z",
-   "image": "https://s.france24.com/media/display/3317cda2-0083-11f2-adc9-dda51d11c6f2/w:1024/p:16x9/c3086afbae204604f84049874ef967b13629b7f6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
+   "summary": "Even in years that turned out well for stocks, investors often had to endure some pretty brutal sell-offs.",
+   "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-has-staged-a-comeback-seen-only-4-other-times-in-decades-history-says-how-the-next-12-months-tend-to-go/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 1:22 AM ET",
+   "publishedAt": "2026-12-26T06:22:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4339580a57b0bf953218c8dd9af0a4f31e9da978-2560x1707.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -566,17 +577,6 @@
    "time": "Dec 25, 6:50 PM ET",
    "publishedAt": "2026-12-25T23:50:01.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fe9b35aa8cfeef54f9e0a18459291bc8b6d144c25-2120x1414.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-   "summary": "You could see your investment grow to over $450,000.",
-   "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 25, 5:25 PM ET",
-   "publishedAt": "2026-12-25T22:25:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F741f61c2a902db43b0c0afbf80972bc5bfb2ffd6-2309x1299.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
@@ -669,6 +669,17 @@
   },
   {
    "cat": "viral",
+   "headline": "The Fume-Free Oven Cleaner That Can 'Remove Four Years Of Neglect'",
+   "summary": "Reviewers are literally asking where this non-toxic, wipe-away cleaner has been all their lives.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/tessaflores/the-fume-free-oven-cleaner-that-can-remove",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 1:31 AM ET",
+   "publishedAt": "2026-12-26T06:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/23/thumb/SQWy7b_4w.jpg?crop=800:533;0,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "34 Purchases That Will Give You The Rush Of An Impulse Buy But Without The Regret",
    "summary": "Gifts that keep on giving...because they're actually super useful!View Entire Post ›",
    "url": "https://www.buzzfeed.com/bekoconnell/practical-purchases-impulse-buy-december-2026-an",
@@ -697,18 +708,7 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 12:01 AM ET",
    "publishedAt": "2026-12-26T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/R1RY5UjxL.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Answer Some Questions About \"Supernatural,\" And We'll Reveal If You'd Be An Angel Or A Demon",
-   "summary": "\"Well, sold my soul. Got a year to live. I ain’t sweatin’ the cholesterol.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/foxt82530/if-you-were-in-the-supernatural-universe-would-you-be-an-ang",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 11:21 PM ET",
-   "publishedAt": "2026-12-26T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/02/thumb/cFT7jRpVM.jpg?crop=2999%3A1999%3B0%2C1",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/T7Slt970I.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -801,6 +801,18 @@
   },
   {
    "cat": "movies",
+   "headline": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+   "summary": "Actress Francesca Eastwood marked the first Christmas without her dad, Hollywood icon Clint Eastwood, with a touching Instagram post. In her first public statement following Clint Eastwood’s death on Dec. 22 at the age…",
+   "url": "https://deadline.com/2026/12/francesca-eastwood-tribute-dad-clint-1237258713/",
+   "source": "Deadline",
+   "time": "Dec 26, 1:50 AM ET",
+   "publishedAt": "2026-12-26T06:50:22.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/FrancescaEastwood-Clint.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "movies",
    "headline": "Bozoma Saint John Returns to Los Angeles After Three-Story Fall: “I’m Not the Same as When I Left”",
    "summary": "The marketing exec and 'Real Housewives of Beverly Hills' star posted a video of herself in a wheelchair being helped out of a private jet.",
    "url": "https://www.hollywoodreporter.com/news/general-news/bozoma-saint-john-update-three-story-fall-honeymoon-1236783989/",
@@ -889,18 +901,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-   "summary": "Ted Grossman, a longtime Hollywood stuntman and bit actor who worked in Jaws, Indiana Jones pics, Return of the Jedi and dozens of other films and TV shows, has died. He was 95. TMZ reports that his nephew told the…",
-   "url": "https://deadline.com/2026/12/ted-grossman-dead-stuntman-jaws-spielberg-1237258667/",
-   "source": "Deadline",
-   "time": "Dec 25, 4:33 PM ET",
-   "publishedAt": "2026-12-25T21:33:15.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Tom-Grossman-obit-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "movies",
    "headline": "Trump Touts ‘Home Alone 2’ Cameo as Macaulay Culkin Reveals What Happened On Set",
    "summary": "The president made the case for the sequel and his few seconds in it while taking Santa-tracking calls at Mar-a-Lago.",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/donald-trump-home-alone-2-cameo-macaulay-culkin-on-set-1236783968/",
@@ -931,6 +931,17 @@
    "publishedAt": "2026-12-25T21:15:09.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/02/GettyImages-1137745423.jpg?crop=0px%2C322px%2C3000px%2C1679px&resize=1440%2C810",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting",
+   "summary": "\"Harry Potter\" author J.K. Rowling also revealed how her family scored HBO's \"Harry Potter and the Philosopher’s Stone\"",
+   "url": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-praises-hbos-harry-potter-show-fiercely-defends-casting/",
+   "source": "Page Six",
+   "time": "Dec 26, 1:10 AM ET",
+   "publishedAt": "2026-12-26T06:10:54.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fjk-rowling-attends-fantastic-beasts-153079633.jpg?w%3D693",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -967,14 +978,14 @@
   },
   {
    "cat": "celebs",
-   "headline": "Madonna, 68, cozies up to 30-year-old boyfriend Akeem Morris during Christmas in the English countryside",
-   "summary": "Madonna and her soccer coach boyfriend spent the holiday alongside her daughters over a romantic dinner inside a private castle.",
-   "url": "https://pagesix.com/2026/12/25/celebrity-news/madonna-celebrates-christmas-in-a-castle-with-boyfriend-akeem-morris-and-four-daughters/",
-   "source": "Page Six",
-   "time": "Dec 25, 8:07 PM ET",
-   "publishedAt": "2026-12-26T01:07:10.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fmadonna-68-cozies-30-year-153068595.jpg?w%3D771",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+   "headline": "RHOBH's Boz Praises 'Miracle' of Family's Christmas Celebration After Fall",
+   "summary": "The Real Housewives of Beverly Hills star Bozoma “Boz” Saint John is grateful to celebrate Christmas with her family surviving a near-fatal fall on her honeymoon. “If you’ve ever wondered what a miracle looks like…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rhobhs-boz-saint-john-marks-christmas-after-honeymoon-fall/",
+   "source": "Us Weekly",
+   "time": "Dec 25, 6:53 PM ET",
+   "publishedAt": "2026-12-25T23:53:06.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bozoma-Saint-John-.jpeg?crop=0px%2C361px%2C1500px%2C848px&resize=1000%2C563&quality=40&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1052,17 +1063,6 @@
    "publishedAt": "2026-12-25T20:33:14.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261225/f959dbb1-4512-4c59-861b-c63eccbcbdfe_1798229908.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Kate Middleton’s Christmas Card Sweater Vest Is a Winter Must-Have",
-   "summary": "While everyone else is swooning over the royal family’s adorable Christmas card, we’re busy taking winter wardrobe notes from Kate Middleton. The Princess of Wales’ cozy countryside ensemble serves up a rather chic…",
-   "url": "https://www.usmagazine.com/shopping/news/kate-middleton-sweater-vest-look-for-less/",
-   "source": "Us Weekly",
-   "time": "Dec 25, 3:30 PM ET",
-   "publishedAt": "2026-12-25T20:30:27.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2305678493_460ed8.jpg?crop=0px%2C85px%2C4569px%2C2583px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1198,25 +1198,91 @@
   },
   {
    "cat": "sports",
-   "headline": "Pakistan wicketkeeper who abandoned team, fled to London mid-series due to alleged death threats now retires from cricket",
-   "summary": "Haider, 40, was at the centre of a controversy in 2010 when he left the Pakistan team before the final ODI against South Africa in Dubai and travelled to London.",
-   "url": "https://sports.yahoo.com/cricket/articles/pakistan-wicketkeeper-abandoned-team-fled-060000054.html",
+   "headline": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Nikola Jokić triple-double",
+   "summary": "We had a packed five-game schedule on Christmas Day and we covered it all",
+   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 1:53 AM ET",
+   "publishedAt": "2026-12-26T06:53:17.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jokic has triple-double, leads Nuggets past Curry, Warriors 116-108 in Christmas finale",
+   "summary": "Jokic finished with 22 points, 14 rebounds and 14 assists.",
+   "url": "https://sports.yahoo.com/nba/articles/jokic-triple-double-leads-nuggets-065141773.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 1:00 AM ET",
-   "publishedAt": "2026-12-26T06:00:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/f54899e2ec3bf747d4621d9b9f48ec13.jpg",
+   "time": "Dec 26, 1:51 AM ET",
+   "publishedAt": "2026-12-26T06:51:41.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9f425765f39e0203616109c1996579ac7d1280120c0aa3a7a5537919a9163ad2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fc25701e4802b46005d9713183b41f881.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bay Area sports calendar, Dec. 26-27",
-   "summary": "Quarterback Jayden Daniels and the Washington Commanders seek to keep their slim playoff hopes alive when they visit the Minnesota Vikings on Saturday at 5 p.m. (NFL Net)",
-   "url": "https://sports.yahoo.com/general/articles/bay-area-sports-calendar-dec-060000695.html",
+   "headline": "How many yards is Seahawks’ Jaxson Smith-Njigba away from Calvin Johnson’s record after Christmas?",
+   "summary": "MVP candidate Jaxson Smith-Njigba closed in on Detroit Lions legend Calvin Johnson’s single-season receiving record after a 121-yard performance during the Seattle Seahawks’ 20-13 victory over the Los Angeles Rams on…",
+   "url": "https://sports.yahoo.com/nfl/articles/many-yards-seahawks-jaxson-smith-065048219.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 1:00 AM ET",
-   "publishedAt": "2026-12-26T06:00:00.000Z",
-   "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/0632f29d933e8f30168e5d70e9efe2a5.jpg",
+   "time": "Dec 26, 1:50 AM ET",
+   "publishedAt": "2026-12-26T06:50:48.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/05d21d74d517e4bca1dd66cd0ea02db3.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "“Luka ducking Bron right??” – NBA Fans Torch Skip Bayless For Underselling LeBron James’ Takeover of Luka Doncic-Less Lakers",
+   "summary": "LeBron James shook off his rough start in the Sixers-Lakers game on Christmas Day, scoring 14 points by halftime. However, not everyone was impressed by this resurgence.",
+   "url": "https://sports.yahoo.com/nba/articles/luka-ducking-bron-nba-fans-064915673.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 1:49 AM ET",
+   "publishedAt": "2026-12-26T06:49:15.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/ecb9538ba7028af0ae9ea61e4e91cfd3.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Skip Bayless tells LeBron James Christmas win ‘means nothing’, says Luka Doncic is MVP",
+   "summary": "Skip Bayless has let LeBron James know that the Philadelphia 76ers win against the Los Angeles Lakers doesn’t mean much after ‘MVP’ Luka Doncic missed the game. The Los Angeles Lakers succumbed to a blowout loss…",
+   "url": "https://sports.yahoo.com/nba/articles/skip-bayless-tells-lebron-james-064912297.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 1:49 AM ET",
+   "publishedAt": "2026-12-26T06:49:12.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/c6309c7e4c1dfe90ad1a154ef8003f8b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "“What a Liar”, “Should Be Banned”: Fans Dispute Zaire Franklin’s Explanation After “Dirty Play” on Kyle Monangai",
+   "summary": "Fans have called out Zaire Franklin after refusing to believe his explanation for what looked like a dirty hit on Kyle Monangai during the Chicago Bears’ 21-19 win over the Green Bay Packers on Christmas Day. Franklin…",
+   "url": "https://sports.yahoo.com/college-football/articles/liar-banned-fans-dispute-zaire-064531008.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 1:45 AM ET",
+   "publishedAt": "2026-12-26T06:45:31.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/57014559ef1ced6caf6e117a53614324.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 16 odds, predictions, expert picks: Can Chiefs upset 49ers? Will Giants clinch NFC East?",
+   "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 1:35 AM ET",
+   "publishedAt": "2026-12-26T06:35:29.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/24/e666057c-404c-4494-8c3a-7f575187a98f/gettyimages-2308163631-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Sean McVay Takes Blame for Costly Fourth-Down Call in Loss to Seahawks",
+   "summary": "Sean McVay did not hide from the decision that saw the Rams playoff chances dwindle to 1% on Christmas night.",
+   "url": "https://www.foxsports.com/stories/nfl/sean-mcvay-takes-blame-costly-fourth-down-call-loss-seahawks",
+   "source": "FOX Sports",
+   "time": "Dec 26, 1:05 AM ET",
+   "publishedAt": "2026-12-26T06:05:41.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/sean-mcvay-16x9-3.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1229,39 +1295,6 @@
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/jsnlfg.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Top Seahawks takeaways from Christmas Day win over Los Angeles Rams",
-   "summary": "Merry Christmas for the Seattle Seahawks and the 12th Man!",
-   "url": "https://sports.yahoo.com/nfl/articles/top-seahawks-takeaways-christmas-day-054952041.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 12:49 AM ET",
-   "publishedAt": "2026-12-26T05:49:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c1be7d64398e6511593aa5e6093f0039651d6695101192be2d5ba63f2181defd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fseattle_seahawks_wire_usa_today_sports_articles_798%2F1956b223302d30118dc2df6c044ad50d.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Draymond Green exits Warriors-Nuggets clash after forcing turnover",
-   "summary": "Golden State Warriors defensive anchor Draymond Green exited early during the Christmas game against the Denver Nuggets . Green subbed out after helping force a turnover on Nuggets forward Cameron Johnson. It is not…",
-   "url": "https://sports.yahoo.com/nba/articles/draymond-green-exits-warriors-nuggets-054508584.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 12:45 AM ET",
-   "publishedAt": "2026-12-26T05:45:08.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/efb47052eba34a8942b681c09caaa1e8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history",
-   "summary": "Shai Gilgeous-Alexander made franchise history on Christmas Day as he broke one of Kevin Durant’s records in the Oklahoma City Thunder’s 114-107 win over the Minnesota Timberwolves on Friday night. Gilgeous-Alexander…",
-   "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-passes-kevin-054154783.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 12:41 AM ET",
-   "publishedAt": "2026-12-26T05:41:54.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/62cd1e4a5df5a59a1bfc3103a3ec380e.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1287,17 +1320,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Winners and losers of NBA's Christmas slate: Thunder take down Timberwolves; LeBron James wins in return to LA",
-   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 11:01 PM ET",
-   "publishedAt": "2026-12-26T04:01:55.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Bears Keep Finding New Ways To Win, And It's What Makes Them Dangerous",
    "summary": "The Chicago Bears held off the Green Bay Packers, 21-19, on Friday at Soldier Field to improve to 12-3 and clinch a playoff berth for the second straight season.",
    "url": "https://www.foxsports.com/stories/nfl/bears-keep-finding-ways-win-nfc-north-within-reach",
@@ -1306,28 +1328,6 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
-   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 7:59 PM ET",
-   "publishedAt": "2026-12-26T00:59:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Vikings vs. Commanders prediction, odds, time: NFL Week 16 Saturday picks from proven model",
-   "summary": "SportsLine's model reveals its Washington Commanders vs. Minnesota Vikings picks for their matchup on Saturday",
-   "url": "https://www.cbssports.com/betting/news/vikings-commanders-prediction-odds-time-nfl-week-16-saturday-picks/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 7:54 PM ET",
-   "publishedAt": "2026-12-26T00:54:50.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/02/c3ac3ef1-afa4-4580-aa3d-6ebc3f5c44b8/jayden-daniels-washington-commanders.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,985",
-   "change": "−1.59%",
+   "value": "$48,904",
+   "change": "−1.64%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,560",
-   "change": "−1.05%",
+   "value": "$1,557",
+   "change": "−1.00%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
+  "Ukraine war live: Russian missiles hit Kyiv after Christmas truce ends",
   "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
   "Hilary Swank announces the birth of her third child",
-  "US warship spotted near Cuba as military tensions escalate",
+  "US warship spotted headed for Cuba",
   "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
   "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
-  "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-  "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-  "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-  "North Korea’s leader attends opening of ski resort with daughter in tow",
-  "At least 14 elderly killed in retirement home fire in southern Brazil",
-  "Ukrainian mother determined to keep holiday spirit despite war"
+  "Who am I? Plus today's other quizzes",
+  "War and inflation define uncertain future prospects for Iranians",
+  "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
+  "17 people killed in landslides and floods in Ecuador"
  ]
 }
