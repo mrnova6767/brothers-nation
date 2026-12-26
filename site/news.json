@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T11:39:56.339Z",
+ "updated": "2026-12-26T12:10:08.360Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Two men die in Christmas Day house fire",
+   "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
+   "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 6:48 AM ET",
+   "publishedAt": "2026-12-26T11:48:10.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8586/live/a78dbfe0-0121-11f2-bca9-d3ab6e6ef20b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "The identity thief may be after your 401(k), not your credit card",
+   "summary": "An unfamiliar bank account linked to your 401(k) could be the first red flag of retirement fraud. Kurt \"CyberGuy\" Knutsson shares warning signs to check.",
+   "url": "https://www.foxnews.com/tech/identity-thief-may-after-your-401k-not-your-credit-card",
+   "source": "Fox News",
+   "time": "Dec 26, 6:34 AM ET",
+   "publishedAt": "2026-12-26T11:34:29.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Identity-Theft-Photo-1_002.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
@@ -33,17 +55,6 @@
    "publishedAt": "2026-12-26T11:00:17.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/1200/675/gettyimages-2168513997.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Two men die in Christmas Day house fire",
-   "summary": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-   "url": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 5:52 AM ET",
-   "publishedAt": "2026-12-26T10:52:21.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b9c9/live/c40cd720-011a-11f2-a460-354617f065bd.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -88,17 +99,6 @@
    "publishedAt": "2026-12-26T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Santa missed a few things? Save up to 76% on what you really wanted",
-   "summary": "Put your Christmas gift cards to good use with gifts for yourself, from tech and kitchen upgrades to fitness gear, winter fashion and more.",
-   "url": "https://www.foxnews.com/deals/best-christmas-gifts-give-yourself",
-   "source": "Fox News",
-   "time": "Dec 26, 5:00 AM ET",
-   "publishedAt": "2026-12-26T10:00:00.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/gifts.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -401,6 +401,28 @@
   },
   {
    "cat": "world",
+   "headline": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+   "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+   "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 6:50 AM ET",
+   "publishedAt": "2026-12-26T11:50:13.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2305662121-1798284272.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ebola death toll surpasses 7,000 in DR Congo",
+   "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 6:35 AM ET",
+   "publishedAt": "2026-12-26T11:35:49.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Boko Haram attack kills dozens of Chadian soldiers",
    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
    "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
@@ -410,6 +432,17 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
    "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "India’s women Gen Z protesters fighting for change",
+   "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+   "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 6:30 AM ET",
+   "publishedAt": "2026-12-26T11:30:00.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798202766.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -458,28 +491,6 @@
   },
   {
    "cat": "world",
-   "headline": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-   "summary": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 5:25 AM ET",
-   "publishedAt": "2026-12-26T10:25:09.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "China says US must ‘stop threatening Cuba’",
-   "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 5:24 AM ET",
-   "publishedAt": "2026-12-26T10:24:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798280686.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Ebola death toll tops 7,000 in record outbreak, government data shows",
    "summary": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a…",
    "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
@@ -488,17 +499,6 @@
    "publishedAt": "2026-12-26T10:12:49.000Z",
    "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "What’s happening along the Sudan-Ethiopia border?",
-   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 4:48 AM ET",
-   "publishedAt": "2026-12-26T09:48:32.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -533,6 +533,39 @@
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
    "top": true
+  },
+  {
+   "cat": "money",
+   "headline": "Should You Sell Apple Stock Like Warren Buffett Did?",
+   "summary": "The famed investor had two good reasons to sell much of Berkshire's stake in the iPhone maker, but neither likely applies to most shareholders.",
+   "url": "https://www.fool.com/investing/2026/12/26/should-you-sell-apple-stock-like-warren-buffett-did/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 6:47 AM ET",
+   "publishedAt": "2026-12-26T11:47:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5b4dbbc3d65bba7ee270a0d2ec5d5542d1e91e77-2048x1365.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
+   "summary": "These three companies generate relatively resilient cash flows that could help investors weather a stock market downturn.",
+   "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-flashing-4-warning-signs-at-once-here-s-how-i-d-invest-usd1-000-right-now/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 6:36 AM ET",
+   "publishedAt": "2026-12-26T11:36:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F7c082a0a389943a0202fd8731c3438286d8fa321-1672x941.png&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Bosses are slamming schools for sending Gen Z to work with zero understanding of ‘workplace-appropriate behaviors’—and young workers actually agree",
+   "summary": "Bosses say their young hires don’t know how to turn up on time or work in teams thanks to schools. But here’s the kicker: Gen Z actually agrees.",
+   "url": "https://fortune.com/2026/12/26/bosses-slamming-schools-gen-z-workplace-appropriate-behavior-young-workers-agree/",
+   "source": "Fortune",
+   "time": "Dec 26, 6:04 AM ET",
+   "publishedAt": "2026-12-26T11:04:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2178022856-e1798041871412.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -591,28 +624,6 @@
   },
   {
    "cat": "money",
-   "headline": "‘We keep being told to have more babies’: An active-duty servicewoman paid $31,000 for IVF. Congress just left coverage out for a third year",
-   "summary": "IVF typically runs $15,000 to $20,000 a cycle, and TRICARE doesn’t cover it. Democrats take control of Congress on Jan. 3 and say they’ll try again.",
-   "url": "https://fortune.com/2026/12/26/military-ivf-coverage-tricare-defense-bill/",
-   "source": "Fortune",
-   "time": "Dec 26, 4:54 AM ET",
-   "publishedAt": "2026-12-26T09:54:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-664667087.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-   "summary": "The Federal Reserve recently made an unusual monetary policy decision, and history suggests stock market investors should brace for volatility in 2027.",
-   "url": "https://www.fool.com/investing/2026/12/26/stock-market-warning-from-federal-reserve-this-next-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 4:32 AM ET",
-   "publishedAt": "2026-12-26T09:32:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F34767b40887c386f5b41037567cdaf79bbd82153-1812x1019.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
@@ -656,19 +667,41 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-   "summary": "“I participate in a 12-step program and enabling is something we don’t do.”",
-   "url": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 25, 1:33 PM ET",
-   "publishedAt": "2026-12-25T18:33:00.000Z",
-   "image": "https://images.mktw.net/im-83833120",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "39 Home Improvement Products That’ll Make For Quick Projects When You’re Stuck In The House This Winter",
+   "summary": "It's amazing what you can accomplish when it's too cold to go outside and you've run out of things to watch on Netflix.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/moumita_roy/easy-home-upgrades-to-tackle-this-winter",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 7:01 AM ET",
+   "publishedAt": "2026-12-26T12:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/20/thumb/sDfpf2sTF.jpg?crop=2999%3A1999%3B0%2C1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "The Great Wellness Unwind? Six Health And Wellbeing Trends Set To Take Off In 2027",
+   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
+   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
+   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:00 AM ET",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘I Feel Blindsided’: Bridesmaid Faces an Extra $1,000 Bachelorette Trip Bill After Maid of Honor Introduces a Payment Rule Nobody Disclosed Beforehand",
+   "summary": "A bridesmaid said her friend’s bachelorette trip turned into a nearly $3,000 expense after the maid of honor changed the payment split. The bride’s decision to include the groom’s costs has sparked debate about wedding…",
+   "url": "https://dailydot.com/bridesmaid-3000-new-orleans-bachelorette-trip-bill/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 6:40 AM ET",
+   "publishedAt": "2026-12-26T11:40:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/bridesmaid-new-orleans-bachelorette-trip-3000-bill-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Experts Predict 2027’s Biggest Wellness Trends – And Doing Less Is The New Doing More",
    "summary": "From the great wellness unwind to more personalised nutrition, here's what's in store for next year...View Entire Post ›",
    "url": "https://www.buzzfeed.com/beccamonaghan/wellness-trends-2027",
    "source": "BuzzFeed",
@@ -696,19 +729,19 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 6:31 AM ET",
    "publishedAt": "2026-12-26T11:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/16/thumb/VsuOUQTx5.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/15/thumb/6tEpmFY0M.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Answer These 11 Questions To Reveal What You'll Be Reincarnated As",
-   "summary": "See what you will be in your next life!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/radsquirrel4453/what-would-you-reincarnate-into",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 6:21 AM ET",
-   "publishedAt": "2026-12-26T11:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/XZFxtgE65.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "headline": "Fortnite players receive another $48 million in refunds from Epic Games settlement",
+   "summary": "Fortnite players in the US are receiving another $48 million in refunds as part of Epic Games’ settlement with the Federal Trade Commission (FTC).",
+   "url": "https://www.dexerto.com/fortnite/fortnite-players-receive-another-48-million-in-refunds-from-epic-games-settlement-3439292/",
+   "source": "Dexerto",
+   "time": "Dec 26, 5:44 AM ET",
+   "publishedAt": "2026-12-26T10:44:38.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/06/25/Fortnite-Paypal-Refunds.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "viral",
@@ -756,47 +789,25 @@
   },
   {
    "cat": "viral",
-   "headline": "Eat 1 Million Cookies codes (December 2026)",
-   "summary": "Here are the latest Eat 1 Million Cookies codes for December 2026, offering free Christmas Rolls to unlock seasonal classes and improve your character.",
-   "url": "https://www.dexerto.com/roblox/eat-1-million-cookies-codes-3439261/",
+   "headline": "Survive Evil Worms codes (December 2026)",
+   "summary": "Here are the latest Survive Evil Worms codes for December 2026, offering free Tickets and Worms to help you unlock weapons and strengthen your loadout.",
+   "url": "https://www.dexerto.com/roblox/survive-evil-worms-codes-3439268/",
    "source": "Dexerto",
-   "time": "Dec 25, 9:31 AM ET",
-   "publishedAt": "2026-12-25T14:31:26.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/25/Roblox-Eat-1-Million-Cookies-Codes.jpg?width=1080&quality=75&format=auto",
+   "time": "Dec 25, 9:59 AM ET",
+   "publishedAt": "2026-12-25T14:59:59.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/25/Roblox-Survive-Evil-Worms-Codes.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Her Mother-in-Law Kept Inviting Her for Tea, Then She Suffered Three Miscarriages",
-   "summary": "A TikTok creator says she experienced three miscarriage after visits with her mother-in-law. Years later, she noticed a troubling pattern involving the tea her mother-in-law repeatedly served. Viewers responded with…",
-   "url": "https://dailydot.com/tiktoker-mother-in-law-tea-visits-miscarriages-story/",
-   "source": "The Daily Dot",
-   "time": "Dec 25, 8:25 AM ET",
-   "publishedAt": "2026-12-25T13:25:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktok-mother-in-law-tea-miscarriage-story.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Hard Work Isn’t Enough’: Workers Share the Corporate Realities Nobody Warned Them About",
-   "summary": "A Reddit discussion about corporate life has prompted workers to share lessons about office politics, networking and career growth. Many say professional relationships and visibility can matter as much as doing good…",
-   "url": "https://dailydot.com/corporate-life-realities-office-politics-networking/",
-   "source": "The Daily Dot",
-   "time": "Dec 25, 8:10 AM ET",
-   "publishedAt": "2026-12-25T13:10:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/corporate-life-realities-office-politics-reddit.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Does She Even Love Me?’: Grandson’s Heartbreaking Question Forces Mom to Make an Uncomfortable Family Decision",
-   "summary": "A woman’s decision to stop expecting birthday gifts from her mother-in-law has sparked a debate about family boundaries. She said her mother-in-law rarely visited, missed important milestones and showed more interest…",
-   "url": "https://dailydot.com/mother-in-law-unequal-treatment-grandchildren-boundary/",
-   "source": "The Daily Dot",
-   "time": "Dec 25, 7:45 AM ET",
-   "publishedAt": "2026-12-25T12:45:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/mother-in-law-grandchildren-birthday-boundary-reddit.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+   "cat": "youtube",
+   "headline": "Mizkif says he’ll never return to Twitch as he confirms Emiru lawsuit is going to trial",
+   "summary": "Mizkif has revealed that his defamation lawsuit against Emiru is set to go to trial in December 2027, and has said he will never return to Twitch again.",
+   "url": "https://www.dexerto.com/twitch/mizkif-says-hell-never-return-to-twitch-as-he-confirms-emiru-lawsuit-is-going-to-trial-3439295/",
+   "source": "Dexerto",
+   "time": "Dec 26, 6:45 AM ET",
+   "publishedAt": "2026-12-26T11:45:55.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/mizkif-twitch.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "movies",
@@ -935,6 +946,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Former Nickelodeon star quit acting to ‘do drugs freely’: ‘Is there an adult anywhere?’",
+   "summary": "Speaking with fellow child star Jay Anthony Franke on her podcast, \"We're Still Here, Babe,\" the \"The Secret World of Alex Mack\" alum revealed why she left acting behind.",
+   "url": "https://pagesix.com/2026/12/26/entertainment/former-nickelodeon-star-natanya-ross-quit-acting-for-heroin/",
+   "source": "Page Six",
+   "time": "Dec 26, 6:43 AM ET",
+   "publishedAt": "2026-12-26T11:43:20.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2022-showboat-atlantic-city-june-153085806.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "We're Staging a Meet-Cute Between You & These Secrets From The Holiday",
    "summary": "Are you looking for corny in your life? Well, put on The Holiday. In the 2006 rom-com starring Kate Winslet, Cameron Diaz, Jack Black and Jude Law, Nancy Meyers gifted viewers double the love...",
    "url": "https://www.eonline.com/news/1312613/were-staging-a-meet-cute-between-you-and-these-15-secrets-about-the-holiday?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1019,17 +1041,6 @@
    "time": "Dec 25, 9:10 PM ET",
    "publishedAt": "2026-12-26T02:10:05.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpink-estranged-husband-carey-hart-153073983.jpg?w%3D625",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lena Dunham shares rare glimpse of 4-month-old daughter during first Christmas",
-   "summary": "The actress welcomed her daughter via surrogate earlier this year.",
-   "url": "https://pagesix.com/2026/12/25/parents/lena-dunham-shares-rare-photo-new-daughter-during-first-christmas/",
-   "source": "Page Six",
-   "time": "Dec 25, 8:35 PM ET",
-   "publishedAt": "2026-12-26T01:35:01.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Flena-dunham-gives-rare-glimpse-153071888_8309e8.jpg?w%3D768",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1199,57 +1210,57 @@
   },
   {
    "cat": "sports",
-   "headline": "'I can't accept anyway': Jofra Archer reveals why PSL teams can't sign him",
-   "summary": "Jofra Archer has denied reports of a lucrative three-year offer from Islamabad United, saying his INR 12.5 crore retention by Rajasthan Royals rules him out of the IPL-PSL debate. The Royals also appeared to mock the…",
-   "url": "https://sports.yahoo.com/general/articles/cant-accept-anyway-jofra-archer-112600880.html",
+   "headline": "Shaquille O’Neal pokes fun at Nike-Kevin Durant situation while giving Charles Barkley a Christmas gift",
+   "summary": "Nike cutting ties with Kevin Durant has dominated headlines lately. The Houston Rockets superstar was on a lifetime contract with Nike, but that was abruptly terminated because of his company’s investment in the…",
+   "url": "https://sports.yahoo.com/nba/articles/shaquille-o-neal-pokes-fun-120500992.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:26 AM ET",
-   "publishedAt": "2026-12-26T11:26:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/c9efd7b04f920b22df9111a0be430469.jpg",
+   "time": "Dec 26, 7:05 AM ET",
+   "publishedAt": "2026-12-26T12:05:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/e306da2dc71e4bcf68afa590b000d256.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Spotlight shock! Man Utd No.1 Lammens admits nothing prepares you for Old Trafford fame",
-   "summary": "Senne Lammens has admitted nothing could have prepared him for the scale of playing for Manchester United after arriving from Royal Antwerp. Speaking at the club's Disabled Supporters Association Christmas party, the…",
-   "url": "https://sports.yahoo.com/soccer/articles/spotlight-shock-man-utd-no-112503983.html",
+   "headline": "Jayden Daniels' interesting comments on David Blough, offense",
+   "summary": "Jayden Daniels shared his thoughts on the Commanders' offensive scheme.",
+   "url": "https://sports.yahoo.com/nfl/articles/jayden-daniels-interesting-comments-david-120304871.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:25 AM ET",
-   "publishedAt": "2026-12-26T11:25:03.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/c745595680960f2cc8c4720a3ac22217.jpg",
+   "time": "Dec 26, 7:03 AM ET",
+   "publishedAt": "2026-12-26T12:03:04.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f12772d10128bce3534d34f8c8756b686ee12725b75dc6cb74f7f2a598b105ed/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F7771317da9a90ca67ecf20e29512368f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Apne ghar ki murgi daal barabar': Ex-Pakistan cricketer's blunt take on Babar Azam's PSL treatment",
-   "summary": "Basit Ali criticised the PSL recruitment policy, saying pay concerns had risen after franchises signed players from abroad. He argued that Babar Azam and Mohammad Rizwan deserved recognition for contributions to the…",
-   "url": "https://sports.yahoo.com/cricket/articles/apne-ghar-ki-murgi-daal-112400524.html",
+   "headline": "Hornets vs. Hawks: How to watch, projected lineups and more",
+   "summary": "The Charlotte Hornets look to continue their impressive form with another win Saturday against their Southeast Division rivals, the Atlanta Hawks.",
+   "url": "https://sports.yahoo.com/nba/articles/hornets-vs-hawks-watch-projected-120250082.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:24 AM ET",
-   "publishedAt": "2026-12-26T11:24:00.000Z",
-   "image": "https://static.toiimg.com/photo/imgsize-103,msid-137054583/137054583.jpg",
+   "time": "Dec 26, 7:02 AM ET",
+   "publishedAt": "2026-12-26T12:02:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e52db8df21f815674c8007a4de4955a04fe70dd92dee3a88ff0fb57827098b3b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frookie_wire_usa_today_sports_articles_968%2F704136a7490801979a371ff85430ccf9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "How Broncos' loss to Bills impacts Jaguars in playoff standings",
-   "summary": "How does the Denver Broncos' 24-20 loss on Friday to the Buffalo Bills impact the Jacksonville Jaguars in the AFC playoff race?",
-   "url": "https://sports.yahoo.com/nfl/articles/broncos-loss-bills-impacts-jaguars-112150951.html",
+   "headline": "Steelers may be without star TE Pat Freiermuth in Week 16",
+   "summary": "Pittsburgh Steelers tight end Pat Freiermuth could miss the Week 16 matchup against the Carolina Panthers despite being listed as questionable.",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-may-without-star-te-120243160.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:21 AM ET",
-   "publishedAt": "2026-12-26T11:21:50.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b65b4be00ac09737f1478508f808edc4fe9a42a6bdf09c5db3e167431eea2931/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjacksonville_jaguars_wire_usa_today_sports_articles_630%2Fa9d0d8b00cedf1eb57d9b7e4f0f8951f.jpg",
+   "time": "Dec 26, 7:02 AM ET",
+   "publishedAt": "2026-12-26T12:02:43.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0f8e85e122f23ede46e9d6c4b9fab389df16bc5f4ab9e0dd3c4a0d41c2dda116/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2Fb0366be58c451338f13a75ae3cc10937.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“Still Relying On Older Core Group” – MLB Insider Shares Concern Over Dodgers’ Aging Roster With Mookie Betts, Shohei Ohtani & Others In 2027",
-   "summary": "The Athletic’s Ken Rosenthal expressed concern about the Dodgers’ aging roster ahead of the 2027 season. On Foul Territory, Rosenthal was asked to consider the median age of the 2024 and 2025 World Series champions.",
-   "url": "https://sports.yahoo.com/mlb/articles/still-relying-older-core-group-112145596.html",
+   "headline": "What channel is Bengals vs Colts? How to watch NFL Saturday game, time, live stream",
+   "summary": "The Bengals and Colts are each looking to bounce back from Week 15 losses. Here's how to watch them play on Saturday.",
+   "url": "https://sports.yahoo.com/nfl/articles/channel-bengals-vs-colts-watch-120236159.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:21 AM ET",
-   "publishedAt": "2026-12-26T11:21:45.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/6900f9d66fd2eec2c2eb162c36ad045e.jpg",
+   "time": "Dec 26, 7:02 AM ET",
+   "publishedAt": "2026-12-26T12:02:36.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6c36066e526ee7ac91241a6ed9434c0d84284f156033b948bd02ef782c36453d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F35bf368e5670d5ee0b63307ba23c504a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1365,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,204",
-   "change": "−2.01%",
+   "value": "$49,279",
+   "change": "−2.11%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,572",
-   "change": "−2.20%",
+   "value": "$1,575",
+   "change": "−2.34%",
    "dir": "down",
    "note": "24h"
   },
@@ -1383,9 +1394,9 @@
   "Hilary Swank announces the birth of her third child",
   "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
   "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
-  "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
-  "7 expert tips to beat a hangover with hydration, nutrition and liver support",
-  "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
-  "5 Republicans most likely to succeed Trump as president"
+  "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+  "Two men die in Christmas Day house fire",
+  "Should You Sell Apple Stock Like Warren Buffett Did?",
+  "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now."
  ]
 }
