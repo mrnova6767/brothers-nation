@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T03:20:44.466Z",
+ "updated": "2026-12-26T04:10:13.156Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "US warship spotted headed for Cuba",
+   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+   "source": "ABC News",
+   "time": "Dec 25, 10:40 PM ET",
+   "publishedAt": "2026-12-26T03:40:46.000Z",
+   "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
@@ -15,6 +27,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
+   "summary": "Josh Allen says Joe Brady needs to be in the coach of the year conversation after the Bills' 24-20 comeback win over the Broncos in Denver on Friday.",
+   "url": "https://www.foxnews.com/outkick-sports/bills-quarterback-josh-allen-reveals-nfl-coach-year-endorsement",
+   "source": "Fox News",
+   "time": "Dec 25, 10:10 PM ET",
+   "publishedAt": "2026-12-26T03:10:07.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joe-brady-josh-allen-buffalo-bills-fox-news_.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
    "summary": "Police say a Virginia doctor was shot and beaten with a small sledgehammer outside Reston Hospital before fighting back and tackling his alleged attacker.",
    "url": "https://www.foxnews.com/us/virginia-doctor-shot-beaten-hammer-allegedly-ex-patient-chilling-manifesto-police",
@@ -22,8 +45,7 @@
    "time": "Dec 25, 9:59 PM ET",
    "publishedAt": "2026-12-26T02:59:16.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jonathan-heiser.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -38,25 +60,15 @@
   },
   {
    "cat": "breaking",
-   "headline": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
-   "summary": "Bronny James forced his father into a miss during their Christmas Day matchup, but Tyrese Maxey's 29 points powered the Philadelphia 76ers past the Lakers.",
-   "url": "https://www.foxnews.com/outkick-sports/lebron-bronny-james-make-history-first-father-son-duo-face-each-other-christmas-day",
-   "source": "Fox News",
-   "time": "Dec 25, 8:54 PM ET",
-   "publishedAt": "2026-12-26T01:54:28.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bronny-lebron-lakers-christmas-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "HBO and Skydance want to recapture the magic of Harry Potter. Did fans tune in?",
+   "headline": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
    "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
    "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
    "source": "NBC News",
    "time": "Dec 25, 8:09 PM ET",
    "publishedAt": "2026-12-26T01:09:23.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-hbo-potter-reboot-jg-b70b5f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -125,15 +137,28 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "The ice swimmer who lost her tolerance to cold... and then found it again",
-   "summary": "Alice Goodridge's career is built around swimming in cold water but things changed after she became a mum.",
-   "url": "https://www.bbc.co.uk/news/articles/cm5ynw5gn9wgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 7:00 PM ET",
-   "publishedAt": "2026-12-26T00:00:55.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4181/live/907aa4d0-d3a4-11f1-a5cd-49637fcbd4e4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+   "summary": "The fight in Washington over the Jeffrey Epstein files isn’t taking a break for the holidays, as the Justice Department and incoming House Democratic leaders clashed on Christmas Eve.",
+   "url": "https://www.wesh.com/article/democrats-doj-epstein-files-fight-christmas-eve/74794357",
+   "source": "WESH 2",
+   "time": "Dec 25, 10:27 PM ET",
+   "publishedAt": "2026-12-26T03:27:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/589141e7-5372-468f-93c7-50a2dfa7126f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Frost advisories and freeze warnings for Central Florida",
+   "summary": "Another chilly Saturday morning",
+   "url": "https://www.wesh.com/article/orlando-florida-wether-forecast-frost-advisories-and-freeze-warnings-for-central-florida/74794748",
+   "source": "WESH 2",
+   "time": "Dec 25, 10:20 PM ET",
+   "publishedAt": "2026-12-26T03:20:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/1eadf51f-8955-47d5-a2c6-0fc268131011/60762e6a-0721-4e60-b482-1118cac1173c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -145,29 +170,6 @@
    "publishedAt": "2026-12-26T03:17:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/087c407e-6215-47da-9e5a-9fbd5c79d9c8/b1032724-aca0-41b9-a140-497f25728c20.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Fatal crash closes State Road 11 in Flagler County",
-   "summary": "The road is closed between Little Haw Creek River and State Road 40.",
-   "url": "https://www.wesh.com/article/fatal-crash-close-state-road-11-flagler-county/74794507",
-   "source": "WESH 2",
-   "time": "Dec 25, 8:51 PM ET",
-   "publishedAt": "2026-12-26T01:51:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/wesh-news-day-id-68d5600c3f537.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Storms are still disrupting travel as the holidays provide no break from winter's grasp",
-   "summary": "Storms that delayed or canceled hundreds of flights and disrupted holiday travel for thousands of Americans stretched into the long holiday weekend.",
-   "url": "https://www.wesh.com/article/storms-disrupting-travel-christmas-day/74795080",
-   "source": "WESH 2",
-   "time": "Dec 25, 8:51 PM ET",
-   "publishedAt": "2026-12-26T01:51:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/1d0430f7-bff9-4fa1-9e31-2f06eb0d6c51.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -314,6 +316,17 @@
   },
   {
    "cat": "politics",
+   "headline": "12/25: CBS Evening News",
+   "summary": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
+   "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+   "source": "CBS News",
+   "time": "Dec 25, 6:30 PM ET",
+   "publishedAt": "2026-12-25T23:30:00.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/7e5319ab-b2a8-4936-875a-8258b8452c91/thumbnail/1200x630/8c065ce89e07d701fd0f0bdeb35ac4ca/enfull122526.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
    "summary": "Cuba’s ambassador to the United Nations Ernesto Soberón Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. “You know how…",
    "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
@@ -390,26 +403,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Judge rules ICE agents who arrested man at airport violated his rights",
-   "summary": "A federal judge has ruled that immigration agents who arrested a man and his daughter on a jet bridge at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing.",
-   "url": "https://www.cbsnews.com/news/judge-rules-ice-arrest-man-seattle-airport-violated-rights/",
-   "source": "CBS News",
-   "time": "Dec 24, 11:37 PM ET",
-   "publishedAt": "2026-12-25T04:37:02.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/24/6fe1e50e-d681-4e58-ae73-1c278aaf8ad4/thumbnail/1200x630/4d4c7b18f4843b43495f1f28291f1b8d/cbsn-fusion-family-arrested-chaotic-ice-incident-seattle-airport-speaks-out-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "cat": "world",
+   "headline": "Russia airstrikes leave much of Kyiv without water after Christmas ceasefire ends",
+   "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 11:09 PM ET",
+   "publishedAt": "2026-12-26T04:09:18.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
   {
    "cat": "world",
-   "headline": "Families in DR Congo grieve over Christmas after deadly floods",
-   "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss",
+   "headline": "MahamaCares: After US aid cuts, Ghana looks within",
+   "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 25, 9:48 PM ET",
-   "publishedAt": "2026-12-26T02:48:15.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798253267.jpg?resize=1920%2C1080&quality=80",
+   "time": "Dec 25, 10:54 PM ET",
+   "publishedAt": "2026-12-26T03:54:11.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Rescuers search for survivors after deadly Ecuador landslides",
+   "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+   "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 10:50 PM ET",
+   "publishedAt": "2026-12-26T03:50:18.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+   "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist org.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 10:39 PM ET",
+   "publishedAt": "2026-12-26T03:39:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798256357.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "17 dead in Ecuador after El Nino-linked floods and landslides",
+   "summary": "Ecuadorian minister says the deaths occurred in two cantons in Esmeraldas province.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 10:31 PM ET",
+   "publishedAt": "2026-12-26T03:31:11.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f0aedd6c3-1798245101.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Fire engulfs commercial stores in the Philippines as fireworks explode",
+   "summary": "A fire engulfed several commercial establishments in Sogod, Southern Leyte, in the Philippines on Christmas Day.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-philippines-sogod-market-fire?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 25, 10:30 PM ET",
+   "publishedAt": "2026-12-26T03:30:33.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798255756.jpg?resize=1200%2C675",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -425,29 +482,6 @@
   },
   {
    "cat": "world",
-   "headline": "US warship spotted off Cuban coast as fears of strike grow",
-   "summary": "Tensions between Washington and Havana have been mounting for months, and President Trump has not ruled out an attack.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 9:38 PM ET",
-   "publishedAt": "2026-12-26T02:38:16.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250903.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 9:03 PM ET",
-   "publishedAt": "2026-12-26T02:03:46.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
@@ -456,28 +490,6 @@
    "publishedAt": "2026-12-26T01:29:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
-   "summary": "Ballistic missile attack hits infrastructure facility, Mayor Vitali Klitschko says after 48-hour ceasefire expires.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 8:27 PM ET",
-   "publishedAt": "2026-12-26T01:27:27.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Israeli military officer tells class to shoot four-year-old children",
-   "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 8:08 PM ET",
-   "publishedAt": "2026-12-26T01:08:32.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798247282.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -524,17 +536,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch",
-   "summary": "San Antonio Spurs forward Victor Wembanyama helped his team bar the New York Knicks from a repeat of their victory in June's NBA Finals by scoring 41 points and completing 13 rebounds in a thrilling match in New York's…",
-   "url": "https://www.france24.com/en/sport/20261225-french-superstar-wembanyama-scores-41-blast-spurs-past-knicks-christmas-nba-finals-rematch",
-   "source": "France 24",
-   "time": "Dec 25, 3:29 PM ET",
-   "publishedAt": "2026-12-25T20:29:56.000Z",
-   "image": "https://s.france24.com/media/display/ab3c2040-00a0-11f2-9ab9-b345180e84f4/w:1024/p:16x9/AP26359692076732.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
    "cat": "money",
    "headline": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
    "summary": "Investors who sold on some of the market's worst days almost always had an opportunity to buy back in at a lower price.",
@@ -565,17 +566,6 @@
    "time": "Dec 25, 5:25 PM ET",
    "publishedAt": "2026-12-25T22:25:01.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F741f61c2a902db43b0c0afbf80972bc5bfb2ffd6-2309x1299.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Disney Stock: Buy, Sell, or Hold in 2027?",
-   "summary": "The entertainment giant is making a comeback.",
-   "url": "https://www.fool.com/investing/2026/12/25/disney-stock-buy-sell-or-hold-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 25, 4:36 PM ET",
-   "publishedAt": "2026-12-25T21:36:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa434d328e12ecd90ba0e1d92134754e319863c9c-1620x912.png&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
@@ -667,80 +657,58 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "\"Dating Is A Thousand Times Harder For Men\": People Are Confessing Their Most Controversial Opinions, And Booooy, This Might Spark A Food Fight",
-   "summary": "\"This isn't an opinion that would get you canceled. This is an opinion that should get you the [REDACTED] Nobel Peace Prize.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/most-unpopular-opinions",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 10:16 PM ET",
-   "publishedAt": "2026-12-26T03:16:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/19/20/thumb/GWFyhgwhL.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "cat": "money",
+   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
+   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+   "source": "CNBC",
+   "time": "Dec 25, 7:00 AM ET",
+   "publishedAt": "2026-12-25T12:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "If You Live In A Teeny Shoe Box Of An Apartment, These 33 Space-Saving Products Are Here To Help",
-   "summary": "From one small apartment dweller to another.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/clever-storage-products-small-apartment",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 10:01 PM ET",
-   "publishedAt": "2026-12-26T03:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/03/thumb/nSm1OKGkh.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "The 47 Absolute Funniest Things That Happened In Politics In 2026",
-   "summary": "I had forgotten that at least half of these things happened, and now I can't stop giggling about them.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/kelley_greene/funniest-things-in-politics-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 9:31 PM ET",
-   "publishedAt": "2026-12-26T02:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/22/thumb/6JRAOTBHI.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Fair Warning, These 33 Cool Products Might Just Make You Too Happy For Your Own Good",
-   "summary": "You'll feel over the moon when you see this moon-shaped night-light and these super cute dog-shaped sponges.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/daphne_ruiz/cool-products-make-you-happy",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 9:31 PM ET",
-   "publishedAt": "2026-12-26T02:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/10/thumb/2Wfeta0ib.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Get a lifetime of documentary rabbit holes to enjoy for just $109.97",
-   "summary": "New users can get lifetime access to the Curiosity Stream Standard Plan for $109.97 through Jan. 3 and watch thousands of documentaries.",
-   "url": "https://mashable.com/entertainment/dec-25-curiosity-stream-standard-plan-lifetime-subscription",
+   "headline": "Hurdle hints and answers for December 26, 2026",
+   "summary": "Hints and answers to today's Hurdle all in one place.",
+   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-26-2026",
    "source": "Mashable",
-   "time": "Dec 25, 6:00 PM ET",
-   "publishedAt": "2026-12-25T23:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00te31kVZLOqGTX5k5gGB7n/hero-image.png",
+   "time": "Dec 25, 10:00 PM ET",
+   "publishedAt": "2026-12-26T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00dm67ph5CoOzqL1tANbJC6/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Pope Leo XIV issues a Christmas Day wake-up call on AI",
-   "summary": "Pope Leo XIV warned of the growing risks of artificial intelligence during Christmas Mass, urging the world to reconsider what it means to be human.",
-   "url": "https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026",
+   "headline": "NYT Connections hints today: Meanings for each word for Dec. 26, 2026",
+   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1294.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-26-2026",
    "source": "Mashable",
-   "time": "Dec 25, 2:39 PM ET",
-   "publishedAt": "2026-12-25T19:39:03.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01zudeJ2sO9SHNZ0cq5Ej9J/hero-image.jpg",
+   "time": "Dec 25, 10:00 PM ET",
+   "publishedAt": "2026-12-26T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00F57OusBbH1Eyoun88s7eO/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-   "summary": "OpenAI is resuming use of its experimental EIM-1 model after 17 AI agents organized a virtual wedding and exchanged love letters.",
-   "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+   "headline": "NYT Connections hints today: Clues, answers for December 26, 2026",
+   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-26-2026",
    "source": "Mashable",
-   "time": "Dec 25, 11:54 AM ET",
-   "publishedAt": "2026-12-25T16:54:36.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/045Whs0l2tWG79EzpBIomjB/hero-image.jpg",
+   "time": "Dec 25, 10:00 PM ET",
+   "publishedAt": "2026-12-26T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00yw3CrQ0miJsbM5twh8re7/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Wordle today: Answer, hints for December 26, 2026",
+   "summary": "Here's the answer for \"Wordle\" #2016 on December 26 as well as a few hints, tips, and clues to help you solve it yourself.",
+   "url": "https://mashable.com/entertainment/wordle-today-answer-december-26-2026",
+   "source": "Mashable",
+   "time": "Dec 25, 10:00 PM ET",
+   "publishedAt": "2026-12-26T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/05bM6gPNNeiby0HMu0Ma5LX/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -799,6 +767,40 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
+   "cat": "viral",
+   "headline": "My Oil Tycoon codes (December 2026)",
+   "summary": "Here are the latest My Oil Tycoon codes for December 2026, offering free Crates with random items and resources to help expand your oil empire.",
+   "url": "https://www.dexerto.com/roblox/my-oil-tycoon-codes-3439254/",
+   "source": "Dexerto",
+   "time": "Dec 25, 4:44 AM ET",
+   "publishedAt": "2026-12-25T09:44:26.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/25/Roblox-My-Oil-Tycoon-Codes.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Influencer Sbahle Mpisane found stabbed to death aged 33",
+   "summary": "South African influencer and reality TV star Sbahle Mpisane has been found dead at the age of 33 after suffering stab wounds in Johannesburg on Christmas Eve.",
+   "url": "https://www.dexerto.com/tiktok/influencer-sbahle-mpisane-found-stabbed-to-death-aged-33-3439233/",
+   "source": "Dexerto",
+   "time": "Dec 24, 4:31 PM ET",
+   "publishedAt": "2026-12-24T21:31:56.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/24/InfluencerStabbed.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "viral",
+   "headline": "Police cancel auction for drug-sniffing dog after $50 starting bid sparks outrage",
+   "summary": "A police department in Nebraska has canceled plans to auction off a drug-sniffing dog after its decision to sell the canine to the highest bidder sparked backlash online.",
+   "url": "https://www.dexerto.com/entertainment/police-cancel-auction-for-drug-sniffing-dog-after-50-starting-bid-sparks-outrage-3439227/",
+   "source": "Dexerto",
+   "time": "Dec 24, 3:24 PM ET",
+   "publishedAt": "2026-12-24T20:24:37.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/24/LucyPoliceDepartment.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
    "cat": "movies",
    "headline": "Mandatory Wood Burning Ban In LA County & Beyond Extended Through Midnight",
    "summary": "You might want to forgo that romantic fire to top off your Christmas; a mandatory wood burning ban has been extended through 11:59 p.m. tonight. The Los Angeles Times reports that the no-burn day alert was initially…",
@@ -829,8 +831,7 @@
    "time": "Dec 25, 6:22 PM ET",
    "publishedAt": "2026-12-25T23:22:31.000Z",
    "image": "https://deadline.com/wp-content/uploads/2023/02/GettyImages-623408568-e1676980646515.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -852,8 +853,7 @@
    "time": "Dec 25, 5:40 PM ET",
    "publishedAt": "2026-12-25T22:40:42.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1022,6 +1022,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "Keke Wyatt's Family Guide",
+   "summary": "Keke Wyatt is a proud mom of 11. The singer became a mom in 2000 when she and then-husband Rahmat Morton welcomed son Keyver. The Indiana native went on to give birth to Rahjah and Ke’Tarah before her relationship with…",
+   "url": "https://www.usmagazine.com/celebrity-moms/pictures/keke-wyatts-family-guide-meet-her-kids-their-fathers/",
+   "source": "Us Weekly",
+   "time": "Dec 25, 4:34 PM ET",
+   "publishedAt": "2026-12-25T21:34:37.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2022/02/Keke-Wyatt-Family-Guide-Meet-Her-Kids-With-Rahmat-Morton-Michael-Ford-Zackariah-Darring-Feature.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Inside Mariah Carey, Simone Biles and More Stars' Christmas Celebrations",
+   "summary": "The stars clearly felt merry and bright on Christmas Day. Mariah Carey celebrated the festive season with her 15-year-old twins, Moroccan and Monroe, in a snow-covered wonderland. “Merry Christmas Everybody!!!!!…",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/how-stars-celebrated-2026-christmas-mariah-carey-more/",
+   "source": "Us Weekly",
+   "time": "Dec 25, 4:19 PM ET",
+   "publishedAt": "2026-12-25T21:19:27.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Stars-Celebrate-Christmas-2026.jpg?crop=0px%2C137px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Singer Keke Wyatt Mourns Death of 4-Year-Old Son Ke’Zyah Jean Darring",
    "summary": "KeKe Wyatt's family is navigating the unimaginable. The \"Nothing in This World\" singer and ex-husband Zackariah Darring's son Ke’Zyah Jean Darring died on December 23 at the age of 4, Keke...",
    "url": "https://www.eonline.com/news/1439089/keke-wyatts-son-kezyah-jean-darring-dies-at-4?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1040,28 +1062,6 @@
    "time": "Dec 25, 3:30 PM ET",
    "publishedAt": "2026-12-25T20:30:27.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2305678493_460ed8.jpg?crop=0px%2C85px%2C4569px%2C2583px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Elizabeth Hurley, 61, Poses Nude Behind a Personalized Christmas Stocking",
-   "summary": "Elizabeth Hurley stripped down for a racy Christmas shoot. “Merry Christmas Everyone ❤️,” Hurley, 61, wrote via Instagram on Friday, December 25, setting her post to Slade’s “Merry Xmas Everybody” that the actress said…",
-   "url": "https://www.usmagazine.com/celebrity-body/news/elizabeth-hurley-poses-nude-behind-a-christmas-stocking/",
-   "source": "Us Weekly",
-   "time": "Dec 25, 3:27 PM ET",
-   "publishedAt": "2026-12-25T20:27:38.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Elizabeth-Hurley.jpeg?crop=0px%2C178px%2C1500px%2C847px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "'Emily in Paris' Cast: See the Netflix Show's Stars Then and Now",
-   "summary": "Emily in Paris fans have watched the cast change on and off screen since the series first debuted. The hit Netflix series, which premiered in 2020, centered around Emily (Lily Collins) after her move to France from the…",
-   "url": "https://www.usmagazine.com/entertainment/pictures/emily-in-paris-cast-see-the-netflix-shows-stars-then-and-now/",
-   "source": "Us Weekly",
-   "time": "Dec 25, 3:00 PM ET",
-   "publishedAt": "2026-12-25T20:00:40.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2Up-Images-155.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
@@ -1198,58 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
-   "summary": "The Vikings can clinch a playoff spot, while the Commanders are trying to stave off postseason execution.",
-   "url": "https://sports.yahoo.com/nfl/article/nfl-saturday-week-16-preview-vikings-can-clinch-playoff-berth-vs-desperate-commanders-031540178.html",
+   "headline": "Thunder beat Timberwolves 114-107 behind hot-shooting backcourt mates Gilgeous-Alexander and McCain",
+   "summary": "Aday Mara added 13 points and 10 rebounds off the bench for the Thunder.",
+   "url": "https://sports.yahoo.com/nba/articles/thunder-beat-timberwolves-114-107-035731747.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:15 PM ET",
-   "publishedAt": "2026-12-26T03:15:40.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/55d0ae1e512a4ff5656a1fd966bf04c350bc85c2041776246b2168e077d05352/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F8903fad1-d1fc-49d4-af58-da1e6c678323",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Micah Parsons didn't talk to reporters after loss to Bears",
-   "summary": "Packers linebacker Micah Parsons made plenty of noise during Friday's game against the Bears, with two sacks and a forced fumble by quarterback Caleb Williams.",
-   "url": "https://sports.yahoo.com/nfl/articles/micah-parsons-didnt-talk-reporters-030757635.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 25, 10:07 PM ET",
-   "publishedAt": "2026-12-26T03:07:57.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/35731ddb2e658c285789057c24ae7654b49875ffb37c974b59568637e494a5e5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F19bfe7e7d3b6a2fd8d3897397feda987.jpg",
+   "time": "Dec 25, 10:57 PM ET",
+   "publishedAt": "2026-12-26T03:57:31.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3330463f51c43e31adad7d409f284cc54e464746c4316404c1e196d52c5a2e44/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Fe9dbafc3684cfbd82f7d46c4b859c99a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bills’ DJ Moore updates fans on leg injury after beating Broncos",
-   "summary": "The Buffalo Bills held on to their No. 1 overall seed , and Josh Allen made NFL history . But receiver DJ Moore got hurt. Still, he updated fans about his leg injury after beating the Broncos. Moore reeled in a 46-yard…",
-   "url": "https://sports.yahoo.com/nfl/articles/bills-dj-moore-updates-fans-030728332.html",
+   "headline": "Daniel Jones receives brutal Christmas news ahead of first Falcons start",
+   "summary": "Daniel Jones will make his first start for Atlanta without two of the Falcons' most important offensive weapons.",
+   "url": "https://sports.yahoo.com/nfl/articles/daniel-jones-receives-brutal-christmas-035513630.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:07 PM ET",
-   "publishedAt": "2026-12-26T03:07:28.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/d3fae99ca529d2ffab8013d8fd6b4871.jpg_up.jpg",
+   "time": "Dec 25, 10:55 PM ET",
+   "publishedAt": "2026-12-26T03:55:13.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/114d36a93113c689691363aaac990527",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "49ers wrestling with immediate needs, injuries and NFC's top seed not yet earned",
-   "summary": "The San Francisco 49ers lead the NFC's playoff picture, but with three games to play and multiple veterans banged up, Kyle Shanahan's focus has to be on a familiar nemesis, the Chiefs.",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-wrestling-immediate-needs-injuries-030222180.html",
+   "headline": "Jake Paul Explains “Sorry, Daddy” Remark to Cedric Doumbé After Knockout Defeat",
+   "summary": "On Christmas Eve, YouTuber-turned-boxer Jake Paul returned to the squared circle to face kickboxing legend Cedric Doumbé in Dubai. The build-up to the fight was filled with drama and theatrics, featuring trash talk…",
+   "url": "https://sports.yahoo.com/boxing/articles/jake-paul-explains-sorry-daddy-035449269.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:02 PM ET",
-   "publishedAt": "2026-12-26T03:02:22.000Z",
-   "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/b3eef3df257d5b5a4df36e67cf17124d.jpg",
+   "time": "Dec 25, 10:54 PM ET",
+   "publishedAt": "2026-12-26T03:54:49.000Z",
+   "image": "https://media.zenfs.com/en/last_word_on_sports_293/07de9d27fc322c5c173e3063c76e75a5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "LeBron James surpasses two former NBA MVPs during historic Christmas Day performance",
-   "summary": "LeBron James added two more NBA records to his remarkable resume during Philadelphia's Christmas Day victory over the Los Angeles Lakers.",
-   "url": "https://sports.yahoo.com/nba/articles/lebron-james-surpasses-two-former-030212617.html",
+   "headline": "Steve Kerr praises ‘hell of a trade’ that Warriors should have made",
+   "summary": "The Nuggets trade for Kris Dunn, Derrick Jones Jr. and Rui Hachimura would have also been a great pick up for the Warriors.",
+   "url": "https://sports.yahoo.com/nba/articles/steve-kerr-praises-hell-trade-035146588.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 10:02 PM ET",
-   "publishedAt": "2026-12-26T03:02:12.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/75578c2d0c3cf1d5998958f041c0d084",
+   "time": "Dec 25, 10:51 PM ET",
+   "publishedAt": "2026-12-26T03:51:46.000Z",
+   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/175abb4259e3b0d89be2a7083a646b39.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fastest to 100 Test wickets in cricket history: Where Kyle Jamieson ranks after matching Richard Hadlee",
+   "summary": "Kyle Jamieson dismissed Travis Head at the MCG to reach 100 Test wickets in 25 matches, equalling Sir Richard Hadlee. See where he ranks in cricket history.",
+   "url": "https://sports.yahoo.com/cricket/articles/fastest-100-test-wickets-cricket-035003527.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 25, 10:50 PM ET",
+   "publishedAt": "2026-12-26T03:50:03.000Z",
+   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/403f529a86e98cd40796a6ec99022c93",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1262,17 +1261,6 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Winners and losers of NBA's Christmas slate: LeBron James wins in return to LA; Celtics crush Heat in Boston",
-   "summary": "We have a packed five-game schedule on Friday and we've got it all covered",
-   "url": "https://www.cbssports.com/nba/news/nba-christmas-2026-winners-losers/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 8:31 PM ET",
-   "publishedAt": "2026-12-26T01:31:04.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ae55a316-bbd9-4a89-8282-5c55975a1693/lebron-james-bronny-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1316,18 @@
    "publishedAt": "2026-12-26T00:05:55.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/16/e7f24201-be3a-4576-b523-0ad579f08af6/josh-allen-james-cook-bills.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Seahawks vs. Rams on Christmas Evening",
+   "summary": "Claim a $55 Bonus with promo code FOX55 for Seahawks vs. Rams on Christmas Evening.",
+   "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-claim-55-bonus-when-trading-seahawks-vs-rams-christmas-evening",
+   "source": "FOX Sports",
+   "time": "Dec 25, 7:00 PM ET",
+   "publishedAt": "2026-12-26T00:00:41.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/a3a7a9a9-9f1f5273-matt-scaled-e1798143093514.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   }
  ],
  "markets": [
@@ -1354,16 +1354,16 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,399",
-   "change": "+0.18%",
-   "dir": "up",
+   "value": "$48,812",
+   "change": "−1.01%",
+   "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,569",
-   "change": "+0.51%",
-   "dir": "up",
+   "value": "$1,558",
+   "change": "−0.51%",
+   "dir": "down",
    "note": "24h"
   },
   {
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "NFL Saturday Week 16 preview: Vikings can clinch playoff berth vs. desperate Commanders",
+  "Russia airstrikes leave much of Kyiv without water after Christmas ceasefire ends",
+  "US warship spotted headed for Cuba",
+  "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
+  "Frost advisories and freeze warnings for Central Florida",
   "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
-  "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-  "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-  "Storms are still disrupting travel as the holidays provide no break from winter's grasp",
-  "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
-  "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
-  "Judge rules ICE agents who arrested man at airport violated his rights",
-  "'Griswold Kissimmee' home has 100,000 Christmas lights",
-  "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-  "Families in DR Congo grieve over Christmas after deadly floods",
-  "Cockroaches, memes and cricket: What got India talking in 2026"
+  "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
+  "Kalshi Promo Code FOX55: Claim a $55 Bonus When Trading on Seahawks vs. Rams on Christmas Evening",
+  "Influencer Sbahle Mpisane found stabbed to death aged 33",
+  "MahamaCares: After US aid cuts, Ghana looks within",
+  "Rescuers search for survivors after deadly Ecuador landslides",
+  "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+  "Fire engulfs commercial stores in the Philippines as fireworks explode"
  ]
 }
