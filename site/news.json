@@ -1,16 +1,50 @@
 {
- "updated": "2026-12-26T19:26:15.699Z",
+ "updated": "2026-12-26T19:55:35.953Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 2:22 PM ET",
-   "publishedAt": "2026-12-26T19:22:15.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/39fe/live/c712c580-0159-11f2-bc13-2bdd798e3731.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "Potential nor'easter could cause another holiday travel headache",
+   "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+   "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "source": "CBS News",
+   "time": "Dec 26, 2:32 PM ET",
+   "publishedAt": "2026-12-26T19:32:34.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/edab51f5-5795-4ad7-9da3-9302fae41c7b/thumbnail/1200x630/5e80582e363257bc6405df96b3821923/gettyimages-2311556987.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
+   "summary": "Radomir Saičić, the front-runner in Serbia's presidential election, warns against rushing to blame Russia for the Barič factory blasts that killed 20.",
+   "url": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
+   "source": "Fox News",
+   "time": "Dec 26, 2:28 PM ET",
+   "publishedAt": "2026-12-26T19:28:24.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/serbia-blast-2.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "US Navy warship spotted near Cuba",
+   "summary": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+   "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+   "source": "ABC News",
+   "time": "Dec 26, 2:27 PM ET",
+   "publishedAt": "2026-12-26T19:27:14.000Z",
+   "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "ESPN's Mina Kimes jumps to defense of pal Pablo Torre's anti-semitism, calls his critics 'shameless grifters'",
+   "summary": "Mina Kimes called Pablo Torre's critics \"shameless grifters\" on X, claiming Torre is \"correct\" in calling out Robert Kraft and Miriam Adelson.",
+   "url": "https://www.foxnews.com/outkick-sports/espn-mina-kimes-jumps-defense-pablo-torre-anti-semitism-calls-critics-shameless-grifters",
+   "source": "Fox News",
+   "time": "Dec 26, 2:19 PM ET",
+   "publishedAt": "2026-12-26T19:19:15.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/mina-kimes-nfl-honors-red-carpet.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -48,28 +82,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Ukraine's Zelenskyy warns Russia could launch 'massive attack a few days before New Year’s'",
-   "summary": "Volodymyr Zelenskyy warns Russia could launch a massive attack days before New Year's, as strikes on Kyiv leave 3,000 apartment buildings without heating.",
-   "url": "https://www.foxnews.com/world/ukraine-zelenskyy-warns-russia-massive-attack-days-before-new-years",
-   "source": "Fox News",
-   "time": "Dec 26, 1:57 PM ET",
-   "publishedAt": "2026-12-26T18:57:04.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/zelenskiy-ukraine-interview-kyiv.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Illinois vs. North Carolina prediction: The best bets, plus the odds Bill Belichick gets a mayo bath",
-   "summary": "Duke's Mayo Bowl picks: Illinois vs. North Carolina best bets, Jordan Shipp's prop and the odds Bill Belichick gets the mayo bath.",
-   "url": "https://www.foxnews.com/outkick-betting/illinois-vs-north-carolina-prediction-best-bets-odds-bill-belichick-mayo-bath",
-   "source": "Fox News",
-   "time": "Dec 26, 1:52 PM ET",
-   "publishedAt": "2026-12-26T18:52:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/demon-june-touchdown-celebration-north-carolina.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Florida police: 'One of the most horrific incidents we've had to deal with'",
    "summary": "Three children and a woman were stabbed to death at an apartment complex in St. Petersburg, Florida, and two other children were wounded, police said",
    "url": "https://www.nbcnews.com/video/florida-man-told-911-he-killed-his-family-over-christmas-weekend-275911237613",
@@ -103,17 +115,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Saturday Sessions: Brandi Carlile plays \"Returning to Myself\"",
-   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
-   "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-returning-to-myself/",
-   "source": "CBS News",
-   "time": "Dec 26, 12:45 PM ET",
-   "publishedAt": "2026-12-26T17:45:29.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/91dd29be-719a-461d-a3d6-f45407c163a5/thumbnail/1200x630/d57f5cc0a8d793d28561169fca6f364c/thumb-brandi-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "WATCH: Biggest travel trends for 2027",
    "summary": "Travel expert Katy Nastro joins GMA to discuss holiday travel headaches and rising airfare costs for travelers heading into the new year.",
    "url": "https://abcnews.com/video/139184755/",
@@ -125,14 +126,26 @@
   },
   {
    "cat": "breaking",
-   "headline": "WATCH: Looking back at the big pop culture moments of 2026",
-   "summary": "ABC News' Will Ganss takes us back through the pop culture stories that had everyone buzzing in 2026.",
-   "url": "https://abcnews.com/video/139184757/",
-   "source": "ABC News",
-   "time": "Dec 26, 12:20 PM ET",
-   "publishedAt": "2026-12-26T17:20:03.000Z",
-   "image": "https://s.abcnews.com/images/GMA/261226_gma_ganss_pop1_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "headline": "Fire crews called after Royal Navy warship HMS Glasgow takes on water",
+   "summary": "The Scottish Fire and Rescue Service responded to an alert at the BAE Systems yard in Scotstoun, Glasgow, just after 09:30.",
+   "url": "https://www.bbc.co.uk/news/articles/cm79914yllelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 11:57 AM ET",
+   "publishedAt": "2026-12-26T16:57:16.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Orlando Health says cyberattack contained, prepares for system restoration",
+   "summary": "Orlando Health said Saturday that it believes a cyberattack that disrupted its technology systems has been contained and that it is preparing to plan the restoration of affected services.",
+   "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422",
+   "source": "WESH 2",
+   "time": "Dec 26, 2:38 PM ET",
+   "publishedAt": "2026-12-26T19:38:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/3f521d3e-8719-4291-b6bc-fe78415a0a99/d2f1416a-bc44-41a4-a369-292e6171e039.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -147,18 +160,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Orlando Health says cyberattack contained, prepares for system restoration",
-   "summary": "Orlando Health said Saturday that it believes a cyberattack that disrupted its technology systems has been contained and that it is preparing to plan the restoration of affected services.",
-   "url": "https://www.wesh.com/article/orlando-health-cyberattack-contained-system-restoration/74796422",
-   "source": "WESH 2",
-   "time": "Dec 26, 2:20 PM ET",
-   "publishedAt": "2026-12-26T19:20:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/3f521d3e-8719-4291-b6bc-fe78415a0a99/d2f1416a-bc44-41a4-a369-292e6171e039.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
    "headline": "U.S. Navy ship spotted off Cuba’s coast as Trump weighs military options",
    "summary": "",
    "url": "https://www.wesh.com/article/us-navy-ship-spotted-cuba-coast-trump-weighs-military-options/74796386",
@@ -166,8 +167,7 @@
    "time": "Dec 26, 2:13 PM ET",
    "publishedAt": "2026-12-26T19:13:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/ffca05a3-9a97-410a-be4b-372ef062d14c.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -270,6 +270,28 @@
   },
   {
    "cat": "politics",
+   "headline": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+   "summary": "European leaders are standing with Finland after the country confirmed it shot down a Russian missile, the latest incursion by Russia into Europe but the first in Finland. Finland shot down an object that crossed its…",
+   "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
+   "source": "The Hill",
+   "time": "Dec 26, 2:39 PM ET",
+   "publishedAt": "2026-12-26T19:39:27.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab2582409e915.88963848-e1798313274755.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+   "summary": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&T payments made 22 days before the council doubled the contract.",
+   "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
+   "source": "Fox News",
+   "time": "Dec 26, 2:36 PM ET",
+   "publishedAt": "2026-12-26T19:36:39.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/karen-bass-speech.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Millions faced retirement fund nightmare after cyber incident. Expert shares 7 ways to protect your savings",
    "summary": "Principal Financial customers can log in again after its outage, but passkeys, two-factor authentication and strong passwords can help protect a 401(k).",
    "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
@@ -325,17 +347,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Right and left should unite to defend Melania Trump against Massie's smear",
-   "summary": "As we are about to enter a new year, maybe the right and the left can shock the American people by uniting in a matter of decency. Everyone should condemn Rep. Thomas Massie (R-Ky.) for his reprehensible smear of First…",
-   "url": "https://thehill.com/opinion/white-house/6297878-massie-unsubstantiated-first-lady-claims/",
-   "source": "The Hill",
-   "time": "Dec 26, 12:00 PM ET",
-   "publishedAt": "2026-12-26T17:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350836160144.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
    "summary": "Treasury Secretary Scott Bessent fired back at Maxine Waters' \"Can you shut him up?\" demand during a fiery House Financial Services Committee hearing.",
    "url": "https://www.foxnews.com/politics/from-federal-raids-fiery-hearings-6-moments-defined-capitol-hill-2026",
@@ -343,17 +354,6 @@
    "time": "Dec 26, 11:00 AM ET",
    "publishedAt": "2026-12-26T16:00:31.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/captiol-building-money-.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
-   "summary": "Spencer Pratt accused NYC Mayor Zohran Mamdani of hijacking Christmas to score cheap socialist points, as the mayor's office stayed silent on the clash.",
-   "url": "https://www.foxnews.com/politics/spencer-pratt-calls-out-mamdanis-christmas-day-message-cheap-socialist-points",
-   "source": "Fox News",
-   "time": "Dec 26, 10:50 AM ET",
-   "publishedAt": "2026-12-26T15:50:20.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/spencer-pratt-amfest-1.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -399,6 +399,17 @@
    "publishedAt": "2026-12-26T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 2:31 PM ET",
+   "publishedAt": "2026-12-26T19:31:34.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b300be14c02-1798310881.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -458,6 +469,18 @@
   },
   {
    "cat": "world",
+   "headline": "Israeli strikes on Gaza kill at least 11, including child",
+   "summary": "Israeli strikes in Gaza on Saturday killed at least 11 people, including a child, bringing to at least 78 the number of Palestinians killed since Gadi Eisenkot's new government took office on December 10, according to…",
+   "url": "https://www.france24.com/en/middle-east/20261226-israeli-forces-kill-11-including-child-in-gaza-civil-defence",
+   "source": "France 24",
+   "time": "Dec 26, 1:17 PM ET",
+   "publishedAt": "2026-12-26T18:17:40.000Z",
+   "image": "https://s.france24.com/media/display/cabf8f42-0163-11f2-98e4-b345180e84f4/w:1024/p:16x9/AFP-20261226-MEI-PSE-HNSM-GCRBC-20261226-0025-v1-HighRes-GazaCityResidentialBui.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
    "summary": "First conflict-related deaths in Riyadh since October come as renewed fighting deepens Yemen’s humanitarian crisis.",
    "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
@@ -465,17 +488,6 @@
    "time": "Dec 26, 12:54 PM ET",
    "publishedAt": "2026-12-26T17:54:47.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26347533450431-1798304958.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Peruvians fight on Christmas Day to settle disputes",
-   "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 12:24 PM ET",
-   "publishedAt": "2026-12-26T17:24:30.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798305854.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -520,18 +532,19 @@
    "time": "Dec 26, 12:00 PM ET",
    "publishedAt": "2026-12-26T17:00:48.000Z",
    "image": "https://s.france24.com/media/display/62f94342-014c-11f2-95c6-c96e65c7c051/w:1024/p:16x9/EN-20261226-170338-170527-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
-   "cat": "world",
-   "headline": "Ukraine: One killed, 13 wounded in Kyiv as Christmas ceasefire ends",
-   "summary": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people. Explosions rocked the Ukrainian capital and residents were urged to take…",
-   "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends",
-   "source": "France 24",
-   "time": "Dec 26, 11:58 AM ET",
-   "publishedAt": "2026-12-26T16:58:49.000Z",
-   "image": "https://s.france24.com/media/display/0124e9aa-014c-11f2-b65c-b345180e84f4/w:1024/p:16x9/EN-20261226-160754-160932-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "summary": "“Her employer does not offer any retirement plan.”",
+   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 26, 2:30 PM ET",
+   "publishedAt": "2026-12-26T19:30:00.000Z",
+   "image": "https://images.mktw.net/im-85577589",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -568,17 +581,6 @@
   },
   {
    "cat": "money",
-   "headline": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "summary": "“We’re both married, and over the decades we’ve raised children.”",
-   "url": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 26, 1:30 PM ET",
-   "publishedAt": "2026-12-26T18:30:00.000Z",
-   "image": "https://images.mktw.net/im-00924947",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now.",
    "summary": "There’s a case for welcoming the next bear market.",
    "url": "https://www.fool.com/investing/2026/12/26/prediction-a-bear-market-is-coming-heres-what-100-years-of-market-history-says-every-investor-should-do-now/?.tsrc=rss",
@@ -598,17 +600,6 @@
    "publishedAt": "2026-12-26T17:50:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa30cc9e44d78e4ec60499f9a8cdbc8dac090b2f3-2048x1365.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
-   "summary": "Bank profits are climbing and loans are growing at the fastest pace in years, yet regional bank shares keep sinking against the market. A flat yield curve, a record losing streak and a failed Indiana lender all play a…",
-   "url": "https://247wallst.com/investing/2026/12/26/regional-bank-stocks-just-hit-their-weakest-point-vs-the-sp-500-in-kres-20-year-history/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 12:43 PM ET",
-   "publishedAt": "2026-12-26T17:43:36.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2020/04/imageForEntry23-kVD.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -666,8 +657,52 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
+   "cat": "money",
+   "headline": "Buffett's children remain in control at Berkshire... for now",
+   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
+   "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "source": "CNBC",
+   "time": "Dec 26, 8:52 AM ET",
+   "publishedAt": "2026-12-26T13:52:10.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
    "cat": "viral",
-   "headline": "72 Hilarious Tweets From This Week That Made Me Laugh A Truly Embarrassing Amount",
+   "headline": "Eliminating These 3 Foods From Your Diet Could Be A Game-Changer For Your Heart Health",
+   "summary": "Straight from the mouths of cardiologists and a heart health nutritionist.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/leighweingus/eliminating-3-foods-from-diet-game-changer-for-heart-health",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 2:31 PM ET",
+   "publishedAt": "2026-12-26T19:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/21/thumb/o4L_xpmEy.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"Don't Come Here. It's Simply Terrible\": 27 Popular American Cities That People Think Are Completely, Utterly Overrated, And I'm Genuinely Concerned About How Many I've…",
+   "summary": "\"Absolutely a fun place to visit, emphasis on the visit.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/michelelbird/worst-us-cities-to-live-in",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 2:31 PM ET",
+   "publishedAt": "2026-12-26T19:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/19/thumb/R4UZsUF7e.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "So did we all get AI slop for Christmas?",
+   "summary": "The internet rallies around a year of AI-generated Christmas present and seasonal slop.",
+   "url": "https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions",
+   "source": "Mashable",
+   "time": "Dec 26, 2:15 PM ET",
+   "publishedAt": "2026-12-26T19:15:13.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/047ClVfwixXbPBNQ8OxYdEs/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "72 Tweets From This Week That Had Absolutely No Business Being This Funny",
    "summary": "Truly an A+ week for weird family content.View Entire Post ›",
    "url": "https://www.buzzfeed.com/mjs538/funny-tweets-end-of-december",
    "source": "BuzzFeed",
@@ -697,28 +732,6 @@
    "publishedAt": "2026-12-26T18:57:53.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/XQC-Codex-Easter-Egg.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Tell Me How You Spend A Shopping Day, And I'll Reveal Your Boba Order",
-   "summary": "I love boba!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/tdpelayes/what-boba-drink-are-you-based-on-your-shopping-day",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 1:51 PM ET",
-   "publishedAt": "2026-12-26T18:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/19/thumb/30-lUjkWH.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "49 Things To Help You Start Off 2027 By Solving A Few Of The Problems In Your Life",
-   "summary": "🎶 \"I got one less, one less problem\" 🎶 —you after picking up this nail biting deterrent polishView Entire Post ›",
-   "url": "https://www.buzzfeed.com/jenae_sitzes/problem-solving-products-2027",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 1:44 PM ET",
-   "publishedAt": "2026-12-26T18:44:25.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/19/thumb/4ZOxAtkec0.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -784,17 +797,6 @@
    "time": "Dec 26, 8:25 AM ET",
    "publishedAt": "2026-12-26T13:25:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
-   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
-   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 8:00 AM ET",
-   "publishedAt": "2026-12-26T13:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -932,6 +934,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "R&B singer’s ‘miracle baby’ dies at age 4 just days before Christmas",
+   "summary": "Wyatt considers herself a mom of 11 across three prior marriages.",
+   "url": "https://pagesix.com/2026/12/26/parents/singer-keke-wyatts-4-year-old-child-dies-days-before-christmas/",
+   "source": "Page Six",
+   "time": "Dec 26, 2:53 PM ET",
+   "publishedAt": "2026-12-26T19:53:25.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fhttps-www-instagram-com-p-153099940.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Seattle Seahawks' Mascot Lands on Fan's Head, Sinks Talons Into Beanie",
    "summary": "This is the moment a Seahawks fan got face-to-face with an unexpected team member ... as the team's live hawk mascot landed on his head. It all went down before Seattle's Christmas game against the Los Angeles Rams…",
    "url": "https://www.tmz.com/2026/12/26/seahawks-live-hawk-mascot-lands-on-fan-head-during-nfl-game/",
@@ -1049,17 +1062,6 @@
    "time": "Dec 26, 11:03 AM ET",
    "publishedAt": "2026-12-26T16:03:28.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fcatherine-princess-wales-meets-members-153061121.jpg?w%3D731",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Emma Watson celebrates major career milestone away from Hollywood",
-   "summary": "The star shared the joyous news on Christmas day.",
-   "url": "https://pagesix.com/2026/12/26/celebrity-news/harry-potter-star-emma-watson-earns-masters-degree-from-oxford-university/",
-   "source": "Page Six",
-   "time": "Dec 26, 10:17 AM ET",
-   "publishedAt": "2026-12-26T15:17:38.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Femma-watson-celebrates-major-career-153091471.jpg?w%3D777",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1196,137 +1198,135 @@
   },
   {
    "cat": "sports",
-   "headline": "'Bat Markram at No.5': Kevin Pietersen calls for South Africa's opening shake-up after four- ball duck",
-   "summary": "South Africa may rethink its batting order after Aiden Markram fell for a duck against England. Kevin Pietersen suggested Tony de Zorzi open, with Markram at No. 5 in the second innings. At 72 for four, Temba Bavuma…",
-   "url": "https://sports.yahoo.com/general/articles/bat-markram-no-5-kevin-191900652.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 2:19 PM ET",
-   "publishedAt": "2026-12-26T19:19:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/074bbdc82e5edf75a4391a043c6803da.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+   "summary": "Adam Silver can spice up the NBA on Christmas starting by bringing back the special jerseys",
+   "url": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 2:55 PM ET",
+   "publishedAt": "2026-12-26T19:55:06.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/21963747-9d92-4745-9b63-3b594774135b/untitled-design-2026-12-26t105012-843.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Navarro launches varsity boys soccer team with an unconventional coach",
-   "summary": "Navarro's first varsity boys soccer team is led by English-born Josh Jones, who happens to have a sizeable social media following.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/navarro-launches-varsity-boys-soccer-191805346.html",
+   "headline": "Fanatics Sportsbook Promo Code YAHOO26: Get Up to $1,000, Starting With Bengals vs. Colts",
+   "summary": "The Fanatics Sportsbook promo code YAHOO26 matches your daily wagers in FanCash, up to $1,000 over 10 days. If you want to begin your Fanatics journey on Bengals vs. Colts, we explain the offer and give a prediction in…",
+   "url": "https://sports.yahoo.com/betting/promos/article/fanatics-sportsbook-promo-code-yahoo26-get-up-to-1000-starting-with-bengals-vs-colts-195400774.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 2:18 PM ET",
-   "publishedAt": "2026-12-26T19:18:05.000Z",
-   "image": "https://media.zenfs.com/en/san_antonio_express_news_hearst_574/56dc635393d964ab35a00e04ae01244d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Texas A&M adding former Mike Norvell assistant to offensive staff",
-   "summary": "The Texas A&M Aggies are making another addition to their offensive coaching staff, hiring Alex Atkins.",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-m-adding-former-mike-191759790.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 2:17 PM ET",
-   "publishedAt": "2026-12-26T19:17:59.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/61c7d5acf20ef22c57ed42ac2b760d1808e2cccdbc8c3c2d3a446e87feabfb36/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2Fcf3bc125dbcc52f210d1c8426daee806.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bavuma battles before England dismiss SA for 247",
-   "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-   "url": "https://sports.yahoo.com/cricket/articles/bavuma-battles-england-dismiss-sa-154234816.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 2:17 PM ET",
-   "publishedAt": "2026-12-26T19:17:51.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/7defcd58d443e52f3d83aa9b9ce6b108.jpg_up.jpg",
+   "time": "Dec 26, 2:54 PM ET",
+   "publishedAt": "2026-12-26T19:54:00.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/fanatics-banner-cta-121026_3365.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
    "top": true
   },
   {
    "cat": "sports",
-   "headline": "“Most Likely Heir to the Rams HC Job”: Analyst Makes Bold Prediction on Sean McVay’s Future with LA After Seahawks Loss",
-   "summary": "The Los Angeles Rams began the season as the favorites to win the Super Bowl in their own backyard at SoFi Stadium. However, Sean McVay’s squad did not perform as well as many had initially predicted, as the team is on…",
-   "url": "https://sports.yahoo.com/nfl/articles/most-likely-heir-rams-hc-191437494.html",
+   "headline": "NFL DFS, Week 16 Saturday: Daily Fantasy picks, lineups for Colts-Bengals, Commanders-Vikings",
+   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Saturday slate in Week 16",
+   "url": "https://www.cbssports.com/betting/news/nfl-dfs-week-16-saturday-2026-daily-fantasy-football-picks-lineups-draftkings-fanduel-colts-bengals-commanders-vikings/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 2:52 PM ET",
+   "publishedAt": "2026-12-26T19:52:50.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/82c0cce8-36d5-41b3-beaf-4be635618e8b/jamarr-chase-cincinnati-bengals-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Dale Earnhardt Jr. Says He Could Have Been Called a Pay-to-Ride Driver in 1998",
+   "summary": "Dale Earnhardt Jr. says he could have been called a pay-to-ride driver in 1998 and 1999 and that young drivers with money aren't new to NASCAR.",
+   "url": "https://sports.yahoo.com/nascar/articles/dale-earnhardt-jr-says-could-195000319.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 2:14 PM ET",
-   "publishedAt": "2026-12-26T19:14:37.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/bb12332df4cc2576e827d7517a5c6784.jpg",
+   "time": "Dec 26, 2:50 PM ET",
+   "publishedAt": "2026-12-26T19:50:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c5bc34992c47e1f8b4bdd6fd40e4a313dcfca00c1e28cf96d62a0bb49e3ecc43/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F61875469017fcc69b730acef39db9c27.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "bet365 Bonus Code: Bet $10, Get $200 in Bonus Bets Win or Lose with Promo Code FOX365",
-   "summary": "Claim the bet365 Sportsbook promo code which give you $200 in bonus bets.",
-   "url": "https://www.foxsports.com/stories/betting/bet365-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 26, 2:13 PM ET",
-   "publishedAt": "2026-12-26T19:13:39.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/08/16x9bet365.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "headline": "Hull maintain unbeaten home record with draw against Liverpool",
+   "summary": "Hull’s unbeaten home record still stands after they held Liverpool to a hard-fought 1-1 Boxing Day draw at the MKM Stadium. After a first half in which the visitors had any number of useful chances, several of which…",
+   "url": "https://sports.yahoo.com/soccer/articles/hull-maintain-unbeaten-home-record-194824925.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 2:48 PM ET",
+   "publishedAt": "2026-12-26T19:48:24.000Z",
+   "image": "https://media.zenfs.com/en/dpa_international_526/8270800b8b0597764038e627611a7a2a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Caesars Promo Code FOXDYW: Bet $1, Double Your Winnings Your Next 10 Wagers",
-   "summary": "Caesars Sportsbook Promo Code 'FOXDYW' Bet $1, Double Your Winnings Your Next 10 Wagers.",
-   "url": "https://www.foxsports.com/stories/betting/caesars-sportsbook-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 26, 2:13 PM ET",
-   "publishedAt": "2026-12-26T19:13:14.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/04/artboard-1caesar.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Best DFS Apps 2026: Daily Fantasy Sports Platforms Reviewed",
-   "summary": "Compare the best DFS apps for 2026. Explore reviews of UnderDog, DraftKings, Sleeper, and more, including bonuses, features, and contest types.",
-   "url": "https://www.foxsports.com/stories/betting/best-dfs-apps",
-   "source": "FOX Sports",
-   "time": "Dec 26, 2:13 PM ET",
-   "publishedAt": "2026-12-26T19:13:00.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/10/artboard-1-8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fanatics Sportsbook Promo Code FOX2026: earn up to $1,000 in FanCash through the 10 Days of $100 Bet Match",
-   "summary": "Fanatics Sportsbook Promo: Earn up to $1,000 in FanCash through the 10 Days of $100 Bet Match using promo code FOX2026.",
-   "url": "https://www.foxsports.com/stories/betting/fanatics-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 26, 2:12 PM ET",
-   "publishedAt": "2026-12-26T19:12:51.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/08/16x9fanatics-pro.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "BetMGM Bonus Code FOXSPORTS: $1500 in Bonus Bets if Your First Bet Loses",
-   "summary": "Use BetMGM Bonus Code FOXSPORTS to get up to $1,500 back in Bonus Bets if your first wager loses. Claim your BetMGM welcome offer today.",
-   "url": "https://www.foxsports.com/stories/betting/betmgm-promo-code",
-   "source": "FOX Sports",
-   "time": "Dec 26, 2:12 PM ET",
-   "publishedAt": "2026-12-26T19:12:50.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/04/artboard-1mgm.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "North Carolina vs. Illinois picks, odds, prediction, start time: 2026 Duke's Mayo Bowl betting preview",
-   "summary": "See the latest Illinois vs. North Carolina odds, college football picks, and predictions for Saturday's bowl game.",
-   "url": "https://www.cbssports.com/betting/news/north-carolina-illinois-picks-odds-prediction-start-time-2026-dukes-mayo-bowl-betting-preview/",
+   "headline": "Vikings vs. Commanders prediction, odds, time: NFL Week 16 Saturday picks from proven model",
+   "summary": "SportsLine's model reveals its Washington Commanders vs. Minnesota Vikings picks for their matchup on Saturday",
+   "url": "https://www.cbssports.com/betting/news/vikings-commanders-prediction-odds-time-2026-nfl-week-16-saturday-picks-best-bets/",
    "source": "CBS Sports",
-   "time": "Dec 26, 2:12 PM ET",
-   "publishedAt": "2026-12-26T19:12:11.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/e40d564b-4a45-4107-9025-772afd03632d/bill-belichick.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "time": "Dec 26, 2:47 PM ET",
+   "publishedAt": "2026-12-26T19:47:10.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/11/e7c2e506-b729-46e6-89b7-f95db78f6782/justin-jefferson-minnesota-vikings-imagn-images-ii.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "49ers vs. Chiefs prediction, odds, time: 2026 Week 16 NFL picks from proven model",
-   "summary": "SportsLine's model reveals its San Francisco 49ers vs. Kansas City Chiefs picks for their Sunday showdown",
-   "url": "https://www.cbssports.com/betting/news/49ers-chiefs-prediction-odds-time-nfl-week-16-picks/",
+   "headline": "Canadiens Need A Tough Defenseman Before The Next Game",
+   "summary": "The Montreal Canadiens lack a physical defender. A right-shot blueliner is the only real gift Santa can bring to fix their roster before the season turns.",
+   "url": "https://sports.yahoo.com/nhl/articles/canadiens-tough-defenseman-next-game-194536695.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 2:45 PM ET",
+   "publishedAt": "2026-12-26T19:45:36.000Z",
+   "image": "https://media.zenfs.com/en/gameday_times_324/fe08d3c3db133b31fe5a39babbad5fc1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Oregon wide receiver Messiah Hampton plans to enter the NCAA Transfer Portal",
+   "summary": "Oregon freshman wide receiver Messiah Hampton plans to enter the NCAA Transfer Portal, On3’s Pete Nakos reports. Hampton was arrested in October on felony charges of reckless driving and evading police stemming from a…",
+   "url": "https://sports.yahoo.com/college-football/articles/oregon-wide-receiver-messiah-hampton-194529796.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 2:45 PM ET",
+   "publishedAt": "2026-12-26T19:45:29.000Z",
+   "image": "https://media.zenfs.com/en/on3_football_473/c545100a7001b156d6810a0e47cedce9.png_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX70: Grab a $70 Bonus for Bengals vs. Colts",
+   "summary": "Polymarket Promo Code FOX70: Grab a $70 Bonus for Bengals vs. Colts.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox70-grab-70-bonus-bengals-vs-colts",
+   "source": "FOX Sports",
+   "time": "Dec 26, 2:45 PM ET",
+   "publishedAt": "2026-12-26T19:45:00.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/colts-scaled-e1798314229707.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for UNC-Illinois, UCF-Minnesota, more college football",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's bowl games",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-for-unc-illinois-ucf-minnesota-more-college-football/",
    "source": "CBS Sports",
-   "time": "Dec 26, 1:53 PM ET",
-   "publishedAt": "2026-12-26T18:53:09.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/ba82983a-985e-41a7-b2e0-6229b1f96808/patrick-mahomes-kansas-city-chiefs-imagn-images.jpg",
+   "time": "Dec 26, 2:44 PM ET",
+   "publishedAt": "2026-12-26T19:44:22.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Will Howard Time! Here's Every Steelers QB Since Ben Roethlisberger",
+   "summary": "Will Howard will be the Pittsburgh Steelers' seventh starting quarterback since Ben Roethlisberger. Here's how each of them have fared.",
+   "url": "https://www.foxsports.com/stories/nfl/steelers-quarterbacks-will-howard-stats-ben-roethlisberger",
+   "source": "FOX Sports",
+   "time": "Dec 26, 2:43 PM ET",
+   "publishedAt": "2026-12-26T19:43:51.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/f2604187-nfl-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Overreactions from NFL Christmas Eve, Christmas Day games: It's now or never for Josh Allen and the Bills",
+   "summary": "Are the Rams the most disappointing team of 2026? Pat Bryant no longer 'the guy' in Denver?",
+   "url": "https://www.cbssports.com/nfl/news/overreactions-nfl-christmas-eve-christmas-day-games-josh-allen-bills/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 2:42 PM ET",
+   "publishedAt": "2026-12-26T19:42:15.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/20/886dfba5-9571-4665-82c0-74a3eb9ae1f8/josh-allen.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,446",
-   "change": "+0.10%",
+   "value": "$49,460",
+   "change": "+0.03%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,579",
-   "change": "+0.31%",
+   "value": "$1,580",
+   "change": "+0.30%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Fanatics Sportsbook Promo Code YAHOO26: Get Up to $1,000, Starting With Bengals vs. Colts",
   "Orlando Health says cyberattack contained, prepares for system restoration",
-  "Bavuma battles before England dismiss SA for 247",
+  "US Navy warship spotted near Cuba",
   "Four killed, including three children, in stabbing in Florida apartment",
-  "U.S. Navy ship spotted off Cuba’s coast as Trump weighs military options",
-  "BetMGM Bonus Code FOXSPORTS: $1500 in Bonus Bets if Your First Bet Loses",
-  "North Carolina vs. Illinois picks, odds, prediction, start time: 2026 Duke's Mayo Bowl betting preview",
   "Hezbollah protests hit airport again after Christmas pause in Beirut",
+  "Israeli strikes on Gaza kill at least 11, including child",
   "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
-  "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-  "Volusia County leaders have a few tips about new gifts this holiday season",
-  "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-  "Can the US block China’s access to AI chips?"
+  "Serbia to hold presidential election",
+  "EU, NATO leaders stand behind Finland after shooting down Russian missile",
+  "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
+  "Potential nor'easter could cause another holiday travel headache",
+  "Paraguay announces evacuation of town before anticipated El Nino flooding"
  ]
 }
