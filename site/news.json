@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-26T01:59:46.249Z",
+ "updated": "2026-12-26T02:39:27.254Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
+   "summary": "John Rocker and Jose Canseco traded barbs on X Christmas Day, and the AI bot Grok didn't hesitate to pick a winner in their cage fight question.",
+   "url": "https://www.foxnews.com/outkick-sports/social-media-celebrates-christmas-watching-ex-big-leaguers-jose-canseco-john-rocker-beefing-x",
+   "source": "Fox News",
+   "time": "Dec 25, 9:07 PM ET",
+   "publishedAt": "2026-12-26T02:07:32.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rocker-canseco.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
@@ -22,17 +33,6 @@
    "time": "Dec 25, 8:43 PM ET",
    "publishedAt": "2026-12-26T01:43:40.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/scotland-christmas-carols-school-assemblies.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
-   "summary": "Josh Allen's 46-yard TD to DJ Moore capped a Christmas Day comeback as the Buffalo Bills beat the Denver Broncos 24-20, boosting their AFC playoff hopes.",
-   "url": "https://www.foxnews.com/outkick-sports/bills-comeback-beat-broncos-christmas-thriller-josh-allen-shines-take-control-afc-top-seed",
-   "source": "Fox News",
-   "time": "Dec 25, 8:27 PM ET",
-   "publishedAt": "2026-12-26T01:27:59.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/josh-allen-touchdown-celebration-denver-broncos.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -270,6 +270,17 @@
   },
   {
    "cat": "politics",
+   "headline": "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+   "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) cautioned that the 2028 presidential election could be “completely treacherous” for Republicans as candidates weigh whether to keep President Trump close or create distance…",
+   "url": "https://thehill.com/homenews/campaign/6302471-greene-warns-treacherous-gop-2028/",
+   "source": "The Hill",
+   "time": "Dec 25, 8:50 PM ET",
+   "publishedAt": "2026-12-26T01:50:22.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP25322523575600-e1795611350178.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Clayton: Feds will 'step in' on crime if New York City 'can't deliver safety'",
    "summary": "Director of National Intelligence Jay Clayton said Friday the federal government would step in to address crime in New York if the city does not bring it under control, a threat of federal intervention after the fatal…",
    "url": "https://thehill.com/homenews/administration/6302454-clayton-threatens-new-york-intervention/",
@@ -322,17 +333,6 @@
    "time": "Dec 25, 5:54 PM ET",
    "publishedAt": "2026-12-25T22:54:39.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2151647511-e1718891082940.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Top House Democrat clashes with Justice Department over Epstein files",
-   "summary": "Rep. Robert Garcia (D-Calif.), incoming chair of the House Oversight Committee, is clashing with the Department of Justice (DOJ) over the release of records tied to convicted sex offender Jeffrey Epstein, including his…",
-   "url": "https://thehill.com/homenews/house/6302404-garcia-doj-clash-epstein-transparency/",
-   "source": "The Hill",
-   "time": "Dec 25, 5:06 PM ET",
-   "publishedAt": "2026-12-25T22:06:25.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/03/garciarobert_022426gn01_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -404,12 +404,24 @@
   },
   {
    "cat": "world",
+   "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 25, 9:03 PM ET",
+   "publishedAt": "2026-12-26T02:03:46.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
    "source": "CBS News",
    "time": "Dec 25, 8:29 PM ET",
-   "publishedAt": "2026-12-26T01:29:37.000Z",
+   "publishedAt": "2026-12-26T01:29:00.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
@@ -422,19 +434,7 @@
    "time": "Dec 25, 8:27 PM ET",
    "publishedAt": "2026-12-26T01:27:27.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2f04bdb43a-1798243517.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-   "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-   "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 8:15 PM ET",
-   "publishedAt": "2026-12-26T01:15:47.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -669,46 +669,46 @@
   },
   {
    "cat": "viral",
-   "headline": "Make Candy Pasta To See Which \"Elf\" Character You Are",
-   "summary": "\"We elves try to stick to the four main food groups: candy, candy canes, candy corns, and syrup.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ashbringsthatcash/make-a-candy-pasta-to-see-which-elf-chahracter-you-are",
+   "headline": "From The Giant Shoes To The Reflecting Pool Algae, Here Are Alllllllllll Of The Funniest Things That Happened Politically In 2026",
+   "summary": "I had forgotten that at least half of these things happened, and now I can't stop giggling about them.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/kelley_greene/funniest-things-in-politics-2026",
    "source": "BuzzFeed",
-   "time": "Dec 25, 8:51 PM ET",
-   "publishedAt": "2026-12-26T01:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/04/20/thumb/Gj8RurMho.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 25, 9:31 PM ET",
+   "publishedAt": "2026-12-26T02:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/22/thumb/6JRAOTBHI.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "25 Home Products With Such Impressive Results, You'll Want To Order Them Immediately",
-   "summary": "Probably before you even finish reading this post.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/melanie_aman/home-products-with-such-impressive-results-youll-want-to",
+   "headline": "Fair Warning, These 33 Cool Products Might Just Make You Too Happy For Your Own Good",
+   "summary": "You'll feel over the moon when you see this moon-shaped night-light and these super cute dog-shaped sponges.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/daphne_ruiz/cool-products-make-you-happy",
    "source": "BuzzFeed",
-   "time": "Dec 25, 8:31 PM ET",
-   "publishedAt": "2026-12-26T01:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/16/thumb/fTnu7JVHQ.jpg?crop=3000:2000;0,0&resize=1250:830",
+   "time": "Dec 25, 9:31 PM ET",
+   "publishedAt": "2026-12-26T02:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/10/thumb/3CCeWHvDu.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"You're A Wife And Mom, You Don't Need A Master's To Cook And Clean\": 19 Relationship Horror Stories From 2026 That Prove That Men Aren't Lonely Enough",
-   "summary": "BRB, deleting Hinge.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/remytepner/worst-boyfriends-of-this-year",
+   "headline": "45 Alternate Versions Of Pricey Products To Get The Job Done At A Fraction Of The Price",
+   "summary": "Your bank account will nod approvingly at this Lululemon-esque affordable workout top and this Tatcha-inspired face cleanser.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/daphne_ruiz/alternate-versions-of-pricey-products-job-done",
    "source": "BuzzFeed",
-   "time": "Dec 25, 8:31 PM ET",
-   "publishedAt": "2026-12-26T01:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/22/thumb/js8ixTD6Q.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 25, 9:31 PM ET",
+   "publishedAt": "2026-12-26T02:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/00/thumb/7AROuYrDNj.png?crop=695%3A463%3B0%2C116",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "If You’re In Need Of A New Bra, Here Are 27 Excellent Options From Macy's",
-   "summary": "Demi and full-coverage and pushup, oh my!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jamiesanders/excellent-bras-from-macys",
+   "headline": "31 “Stay Warm” Products For Anyone With A Personal Vendetta Against Jack Frost",
+   "summary": "Consider this list a peace treaty with winter — or at least a way to survive it without shivering through the whole season. 🥶View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mariagutierrezorozco/stay-warm-products-jack-frost",
    "source": "BuzzFeed",
-   "time": "Dec 25, 8:01 PM ET",
-   "publishedAt": "2026-12-26T01:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/15/thumb/-yoGDKS76.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 25, 9:01 PM ET",
+   "publishedAt": "2026-12-26T02:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/14/thumb/CZ_ybV5__.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -935,6 +935,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids",
+   "summary": "The singer posted the surprising reunion hours after uploading a cryptic message about finding \"peace.\"",
+   "url": "https://pagesix.com/2026/12/25/parents/pink-and-estranged-husband-carey-hart-celebrate-christmas-together/",
+   "source": "Page Six",
+   "time": "Dec 25, 9:10 PM ET",
+   "publishedAt": "2026-12-26T02:10:05.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpink-estranged-husband-carey-hart-153073983.jpg?w%3D625",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Lena Dunham shares rare glimpse of 4-month-old daughter during first Christmas",
    "summary": "The actress welcomed her daughter via surrogate earlier this year.",
    "url": "https://pagesix.com/2026/12/25/parents/lena-dunham-shares-rare-photo-new-daughter-during-first-christmas/",
@@ -964,17 +975,6 @@
    "time": "Dec 25, 6:55 PM ET",
    "publishedAt": "2026-12-25T23:55:41.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fsinger-pink-motorcycle-racer-carey-151450434_a0ba08.jpg?w%3D697",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "PK Kemsley’s Christmas plans revealed after accusing ex Dorit of blocking kids’ overseas trip",
-   "summary": "Earlier this week, PK filed court papers so he could take his children to his home country of England for a 10-day holiday trip.",
-   "url": "https://pagesix.com/2026/12/25/celebrity-news/pk-kemsleys-christmas-plans-revealed-after-accusing-ex-dorit-of-blocking-kids-overseas-trip/",
-   "source": "Page Six",
-   "time": "Dec 25, 6:40 PM ET",
-   "publishedAt": "2026-12-25T23:40:37.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpk-kemsley-s-christmas-plans-153063853.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1034,35 +1034,35 @@
   },
   {
    "cat": "celebs",
-   "headline": "Celebrity Babies of 2026: Hilary Swank, More Who Gave Birth This Year",
-   "summary": "Many stars grew their families in 2026. Ushering in the year, Becca Kufrin, Justin Theroux, MLB player Freddie Freeman, TikTok star Allison Kuch and NFL star Baker Mayfield all welcomed little ones into their…",
-   "url": "https://www.usmagazine.com/celebrity-moms/pictures/celebrity-babies-of-2026-stars-who-gave-birth-this-year/",
+   "headline": "Kate Middleton’s Christmas Card Sweater Vest Is a Winter Must-Have",
+   "summary": "While everyone else is swooning over the royal family’s adorable Christmas card, we’re busy taking winter wardrobe notes from Kate Middleton. The Princess of Wales’ cozy countryside ensemble serves up a rather chic…",
+   "url": "https://www.usmagazine.com/shopping/news/kate-middleton-sweater-vest-look-for-less/",
    "source": "Us Weekly",
-   "time": "Dec 25, 2:32 PM ET",
-   "publishedAt": "2026-12-25T19:32:56.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Hilary-Swank-GettyImages-2214148192.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "time": "Dec 25, 3:30 PM ET",
+   "publishedAt": "2026-12-25T20:30:27.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2305678493_460ed8.jpg?crop=0px%2C85px%2C4569px%2C2583px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Hilary Swank and Husband Philip Schneider’s Relationship Timeline",
-   "summary": "Four years after they secretly tied the knot, Hilary Swank announced that she and husband Philip Schneider were expecting twins. “This is something that I’ve been wanting for a long time, and my next thing is I’m gonna…",
-   "url": "https://www.usmagazine.com/celebrity-news/pictures/hilary-swank-and-philip-schneiders-relationship-timeline/",
+   "headline": "Elizabeth Hurley, 61, Poses Nude Behind a Personalized Christmas Stocking",
+   "summary": "Elizabeth Hurley stripped down for a racy Christmas shoot. “Merry Christmas Everyone ❤️,” Hurley, 61, wrote via Instagram on Friday, December 25, setting her post to Slade’s “Merry Xmas Everybody” that the actress said…",
+   "url": "https://www.usmagazine.com/celebrity-body/news/elizabeth-hurley-poses-nude-behind-a-christmas-stocking/",
    "source": "Us Weekly",
-   "time": "Dec 25, 2:25 PM ET",
-   "publishedAt": "2026-12-25T19:25:55.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2022/10/Hilary-Swank-and-Philip-Schneiders-Relationship-Timeline-Feature.jpg?crop=0px%2C10px%2C1600px%2C904px&resize=1000%2C563&quality=70&strip=all",
+   "time": "Dec 25, 3:27 PM ET",
+   "publishedAt": "2026-12-25T20:27:38.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Elizabeth-Hurley.jpeg?crop=0px%2C178px%2C1500px%2C847px&resize=1000%2C563&quality=40&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Everything Hilary Swank Said About Having Kids Before Baby No. 3's Arrival",
-   "summary": "Hilary Swank has opened up over the years about her motherhood journey. In 2006, the actress noted that she was “so optimistic” when it came to her future as a parent. “I definitely would like kids someday. That’s…",
-   "url": "https://www.usmagazine.com/celebrity-moms/pictures/hilary-swanks-quotes-about-having-kids-through-the-years/",
+   "headline": "'Emily in Paris' Cast: See the Netflix Show's Stars Then and Now",
+   "summary": "Emily in Paris fans have watched the cast change on and off screen since the series first debuted. The hit Netflix series, which premiered in 2020, centered around Emily (Lily Collins) after her move to France from the…",
+   "url": "https://www.usmagazine.com/entertainment/pictures/emily-in-paris-cast-see-the-netflix-shows-stars-then-and-now/",
    "source": "Us Weekly",
-   "time": "Dec 25, 2:23 PM ET",
-   "publishedAt": "2026-12-25T19:23:08.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2022/10/Hilary-Swanks-Most-Candid-Quotes-About-Having-Kids-Before-Surprise-Pregnancy.jpg?crop=0px%2C33px%2C1428px%2C807px&resize=1000%2C563&quality=40&strip=all",
+   "time": "Dec 25, 3:00 PM ET",
+   "publishedAt": "2026-12-25T20:00:40.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2Up-Images-155.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
@@ -1199,57 +1199,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Zaire Franklin denies cheap shot on Kyle Monangai",
-   "summary": "Friday's win by the Bears over the Packers came with a cost.",
-   "url": "https://sports.yahoo.com/nfl/articles/zaire-franklin-denies-cheap-shot-015430139.html",
+   "headline": "LeBron James shines on Christmas against Lakers. Do the 76ers need to lean on him more?",
+   "summary": "James’ performance on Christmas suggests he needs to be even more involved and aggressive than he has been for Philadelphia to succeed.",
+   "url": "https://sports.yahoo.com/nba/article/lebron-james-shines-on-christmas-against-lakers-do-the-76ers-need-to-lean-on-him-more-023137407.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 8:54 PM ET",
-   "publishedAt": "2026-12-26T01:54:30.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/72a76b4251fa5c14e42f05cb0cb08162d90af408e246f7c7edd6d289198055a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fc1a0fd62c2938219a765bccf6db3921e.jpg",
+   "time": "Dec 25, 9:31 PM ET",
+   "publishedAt": "2026-12-26T02:31:37.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0c898694a472bdd5d880ef76adfb734ff2b35ad087b7bf77d88203511fe89be2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F749179e4-2334-4aad-837d-879cc5468bcc",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "DJ Moore reaches end zone in Week 16",
-   "summary": "Bills WR DJ Moore was able to post 70 yards in Week 16 and has four touchdowns in his last three games",
-   "url": "https://sports.yahoo.com/nfl/articles/dj-moore-reaches-end-zone-014923881.html",
+   "headline": "Why is DeMar DeRozan not with Nuggets for Christmas game?",
+   "summary": "As they try to turn their season around, the Nuggets are probably done with DeMar DeRozan and vice versa.",
+   "url": "https://sports.yahoo.com/nba/articles/why-demar-derozan-not-nuggets-023030939.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 8:49 PM ET",
-   "publishedAt": "2026-12-26T01:49:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c1ee332c09debb2d59d79a2349ab08aa0a8319bb7c9766972402db51e2d5c5a9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Ffaeba6e28e09c378c59dcae96ece31cf.jpg",
+   "time": "Dec 25, 9:30 PM ET",
+   "publishedAt": "2026-12-26T02:30:30.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/049ca31a92d116a2052fc87f9713715e36cbf6dd02a534a9c6e2b5735c33c77d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2Fd443530fdc3906a52807216922c39528.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "LeBron takes on Bronny as Sixers rally for Christmas win over Lakers",
-   "summary": "LeBron James delivered 24 points and 12 rebounds and grabbed another slice of NBA history on Friday as the Philadelphia 76ers rallied for a 126-104 NBA Christmas victory over the Los Angeles Lakers.The 76ers had a…",
-   "url": "https://sports.yahoo.com/nba/articles/lebron-takes-bronny-sixers-rally-014759909.html",
+   "headline": "Is Steph Curry playing today? Status for Nuggets-Warriors Christmas game",
+   "summary": "Will Stephen Curry play the Warriors' Christmas Day game? Here's what to know.",
+   "url": "https://sports.yahoo.com/nba/articles/steph-curry-playing-today-status-022922383.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 8:47 PM ET",
-   "publishedAt": "2026-12-26T01:47:59.000Z",
-   "image": "https://media.zenfs.com/en/afp.com/4828d38ed302d2c55e192e7bc99ca581.jpg_up.jpg",
+   "time": "Dec 25, 9:29 PM ET",
+   "publishedAt": "2026-12-26T02:29:22.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b65ccccd8cc5bc6105b363487a1160f67f16a208b3a5a904a823a2da39c0c8f4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F29fd71bbb32c6203dca08ecfc544f7b7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Playing on Christmas a ‘dream come true’ for Celtics’ Jayson Tatum",
-   "summary": "Jayson Tatum expressed his deep appreciation of being able to play in NBA Christmas games following the Boston Celtics’ 131-85 win over the Miami Heat on Friday afternoon. Tatum has been playing in the NBA since 2018…",
-   "url": "https://sports.yahoo.com/nba/articles/playing-christmas-dream-come-true-014752375.html",
+   "headline": "LeBron James deserved a better reception from Lakers fans",
+   "summary": "LeBron James gave the Lakers a championship and made them matter again. Six years later, Los Angeles still hasn't given him his due for what he did.",
+   "url": "https://sports.yahoo.com/nba/articles/lebron-james-deserved-better-reception-022625665.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 8:47 PM ET",
-   "publishedAt": "2026-12-26T01:47:52.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/8fedcedd0602d3369f363663a0f48e59.jpg_up.jpg",
+   "time": "Dec 25, 9:26 PM ET",
+   "publishedAt": "2026-12-26T02:26:25.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_tribune_articles_423/8fe59a8188093630fc0e0848e8018690.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Ben Johnson's Bears made 1 adjustment that the Packers couldn't stop",
-   "summary": "Ben Johnson and the Chicago Bears made a good change.",
-   "url": "https://sports.yahoo.com/nfl/articles/ben-johnsons-bears-made-1-014729475.html",
+   "headline": "Watch as 7’6” Tacko Fall's interaction with 5’5” Kevin Hart goes viral",
+   "summary": "The basketball on the court wasn’t the only thing that caught attention during the Lakers–76ers clash. The 76ers rolled past the Lakers 126–104 on Christmas Day without Joel Embiid, dropping Los Angeles to 23–8 after…",
+   "url": "https://sports.yahoo.com/nba/articles/watch-7-6-tacko-falls-022500160.html",
    "source": "Yahoo Sports",
-   "time": "Dec 25, 8:47 PM ET",
-   "publishedAt": "2026-12-26T01:47:29.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/3556ac4cf78cd4f0ef1aa8058a30347c",
+   "time": "Dec 25, 9:25 PM ET",
+   "publishedAt": "2026-12-26T02:25:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/10794b1bf91548cbc43fa62925de2f3e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,975",
-   "change": "+0.92%",
+   "value": "$50,033",
+   "change": "+0.97%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,590",
-   "change": "+1.32%",
+   "value": "$1,589",
+   "change": "+1.31%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
   "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
   "Storms are still disrupting travel as the holidays provide no break from winter's grasp",
-  "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
   "Trump questions suspected Russian sabotage behind Serbia blasts",
   "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
   "Trinidad and Tobago recalls its diplomats from Cuba",
   "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
   "Judge rules ICE agents who arrested man at airport violated his rights",
+  "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
   "Fatal crash closes State Road 11 in Flagler County",
-  "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-  "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
-  "Christmas chill catches some Orlando visitors off guard"
+  "Greene on 2028 race: Trump is 'last endorsement' Republican candidate would want",
+  "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns"
  ]
 }
