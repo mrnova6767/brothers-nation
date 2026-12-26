@@ -1,6 +1,28 @@
 {
- "updated": "2026-12-26T10:14:20.767Z",
+ "updated": "2026-12-26T10:43:21.348Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Russia hits Kyiv after truce ends; Finland probes suspected Russian airspace breach",
+   "summary": "A Russian missile strike on Kyiv has killed one person and wounded over a dozen, according to Ukrainian authorities",
+   "url": "https://abcnews.com/International/wireStory/russia-hits-kyiv-after-christmas-truce-ends-finland-139184061",
+   "source": "ABC News",
+   "time": "Dec 26, 5:12 AM ET",
+   "publishedAt": "2026-12-26T10:12:12.000Z",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Heavy rain and strong winds to disrupt Boxing Day plans",
+   "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains",
+   "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 5:09 AM ET",
+   "publishedAt": "2026-12-26T10:09:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "How one family went from auto shop owners to environmental campaigners",
@@ -70,17 +92,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Why Donnarumma is struggling - and what Man City should do",
-   "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 3:28 AM ET",
-   "publishedAt": "2026-12-26T08:28:00.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
    "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
    "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
@@ -104,13 +115,13 @@
   },
   {
    "cat": "breaking",
-   "headline": "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
-   "summary": "Nobody has ever done family time on Christmas quite like LeBron and Bronny James did",
-   "url": "https://abcnews.com/Sports/wireStory/christmas-family-time-lebron-bronny-james-guard-nba-139183173",
+   "headline": "WATCH: Relive some of 'GMA's' most memorable moments of 2026",
+   "summary": "From celebrity interviews and sports highlights to dancing and laughter, \"GMA\" celebrates another unforgettable year.",
+   "url": "https://abcnews.com/video/139178854/",
    "source": "ABC News",
-   "time": "Dec 25, 10:15 PM ET",
-   "publishedAt": "2026-12-26T03:15:31.000Z",
-   "image": "https://s.abcnews.com/images/Sports/wirestory_125d49631ce739e2f9ea59ed9895b48e_16x9_1600.jpg",
+   "time": "Dec 25, 10:45 PM ET",
+   "publishedAt": "2026-12-26T03:45:28.000Z",
+   "image": "https://s.abcnews.com/images/GMA/261225_gma_year_end_815_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
@@ -126,15 +137,16 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Neighborhood brought together by child's wave celebrates Christmas",
-   "summary": "Last summer, Steve Hartman told the story of a North Carolina boy who brought his community together by waving and saying hi. This week, they celebrated Christmas. Hartman goes \"On the Road\" for an update.",
-   "url": "https://www.cbsnews.com/video/neighborhood-brought-together-by-childs-wave-celebrates-christmas/",
-   "source": "CBS News",
-   "time": "Dec 25, 8:04 PM ET",
-   "publishedAt": "2026-12-26T01:04:46.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/a2e5dfda-dd45-4971-8095-a4349f21d724/thumbnail/1200x630/1bb2f11a665d4ac6d3f2773e07c1f02d/cbsn-fusion-neighborhood-brought-together-by-childs-wave-celebrates-christmas-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Central Florida forecast: Frost and freeze warnings this morning as temperatures drop",
+   "summary": "Track how cold your community is this morning!",
+   "url": "https://www.wesh.com/article/central-florida-forecast-frost-and-freeze-warnings-this-morning-as-temperatures-drop/74795545",
+   "source": "WESH 2",
+   "time": "Dec 26, 5:33 AM ET",
+   "publishedAt": "2026-12-26T10:33:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/31fda222-4d58-428e-9b4e-b5515a29b29d.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -146,18 +158,6 @@
    "publishedAt": "2026-12-26T10:00:00.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3fd757a4-8e9f-4ad5-b434-1fca8aef9f31/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Central Florida forecast: Frost and freeze warnings this morning as temperatures drop",
-   "summary": "Track how cold your community is this morning!",
-   "url": "https://www.wesh.com/article/central-florida-forecast-frost-and-freeze-warnings-this-morning-as-temperatures-drop/74795545",
-   "source": "WESH 2",
-   "time": "Dec 26, 4:45 AM ET",
-   "publishedAt": "2026-12-26T09:45:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/31fda222-4d58-428e-9b4e-b5515a29b29d.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -403,6 +403,17 @@
   },
   {
    "cat": "world",
+   "headline": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+   "summary": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts. Congo's 17th outbreak, the worst so far, was declared on May 15 and is caused by a…",
+   "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+   "source": "France 24",
+   "time": "Dec 26, 5:12 AM ET",
+   "publishedAt": "2026-12-26T10:12:49.000Z",
+   "image": "https://s.france24.com/media/display/c8138f82-010e-11f2-8275-dda51d11c6f2/w:1024/p:16x9/AP26329472702714.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "What’s happening along the Sudan-Ethiopia border?",
    "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
    "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
@@ -411,6 +422,28 @@
    "publishedAt": "2026-12-26T09:48:32.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Peru mudslide death toll rises to 73",
+   "summary": "The death toll from a mudslide linked to the El Niño weather phenomenon in southeastern Peru has risen to 73, with dozens still missing. The disaster struck on Monday night, crushing, overturning and burying vehicles…",
+   "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73",
+   "source": "France 24",
+   "time": "Dec 26, 4:37 AM ET",
+   "publishedAt": "2026-12-26T09:37:55.000Z",
+   "image": "https://s.france24.com/media/display/002cd1e4-010f-11f2-adcc-93f4f5b28d02/w:1024/p:16x9/EN-20261226-101220-101342-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ex PM Hasina to return to Bangladesh on Monday",
+   "summary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two…",
+   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+   "source": "France 24",
+   "time": "Dec 26, 4:36 AM ET",
+   "publishedAt": "2026-12-26T09:36:30.000Z",
+   "image": "https://s.france24.com/media/display/c62f03b8-010e-11f2-a87d-dda51d11c6f2/w:1024/p:16x9/EN-20261226-100923-101130-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -433,6 +466,17 @@
    "publishedAt": "2026-12-26T09:35:19.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Vucic's SNS boycotting presidential vote",
+   "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the…",
+   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
+   "source": "France 24",
+   "time": "Dec 26, 4:34 AM ET",
+   "publishedAt": "2026-12-26T09:34:27.000Z",
+   "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -493,48 +537,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Al Jazeera network banned from operating in Pakistan",
-   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
-   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 2:05 AM ET",
-   "publishedAt": "2026-12-26T07:05:51.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+   "summary": "Stocks are 19 for 19 after midterms since 1950. Here's what could make it 20, or break the streak.",
+   "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 5:22 AM ET",
+   "publishedAt": "2026-12-26T10:22:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F05384736a3816196f96c18f08266d4d2861816fc-2088x1436.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 12:23 AM ET",
-   "publishedAt": "2026-12-26T05:23:39.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Ukrainian mother determined to keep holiday spirit despite war",
-   "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
-   "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
-   "source": "CBS News",
-   "time": "Dec 26, 12:15 AM ET",
-   "publishedAt": "2026-12-26T05:15:20.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
-   "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them.",
-   "url": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
-   "source": "CBS News",
-   "time": "Dec 25, 7:53 PM ET",
-   "publishedAt": "2026-12-26T00:53:55.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/8283f6a0-a00b-4439-80b3-565c53c3a41f/thumbnail/1200x630/805fe811c286770c5a6743a03d36a984/cbsn-fusion-60-minutes-reports-on-the-human-towers-of-catalonia-spain-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+   "summary": "Persistent inflation and a historically high stock market valuation could spell trouble for investors in the coming years.",
+   "url": "https://www.fool.com/investing/2026/12/26/stock-market-alarm-bad-news-president-trumps-economy-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 5:08 AM ET",
+   "publishedAt": "2026-12-26T10:08:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F67e879998a62eaa0250783d1626364480fc58c80-3000x2000.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -549,17 +571,6 @@
   },
   {
    "cat": "money",
-   "headline": "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins",
-   "summary": "The price is right for these stocks.",
-   "url": "https://www.fool.com/investing/2026/12/26/my-top-4-ai-stocks-to-buy-before-the-2027-rally-begins/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 4:22 AM ET",
-   "publishedAt": "2026-12-26T09:22:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F45aa0c0c9ca6f4702e02f7178bfd5c5f7715cff3-2560x1707.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Meet the 16-year-old and two retirees who became unlikely best friends searching Oregon’s woods for vanishing porcupines",
    "summary": "A museum's trail cameras brought them together. Now they spend weekends in the woods helping Oregon track a species in decline.",
    "url": "https://fortune.com/2026/12/26/oregon-animal-study-porcupines-desert-museum-wildlife-trail-cameras/",
@@ -568,17 +579,6 @@
    "publishedAt": "2026-12-26T08:00:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/IMG_0344-rotated-e1797350356388.jpeg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The 4 Best Stocks to Hold If the Market Gets Rough in 2027",
-   "summary": "All four of these stocks have held up unusually well during market sell-offs, but only two look like buys to me.",
-   "url": "https://www.fool.com/investing/2026/12/26/the-4-best-stocks-to-hold-if-the-market-gets-rough-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 2:46 AM ET",
-   "publishedAt": "2026-12-26T07:46:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbcadb470a305afe70fcc94d06008f68d6068114a-1280x960.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -670,14 +670,69 @@
   },
   {
    "cat": "viral",
-   "headline": "If You’re In “Curl Up With A Book” Mode, These Products Are For You",
+   "headline": "42 Reusable Finds That Could Save You From Buying The Same Thing Again Next Week",
+   "summary": "The good news is you can finally stop buying the same household essentials every Tuesday. The BETTER news is that some of their replacements are shaped like tiny animals.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/moumita_roy/reusable-products-that-save-money-and-reduce-waste",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 5:31 AM ET",
+   "publishedAt": "2026-12-26T10:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/17/20/thumb/k8yDijWQ-.jpg?crop=2999%3A1999%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The Average American Can't Pass A Basic Spelling Test, And It's Legit Concerning",
+   "summary": "Can you escape before it's too late?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/harrisonberger/keywords-spelling-game-3",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 5:30 AM ET",
+   "publishedAt": "2026-12-26T10:30:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/15/thumb/eQhR5O3Ku.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Amazon Alexa Tablet 8 review: A budget tablet worth buying",
+   "summary": "The Amazon Alexa Tablet 8 might just be the best cheap tablet you can buy, but it comes with major stipulations. Here's our full review.",
+   "url": "https://mashable.com/tech/amazon-alexa-tablet-8-review",
+   "source": "Mashable",
+   "time": "Dec 26, 5:06 AM ET",
+   "publishedAt": "2026-12-26T10:06:46.000Z",
+   "image": "https://helios-i.mashable.com/imagery/reviews/02bJEaBueBff4kdEANnxh4p/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You’re In “Curl Up With A Book” Mode, These 33 Products Are For You",
    "summary": "If you're in the mood to get cozy, these things will help.View Entire Post ›",
    "url": "https://www.buzzfeed.com/bekoconnell/if-youre-in-curl-up-with-a-book-mode",
    "source": "BuzzFeed",
    "time": "Dec 26, 5:01 AM ET",
    "publishedAt": "2026-12-26T10:01:04.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/14/thumb/lyPZl5CwP.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/14/thumb/-xW3W84A8.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+   "summary": "Get lifetime access to 1min.AI’s Advanced Business Plan for $64.97 (reg. $540) through Jan. 3.",
+   "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+   "source": "Mashable",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/06CwbihuTkJ1hw2LdmfPcxH/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The best TV shows of 2026 and where to stream them",
+   "summary": "From \"Industry\" and \"Widow's Bay\" to \"Adults\" and \"Furious,\" here are our favorite shows of 2026.",
+   "url": "https://mashable.com/entertainment/best-tv-shows-2026-list",
+   "source": "Mashable",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03gfXUisAFFIfxieq28uBx0/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -698,63 +753,8 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 4:31 AM ET",
    "publishedAt": "2026-12-26T09:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/17/thumb/1NtQxTvO-.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/17/thumb/9frCfDJoU.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Just 30 Clothing Pieces You’ll Wear All Winter — And Probably Many Winters In The Future",
-   "summary": "These pieces are ready to survive more than one season of cold, questionable weather.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ashleyachenbach/clothing-pieces-youll-wear-all-winter-and-probably",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 4:01 AM ET",
-   "publishedAt": "2026-12-26T09:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/22/thumb/7FBac-Drv.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Your piano era can start with a one-time $99.97 Skoove Premium buy",
-   "summary": "Get lifetime access to Skoove Premium piano lessons for $99.97 (reg. $299.99) with code PLAY50 through Jan. 3.",
-   "url": "https://mashable.com/life/dec-26-skoove-premium-lifetime-subscription",
-   "source": "Mashable",
-   "time": "Dec 26, 4:00 AM ET",
-   "publishedAt": "2026-12-26T09:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/05STDm6DYbP7Eif4yCIis2T/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Have A Big Butt. After Years Of Buying The Wrong Underwear, Here Are My Five Favorite Pairs",
-   "summary": "No matter what your size, you deserve to put your fanny in some lovely undies.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/laureng88/i-have-a-big-butt-after-years-of-buying-the-wrong-underwear",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 3:31 AM ET",
-   "publishedAt": "2026-12-26T08:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/23/thumb/EEIkOOADo.png?crop=800:533;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Hurdle hints and answers for December 26, 2026",
-   "summary": "Hints and answers to today's Hurdle all in one place.",
-   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-26-2026",
-   "source": "Mashable",
-   "time": "Dec 25, 10:00 PM ET",
-   "publishedAt": "2026-12-26T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00dm67ph5CoOzqL1tANbJC6/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Meanings for each word for Dec. 26, 2026",
-   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1294.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-26-2026",
-   "source": "Mashable",
-   "time": "Dec 25, 10:00 PM ET",
-   "publishedAt": "2026-12-26T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00F57OusBbH1Eyoun88s7eO/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -1199,46 +1199,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Texas A&M CB Brandon Arrington reacts to fellow CB transferring",
-   "summary": "Texas A&M CB Brandon Arrington reacted to fellow cornerback Adonyss Currie, who intends to enter the transfer portal.",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-m-cb-brandon-arrington-100540933.html",
+   "headline": "Steelers receive good injury news on All-Pro kicker Chris Boswell",
+   "summary": "Pittsburgh Steelers All-Pro kicker Chris Boswell appears to be trending toward a Week 16 return against the Carolina Panthers.",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-receive-good-injury-news-103121004.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 5:05 AM ET",
-   "publishedAt": "2026-12-26T10:05:40.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0a0b1710638a809f155e0d249fca87ccdf3f05caf376d6e1b69f5f4d90edeb6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F54be78b8bdd5fc0ad2bef73fc0c5a67c.jpg",
+   "time": "Dec 26, 5:31 AM ET",
+   "publishedAt": "2026-12-26T10:31:21.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1a608c2f18d514cba291868bdd8062455009fdd82599ab9edda18955a850df41/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2F2bd932bc256c21cc1c1a49b7cd8be7f4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "When they last met: Commanders vs Vikings",
-   "summary": "A day to forget for the Commanders from top to bottom.",
-   "url": "https://sports.yahoo.com/nfl/articles/last-met-commanders-vs-vikings-100458749.html",
+   "headline": "Raul Fernandez: The long road from Moto2 prodigy to Ducati factory rider",
+   "summary": "Amid a major reshuffle of the MotoGP rider line-ups ahead of the 2027 season, Marc Marquez announced his retirement before the final race of the year. Within days, Raul Fernandez had emerged as his replacement in the…",
+   "url": "https://sports.yahoo.com/general/articles/raul-fernandez-long-road-moto2-102951968.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 5:04 AM ET",
-   "publishedAt": "2026-12-26T10:04:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/52f32a48465f4efe60df49ba1ea8f7c58ba66bb3cf58f24d8df1428e44666e22/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2Ff84bbd9eb9988d7a9b677be65113aab8.jpg",
+   "time": "Dec 26, 5:29 AM ET",
+   "publishedAt": "2026-12-26T10:29:51.000Z",
+   "image": "https://media.zenfs.com/en/motorsport_articles_445/a215a73199b84185320df8833e297250.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Nebraska coach Matt Rhule praises new offensive coordinator hire",
-   "summary": "Nebraska coach Matt Rhule discusses new offensive coordinator Pryce Tracy ahead of the ReliaQuest Bowl against Florida.",
-   "url": "https://sports.yahoo.com/college-football/articles/nebraska-coach-matt-rhule-praises-100452312.html",
+   "headline": "Real Madrid star yet to decide future despite renewed interest from Arsenal",
+   "summary": "Although Real Madrid and Vinicius Junior were finally able to successfully conclude their renewal negotiations, which had dragged on for several months, the Brazilian forward’s future at the Merengu...",
+   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-star-yet-decide-102900026.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 5:04 AM ET",
-   "publishedAt": "2026-12-26T10:04:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f09f8745fc99165d30b51eac3223d936fbfa41024048a8108d83c8d561b2f3fd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcornhuskers_wire_usa_today_articles_194%2Fb9514625ba56b81feaa31c06bbe26846.jpg",
+   "time": "Dec 26, 5:29 AM ET",
+   "publishedAt": "2026-12-26T10:29:00.000Z",
+   "image": "https://media.zenfs.com/en/madrid_voice_articles_898/27526c4c42333d757e17bde350e58de7_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Is Texas A&M the leader for Colorado State transfer QB?",
-   "summary": "Colorado State transfer QB Hauss Hejny might just be the Aggies' next starting QB based on recent rumors.",
-   "url": "https://sports.yahoo.com/college-football/articles/texas-m-leader-colorado-state-100444476.html",
+   "headline": "Trent Alexander-Arnold to Bayern Munich? Real Madrid star tipped for shock Bundesliga switch after Jose Mourinho snub",
+   "summary": "Trent Alexander-Arnold’s dream move to Real Madrid has not quite unfolded as the England international envisioned when he swapped Anfield for the Bernabeu. The 28-year-old is now being backed to seek a fresh start in…",
+   "url": "https://sports.yahoo.com/soccer/articles/trent-alexander-arnold-bayern-munich-102708015.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 5:04 AM ET",
-   "publishedAt": "2026-12-26T10:04:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/78d50c66a1cd0eec5b31ee6b00178205a31adb3cc528a726e6ab337ddd8e102b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F27677d4f25c018e0e2a9f04126c57e72.jpg",
+   "time": "Dec 26, 5:27 AM ET",
+   "publishedAt": "2026-12-26T10:27:08.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/ee1477a65fae6b5aac51b84dd2597743.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "“Matthew Stafford Please Retire”: Fans Call on Rams QB to Hang It Up After 2 Interception Performance vs. Seahawks",
+   "summary": "The Los Angeles Rams faced another hurdle in their race for an NFC Wild Card spot, falling to the Seattle Seahawks 20-13 on Christmas Day. While the offense started strong, scoring a touchdown on its opening drive, it…",
+   "url": "https://sports.yahoo.com/nfl/articles/matthew-stafford-please-retire-fans-102426076.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 5:24 AM ET",
+   "publishedAt": "2026-12-26T10:24:26.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/c253ffd0243f0f15f0294d26870029b1.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1317,17 +1328,6 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
-   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 7:59 PM ET",
-   "publishedAt": "2026-12-26T00:59:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,804",
-   "change": "−3.11%",
+   "value": "$49,015",
+   "change": "−2.99%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,560",
-   "change": "−2.33%",
+   "value": "$1,566",
+   "change": "−3.22%",
    "dir": "down",
    "note": "24h"
   },
@@ -1383,9 +1383,9 @@
   "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
   "US warship spotted headed for Cuba",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-  "How one family went from auto shop owners to environmental campaigners",
-  "Santa missed a few things? Save up to 76% on what you really wanted",
-  "FLORIDA SQUEEZE? New proposal for merging counties after Amendment 3",
-  "Ahead of 2028, Vance navigates the VP trap"
+  "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+  "Ebola death toll tops 7,000 in record outbreak, government data shows",
+  "Heavy rain and strong winds to disrupt Boxing Day plans",
+  "How one family went from auto shop owners to environmental campaigners"
  ]
 }
