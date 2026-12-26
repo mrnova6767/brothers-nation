@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-26T09:42:17.814Z",
+ "updated": "2026-12-26T10:14:20.767Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "How one family went from auto shop owners to environmental campaigners",
+   "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
+   "source": "NPR",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4348x3261+0+0/resize/4348x3261!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F76%2F7f%2F1c5aaba744a0a8ed952ddc47cfc7%2Frainwater-jarvises-hafner-whro-cropped.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Santa missed a few things? Save up to 76% on what you really wanted",
+   "summary": "Put your Christmas gift cards to good use with gifts for yourself, from tech and kitchen upgrades to fitness gear, winter fashion and more.",
+   "url": "https://www.foxnews.com/deals/best-christmas-gifts-give-yourself",
+   "source": "Fox News",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/gifts.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 4:50 AM ET",
+   "publishedAt": "2026-12-26T09:50:53.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2eab/live/c470a780-fd34-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
@@ -25,6 +58,18 @@
   },
   {
    "cat": "breaking",
+   "headline": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+   "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+   "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 3:53 AM ET",
+   "publishedAt": "2026-12-26T08:53:15.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa63/live/a4b5dc00-0106-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
    "headline": "Why Donnarumma is struggling - and what Man City should do",
    "summary": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
    "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
@@ -33,39 +78,6 @@
    "publishedAt": "2026-12-26T08:28:00.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9131/live/c410aea0-ff20-11f1-884f-bfae41121104.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Watch: Thousands gather on beaches for Christmas Day swims",
-   "summary": "More than 750 people are estimated to have taken the plunge in Felixstowe and Lowestoft in Suffolk.",
-   "url": "https://www.bbc.co.uk/news/videos/cmz77qnp82rdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 3:09 AM ET",
-   "publishedAt": "2026-12-26T08:09:46.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5351/live/315a7c50-0103-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Man arrested on suspicion of Christmas Day murder",
-   "summary": "The woman was pronounced dead at the scene and a 59-year-old man is being questioned.",
-   "url": "https://www.bbc.co.uk/news/articles/c35yydj582kvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 3:08 AM ET",
-   "publishedAt": "2026-12-26T08:08:05.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a882/live/2bfe0a40-0105-11f2-9db5-ed6319a9baa4.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
-   "summary": "A deported migrant faces a warrant in the fatal Spring, Texas hit-and-run that killed a father of four, and his wife and daughter face charges.",
-   "url": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas",
-   "source": "Fox News",
-   "time": "Dec 26, 2:30 AM ET",
-   "publishedAt": "2026-12-26T07:30:24.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/rosalinda-vazquez-david-vazquez-solis-josephine-popoca.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -125,15 +137,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Blockbusters help Hollywood to best box office year since 2019",
-   "summary": "Hollywood is enjoying a great Christmas. Since last weekend, two blockbuster films, \"Avengers: Doomsday\" and \"Dune: Part Three,\" have brought in an astounding $600 million. Carter Evans reports on the box office rebound.",
-   "url": "https://www.cbsnews.com/video/blockbusters-help-hollywood-to-best-box-office-year-since-2019/",
-   "source": "CBS News",
-   "time": "Dec 25, 7:58 PM ET",
-   "publishedAt": "2026-12-26T00:58:55.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/71b6f951-6fd7-43cd-9d0c-15c20c2fee47/thumbnail/1200x630/d6648b98f6c3f361c9d71fc6e8276365/cbsn-fusion-blockbusters-help-hollywood-to-best-box-office-year-since-2019-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "FLORIDA SQUEEZE? New proposal for merging counties after Amendment 3",
+   "summary": "Amendment 3 is set to finally take effect next week, and one former lawmaker is pitching the idea to cut down on the total number of counties.",
+   "url": "https://www.clickorlando.com/news/florida/2026/12/26/florida-squeeze-new-proposal-for-merging-counties-after-amendment-3/",
+   "source": "WKMG News 6",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3fd757a4-8e9f-4ad5-b434-1fca8aef9f31/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Central Florida forecast: Frost and freeze warnings this morning as temperatures drop",
+   "summary": "Track how cold your community is this morning!",
+   "url": "https://www.wesh.com/article/central-florida-forecast-frost-and-freeze-warnings-this-morning-as-temperatures-drop/74795545",
+   "source": "WESH 2",
+   "time": "Dec 26, 4:45 AM ET",
+   "publishedAt": "2026-12-26T09:45:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/31fda222-4d58-428e-9b4e-b5515a29b29d.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -155,17 +179,6 @@
    "time": "Dec 25, 11:34 PM ET",
    "publishedAt": "2026-12-26T04:34:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/14e213b7-d14e-4eb6-9ec2-78d90487f9ba.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
-   "summary": "The fight in Washington over the Jeffrey Epstein files isn’t taking a break for the holidays, as the Justice Department and incoming House Democratic leaders clashed on Christmas Eve.",
-   "url": "https://www.wesh.com/article/democrats-doj-epstein-files-fight-christmas-eve/74794357",
-   "source": "WESH 2",
-   "time": "Dec 25, 10:27 PM ET",
-   "publishedAt": "2026-12-26T03:27:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/589141e7-5372-468f-93c7-50a2dfa7126f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -247,17 +260,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "‘We got to take care of our own:’ Orlando restaurant owner gives away hundreds of free meals on Christmas",
-   "summary": "Andre Combs, owner of Eat My Gritz, hosted a free food giveaway Thursday, serving hundreds of hot meals to community members — many of whom have no family to spend the holiday with.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/25/we-got-to-take-care-of-our-own-orlando-restaurant-owner-gives-away-hundreds-of-free-meals-on-christmas/",
-   "source": "WKMG News 6",
-   "time": "Dec 25, 2:50 PM ET",
-   "publishedAt": "2026-12-25T19:50:07.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/731eff60-b3cc-404c-b048-4386cdfc174c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Girls Rock Fest starts the new year right with crucial Central Florida sounds",
    "summary": "Proceeds go toward funding Orlando Girls Rock Camp’s work — and with graduates like Catnap, S.M.O.P. (both playing on the day) and many others already making waves … the numbers speak for themselves.",
    "url": "https://www.orlandoweekly.com/music/live-music-picks-previews/girls-rock-fest-starts-the-new-year-right-with-crucial-central-florida-sounds/",
@@ -266,6 +268,17 @@
    "publishedAt": "2026-12-25T09:22:00.000Z",
    "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/07/Double-Bubble-at-indies-by-Jim-Leatherman_0223.jpeg?fit=1000%2C665&ssl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Ahead of 2028, Vance navigates the VP trap",
+   "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
+   "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
+   "source": "NPR",
+   "time": "Dec 26, 5:00 AM ET",
+   "publishedAt": "2026-12-26T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -389,15 +402,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Forget the donor calls. The big 2028 conversations are happening at home.",
-   "summary": "The holidays mark a key window for these family members to make their closing arguments.",
-   "url": "https://www.politico.com/news/2026/12/25/holiday-power-players-2028-presidential-race-01221079",
-   "source": "Politico",
-   "time": "Dec 25, 9:00 AM ET",
-   "publishedAt": "2026-12-25T14:00:00.000Z",
-   "image": "https://static.politico.com/52/15/7c06c01a468c839c23014dfbeb65/main-holidaypowerbrokers2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+   "cat": "world",
+   "headline": "What’s happening along the Sudan-Ethiopia border?",
+   "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:48 AM ET",
+   "publishedAt": "2026-12-26T09:48:32.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261219__E2ZE364__v1__HighRes__SudanEthiopiaConflict-1798187194.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+   "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:35 AM ET",
+   "publishedAt": "2026-12-26T09:35:41.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b26e7e09975-1797711840.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -409,28 +433,6 @@
    "publishedAt": "2026-12-26T09:35:19.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Vucic's SNS boycotting presidential vote",
-   "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the…",
-   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-   "source": "France 24",
-   "time": "Dec 26, 4:34 AM ET",
-   "publishedAt": "2026-12-26T09:34:27.000Z",
-   "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Suspected Russian plane near Porvoo",
-   "summary": "Finland has accused Russia of violating its airspace for the second time in a week. The Finnish Defence Ministry said a Russian military aircraft was detected over the Gulf of Finland, near the southern city of Porvoo…",
-   "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo",
-   "source": "France 24",
-   "time": "Dec 26, 4:31 AM ET",
-   "publishedAt": "2026-12-26T09:31:29.000Z",
-   "image": "https://s.france24.com/media/display/0efb028c-010e-11f2-a739-216aed18483f/w:1024/p:16x9/EN-20261226-100345-100549-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -481,28 +483,6 @@
   },
   {
    "cat": "world",
-   "headline": "El Nino-linked landslides kill at least 17 in Ecuador",
-   "summary": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
-   "url": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
-   "source": "France 24",
-   "time": "Dec 26, 3:25 AM ET",
-   "publishedAt": "2026-12-26T08:25:23.000Z",
-   "image": "https://s.france24.com/media/display/ac69f38a-0103-11f2-a0df-b345180e84f4/w:1024/p:16x9/AP26353014975031.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
-   "summary": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 2:55 AM ET",
-   "publishedAt": "2026-12-26T07:55:15.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
@@ -514,25 +494,47 @@
   },
   {
    "cat": "world",
-   "headline": "Hezbollah supporters clash with security forces in Beirut after Christmas",
-   "summary": "Hezbollah supporters clashed with Lebanese security forces near government headquarters in Beirut.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-clash-with-security-forces-in-beirut-after-christmas?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 2:22 AM ET",
-   "publishedAt": "2026-12-26T07:22:36.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798269647.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "headline": "Al Jazeera network banned from operating in Pakistan",
+   "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+   "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 2:05 AM ET",
+   "publishedAt": "2026-12-26T07:05:51.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Boko Haram attack kills more than 50 Chadian soldiers",
-   "summary": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday. Army spokesman General Chanane Issakha Acheikh said more than 200 of the group’s…",
-   "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
-   "source": "France 24",
-   "time": "Dec 26, 2:15 AM ET",
-   "publishedAt": "2026-12-26T07:15:13.000Z",
-   "image": "https://s.france24.com/media/display/fdc85f1c-00fb-11f2-b51c-b345180e84f4/w:1024/p:16x9/AFP-20260507-B23Q2JB-v1-HighRes-ChadArmedForces.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 12:23 AM ET",
+   "publishedAt": "2026-12-26T05:23:39.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ukrainian mother determined to keep holiday spirit despite war",
+   "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
+   "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
+   "source": "CBS News",
+   "time": "Dec 26, 12:15 AM ET",
+   "publishedAt": "2026-12-26T05:15:20.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "\"60 Minutes\" reports on the human towers of Catalonia, Spain",
+   "summary": "This Sunday, \"60 Minutes\" reports on the soaring human towers of Catalonia, Spain, and the breakneck competition to create them.",
+   "url": "https://www.cbsnews.com/video/60-minutes-reports-on-the-human-towers-of-catalonia-spain/",
+   "source": "CBS News",
+   "time": "Dec 25, 7:53 PM ET",
+   "publishedAt": "2026-12-26T00:53:55.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/8283f6a0-a00b-4439-80b3-565c53c3a41f/thumbnail/1200x630/805fe811c286770c5a6743a03d36a984/cbsn-fusion-60-minutes-reports-on-the-human-towers-of-catalonia-spain-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "money",
@@ -668,6 +670,28 @@
   },
   {
    "cat": "viral",
+   "headline": "If You’re In “Curl Up With A Book” Mode, These Products Are For You",
+   "summary": "If you're in the mood to get cozy, these things will help.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/if-youre-in-curl-up-with-a-book-mode",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 5:01 AM ET",
+   "publishedAt": "2026-12-26T10:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/14/thumb/lyPZl5CwP.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 26, 2026",
+   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
+   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-26-2026",
+   "source": "Mashable",
+   "time": "Dec 26, 4:45 AM ET",
+   "publishedAt": "2026-12-26T09:45:05.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/05guMY1X63lOEaCF3Wg9QgL/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Parents Are United In Thinking These 29 Things Are Really And Truly Worth The Money",
    "summary": "Kids can be expensive, so don't go wasting your money on stuff that'll just get shoved into the back of a closet or drawer.View Entire Post ›",
    "url": "https://www.buzzfeed.com/jessicahall2/parents-say-worth-the-money",
@@ -712,17 +736,6 @@
   },
   {
    "cat": "viral",
-   "headline": "41 Products So Lovely You’ll Just Want To Sit And Stare At Them All Day",
-   "summary": "Your new itinerary is just stare at the beautiful Band-Aids from The Met, stare at this stunning cocktail ring, and go to bed.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/lovely-stare-products-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 3:01 AM ET",
-   "publishedAt": "2026-12-26T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/01/thumb/vD2xtQnIF.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Hurdle hints and answers for December 26, 2026",
    "summary": "Hints and answers to today's Hurdle all in one place.",
    "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-26-2026",
@@ -741,17 +754,6 @@
    "time": "Dec 25, 10:00 PM ET",
    "publishedAt": "2026-12-26T03:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/00F57OusBbH1Eyoun88s7eO/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Clues, answers for December 26, 2026",
-   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-26-2026",
-   "source": "Mashable",
-   "time": "Dec 25, 10:00 PM ET",
-   "publishedAt": "2026-12-26T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00yw3CrQ0miJsbM5twh8re7/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -1197,60 +1199,47 @@
   },
   {
    "cat": "sports",
-   "headline": "Kyle Jamieson matches 45-year-old Richard Hadlee record in Boxing Day Test",
-   "summary": "Kyle Jamieson equalled Richard Hadlee’s New Zealand record by taking his 100th Test wicket in his 25th match, against Australia in Melbourne. After New Zealand chose to bowl, he dismissed Jake Weatherald and Travis…",
-   "url": "https://sports.yahoo.com/cricket/articles/kyle-jamieson-matches-45-old-093500915.html",
+   "headline": "Texas A&M CB Brandon Arrington reacts to fellow CB transferring",
+   "summary": "Texas A&M CB Brandon Arrington reacted to fellow cornerback Adonyss Currie, who intends to enter the transfer portal.",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-cb-brandon-arrington-100540933.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:35 AM ET",
-   "publishedAt": "2026-12-26T09:35:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/80e84a25ec31b1b421ac6a9284c1fafa.jpg",
+   "time": "Dec 26, 5:05 AM ET",
+   "publishedAt": "2026-12-26T10:05:40.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0a0b1710638a809f155e0d249fca87ccdf3f05caf376d6e1b69f5f4d90edeb6e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F54be78b8bdd5fc0ad2bef73fc0c5a67c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Barcelona fringe defender offered to Liverpool ahead of January window; Iraola an admirer",
-   "summary": "Liverpool struck gold last summer by going after a fringe Barcelona defender and signing him to a season-long loan deal.The player in question is Ronald Araujo, who has gone on to become a first-team ...",
-   "url": "https://sports.yahoo.com/soccer/articles/barcelona-fringe-defender-offered-liverpool-092800163.html",
+   "headline": "When they last met: Commanders vs Vikings",
+   "summary": "A day to forget for the Commanders from top to bottom.",
+   "url": "https://sports.yahoo.com/nfl/articles/last-met-commanders-vs-vikings-100458749.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:28 AM ET",
-   "publishedAt": "2026-12-26T09:28:00.000Z",
-   "image": "https://media.zenfs.com/en/barca_universal_articles_732/926b369b92cd21c0310b24e14b1f51ac.jpg",
+   "time": "Dec 26, 5:04 AM ET",
+   "publishedAt": "2026-12-26T10:04:58.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/52f32a48465f4efe60df49ba1ea8f7c58ba66bb3cf58f24d8df1428e44666e22/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2Ff84bbd9eb9988d7a9b677be65113aab8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Lowry credits November training block for Ulster form",
-   "summary": "Ulster full-back Mike Lowry says a positive training block in November has aided the province's upturn in form.",
-   "url": "https://sports.yahoo.com/college-sports/articles/lowry-credits-november-training-block-092502133.html",
+   "headline": "Nebraska coach Matt Rhule praises new offensive coordinator hire",
+   "summary": "Nebraska coach Matt Rhule discusses new offensive coordinator Pryce Tracy ahead of the ReliaQuest Bowl against Florida.",
+   "url": "https://sports.yahoo.com/college-football/articles/nebraska-coach-matt-rhule-praises-100452312.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:25 AM ET",
-   "publishedAt": "2026-12-26T09:25:02.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/0b2fa80b4327f338b0904340e7c80dd2.jpg_up.jpg",
+   "time": "Dec 26, 5:04 AM ET",
+   "publishedAt": "2026-12-26T10:04:52.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f09f8745fc99165d30b51eac3223d936fbfa41024048a8108d83c8d561b2f3fd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcornhuskers_wire_usa_today_articles_194%2Fb9514625ba56b81feaa31c06bbe26846.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-   "summary": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
-   "url": "https://sports.yahoo.com/f1/articles/caravans-las-vegas-palmowskis-road-075445677.html",
+   "headline": "Is Texas A&M the leader for Colorado State transfer QB?",
+   "summary": "Colorado State transfer QB Hauss Hejny might just be the Aggies' next starting QB based on recent rumors.",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-leader-colorado-state-100444476.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:23 AM ET",
-   "publishedAt": "2026-12-26T09:23:45.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/237ca1588a464f52d811e4d11e294a07.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "'It felt like the backyard' - LeBron and Bronny make father-son history",
-   "summary": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
-   "url": "https://sports.yahoo.com/nba/articles/felt-backyard-lebron-bronny-father-085320694.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 4:22 AM ET",
-   "publishedAt": "2026-12-26T09:22:01.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/0579960cdb477217964753af1f3ca880.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
+   "time": "Dec 26, 5:04 AM ET",
+   "publishedAt": "2026-12-26T10:04:44.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/78d50c66a1cd0eec5b31ee6b00178205a31adb3cc528a726e6ab337ddd8e102b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F27677d4f25c018e0e2a9f04126c57e72.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1317,17 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
+   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
+   "source": "CBS Sports",
+   "time": "Dec 25, 7:59 PM ET",
+   "publishedAt": "2026-12-26T00:59:37.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,981",
-   "change": "−2.48%",
+   "value": "$48,804",
+   "change": "−3.11%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,566",
-   "change": "−1.84%",
+   "value": "$1,560",
+   "change": "−2.33%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
-  "'It felt like the backyard' - LeBron and Bronny make father-son history",
+  "Central Florida forecast: Frost and freeze warnings this morning as temperatures drop",
   "Russia hits Kyiv with missiles after Christmas truce ends",
   "Chad says 56 soldiers killed in Boko Haram attack",
+  "'It felt like the backyard' - LeBron and Bronny make father-son history",
   "Dutch court bans sales of Meta smart glasses amid growing privacy concerns",
   "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
   "US warship spotted headed for Cuba",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-  "Vucic's SNS boycotting presidential vote",
-  "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-  "Suspected Russian plane near Porvoo",
-  "My Top 4 AI Stocks to Buy Before the 2027 Rally Begins"
+  "How one family went from auto shop owners to environmental campaigners",
+  "Santa missed a few things? Save up to 76% on what you really wanted",
+  "FLORIDA SQUEEZE? New proposal for merging counties after Amendment 3",
+  "Ahead of 2028, Vance navigates the VP trap"
  ]
 }
