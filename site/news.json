@@ -1,6 +1,73 @@
 {
- "updated": "2026-12-26T21:21:24.881Z",
+ "updated": "2026-12-26T21:56:08.150Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "This week on \"Sunday Morning\" (Dec. 27)",
+   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+   "source": "CBS News",
+   "time": "Dec 26, 4:55 PM ET",
+   "publishedAt": "2026-12-26T21:55:50.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/445d2f74-6403-41b9-9bf0-a4b0e0ec69af/thumbnail/1200x630/9a82e14afb42c470e47d4b6c0f099a90/visual-passage-sun.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Powerful storm heads toward the Northeast this weekend",
+   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
+   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
+   "source": "ABC News",
+   "time": "Dec 26, 4:51 PM ET",
+   "publishedAt": "2026-12-26T21:51:06.000Z",
+   "image": "https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
+   "summary": "President Donald Trump told Axios on Wednesday that he is \"thinking\" about resuming operations, but \"nothing urgent. Nothing quick.\"",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "source": "ABC News",
+   "time": "Dec 26, 4:48 PM ET",
+   "publishedAt": "2026-12-26T21:48:27.000Z",
+   "image": "https://s.abcnews.com/images/International/Oman-DB-261224_1798113341628_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "EPA sensors may have missed Iowa lead azide plume, scientists say",
+   "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
+   "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+   "source": "CBS News",
+   "time": "Dec 26, 4:39 PM ET",
+   "publishedAt": "2026-12-26T21:39:48.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/11/25/08e56da2-f4ec-4216-8731-4ecd78d3f999/thumbnail/1200x630/9a98fe3f176777bfb0b3077b50e9ccd2/cbsn-fusion-army-calls-iowa-detonation-a-success-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 4:21 PM ET",
+   "publishedAt": "2026-12-26T21:21:45.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Fire rips through retirement home killing 14 on Christmas Day: report",
+   "summary": "A Christmas Day fire tore through a Porto Belo retirement home in southern Brazil, killing 14 people as oxygen cylinders for oxygen therapy fueled the spread.",
+   "url": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+   "source": "Fox News",
+   "time": "Dec 26, 4:17 PM ET",
+   "publishedAt": "2026-12-26T21:17:32.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
@@ -11,17 +78,6 @@
    "publishedAt": "2026-12-26T21:16:32.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/da99/live/8a2091c0-016d-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Powerful Northeast storm expected to bring rain, snow, gusty winds",
-   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-   "source": "ABC News",
-   "time": "Dec 26, 4:07 PM ET",
-   "publishedAt": "2026-12-26T21:07:14.000Z",
-   "image": "https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -47,18 +103,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
-   "summary": "Zaire Franklin's agent Drew Rosenhaus said the Green Bay Packers linebacker didn't intend to injure Kyle Monangai, calling Franklin a a high character player.",
-   "url": "https://www.foxnews.com/outkick-sports/amid-backlash-agent-packers-zaire-franklin-releases-statement-saying-injury-bears-star-not-intentional",
-   "source": "Fox News",
-   "time": "Dec 26, 3:54 PM ET",
-   "publishedAt": "2026-12-26T20:54:58.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyle-monangai-down.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
    "headline": "Heavy rain and strong winds sweep in on Boxing Day",
    "summary": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
    "url": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss",
@@ -66,17 +110,6 @@
    "time": "Dec 26, 3:38 PM ET",
    "publishedAt": "2026-12-26T20:38:06.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b6dd/live/c5b912a0-013d-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-   "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 2:34 PM ET",
-   "publishedAt": "2026-12-26T19:34:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dd11/live/547b7f80-015e-11f2-bc13-2bdd798e3731.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -103,37 +136,15 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Four killed, including three children, in stabbing in Florida apartment",
-   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
-   "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-   "source": "ABC News",
-   "time": "Dec 26, 2:17 PM ET",
-   "publishedAt": "2026-12-26T19:17:00.000Z",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among other Grammy nominations. Here's…",
-   "url": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
-   "source": "CBS News",
-   "time": "Dec 26, 1:59 PM ET",
-   "publishedAt": "2026-12-26T18:59:18.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/26/1c6286c0-5992-4642-b2fc-baab1d644845/thumbnail/1200x630/1c4f29502f0b9fd807072d200a6c07ca/thumb-brandi-3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Florida police: 'One of the most horrific incidents we've had to deal with'",
-   "summary": "Three children and a woman were stabbed to death at an apartment complex in St. Petersburg, Florida, and two other children were wounded, police said",
-   "url": "https://www.nbcnews.com/video/florida-man-told-911-he-killed-his-family-over-christmas-weekend-275911237613",
-   "source": "NBC News",
-   "time": "Dec 26, 1:12 PM ET",
-   "publishedAt": "2026-12-26T18:12:51.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/tm-wide-fla-fam-mur-kwk470.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Pedestrian killed Christmas night in DeBary was struck by 2 vehicles, sheriff's office says",
+   "summary": "A pedestrian was struck by two vehicles and died Christmas night in DeBary, according to the Volusia Sheriff's Office.",
+   "url": "https://www.wesh.com/article/sanford-man-killed-debary-dirksen-drive-crash/74796611",
+   "source": "WESH 2",
+   "time": "Dec 26, 4:47 PM ET",
+   "publishedAt": "2026-12-26T21:47:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/volusia-sheriff-2-669d13498f5c0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -159,14 +170,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "3 children, woman killed in St. Petersburg stabbing, police say",
-   "summary": "Three children and a woman were killed in a stabbing that left three others injured, including two children and the suspect, according to St. Petersburg police.",
-   "url": "https://www.wesh.com/article/st-petersburg-stabbing-children-woman-killed/74796042",
-   "source": "WESH 2",
-   "time": "Dec 26, 3:39 PM ET",
-   "publishedAt": "2026-12-26T20:39:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/bc235133-f31d-4990-b051-2bddd584dd1a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "headline": "Dental hygienist shortage could put patients at risk, dentists warn",
+   "summary": "Despite a higher than average salary, dentists say it’s becoming increasingly hard to keep them dental hygienists on staff. That's a problem for patients, they warn.",
+   "url": "https://www.fox35orlando.com/news/dental-hygienist-shortage-could-put-patients-risk-dentists-warn",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 26, 3:47 PM ET",
+   "publishedAt": "2026-12-26T20:47:12.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-2234203579.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -192,17 +203,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Kwanzaa celebrations begin: What to know as the holiday marks its 60th anniversary",
-   "summary": "The day after Christmas marks the first day of Kwanzaa, a holiday created out of the Black Freedom Movement of the 1960s to celebrate important African cultural traditions.",
-   "url": "https://www.fox35orlando.com/news/kwanzaa-celebrations-begin-what-know-holiday-marks-its-60th-anniversary",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 26, 1:24 PM ET",
-   "publishedAt": "2026-12-26T18:24:00.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1226_getty-kwanzaa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Volusia County Animal Services urges families to microchip pets received during holidays",
    "summary": "New pet owners in Volusia County are encouraged to get puppies and kittens microchipped following the holidays.",
    "url": "https://www.wftv.com/news/local/volusia-county-animal-services-urges-families-microchip-pets-received-during-holidays/LAGBG555MJF3JJ56ZM6IJE2XJQ/",
@@ -221,7 +221,8 @@
    "time": "Dec 26, 11:35 AM ET",
    "publishedAt": "2026-12-26T16:35:41.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/CKUS2S6CRRF3FCLGLMPPM7V4JE.jpeg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -269,6 +270,28 @@
   },
   {
    "cat": "politics",
+   "headline": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
+   "summary": "Lawmakers are sounding the alarm amid escalating threats from the Trump administration to launch a military intervention against Cuba. President Trump has repeatedly threatened to intervene in the country’s communist…",
+   "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
+   "source": "The Hill",
+   "time": "Dec 26, 4:36 PM ET",
+   "publishedAt": "2026-12-26T21:36:10.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/CubaTensions_Beitsch_AP_JuliaDemareeNikhinson.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "40 percent of Americans would prefer a presidential candidate who doesn't use AI: Poll",
+   "summary": "A larger percentage of Americans say they would prefer a presidential candidate who does not use artificial intelligence (AI), compared to someone who regularly uses the technology. A new Politico poll found that 40…",
+   "url": "https://thehill.com/blogs/ballot-box/polls/6302781-americans-prefer-non-ai-presidential-candidates/",
+   "source": "The Hill",
+   "time": "Dec 26, 4:24 PM ET",
+   "publishedAt": "2026-12-26T21:24:14.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2023/11/QUIZ-AI_112923_AP_Michael-Dwyer_AP.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
    "summary": "Trump ally Steve Bannon weighed in on a potential U.S. military operation in Cuba Saturday, telling the president to focus on ending other outstanding conflicts first before pivoting. The former chief strategist to…",
    "url": "https://thehill.com/media/6302774-bannon-warns-trump-cuba-action/",
@@ -302,17 +325,6 @@
   },
   {
    "cat": "politics",
-   "headline": "EU, NATO leaders stand behind Finland after shooting down Russian missile",
-   "summary": "European leaders are standing with Finland after the country confirmed it shot down a Russian missile, the latest incursion by Russia into Europe but the first in Finland. Finland shot down an object that crossed its…",
-   "url": "https://thehill.com/policy/international/6302738-finland-shoots-down-russian-missile/",
-   "source": "The Hill",
-   "time": "Dec 26, 2:39 PM ET",
-   "publishedAt": "2026-12-26T19:39:27.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/6ab2582409e915.88963848-e1798313274755.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
    "summary": "The California Fair Political Practices Commission expanded its Karen Bass probe over AT&T payments made 22 days before the council doubled the contract.",
    "url": "https://www.foxnews.com/politics/ex-la-mayor-karen-bass-microscope-california-expands-att-investigation",
@@ -332,17 +344,6 @@
    "publishedAt": "2026-12-26T19:00:07.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/retiree-data-protection-002.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
-   "summary": "Roblox agreed to pay out $75 million and make improvements to its gaming platform to settle a Texas child safety lawsuit, according to an announcement this week from the state attorney general’s office. Texas Attorney…",
-   "url": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/",
-   "source": "The Hill",
-   "time": "Dec 26, 1:16 PM ET",
-   "publishedAt": "2026-12-26T18:16:13.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/04/AP25322055126134-e1776165835960.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -398,6 +399,39 @@
    "publishedAt": "2026-12-26T12:38:18.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 4:38 PM ET",
+   "publishedAt": "2026-12-26T21:38:10.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Poland and Finland report new Russian military airspace violations",
+   "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:25 PM ET",
+   "publishedAt": "2026-12-26T21:25:48.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hand signal saves pregnant domestic abuse victim in the UK",
+   "summary": "A pregnant domestic abuse victim in Slough, UK, escaped her abuser after discreetly flashing a hand signal to a stranger",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_hand-signal-saves-domestic-abuse-victim-in-the-uk-261226?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 4:21 PM ET",
+   "publishedAt": "2026-12-26T21:21:51.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798320084.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -469,28 +503,6 @@
   },
   {
    "cat": "world",
-   "headline": "Paraguay announces evacuation of town before anticipated El Nino flooding",
-   "summary": "Voluntary evacuation comes as powerful El Nino continues to fuel extreme weather and flooding across Latin America.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 2:31 PM ET",
-   "publishedAt": "2026-12-26T19:31:34.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b300be14c02-1798310881.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Can the US block China’s access to AI chips?",
-   "summary": "Trump says he will sign a bill tightening export controls.",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/12/26/can-the-us-block-chinas-access-to-ai-chips?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 2:04 PM ET",
-   "publishedAt": "2026-12-26T19:04:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798310873.jpg?resize=1619%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
    "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
@@ -498,17 +510,6 @@
    "time": "Dec 26, 2:03 PM ET",
    "publishedAt": "2026-12-26T19:03:59.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-   "summary": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 1:27 PM ET",
-   "publishedAt": "2026-12-26T18:27:47.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -667,46 +668,46 @@
   },
   {
    "cat": "viral",
-   "headline": "Pope Leo Used His Christmas Day Message To Urge Humanity To \"Wake Up\" To The Threats Posed By AI And Global War",
-   "summary": "Pope Leo sounded the alarm about artificial intelligence in a Christmas sermon.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/reuters/pope-leo-ai-ukraine-gaza",
+   "headline": "Experts Are Warning That The Internet Will Probably Shut Down Indefinitely At Some Point — Here Are The Crucial Steps You Can Take To Protect Yourself",
+   "summary": "Read this article now. You won’t be able to if your internet is down.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/geoffwilliams/experts-warn-what-to-do-internet-go-down",
    "source": "BuzzFeed",
-   "time": "Dec 26, 4:12 PM ET",
-   "publishedAt": "2026-12-26T21:12:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/20/thumb/-HRiOSJww.jpg?crop=800%3A533%3B0%2C0",
+   "time": "Dec 26, 4:37 PM ET",
+   "publishedAt": "2026-12-26T21:37:21.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/18/subbuzz/9YqAoDQqw.jpg?crop=6351%3A4234%3B1581%2C247",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Why Be Outside In The Cold, When You Could Be Inside Doing These 33 Fun Things?",
-   "summary": "You could go outside and freeze... but why do that when you have this golf mat waiting for you at home?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/dayshavedewi/fun-things-to-do-inside-when-its-cold",
+   "headline": "If You’re Ready To Make Your Bedroom A Cozy Hideaway, You Need These 36 Products",
+   "summary": "Time to NEST! 📣🐦 📣🐦 📣🐦View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/bedroom-cozy-hideaway-an",
    "source": "BuzzFeed",
-   "time": "Dec 26, 4:01 PM ET",
-   "publishedAt": "2026-12-26T21:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/20/04/thumb/iDybWEIAj.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 26, 4:31 PM ET",
+   "publishedAt": "2026-12-26T21:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/21/15/thumb/EIKgJmfPQ.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "If Your Cleaning Products Could Use A Major Upgrade, Here Are 32 Reviewer-Beloved Ones To Try",
-   "summary": "Your space is going to be clean as a whistle once you get your hands on this tube of \"miracle\" cleaning solution and this broom that pulls up gobs of hair from the carpet.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cleaning-products-upgrade-an",
+   "headline": "\"We Started Saving A Total Of $398 A Month\": People Are Sharing Their Best Tips On Saving Cash, And I'm Here For The Actual Helpful Advice",
+   "summary": "\"This helped me stick to my budget because there's a built-in reward function.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/joyannjeffrey/small-habits-to-save-money",
    "source": "BuzzFeed",
-   "time": "Dec 26, 3:31 PM ET",
-   "publishedAt": "2026-12-26T20:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/19/thumb/1Hi_oerRj.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 26, 4:31 PM ET",
+   "publishedAt": "2026-12-26T21:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/07/01/thumb/7wrf3H3uP.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Pick A Bunch Of Hobbies To Find Out Which Book You *Must* Read Next",
-   "summary": "Time to grow that TBR pile!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/monstahblowfish/choose-your-favorite-hobbies-and-ill-give-you-your-next-must",
+   "headline": "My Husband Divorced Me At 60 To Have Kids With A Younger Woman. Here's What I Discovered After He Left.",
+   "summary": "“I got to choose my own ending with care and courage. I did it.”View Entire Post ›",
+   "url": "https://www.buzzfeed.com/virginiadeluca/divorce-husband-left-me-for-younger-woman-picking-up-the",
    "source": "BuzzFeed",
-   "time": "Dec 26, 3:21 PM ET",
-   "publishedAt": "2026-12-26T20:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/18/thumb/68xKuxwIb.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 26, 4:23 PM ET",
+   "publishedAt": "2026-12-26T21:23:39.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/21/thumb/fdKCu9cJ5.png?crop=800:533;0,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -799,6 +800,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+   "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at…",
+   "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+   "source": "Variety",
+   "time": "Dec 26, 4:47 PM ET",
+   "publishedAt": "2026-12-26T21:47:25.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R7_Rec709_2p4gamma_6188x3240_20260831.0616962_R6_6b57ca.webp",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
    "summary": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
    "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
@@ -806,8 +818,7 @@
    "time": "Dec 26, 3:58 PM ET",
    "publishedAt": "2026-12-26T20:58:49.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/05/JK-Rowling-Paapa-Essiedu.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -877,17 +888,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Aaron Taylor-Johnson Spent 4 Hours Putting on His ‘Werwulf’ Prosthetic Head and Torso; Makeup Team Used 30 Liters of Blood for the Movie",
-   "summary": "If watching Robert Eggers’ “Werwulf,” starring Aaron Taylor-Johnson, leaves you feeling unholy, grossed-out and even dirty, then the filmmaker and his department heads achieved their goal. Hair and makeup designer…",
-   "url": "https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/",
-   "source": "Variety",
-   "time": "Dec 26, 12:55 PM ET",
-   "publishedAt": "2026-12-26T17:55:18.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/werwulf-WW_TP01_00997_R_rgb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
    "summary": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
    "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
@@ -930,6 +930,28 @@
    "publishedAt": "2026-12-26T14:45:00.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-22T133023.787.jpg?w=1440&h=810&crop=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
+   "summary": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar. The sweeping move comes amid the criminal probe being…",
+   "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas/",
+   "source": "TMZ",
+   "time": "Dec 26, 4:45 PM ET",
+   "publishedAt": "2026-12-26T21:45:47.000Z",
+   "image": "https://imagez.tmz.com/image/b0/16by9/2026/12/26/b0b360b9e9e5439e8949029eeb330e46_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Rugby Star Charlie Willett Announces Divorce in \"Twist\" Christmas Post",
+   "summary": "Charlie Willett won't be sidelined by a breakup. In fact, the retired rugby pro—who married Alex Holland in July—is facing this new chapter head-on, announcing their split in a surprise holiday...",
+   "url": "https://www.eonline.com/news/1439105/rugby-star-charlie-willett-announces-divorce-in-plot-twist-christmas-post?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 26, 4:18 PM ET",
+   "publishedAt": "2026-12-26T21:18:20.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/98bee8f8-d7e2-4a71-8197-57d6adcbc354_1798315989.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -999,17 +1021,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Why Brooke Sterling’s NFL Performance Has the Internet Divided",
-   "summary": "Brooke Sterling is being forced to (tush) push past the haters. After the singer went viral for her rendition of the “Star-Spangled Banner,” which aired on Netflix ahead of the Green Bay Packers...",
-   "url": "https://www.eonline.com/news/1439104/brooke-sterlings-nation-anthem-performance-has-the-internet-divided?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 26, 3:00 PM ET",
-   "publishedAt": "2026-12-26T20:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/950ecdbd-db3d-4a07-b326-8e2c1e7f0d04_1798314699.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Florida Apartment Stabbing Leaves 3 Children, 1 Woman Dead",
    "summary": "A Florida apartment complex was the site of horrific murders ... after a man allegedly stabbed 3 children and a woman to death. It all went down in the Marisol Vista Apartments in St. Petersburg ... where a man called…",
    "url": "https://www.tmz.com/2026/12/26/multiple-children-woman-dead-after-florida-apartment-stabbing/",
@@ -1044,17 +1055,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Blueface's Ex Jaidyn Alexis Leaks Texts, Calls Him & His Mom 'Disgusting'",
-   "summary": "12:50 PM PT -- In a follow-up post, Jaidyn Alexis claimed that Blueface's mom \"showed up [with] no warning and ruined her grandkids' day.\" Calling Blue \"mad disrespectful,\" Jaidyn said they were both \"terrible.\"…",
-   "url": "https://www.tmz.com/2026/12/26/jaidyn-alexis-slams-ex-blueface-and-his-mom-karlissa-after-fight/",
-   "source": "TMZ",
-   "time": "Dec 26, 1:26 PM ET",
-   "publishedAt": "2026-12-26T18:26:44.000Z",
-   "image": "https://imagez.tmz.com/image/8d/16by9/2026/12/26/8d8573ab06f6463c833abe33550a3cc4_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Brandi Glanville rips ex Eddie Cibrian over alleged deathbed snub in furious Christmas rant",
    "summary": "Glanville and Cibrian, who were married from 2001 to 2010, share two sons together, Mason, 23, and Jake, 19.",
    "url": "https://pagesix.com/2026/12/26/celebrity-news/brandi-glanville-rips-ex-eddie-cibrian-over-deathbed-snub/",
@@ -1063,6 +1063,17 @@
    "publishedAt": "2026-12-26T18:04:25.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fpagesix-com-2026-153097256.jpg?w%3D980",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "tech",
+   "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "source": "TechCrunch",
+   "time": "Dec 26, 4:30 PM ET",
+   "publishedAt": "2026-12-26T21:30:32.000Z",
+   "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1143,17 +1154,6 @@
   },
   {
    "cat": "tech",
-   "headline": "2026 was the year AI pace-quitting became a thing",
-   "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-   "source": "TechCrunch",
-   "time": "Dec 25, 6:25 PM ET",
-   "publishedAt": "2026-12-25T23:25:29.000Z",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/nick-fewings-GpplHQ-fyvA-unsplash.jpg?resize=1200,800",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=techcrunch.com&sz=64"
-  },
-  {
-   "cat": "tech",
    "headline": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been…",
    "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
@@ -1198,24 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Dolphins activate versatile rookie defender off IR for Week 16",
-   "summary": "The Miami Dolphins are getting some defensive help ahead of their Week 16 game with the Los Angeles Chargers as a rookie returns from injured reserve.",
-   "url": "https://sports.yahoo.com/nfl/articles/dolphins-activate-versatile-rookie-defender-211209821.html",
+   "headline": "Giants rule out CBs Deonte Banks, Paulson Adebo",
+   "summary": "The Giants are going to be very thin at cornerback against the Lions on Monday night.",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-rule-cbs-deonte-banks-214401300.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:12 PM ET",
-   "publishedAt": "2026-12-26T21:12:09.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1f30d2657bfd4a4ed3776060ef8f23cbf9e3af2584a4d72472c1f57c587b34b5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmiami_dophins_wire_usa_today_sports_articles_974%2F906441bee0e679b3783dfce4ddf7bac3.jpg",
+   "time": "Dec 26, 4:44 PM ET",
+   "publishedAt": "2026-12-26T21:44:01.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a7baaa46d4d93f26bc4e533da3e15869d07becddb0571d937cdaf78bbdd782c5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2F62f216a51eb091bec4a9bdfe15b6f4ff.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Detroit Lions Get 3 Massive Breaks vs. New York Giants",
-   "summary": "The New York Giants have released their final injury designations, and the Detroit Lions could have some significant advantages on both sides of the football.",
-   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-3-massive-breaks-211124870.html",
+   "headline": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+   "summary": "(AP) — A photo published by The Denver Post suggests that Broncos wide receiver Pat Bryant may have been down by contact before his fumble sealed Denver's 24-20 loss to the Buffalo Bills on Christmas Day.The image was…",
+   "url": "https://sports.yahoo.com/nfl/articles/denver-post-photo-fuels-doubt-214335342.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 4:11 PM ET",
-   "publishedAt": "2026-12-26T21:11:24.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0d3bdc908a8025e2fea08b60cb610bece7502874f03a7c152c1b3190dc2ecaaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_sports_nation_articles_492%2F0ab63d98dc873e8e816a2136c1d9dcd9.jpg",
+   "time": "Dec 26, 4:43 PM ET",
+   "publishedAt": "2026-12-26T21:43:35.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c2c1da7f3be001e188f45e1df973f83df5e2d0d4fd15f62ef47654c790dc1eaf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F7e30561bbfe5bb117326e0332050f4e1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "How Bills’ Josh Allen joined Tom Brady, Aaron Rodgers in NFL history during win vs. Broncos",
+   "summary": "Buffalo Bills star quarterback Josh Allen added another accomplishment to his NFL resume during Friday’s Christmas Day victory over the Denver Broncos , joining legendary quarterbacks Tom Brady and Aaron Rodgers in the…",
+   "url": "https://sports.yahoo.com/nfl/articles/bills-josh-allen-joined-tom-214259403.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 4:42 PM ET",
+   "publishedAt": "2026-12-26T21:42:59.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/30a1485172dc7ae3efcf4a3a4da844b6.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Saints share last-minute roster moves, put starter on season-ending IR",
+   "summary": "The New Orleans Saints announced a series of last-minute roster moves, with a starting defensive back going on season-ending injured reserve.",
+   "url": "https://sports.yahoo.com/nfl/articles/saints-share-last-minute-roster-214224123.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 4:42 PM ET",
+   "publishedAt": "2026-12-26T21:42:24.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/ec713d576f7a177571bbd5aabfbb93e4029483b34cdefdb6ef7ab38f93676f4f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_orleans_saints_wire_usa_today_sports_articles_211%2Fb05eacc9c5c3a88ef09c4c64d7181c83.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Giants injury report: 4 ruled out vs. Lions in Week 16",
+   "summary": "The New York Giants ruled out four players ahead of the Week 16 matchup against the Detroit Lions.",
+   "url": "https://sports.yahoo.com/nfl/articles/giants-injury-report-4-ruled-214216834.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 4:42 PM ET",
+   "publishedAt": "2026-12-26T21:42:16.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c151239adc25718a67b1dedc7843fed472100a160056cf79503591b2e95d5035/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_york_giants_wire_usa_today_sports_articles_591%2F139906d313b5d4f43e984fb88b1ca1f6.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1227,41 +1260,7 @@
    "time": "Dec 26, 4:11 PM ET",
    "publishedAt": "2026-12-26T21:11:06.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/northwestern.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Are Naji Marshall, Caleb Martin playing tonight? Mavericks vs. Suns injury report",
-   "summary": "The Phoenix Suns visit the Dallas Mavericks on Tuesday night, while Caleb Martin and Naji Marshall are listed on the injury report . Martin’s been dealing with a right thumb injury. Marshall has a right shoulder…",
-   "url": "https://sports.yahoo.com/nba/articles/naji-marshall-caleb-martin-playing-211049448.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 4:10 PM ET",
-   "publishedAt": "2026-12-26T21:10:49.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/932633328d396b34139edbe72931e1c3.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "What did PFF think of Spencer Fano in Week 15?",
-   "summary": "Spencer Fano continues to stack good weeks for the Browns as they pursue a playoff berth.",
-   "url": "https://sports.yahoo.com/nfl/articles/did-pff-think-spencer-fano-211044253.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 4:10 PM ET",
-   "publishedAt": "2026-12-26T21:10:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/521641383b8ebba75839c562671cbcfd86f136374e4d36077c80b29732d12f76/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcleveland_browns_wire_usa_today_sports_articles_724%2F4012d8d12b568e7f29cfdd4194465c4b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Andoni Iraola blasts refereeing performance after Hull City hold Liverpool to a 1-1 draw: ‘He has made mistakes in a row’",
-   "summary": "Andoni Iraola has criticised the referee’s performance after Liverpool were held to a frustrating 1-1 draw by Hull City.The Spanish tactician claimed several decisions went against his side at the M...",
-   "url": "https://sports.yahoo.com/soccer/articles/andoni-iraola-blasts-refereeing-performance-211000616.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 4:10 PM ET",
-   "publishedAt": "2026-12-26T21:10:00.000Z",
-   "image": "https://media.zenfs.com/en/football_today_articles_719/33bbbbf2e56607112adba26e77e00c48.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1305,7 +1304,8 @@
    "time": "Dec 26, 3:40 PM ET",
    "publishedAt": "2026-12-26T20:40:11.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,309",
-   "change": "−0.28%",
+   "value": "$49,202",
+   "change": "−0.96%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,574",
-   "change": "−0.00%",
+   "value": "$1,573",
+   "change": "−0.71%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "This week on \"Sunday Morning\" (Dec. 27)",
   "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-  "Northwestern Breaks Up 4th Down Pass In Pinstripe Bowl Victory Over Virginia",
-  "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
-  "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
+  "Kalshi promo code CBSSPORTS55: Claim $55 bonus for Bengals-Colts, Vikings-Commanders, NFL, UCF-Minnesota, CFB",
   "Florida Apartment Stabbing Leaves 3 Children, 1 Woman Dead",
   "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
   "US Navy warship spotted near Cuba",
   "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
-  "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-  "Bannon on possible Cuba operation: 'MAGA supporters have seen enough wars'",
-  "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-  "Powerful Northeast storm expected to bring rain, snow, gusty winds"
+  "A look back at 2026: The news you clicked on the most!",
+  "Powerful storm heads toward the Northeast this weekend",
+  "Iran live updates: Tanker hit off Saudi coast, UKMTO says",
+  "Pedestrian killed Christmas night in DeBary was struck by 2 vehicles, sheriff's office says",
+  "EPA sensors may have missed Iowa lead azide plume, scientists say"
  ]
 }
