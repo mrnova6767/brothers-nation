@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-26T11:12:35.101Z",
+ "updated": "2026-12-26T11:39:56.339Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "summary": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+   "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+   "source": "NBC News",
+   "time": "Dec 26, 6:17 AM ET",
+   "publishedAt": "2026-12-26T11:17:02.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/AP26357481161146-fdab3e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
+   "summary": "John Ramsey found JonBenet Ramsey in the basement more than seven hours after Patsy Ramsey's 911 call reporting a kidnapping at their Boulder home.",
+   "url": "https://www.foxnews.com/us/michael-ruiz-inside-seven-hours-turned-jonbenet-ramsey-disappearance-mystery",
+   "source": "Fox News",
+   "time": "Dec 26, 6:00 AM ET",
+   "publishedAt": "2026-12-26T11:00:32.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/09/1200/675/jonbenet-ramsey-home-colorado.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "7 expert tips to beat a hangover with hydration, nutrition and liver support",
+   "summary": "Holiday festivities at year end can raise the risk of painful hangovers. Dr. Mark Hyman calls alcohol \"a toxin\" that stresses the liver and shares ways to help the body detox.",
+   "url": "https://www.foxnews.com/food-drink/7-expert-tips-beat-hangover-hydration-nutrition-liver-support",
+   "source": "Fox News",
+   "time": "Dec 26, 6:00 AM ET",
+   "publishedAt": "2026-12-26T11:00:17.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/05/1200/675/gettyimages-2168513997.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Two men die in Christmas Day house fire",
@@ -69,28 +102,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
-   "summary": "Shawnelliott Caldwell, 5, was found dead in the water off Navy Pier Court hours after vanishing from his Staten Island home on Christmas Day, police said.",
-   "url": "https://www.foxnews.com/us/body-missing-5-year-old-boy-recovered-water-near-staten-island-home-police-say",
-   "source": "Fox News",
-   "time": "Dec 26, 4:09 AM ET",
-   "publishedAt": "2026-12-26T09:09:54.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/shawnelliott-caldwell-staten-island-search.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
-   "summary": "Extended holiday sales offer deep cuts on Dyson vacuums, Apple AirPods, Hoka sneakers and power tools, with savings reaching up to 79%.",
-   "url": "https://www.foxnews.com/deals/end-of-year-sales",
-   "source": "Fox News",
-   "time": "Dec 26, 4:00 AM ET",
-   "publishedAt": "2026-12-26T09:00:24.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/couple-cooking-kitchen.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
    "summary": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
    "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
@@ -109,8 +120,7 @@
    "time": "Dec 25, 11:23 PM ET",
    "publishedAt": "2026-12-26T04:23:55.000Z",
    "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -124,25 +134,13 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-   "summary": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
-   "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
-   "source": "NBC News",
-   "time": "Dec 25, 8:09 PM ET",
-   "publishedAt": "2026-12-26T01:09:23.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222-hbo-potter-reboot-jg-b70b5f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
-   "top": true
-  },
-  {
    "cat": "orlando",
    "headline": "Cold start and mild afternoon for Central Florida| Forecast Video 12/26",
    "summary": "Track the full 7-day forecast with meteorologist Victoria Wisniewski",
    "url": "https://www.wesh.com/article/cold-start-and-mild-afternoon-for-central-florida-forecast-video-1226/74795733",
    "source": "WESH 2",
-   "time": "Dec 26, 6:05 AM ET",
-   "publishedAt": "2026-12-26T11:05:00.000Z",
+   "time": "Dec 26, 6:34 AM ET",
+   "publishedAt": "2026-12-26T11:34:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/9e3fd90d-6c65-43e7-a5c0-e52796b861cb/bbff9e94-244e-4999-b93b-39d15547a11b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
@@ -178,7 +176,8 @@
    "time": "Dec 26, 12:26 AM ET",
    "publishedAt": "2026-12-26T05:26:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/406b2071-0fa7-4465-95af-1b71d0fc293c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -270,6 +269,39 @@
   },
   {
    "cat": "politics",
+   "headline": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+   "summary": "Marco Rubio memes show him in the Oval Office in doctored photos, capping a year of viral Trump administration moments that hijacked the internet.",
+   "url": "https://www.foxnews.com/politics/snake-bites-dj-gigs-toddler-trouble-trump-administrations-wildest-viral-moments-2026",
+   "source": "Fox News",
+   "time": "Dec 26, 6:00 AM ET",
+   "publishedAt": "2026-12-26T11:00:07.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/president-trump-teaching-students-dance-move.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "5 Republicans most likely to succeed Trump as president",
+   "summary": "Are Republicans in disarray? It sure looked that way when Vice President Vance was battling hecklers at a Turning Point USA conference. The words Democrats and disarray have been joined for years, and that was the main…",
+   "url": "https://thehill.com/homenews/campaign/6301630-rubio-vance-desantis-sanders-cruz/",
+   "source": "The Hill",
+   "time": "Dec 26, 6:00 AM ET",
+   "publishedAt": "2026-12-26T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2028-GOP-Rankings_Parnes_Illo_CJ-Adobe.png?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump and Federal Reserve set for confrontation in 2027",
+   "summary": "President Trump and the Federal Reserve are on a collision course heading into 2027, as the central bank is likely to further hike interest rates despite the president's opposition. The president locking horns with the…",
+   "url": "https://thehill.com/business/6297114-trump-fed-interest-rate-collision/",
+   "source": "The Hill",
+   "time": "Dec 26, 6:00 AM ET",
+   "publishedAt": "2026-12-26T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/06/warshkevin_trumpdonald_052226gn03_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Ahead of 2028, Vance navigates the VP trap",
    "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
    "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
@@ -278,17 +310,6 @@
    "publishedAt": "2026-12-26T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5684x3789+0+0/resize/5684x3789!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2Fad%2F903bf0fc40398260f7118463a1a9%2Fgettyimages-2309996724.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "US Navy warship spotted off the coast of Cuba",
-   "summary": "A U.S. Navy warship was spotted off the coast of Cuba Thursday, a social media video showed, raising concerns that an American military operation could commence against the country in the coming days. A social video…",
-   "url": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/",
-   "source": "The Hill",
-   "time": "Dec 25, 11:09 PM ET",
-   "publishedAt": "2026-12-26T04:09:33.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -347,17 +368,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Cuba's UN ambassador casts doubt on US military operation as Pentagon weighs options",
-   "summary": "Cuba’s ambassador to the United Nations Ernesto Soberón Guzman on Friday warned the U.S. against a potential invasion of the island, pushing for diplomatic negotiations between the two countries instead. “You know how…",
-   "url": "https://thehill.com/policy/international/6302438-cuba-ambassador-warns-us-invasion/",
-   "source": "The Hill",
-   "time": "Dec 25, 6:20 PM ET",
-   "publishedAt": "2026-12-25T23:20:35.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1365079dd922.63324227-e1798240158741.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Trinidad and Tobago recalls its diplomats from Cuba",
    "summary": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
    "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
@@ -390,15 +400,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-   "summary": "Nigeria seeks more Trump military aid a year after Christmas Day strikes on the Islamic State, warning Republican limits could worsen Christian attacks.",
-   "url": "https://www.foxnews.com/politics/christians-face-threat-christmas-african-nation-gop-push-restrict-us-aid-defense-chief-warns",
-   "source": "Fox News",
-   "time": "Dec 25, 11:00 AM ET",
-   "publishedAt": "2026-12-25T16:00:09.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/musa-nigeria-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Boko Haram attack kills dozens of Chadian soldiers",
+   "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+   "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+   "source": "NPR",
+   "time": "Dec 26, 6:32 AM ET",
+   "publishedAt": "2026-12-26T11:32:03.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+   "source": "CBS News",
+   "time": "Dec 26, 6:15 AM ET",
+   "publishedAt": "2026-12-26T11:15:34.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US warship spotted off the coast of Cuba amid mounting tensions",
+   "summary": "The US warship Hershel “Woody” Williams was spotted off the Cuban coast over the Christmas holidays by cruise ship passengers, as tensions between Washington and Havana continue to mount. The sighting comes after US…",
+   "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions",
+   "source": "France 24",
+   "time": "Dec 26, 6:11 AM ET",
+   "publishedAt": "2026-12-26T11:11:43.000Z",
+   "image": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1024/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "US warship spotted off Cuban coast",
+   "summary": "A US warship has been spotted off the coast of Cuba, fuelling speculation about a possible military intervention on the communist-run island. The Navy vessel, the Hershel “Woody” Williams, was seen by passengers aboard…",
+   "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast",
+   "source": "France 24",
+   "time": "Dec 26, 5:48 AM ET",
+   "publishedAt": "2026-12-26T10:48:12.000Z",
+   "image": "https://s.france24.com/media/display/fddf9b24-0118-11f2-a2e5-c96e65c7c051/w:1024/p:16x9/EN-20261226-110625-110818-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -420,8 +465,7 @@
    "time": "Dec 26, 5:25 AM ET",
    "publishedAt": "2026-12-26T10:25:09.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f9159acff-1798279513.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -469,17 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "Ex PM Hasina to return to Bangladesh on Monday",
-   "summary": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails. Hasina, who has spent the past two…",
-   "url": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
-   "source": "France 24",
-   "time": "Dec 26, 4:36 AM ET",
-   "publishedAt": "2026-12-26T09:36:30.000Z",
-   "image": "https://s.france24.com/media/display/c62f03b8-010e-11f2-a87d-dda51d11c6f2/w:1024/p:16x9/EN-20261226-100923-101130-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia resumes strikes across Ukraine after ceasefire ends",
    "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
@@ -488,17 +521,6 @@
    "publishedAt": "2026-12-26T09:35:19.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Vucic's SNS boycotting presidential vote",
-   "summary": "Around 6.4 million Serbians are heading to the polls this Sunday for a presidential election, just weeks after a deadly explosion at an arms factory. Radomir Saičić, a chemistry professor and candidate for the…",
-   "url": "https://www.france24.com/en/vucic-s-sns-boycotting-presidential-vote",
-   "source": "France 24",
-   "time": "Dec 26, 4:34 AM ET",
-   "publishedAt": "2026-12-26T09:34:27.000Z",
-   "image": "https://s.france24.com/media/display/58855aba-010e-11f2-9b8e-c96e65c7c051/w:1024/p:16x9/EN-20261226-100634-100835-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -513,27 +535,15 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-   "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 3:34 AM ET",
-   "publishedAt": "2026-12-26T08:34:20.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "time": "Dec 26, 2:46 AM ET",
-   "publishedAt": "2026-12-26T07:46:50.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "Adjustable-rate mortgages return. Some owners could see payments jump by $1,066 a month in 2027",
+   "summary": "ARMs reached 11.8% of mortgage applications in early December. The trade-off: lower payments now, and exposure to rates, wages, and home values later.",
+   "url": "https://fortune.com/2026/12/26/adjustable-rate-mortgages-comeback-arm-payment-reset/",
+   "source": "Fortune",
+   "time": "Dec 26, 5:32 AM ET",
+   "publishedAt": "2026-12-26T10:32:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2267286865.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -603,17 +613,6 @@
   },
   {
    "cat": "money",
-   "headline": "Meet the 16-year-old and two retirees who became unlikely best friends searching Oregon’s woods for vanishing porcupines",
-   "summary": "A museum's trail cameras brought them together. Now they spend weekends in the woods helping Oregon track a species in decline.",
-   "url": "https://fortune.com/2026/12/26/oregon-animal-study-porcupines-desert-museum-wildlife-trail-cameras/",
-   "source": "Fortune",
-   "time": "Dec 26, 3:00 AM ET",
-   "publishedAt": "2026-12-26T08:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/IMG_0344-rotated-e1797350356388.jpeg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
    "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
    "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
@@ -669,46 +668,46 @@
   },
   {
    "cat": "viral",
-   "headline": "51 Things To Buy With The Amazon Gift Card You Got For Christmas",
-   "summary": "Whether you got a generous $200 from your mom or a paltry $10 from your office gift exchange, there's something on this list for you.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bekoconnell/best-amazon-gift-card-ideas-2026",
+   "headline": "The Great Wellness Unwind? Six Health And Wellbeing Trends Set To Take Off In 2027",
+   "summary": "From the great wellness unwind to more personalised nutrition, here's what's in store for next year...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/beccamonaghan/wellness-trends-2027",
    "source": "BuzzFeed",
-   "time": "Dec 26, 6:01 AM ET",
-   "publishedAt": "2026-12-26T11:01:05.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/19/thumb/XuGb2ZrYM.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 26, 6:34 AM ET",
+   "publishedAt": "2026-12-26T11:34:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/14/thumb/BlACFeMut.jpg?crop=3240%3A2160%3B428%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"They're Just Expected To Tolerate More\": I'm Sorry, But Why Are We Not Taught These 16 Mind-Blowing Facts About Women's Bodies?",
-   "summary": "\"Our bodies essentially scan our babies' saliva and adjust the nutrients in our milk to meet the babies' needs.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/gabriellelafrank/little-known-facts-about-female-body",
+   "headline": "Millennials Are Sharing Specific Gen Z Traits, Behaviors, And Trends That They Find Seriously Confusing, And Suddenly I Feel Old",
+   "summary": "\"One of my students said this the other day and asked if I knew what it meant. I had to explain to her that my generation invented it.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hannahloewentheil/confusing-gen-z-culture-fs2",
    "source": "BuzzFeed",
-   "time": "Dec 26, 6:01 AM ET",
-   "publishedAt": "2026-12-26T11:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/06/10/thumb/iosOZBo9I.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 26, 6:31 AM ET",
+   "publishedAt": "2026-12-26T11:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2022-10/11/23/enhanced/4ba76394ee80/original-1804-1665532000-8.jpg?crop=1244:829;0,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Everyone Has A Tea That Matches Their Vibe — What's Yours?",
-   "summary": "It's a brew-tiful day to take this quiz!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/lizotteape/what-kind-of-tea-are-you-based-on-your-everyday-decisions",
+   "headline": "27 Things From Ulta That'll Make A Huge Difference In Your Beauty Routine In 2027",
+   "summary": "After all, the new year is the perfect time to level up your regimen.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/beccaglasserbaker/things-from-ulta-to-add-to-your-2027-routine",
    "source": "BuzzFeed",
-   "time": "Dec 26, 5:51 AM ET",
-   "publishedAt": "2026-12-26T10:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/12/thumb/7F0t8PGBS.jpg?crop=2746%3A1831%3B0%2C106",
+   "time": "Dec 26, 6:31 AM ET",
+   "publishedAt": "2026-12-26T11:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/16/thumb/VsuOUQTx5.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "42 Reusable Finds That Could Save You From Buying The Same Thing Again Next Week",
-   "summary": "The good news is you can finally stop buying the same household essentials every Tuesday. The BETTER news is that some of their replacements are shaped like tiny animals.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/moumita_roy/reusable-products-that-save-money-and-reduce-waste",
+   "headline": "Answer These 11 Questions To Reveal What You'll Be Reincarnated As",
+   "summary": "See what you will be in your next life!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/radsquirrel4453/what-would-you-reincarnate-into",
    "source": "BuzzFeed",
-   "time": "Dec 26, 5:31 AM ET",
-   "publishedAt": "2026-12-26T10:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/17/20/thumb/VK_aQXFTY.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 26, 6:21 AM ET",
+   "publishedAt": "2026-12-26T11:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/20/thumb/XZFxtgE65.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -875,7 +874,8 @@
    "time": "Dec 25, 6:22 PM ET",
    "publishedAt": "2026-12-25T23:22:31.000Z",
    "image": "https://deadline.com/wp-content/uploads/2023/02/GettyImages-623408568-e1676980646515.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -897,7 +897,8 @@
    "time": "Dec 25, 5:40 PM ET",
    "publishedAt": "2026-12-25T22:40:42.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/02/MixCollage-07-Feb-2026-04-59-PM-7118.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -1198,47 +1199,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Texas A&M QB coach Jerrod Johnson's contract details revealed",
-   "summary": "Aggies Wire obtained Jerrod Johnson's signed memorandum of understanding, outlining his salary, performance incentives and buyout provisions.",
-   "url": "https://sports.yahoo.com/nfl/articles/texas-m-qb-coach-jerrod-110323775.html",
+   "headline": "'I can't accept anyway': Jofra Archer reveals why PSL teams can't sign him",
+   "summary": "Jofra Archer has denied reports of a lucrative three-year offer from Islamabad United, saying his INR 12.5 crore retention by Rajasthan Royals rules him out of the IPL-PSL debate. The Royals also appeared to mock the…",
+   "url": "https://sports.yahoo.com/general/articles/cant-accept-anyway-jofra-archer-112600880.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:03 AM ET",
-   "publishedAt": "2026-12-26T11:03:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/dd309c1a1fa990f48f612344a7bfac0490d8ece000591a25950d8cc4da0737e9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F9346d60ba93cb023f1d8a9cedf258344.jpg",
+   "time": "Dec 26, 6:26 AM ET",
+   "publishedAt": "2026-12-26T11:26:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/c9efd7b04f920b22df9111a0be430469.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Washington Commanders vs. Minnesota Vikings: Week 16 staff picks and predictions",
-   "summary": "Can the Commanders shock the NFL world again?",
-   "url": "https://sports.yahoo.com/nfl/articles/washington-commanders-vs-minnesota-vikings-110319859.html",
+   "headline": "Spotlight shock! Man Utd No.1 Lammens admits nothing prepares you for Old Trafford fame",
+   "summary": "Senne Lammens has admitted nothing could have prepared him for the scale of playing for Manchester United after arriving from Royal Antwerp. Speaking at the club's Disabled Supporters Association Christmas party, the…",
+   "url": "https://sports.yahoo.com/soccer/articles/spotlight-shock-man-utd-no-112503983.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:03 AM ET",
-   "publishedAt": "2026-12-26T11:03:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/49bbdfb6c83516b37f05726a4ee754600d3515a407bb11b7550b1373468c1605/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F19489a2a697f1b70a574023e848ef6e9.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Biggest storylines for Panthers vs. Steelers in Week 16",
-   "summary": "Our biggest storylines for Week 16 include the Panthers' historic struggle to break through the \"Steel Curtain.\"",
-   "url": "https://sports.yahoo.com/nfl/articles/biggest-storylines-panthers-vs-steelers-110313608.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 6:03 AM ET",
-   "publishedAt": "2026-12-26T11:03:13.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/bf7229acc02e544fb10a08726efe9d320e7f78a20085803f7152fed550a6f249/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcarolina_panthers_wire_usa_today_sports_articles_855%2F2dc3743f72f1536cc845956296be09ac.jpg",
+   "time": "Dec 26, 6:25 AM ET",
+   "publishedAt": "2026-12-26T11:25:03.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/c745595680960f2cc8c4720a3ac22217.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Wisconsin learns top four, commitment date for four-star cornerback",
-   "summary": "The Badgers are in the running for an elite cornerback",
-   "url": "https://sports.yahoo.com/college-football/articles/wisconsin-learns-top-four-commitment-110259412.html",
+   "headline": "'Apne ghar ki murgi daal barabar': Ex-Pakistan cricketer's blunt take on Babar Azam's PSL treatment",
+   "summary": "Basit Ali criticised the PSL recruitment policy, saying pay concerns had risen after franchises signed players from abroad. He argued that Babar Azam and Mohammad Rizwan deserved recognition for contributions to the…",
+   "url": "https://sports.yahoo.com/cricket/articles/apne-ghar-ki-murgi-daal-112400524.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 6:02 AM ET",
-   "publishedAt": "2026-12-26T11:02:59.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1efb9672eadc95675fed481fd2edc45042e35a98d01951bca5766a94ccbf0e2c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbadgers_wire_usa_today_articles_739%2F9d09db1cce5e12fced72676c340c7fe2.png",
+   "time": "Dec 26, 6:24 AM ET",
+   "publishedAt": "2026-12-26T11:24:00.000Z",
+   "image": "https://static.toiimg.com/photo/imgsize-103,msid-137054583/137054583.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "How Broncos' loss to Bills impacts Jaguars in playoff standings",
+   "summary": "How does the Denver Broncos' 24-20 loss on Friday to the Buffalo Bills impact the Jacksonville Jaguars in the AFC playoff race?",
+   "url": "https://sports.yahoo.com/nfl/articles/broncos-loss-bills-impacts-jaguars-112150951.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 6:21 AM ET",
+   "publishedAt": "2026-12-26T11:21:50.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b65b4be00ac09737f1478508f808edc4fe9a42a6bdf09c5db3e167431eea2931/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjacksonville_jaguars_wire_usa_today_sports_articles_630%2Fa9d0d8b00cedf1eb57d9b7e4f0f8951f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "“Still Relying On Older Core Group” – MLB Insider Shares Concern Over Dodgers’ Aging Roster With Mookie Betts, Shohei Ohtani & Others In 2027",
+   "summary": "The Athletic’s Ken Rosenthal expressed concern about the Dodgers’ aging roster ahead of the 2027 season. On Foul Territory, Rosenthal was asked to consider the median age of the 2024 and 2025 World Series champions.",
+   "url": "https://sports.yahoo.com/mlb/articles/still-relying-older-core-group-112145596.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 6:21 AM ET",
+   "publishedAt": "2026-12-26T11:21:45.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/6900f9d66fd2eec2c2eb162c36ad045e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1317,17 +1328,6 @@
    "publishedAt": "2026-12-26T01:47:25.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/winning-ways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 16 injuries: Jeremiyah Love to return, Cleveland defense facing injuries amid playoff push",
-   "summary": "After some Christmas Eve and Christmas Day action, teams are gearing up for another full weekend of NFL action.",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-injuries-jeremiyah-love-return-cleveland-defense-injuries-playoff-push/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 7:59 PM ET",
-   "publishedAt": "2026-12-26T00:59:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/10/14/2092007e-319b-4342-82a8-0d37f2c9e4bc/jeremiyah-love-arizona-cardinals-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,374",
-   "change": "−1.63%",
+   "value": "$49,204",
+   "change": "−2.01%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,576",
-   "change": "−2.00%",
+   "value": "$1,572",
+   "change": "−2.20%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Washington Commanders vs. Minnesota Vikings: Week 16 staff picks and predictions",
+  "Boko Haram attack kills dozens of Chadian soldiers",
+  "US warship spotted off the coast of Cuba amid mounting tensions",
   "Central Florida forecast: Frost and freeze warnings this morning as temperatures drop",
-  "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
   "Russia hits Kyiv with missiles after Christmas truce ends",
-  "Boko Haram kills 56 Chad soldiers near Niger border, army says",
   "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint",
-  "US warship spotted headed for Cuba",
-  "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-  "Two men die in Christmas Day house fire",
-  "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
-  "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
-  "Bears seal play-off spot as Bills close in on AFC top seed"
+  "Hilary Swank announces the birth of her third child",
+  "J.K. Rowling Responds To Comments About HBO’s Harry Potter Series Cast",
+  "Savannah Guthrie Remembers Her Mother in Christmas Eve Message: ‘A Hole in Our Hearts That Will Never Be Filled’",
+  "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
+  "7 expert tips to beat a hangover with hydration, nutrition and liver support",
+  "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+  "5 Republicans most likely to succeed Trump as president"
  ]
 }
