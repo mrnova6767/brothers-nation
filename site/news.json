@@ -1,28 +1,6 @@
 {
- "updated": "2026-12-26T05:28:10.605Z",
+ "updated": "2026-12-26T06:05:51.225Z",
  "items": [
-  {
-   "cat": "breaking",
-   "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
-   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 12:23 AM ET",
-   "publishedAt": "2026-12-26T05:23:39.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Japan's defence minister admits communication failures in soldier's death",
-   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
-   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 12:10 AM ET",
-   "publishedAt": "2026-12-26T05:10:00.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
   {
    "cat": "breaking",
    "headline": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
@@ -65,8 +43,7 @@
    "time": "Dec 25, 11:23 PM ET",
    "publishedAt": "2026-12-26T04:23:55.000Z",
    "image": "https://s.abcnews.com/images/US/guantanamo_aerial_gty_cw_20261225_1798248907632_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -135,6 +112,28 @@
    "publishedAt": "2026-12-26T00:58:55.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/71b6f951-6fd7-43cd-9d0c-15c20c2fee47/thumbnail/1200x630/d6648b98f6c3f361c9d71fc6e8276365/cbsn-fusion-blockbusters-help-hollywood-to-best-box-office-year-since-2019-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
+   "summary": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
+   "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
+   "source": "NBC News",
+   "time": "Dec 25, 7:28 PM ET",
+   "publishedAt": "2026-12-26T00:28:48.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261225-tractor-trailer-police-chase-vl-314p-a51f75.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Suspect arrested in high-speed semi-truck chase",
+   "summary": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured…",
+   "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
+   "source": "NBC News",
+   "time": "Dec 25, 7:17 PM ET",
+   "publishedAt": "2026-12-26T00:17:07.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798244223138_nn_jki_semitruck_chase_261225_S3_1920x1080-6juw3v.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -404,6 +403,40 @@
   },
   {
    "cat": "world",
+   "headline": "North Korea’s leader attends opening of ski resort with daughter in tow",
+   "summary": "Kim Jong Un's daughter, Kim Ju Ae, widely seen as his heir, has been increasingly seen at his side.",
+   "url": "https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 12:32 AM ET",
+   "publishedAt": "2026-12-26T05:32:04.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f3e8e4334-1798258318.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "At least 14 elderly killed in retirement home fire in southern Brazil",
+   "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+   "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 12:23 AM ET",
+   "publishedAt": "2026-12-26T05:23:39.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US warship spotted near Cuba as military tensions escalate",
+   "summary": "US Navy warship Hershel \"Woody\" Williams was spotted off the Cuban coast as tensions rise amid fears of a US strike.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-clip-us-warship-cuba-military-tensions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 12:16 AM ET",
+   "publishedAt": "2026-12-26T05:16:38.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798262159.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Ukrainian mother determined to keep holiday spirit despite war",
    "summary": "\"There is no light here,\" Natalia Antonenko said as wartime power outages plagued Kyiv. But she did not give up hope of a bright Christmas for her children.",
    "url": "https://www.cbsnews.com/news/ukrainian-mother-kyiv-christmas-russian-strikes/",
@@ -412,6 +445,17 @@
    "publishedAt": "2026-12-26T05:15:20.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/25/00f216fb-704e-46cd-809a-80635d1d47d4/thumbnail/1200x630/441691b2fa80a90b0d37c9c0b4c63d08/ukraine-xmas-promo.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Japan's defence minister admits communication failures in soldier's death",
+   "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+   "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 12:10 AM ET",
+   "publishedAt": "2026-12-26T05:10:00.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a966/live/7ce3d540-00ea-11f2-9d8f-cb02ac490ddf.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -426,7 +470,7 @@
   },
   {
    "cat": "world",
-   "headline": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
+   "headline": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
    "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -448,28 +492,6 @@
   },
   {
    "cat": "world",
-   "headline": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
-   "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 11:19 PM ET",
-   "publishedAt": "2026-12-26T04:19:01.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-05-15T224437Z_99663994_RC2AZ0APH2X0_RTRMADP_3_NEW-ZEALAND-FIRE-HOSTEL-1798255984.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "MahamaCares: After US aid cuts, Ghana looks within",
-   "summary": "President Mahama is urging African countries to take greater responsibility for healthcare funding.",
-   "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 25, 10:54 PM ET",
-   "publishedAt": "2026-12-26T03:54:11.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_2050-1798116182.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Rescuers search for survivors after deadly Ecuador landslides",
    "summary": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
    "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
@@ -477,17 +499,6 @@
    "time": "Dec 25, 10:50 PM ET",
    "publishedAt": "2026-12-26T03:50:18.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8f17/live/7fc05ec0-00de-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Cockroaches, memes and cricket: What got India talking in 2026",
-   "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-   "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 9:46 PM ET",
-   "publishedAt": "2026-12-26T02:46:24.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4238/live/54a85750-feaa-11f1-83aa-1be806eb3ef7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -525,15 +536,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "US storms leave thousands without power and travel disrupted on Christmas Day",
-   "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-   "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 25, 4:15 PM ET",
-   "publishedAt": "2026-12-25T21:15:05.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "source": "CNBC",
+   "time": "Dec 26, 1:00 AM ET",
+   "publishedAt": "2026-12-26T06:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -657,15 +668,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-   "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "source": "CNBC",
-   "time": "Dec 25, 7:00 AM ET",
-   "publishedAt": "2026-12-25T12:00:01.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577295-1798124049217-gettyimages-2250677978-ai_system_error_warning_cybersecurity_bot_assistant_privacy_.jpeg?v=1798124078&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "34 Purchases That Will Give You The Rush Of An Impulse Buy But Without The Regret",
+   "summary": "Gifts that keep on giving...because they're actually super useful!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/practical-purchases-impulse-buy-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 1:01 AM ET",
+   "publishedAt": "2026-12-26T06:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/16/20/thumb/RIqaVpE-Z.png?crop=1200:800;0,124&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Trying To Make The Most Of Your Money? Self-Identified “Frugal” Reviewers Sing These 27 Products’ Praises",
+   "summary": "\"Frugal, former lash artist. This is my go-to mascara.\" Oh, and said mascara is $5.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/frugal-reviewers-swear-by-products-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 12:31 AM ET",
+   "publishedAt": "2026-12-26T05:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-01/28/21/thumb/Mp93lCsxx.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -675,40 +697,18 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 12:01 AM ET",
    "publishedAt": "2026-12-26T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/wSHojcXKI.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/R1RY5UjxL.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Would You Be An Angel Or A Demon In \"Supernatural\"? Answer Some Questions To Find Out",
+   "headline": "Answer Some Questions About \"Supernatural,\" And We'll Reveal If You'd Be An Angel Or A Demon",
    "summary": "\"Well, sold my soul. Got a year to live. I ain’t sweatin’ the cholesterol.\"View Entire Post ›",
    "url": "https://www.buzzfeed.com/foxt82530/if-you-were-in-the-supernatural-universe-would-you-be-an-ang",
    "source": "BuzzFeed",
    "time": "Dec 25, 11:21 PM ET",
    "publishedAt": "2026-12-26T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/02/thumb/fdRc5uNJn.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "After Seeing These 23 Deeply Unsettling Photos, I've Decided To Remove My Eyeballs",
-   "summary": "I shouldn't have to say this, but bathroom doors shouldn't be see-through. 🚽👀View Entire Post ›",
-   "url": "https://www.buzzfeed.com/alicelahoda/anxiety-inducing-photos-fs2",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 11:16 PM ET",
-   "publishedAt": "2026-12-26T04:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2023-11/10/21/enhanced/cc905d498690/original-713-1699650938-2.jpg?crop=1243%3A829%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You're Packing For A Trip To Italy, The 25 Items In This List Are Worth The Space In Your Bag",
-   "summary": "Everything you need so that you can fully enjoy la dolce vita once you land.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/dayshavedewi/what-to-pack-for-italy-trip-products-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 25, 11:01 PM ET",
-   "publishedAt": "2026-12-26T04:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/23/thumb/3hBVqmf-X.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/02/thumb/cFT7jRpVM.jpg?crop=2999%3A1999%3B0%2C1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -930,8 +930,7 @@
    "time": "Dec 25, 4:15 PM ET",
    "publishedAt": "2026-12-25T21:15:09.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/02/GettyImages-1137745423.jpg?crop=0px%2C322px%2C3000px%2C1679px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1199,57 +1198,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Sean McVay takes blame for Rams' loss after disastrous QB sneak on fourth down: 'This one's on me'",
-   "summary": "Sean McVay didn't hold back on himself after game that all but ended the Rams' playoff chances.",
-   "url": "https://sports.yahoo.com/nfl/breaking-news/article/sean-mcvay-takes-blame-for-rams-loss-after-disastrous-qb-sneak-on-fourth-down-this-ones-on-me-051721588.html",
+   "headline": "Pakistan wicketkeeper who abandoned team, fled to London mid-series due to alleged death threats now retires from cricket",
+   "summary": "Haider, 40, was at the centre of a controversy in 2010 when he left the Pakistan team before the final ODI against South Africa in Dubai and travelled to London.",
+   "url": "https://sports.yahoo.com/cricket/articles/pakistan-wicketkeeper-abandoned-team-fled-060000054.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 12:17 AM ET",
-   "publishedAt": "2026-12-26T05:17:21.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3c17ab07f8c885fcfa787ec13db5023c64050813486fe942a7964bf9a502d0c8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F4d7aaeee-5bf3-4249-be26-e715066ff1be",
+   "time": "Dec 26, 1:00 AM ET",
+   "publishedAt": "2026-12-26T06:00:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/f54899e2ec3bf747d4621d9b9f48ec13.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Sean McVay’s 4th & 1 call haunts Rams in Christmas Day loss",
-   "summary": "The Rams’ hopes for playoff football are denied by a botched QB sneak…",
-   "url": "https://sports.yahoo.com/nfl/articles/sean-mcvay-4th-1-call-051500462.html",
+   "headline": "Bay Area sports calendar, Dec. 26-27",
+   "summary": "Quarterback Jayden Daniels and the Washington Commanders seek to keep their slim playoff hopes alive when they visit the Minnesota Vikings on Saturday at 5 p.m. (NFL Net)",
+   "url": "https://sports.yahoo.com/general/articles/bay-area-sports-calendar-dec-060000695.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 12:15 AM ET",
-   "publishedAt": "2026-12-26T05:15:00.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/77a2ef53b0018119f7869b58d3667437.jpg",
+   "time": "Dec 26, 1:00 AM ET",
+   "publishedAt": "2026-12-26T06:00:00.000Z",
+   "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/0632f29d933e8f30168e5d70e9efe2a5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "What time are the NFL games today? Full TV schedule, channels, live streams for Saturday's Week 16 doubleheader",
-   "summary": "Here's everything you need to know about watching the Week 16 Saturday doubleheader, including TV and streaming information for the games.",
-   "url": "https://sports.yahoo.com/nfl/articles/time-nfl-games-today-full-051001705.html",
+   "headline": "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
+   "summary": "Jaxon Smith-Njigba is the LFG Player of the Game after a Christmas night performance that helped push the Seattle Seahawks closer to the playoffs.",
+   "url": "https://www.foxsports.com/stories/nfl/jaxon-smith-njigba-says-he-cannot-stopped-after-seahawks-beat-rams",
+   "source": "FOX Sports",
+   "time": "Dec 26, 12:50 AM ET",
+   "publishedAt": "2026-12-26T05:50:12.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/jsnlfg.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Top Seahawks takeaways from Christmas Day win over Los Angeles Rams",
+   "summary": "Merry Christmas for the Seattle Seahawks and the 12th Man!",
+   "url": "https://sports.yahoo.com/nfl/articles/top-seahawks-takeaways-christmas-day-054952041.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 12:10 AM ET",
-   "publishedAt": "2026-12-26T05:10:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/1fab287eda830d2e00b1e51f9cab3242",
+   "time": "Dec 26, 12:49 AM ET",
+   "publishedAt": "2026-12-26T05:49:52.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c1be7d64398e6511593aa5e6093f0039651d6695101192be2d5ba63f2181defd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fseattle_seahawks_wire_usa_today_sports_articles_798%2F1956b223302d30118dc2df6c044ad50d.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Three things learned from the Seahawks’ crucial win over the Rams",
-   "summary": "The Seattle Seahawks secured a massive victory to close out the Christmas Day games against their NFC West rivals, the Los Angeles Rams. Mike Macdonald’s team have taken a significant step forward towards securing a…",
-   "url": "https://sports.yahoo.com/nfl/articles/three-things-learned-seahawks-crucial-050951203.html",
+   "headline": "Draymond Green exits Warriors-Nuggets clash after forcing turnover",
+   "summary": "Golden State Warriors defensive anchor Draymond Green exited early during the Christmas game against the Denver Nuggets . Green subbed out after helping force a turnover on Nuggets forward Cameron Johnson. It is not…",
+   "url": "https://sports.yahoo.com/nba/articles/draymond-green-exits-warriors-nuggets-054508584.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 12:09 AM ET",
-   "publishedAt": "2026-12-26T05:09:51.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/1101652dc3db47492356bb5f057cda21.jpg",
+   "time": "Dec 26, 12:45 AM ET",
+   "publishedAt": "2026-12-26T05:45:08.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/efb47052eba34a8942b681c09caaa1e8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Why Neemias Queta, Boston Celtics benefit from Joe Mazzulla tough love",
-   "summary": "Boston Celtics head coach Joe Mazzulla doesn't take it easy on center Neemias Queta — but he's better for it.",
-   "url": "https://sports.yahoo.com/nba/articles/why-neemias-queta-boston-celtics-050748990.html",
+   "headline": "Shai Gilgeous-Alexander passes Kevin Durant for top mark in Thunder history",
+   "summary": "Shai Gilgeous-Alexander made franchise history on Christmas Day as he broke one of Kevin Durant’s records in the Oklahoma City Thunder’s 114-107 win over the Minnesota Timberwolves on Friday night. Gilgeous-Alexander…",
+   "url": "https://sports.yahoo.com/nba/articles/shai-gilgeous-alexander-passes-kevin-054154783.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 12:07 AM ET",
-   "publishedAt": "2026-12-26T05:07:48.000Z",
-   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/d9039e8173d48484c45ddc1382b07fcd.jpg",
+   "time": "Dec 26, 12:41 AM ET",
+   "publishedAt": "2026-12-26T05:41:54.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/62cd1e4a5df5a59a1bfc3103a3ec380e.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1317,17 +1328,6 @@
    "publishedAt": "2026-12-26T00:54:50.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/02/c3ac3ef1-afa4-4580-aa3d-6ebc3f5c44b8/jayden-daniels-washington-commanders.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Christmas betting guide: Best bets, player props, anytime TD scorers for holiday games",
-   "summary": "Best bets, player props and anytime touchdown scorer picks for the holiday slate",
-   "url": "https://www.cbssports.com/nfl/news/nfl-christmas-betting-guide-best-bets-player-props-anytime-td-scorers/",
-   "source": "CBS Sports",
-   "time": "Dec 25, 7:20 PM ET",
-   "publishedAt": "2026-12-26T00:20:14.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/1f2dac99-d441-4767-8c01-54750071bda9/bears.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,975",
-   "change": "−1.23%",
+   "value": "$48,985",
+   "change": "−1.59%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,559",
-   "change": "−0.63%",
+   "value": "$1,560",
+   "change": "−1.05%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Jaxon Smith-Njigba Says He 'Cannot Be Stopped' After Seahawks Beat Rams",
   "Hilary Swank announces the birth of her third child",
-  "US warship spotted headed for Cuba",
+  "US warship spotted near Cuba as military tensions escalate",
   "Democrats trade barbs with DOJ as Epstein files fight spills into Christmas Eve",
   "Christmas family time: LeBron and Bronny James guard each other in another NBA first",
   "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
   "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
   "Ted Grossman Dies: Stuntman, Actor In ‘Jaws,’ Indiana Jones Pics & Others Who Worked Often With Spielberg Was 95",
-  "Savannah Guthrie Honors Missing Mom Nancy Guthrie on Christmas Eve: “A Hole in Our Hearts That Will Never Be Filled”",
+  "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+  "North Korea’s leader attends opening of ski resort with daughter in tow",
   "At least 14 elderly killed in retirement home fire in southern Brazil",
-  "Ukrainian mother determined to keep holiday spirit despite war",
-  "Japan's defence minister admits communication failures in soldier's death",
-  "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers"
+  "Ukrainian mother determined to keep holiday spirit despite war"
  ]
 }
