@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T11:57:35.390Z",
+ "updated": "2026-12-27T12:30:43.334Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Blood test giant's data breach exposes 2.45 million patients",
+   "summary": "Quest Diagnostics says a hacker accessed its Quanum system for nine days, exposing Social Security numbers and private lab results for 2.45 million people.",
+   "url": "https://www.foxnews.com/tech/blood-test-giant-data-breach-exposes-2-45-million-patients",
+   "source": "Fox News",
+   "time": "Dec 27, 7:19 AM ET",
+   "publishedAt": "2026-12-27T12:19:25.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Blood-Test-Photo-3.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "San Francisco 49ers are the best team in football and will prove it against the Chiefs",
+   "summary": "The San Francisco 49ers look like the NFL's best team as Brock Purdy eyes MVP, but a Kansas City Chiefs defense allowing 17.1 points per game looms.",
+   "url": "https://www.foxnews.com/outkick-betting/san-francisco-49ers-best-team-football-prove-chiefs",
+   "source": "Fox News",
+   "time": "Dec 27, 7:00 AM ET",
+   "publishedAt": "2026-12-27T12:00:41.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/nfl-49ers-brock-purdy-121726-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+   "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+   "source": "NPR",
+   "time": "Dec 27, 7:00 AM ET",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5712x4284+0+0/resize/5712x4284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Faa%2Fd4%2F9981a7b64108a119d7c1b7f3fb49%2Fdementia.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Rail passengers urged not to travel as 'extremely busy' services expected",
@@ -11,28 +44,6 @@
    "publishedAt": "2026-12-27T11:17:00.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
-   "summary": "GLP-1 medications like Ozempic and Wegovy change how the body reacts to alcohol, delaying absorption and blood sugar effects, medical professionals say.",
-   "url": "https://www.foxnews.com/food-drink/drinking-ozempic-wegovy-heres-why-your-regular-glass-wine-may-hit-differently",
-   "source": "Fox News",
-   "time": "Dec 27, 6:00 AM ET",
-   "publishedAt": "2026-12-27T11:00:59.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/woman-drinking-red-wine.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Hunt for fugitive football coach stirs up mountain town mystery of pastor’s son who vanished after murder",
-   "summary": "Travis Turner's disappearance has renewed the decade-long manhunt for Eric Monroe Jones, accused in Janina Jefferson's murder in Wise County, Virginia.",
-   "url": "https://www.foxnews.com/us/hunt-fugitive-football-coach-stirs-mountain-town-mystery-pastors-son-vanished-after-murder",
-   "source": "Fox News",
-   "time": "Dec 27, 6:00 AM ET",
-   "publishedAt": "2026-12-27T11:00:54.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Janina-Jefferson-and-Eric-Monroe-Jones.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -78,17 +89,6 @@
    "publishedAt": "2026-12-27T10:01:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "American Culture Quiz: Test yourself on country confessions and breakfast backlash",
-   "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of country confessions, breakfast backlash and more.",
-   "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-country-confessions-breakfast-backlash",
-   "source": "Fox News",
-   "time": "Dec 27, 5:00 AM ET",
-   "publishedAt": "2026-12-27T10:00:21.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/quiz-collage-dec27.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -140,32 +140,33 @@
    "summary": "Track the cool week ahead with meteorologist Victoria Wisnierwski",
    "url": "https://www.wesh.com/article/few-isolated-showers-ahead-of-a-cold-front-for-central-florida-video-1227/74797877",
    "source": "WESH 2",
-   "time": "Dec 27, 6:36 AM ET",
-   "publishedAt": "2026-12-27T11:36:00.000Z",
+   "time": "Dec 27, 7:25 AM ET",
+   "publishedAt": "2026-12-27T12:25:00.000Z",
    "image": "https://kubrick.htvapps.com/vidthumb/186e579e-83c5-4b15-ad04-48f63bca90ed/4bcc5e3b-0748-44f7-bc7a-ad0765ff2d86.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Couple on first date rescued after becoming lost during Christmas hike",
-   "summary": "An evening hike on Christmas took an unexpected turn for one couple after officials said they were unable to find their way down a trail and called for help.",
-   "url": "https://www.wesh.com/article/couple-first-date-christmas-rescue/74797827",
+   "headline": "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+   "summary": "Russian attacks across Ukraine killed 10 people, officials said Sunday, as neighboring countries reported drone incursions and crashes.",
+   "url": "https://www.wesh.com/article/russia-drone-crash-southeastern-poland/74797767",
    "source": "WESH 2",
-   "time": "Dec 27, 6:26 AM ET",
-   "publishedAt": "2026-12-27T11:26:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/145a68db-b131-470e-88da-cecf77d31a40.jpg",
+   "time": "Dec 27, 7:21 AM ET",
+   "publishedAt": "2026-12-27T12:21:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/1accd70a-65d3-4fa2-a114-2cbf2616198b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Global billionaire count tops 3,000 for the first time. Here's the country that had the most",
-   "summary": "More than 300 people became billionaires this year, tipping the global billionaire population over 3,000 for the first time.",
-   "url": "https://www.wesh.com/article/global-billionaire-population-passes-3000/74722835",
+   "headline": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+   "summary": "Several people were killed in a stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday.",
+   "url": "https://www.wesh.com/article/deadly-stampede-rapper-tiakolas-concert-cameroon/74797887",
    "source": "WESH 2",
-   "time": "Dec 27, 6:00 AM ET",
-   "publishedAt": "2026-12-27T11:00:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/1859c3d6-6b8b-4478-aaeb-f931aaa79665.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "time": "Dec 27, 6:55 AM ET",
+   "publishedAt": "2026-12-27T11:55:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/257c2446-a77c-4a3d-9da1-6ffc50b7651c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -231,8 +232,7 @@
    "time": "Dec 26, 7:27 PM ET",
    "publishedAt": "2026-12-27T00:27:21.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-27-2026%2Ft_8e3ded8e1f224d95a887601e0cdb2c5a_name_file_1920x1080_5400_v4_.jpg?auth=58fe0c186c81a2a957517ce45f2f96e293eb22b9112aecaafca6b5c0ad0f1b4e&smart=true&width=1920&height=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -403,13 +403,68 @@
   },
   {
    "cat": "world",
-   "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
-   "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+   "headline": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 7:29 AM ET",
+   "publishedAt": "2026-12-27T12:29:32.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Why have US lawmakers warned Trump over attacking Cuba?",
+   "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 27, 6:24 AM ET",
-   "publishedAt": "2026-12-27T11:24:35.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T205844Z_799056674_RC2WFPAGYBYR_RTRMADP_3_LEBANON-ISRAEL-1798333925.jpg?resize=1920%2C1440",
+   "time": "Dec 27, 7:13 AM ET",
+   "publishedAt": "2026-12-27T12:13:07.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2db2141d50c-1798156820.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 7:01 AM ET",
+   "publishedAt": "2026-12-27T12:01:12.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trabzonspor and Salah: Can the team and its city harness his star power?",
+   "summary": "Trabzon is basking in the attention after Mohamed Salah's arrival, and the city is trying to ensure lasting gains.",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/mohamed-salah-trabzonspor-turkiye-star-power-lasting-gains?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:35 AM ET",
+   "publishedAt": "2026-12-27T11:35:26.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b251d6575-1797594469_6b5b6b-1797594892.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Nurse survives DR Congo clinic attack as Ebola cases soar",
+   "summary": "A nurse survived almost being burnt alive, in an attack on a clinic in DR Congo.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/nurse-survives-dr-congo-clinic-attack-as-ebola-cases-soar?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:34 AM ET",
+   "publishedAt": "2026-12-27T11:34:26.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798371260.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Indian cricket star Kohli slams ‘frightening’ fans and calls for privacy",
+   "summary": "Former India captain says fans stopped his car, banged on the windows and clung to the vehicle as his family sat inside.",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/indian-cricket-star-kohli-slams-frightening-fans-and-calls-for-privacy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:29 AM ET",
+   "publishedAt": "2026-12-27T11:29:28.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b30f08e542f0-1798369422.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -422,17 +477,6 @@
    "publishedAt": "2026-12-27T11:17:39.000Z",
    "image": "https://s.france24.com/media/display/20b5adce-01e5-11f2-80b1-216aed18483f/w:1024/p:16x9/EN-20261227-111240-111438-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
-   "summary": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:16 AM ET",
-   "publishedAt": "2026-12-27T11:16:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798370157.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -455,28 +499,6 @@
    "publishedAt": "2026-12-27T11:11:36.000Z",
    "image": "https://s.france24.com/media/display/9d94399a-01e1-11f2-81ce-216aed18483f/w:1024/p:16x9/Manchester-City-photo.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
-   "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:11 AM ET",
-   "publishedAt": "2026-12-27T11:11:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
-   "summary": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:09 AM ET",
-   "publishedAt": "2026-12-27T11:09:07.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/Screenshot-2025-10-29-at-12.43.30-PM-1-1761731504.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -512,27 +534,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Beirut flights to resume after street protests stopped air travel",
-   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 4:18 AM ET",
-   "publishedAt": "2026-12-27T09:18:03.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+   "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+   "url": "https://www.fool.com/investing/2026/12/27/were-witnessing-stock-market-do-something-6th-time-since-january-1871-history-clear-about-whats-next-for-stocks/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 27, 6:56 AM ET",
+   "publishedAt": "2026-12-27T11:56:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9368a0ccc2c2da327c92eb191353f39d016bb9c3-1280x832.png&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 4:13 AM ET",
-   "publishedAt": "2026-12-27T09:13:58.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "cat": "money",
+   "headline": "1 footman for every 2 guests: Historians explain what HBO’s ‘The Gilded Age’ gets right",
+   "summary": "Three historians fact-check the mansions, footmen, and scandals in HBO’s hit, from Jay Gould’s shadow over George Russell to the real opera wars.",
+   "url": "https://fortune.com/2026/12/27/the-gilded-age-hbo-historical-accuracy-historians/",
+   "source": "Fortune",
+   "time": "Dec 27, 6:21 AM ET",
+   "publishedAt": "2026-12-27T11:21:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2301708222.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "‘We almost went out of business’: Iconic Wall Street steakhouse Harry’s has a new lease on life in Florida after barely surviving the pandemic",
+   "summary": "“The only reason we survived is because Harry owned the real estate,” says a co-owner of the steakhouse that now feeds Wall Streets North and South.",
+   "url": "https://fortune.com/2026/12/27/harrys-steakhouse-wall-street-55-years-poulakakos-west-palm-beach/",
+   "source": "Fortune",
+   "time": "Dec 27, 6:00 AM ET",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/harrys-poulakakos-three-generations-west-palm-beach.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -565,28 +597,6 @@
    "time": "Dec 27, 5:30 AM ET",
    "publishedAt": "2026-12-27T10:30:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/grocery-store-sopore-india.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "‘No more checks’: Kevin O’Leary cut his kids off after college—but 71% of parents help their grown kids and pay for it in stress",
-   "summary": "The Shark Tank star's mom stopped the checks the day he finished college, and he did the same to his own kids.",
-   "url": "https://fortune.com/2026/12/27/kevin-oleary-cut-kids-off-after-college-parents-supporting-adult-children/",
-   "source": "Fortune",
-   "time": "Dec 27, 5:20 AM ET",
-   "publishedAt": "2026-12-27T10:20:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2250912234-e1798053476173.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "This 27-year-old Gen Z founder says AI companies are paying him up to $10,000 for handmade art—and they find him on LinkedIn",
-   "summary": "\"The most relatable thing they could do is hire a human,\" says Casey Rickey, who uses AI to sell handmade collages to AI companies.",
-   "url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
-   "source": "Fortune",
-   "time": "Dec 27, 5:00 AM ET",
-   "publishedAt": "2026-12-27T10:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/casey-rickey.png?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -624,17 +634,6 @@
   },
   {
    "cat": "money",
-   "headline": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
-   "summary": "Investors who waited for a better price earlier this month got one, but they didn't have much time to take advantage of it.",
-   "url": "https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 8:54 PM ET",
-   "publishedAt": "2026-12-27T01:54:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9dd1b0e4e10d93ce9f03482fe96985af66bd97a7-2190x1369.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -669,36 +668,58 @@
   },
   {
    "cat": "viral",
-   "headline": "Before You Make Your New Year's Resolutions, Take This Quiz And Find Out What Your 2027 Could Have In Store",
-   "summary": "Or at least, it'll give it a good guess.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/buzzfeeduk/2027-predictions-ai-quiz",
+   "headline": "Find Out Your Perfect Film, Book, And Scent Combination With This Quiz!",
+   "summary": "Your personal forecast, translated into cinema, literature, and fragrance.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/nocturnalsavannah/pick-10-atmospheric-weather-elements-and-well-assign-you-a-f",
    "source": "BuzzFeed",
-   "time": "Dec 27, 6:34 AM ET",
-   "publishedAt": "2026-12-27T11:34:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/13/thumb/zWvxVoe5V.jpg?crop=2111%3A1407%3B9%2C0",
+   "time": "Dec 27, 7:20 AM ET",
+   "publishedAt": "2026-12-27T12:20:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/17/thumb/dQRAQjPV5.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "26 Products Reviewers Who Are “Always Cold” Swear By",
-   "summary": "Say bye-bye to \"brrrrrr.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/maitlandquitmeyer/products-reviewers-who-are-always-cold-love",
+   "headline": "These 4 Phrases Might Save Your Holiday, According To Therapists",
+   "summary": "Take it from the experts who know exactly what to say when you feel a family feud coming on.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/juliekendrick/phrases-to-deescalate-family-fight",
    "source": "BuzzFeed",
-   "time": "Dec 27, 6:31 AM ET",
-   "publishedAt": "2026-12-27T11:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/01/thumb/Razpk4lTv.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 27, 7:16 AM ET",
+   "publishedAt": "2026-12-27T12:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/21/thumb/4D31sL6Mp.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Can You Identify The UBER Popular '80s Movie Based On Four Freeze Frames?",
-   "summary": "If you remember the days of rewinding a movie BEFORE you watched it, you'll pass this with flying colors.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarathompson1/80s-movies-freeze-frames-trivia-quiz-fs",
+   "headline": "\"Now I'm Literally Never Bloated, And I Glow Like An Angel\": Women Are Revealing The 1 Product That Completely Changed Their World OVERNIGHT, And Ladies, I Can't Believe I Didn't…",
+   "summary": "\"It's genuinely astounding how much it's improved every area of my life.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jennifer_mcphee/women-share-their-life-changing-purchases",
    "source": "BuzzFeed",
-   "time": "Dec 27, 6:31 AM ET",
-   "publishedAt": "2026-12-27T11:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2025-12/15/17/thumb/r_gzFlvze.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 27, 7:16 AM ET",
+   "publishedAt": "2026-12-27T12:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/30/16/thumb/QUg5qBhyZ.jpg?crop=1244%3A829%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "You Need To Be Comfy As Soon As Vacation Starts, So Here Are 27 Cozy Travel Pieces You Can Wear To The Airport",
+   "summary": "RT ticket to comfort town.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/lesleychen/you-need-to-be-comfy-as-soon-as-vacation-starts-so-here-are",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 7:01 AM ET",
+   "publishedAt": "2026-12-27T12:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/16/06/thumb/4fYdgtLPO.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "36-Year-Old Man Lists Everything He’s Tried to Find Love, Internet Spots a Different Problem",
+   "summary": "A 36-year-old man says years of dating attempts have brought him nowhere. After exhausting conventional advice, he asked strangers for something genuinely different. Their responses ranged from confidence tips to blunt…",
+   "url": "https://dailydot.com/36-year-old-man-dating-advice-reddit/",
+   "source": "The Daily Dot",
+   "time": "Dec 27, 7:00 AM ET",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/36-year-old-man-dating-advice-reddit-post.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "viral",
@@ -710,17 +731,6 @@
    "publishedAt": "2026-12-27T11:30:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/19-year-old-electric-bill-thermostat-reddit-post.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Take This Quiz, And I'll Reveal If You're A Fox Or A Bunny",
-   "summary": "Wait... did we ever figure out what the fox says?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/janedoe_2010/are-you-a-fox-or-a-bunny",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 6:21 AM ET",
-   "publishedAt": "2026-12-27T11:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/13/thumb/Oa1k3s5cR.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -789,15 +799,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "YouTuber plays GTA 6 on a pregnancy test before PC release",
-   "summary": "A YouTuber has managed to play GTA 6 on a modified digital pregnancy test while PC players continue to wait for an official release.",
-   "url": "https://www.dexerto.com/gta/youtuber-plays-gta-6-on-a-pregnancy-test-before-pc-release-3439379/",
-   "source": "Dexerto",
-   "time": "Dec 26, 12:27 PM ET",
-   "publishedAt": "2026-12-26T17:27:59.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/perg.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+   "cat": "movies",
+   "headline": "Shah Rukh Khan Speaks Out as ‘King’ Loses Sequence Amid Protests, Legal Notices and Indian Politicians’ Attacks",
+   "summary": "Bollywood superstar Shah Rukh Khan has spoken out on the backlash to his action thriller “King,” confirming that a sequence has been removed from the film two days after it opened in theaters. In a post on X on…",
+   "url": "https://variety.com/2026/film/news/shah-rukh-khan-king-lose-sequence-shorter-runtime-1236984527/",
+   "source": "Variety",
+   "time": "Dec 27, 7:27 AM ET",
+   "publishedAt": "2026-12-27T12:27:10.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/King-trailer-image-grab.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -921,17 +931,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
-   "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen Crosby attends a movie premiere at…",
-   "url": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
-   "source": "Variety",
-   "time": "Dec 26, 4:47 PM ET",
-   "publishedAt": "2026-12-26T21:47:25.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
    "cat": "celebs",
    "headline": "Most Expensive Celeb Divorces Revealed: Jeff Bezos, Kevin Costner",
    "summary": "Money can’t buy love, but it can buy a divorce. And in Hollywood, some breakups come with a hefty price tag. After all, when it comes to certain famous couples—from actors to athletes and the...",
@@ -1045,7 +1044,7 @@
    "cat": "celebs",
    "headline": "Simone Biles Wears Oversized Fur to Husband Jonathan Owens' Colts Game",
    "summary": "Simone Biles is proving — once again — that her NFL WAGs fashion game is unmatched. The gymnastics GOAT, 29, sported an oversized, Indianapolis Colts-blue fur coat at her husband’s Saturday, December 26, game against…",
-   "url": "https://www.usmagazine.com/stylish/news/simone-biles-wears-oversized-fur-to-jonathan-owens-game/",
+   "url": "https://www.usmagazine.com/sports/news/simone-biles-wears-oversized-fur-to-jonathan-owens-game/",
    "source": "Us Weekly",
    "time": "Dec 26, 7:39 PM ET",
    "publishedAt": "2026-12-27T00:39:01.000Z",
@@ -1062,6 +1061,17 @@
    "publishedAt": "2026-12-27T00:00:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/79c1e10a-69ed-4433-b413-428c495fed7b_1798322892.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "tech",
+   "headline": "How China’s EVs became an existential threat to the US",
+   "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as…",
+   "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+   "source": "The Verge",
+   "time": "Dec 27, 7:00 AM ET",
+   "publishedAt": "2026-12-27T12:00:00.000Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&strip=all&crop=0,0,100,100",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1174,81 +1184,82 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
-   "cat": "tech",
-   "headline": "Jensen Huang and the dark side of the founder myth",
-   "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post…",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-   "source": "The Verge",
-   "time": "Dec 25, 7:00 AM ET",
-   "publishedAt": "2026-12-25T12:00:00.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
-  },
-  {
-   "cat": "tech",
-   "headline": "Volkswagen is the canary in China’s automotive coal mine",
-   "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live…",
-   "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-   "source": "The Verge",
-   "time": "Dec 25, 7:00 AM ET",
-   "publishedAt": "2026-12-25T12:00:00.000Z",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&strip=all&crop=0,0,100,100",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
-  },
-  {
    "cat": "sports",
-   "headline": "'Qualification for WTC Final is definitely on our mind': Yashasvi Jaiswal reveals India's big target for Border-Gavaskar Trophy",
-   "summary": "Yashasvi Jaiswal said India will target World Test Championship final qualification in the upcoming five-Test Border-Gavaskar Trophy against Australia, beginning January 21. He recalled his successful 201-run opening…",
-   "url": "https://sports.yahoo.com/cricket/articles/qualification-wtc-final-definitely-mind-115300941.html",
+   "headline": "Bengals’ strong second-half play crushes Colts",
+   "summary": "The Cincinnati Bengals had a strong second half, scoring 3 consecutive touchdowns without the Colts scoring one for themselves.",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-strong-second-half-play-122221472.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:53 AM ET",
-   "publishedAt": "2026-12-27T11:53:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/01360cf2783ca7879c8d30d44d9b970f.jpg",
+   "time": "Dec 27, 7:22 AM ET",
+   "publishedAt": "2026-12-27T12:22:21.000Z",
+   "image": "https://media.zenfs.com/en/whio_cox_articles_828/2d39f3883eb0edc78b9a4b722140b4cd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Dominik Szoboszlai slams 'scared' referee after controversial Hull City goal costs Liverpool points",
-   "summary": "Liverpool midfielder Dominik Szoboszlai has hit out at the officiating during the Reds' frustrating Boxing Day draw against Hull City. The Hungarian international suggested that referee Darren England may have been…",
-   "url": "https://sports.yahoo.com/soccer/articles/dominik-szoboszlai-slams-scared-referee-115048179.html",
+   "headline": "'People stopped our car, banged on windows': Virat Kohli raises safety concerns during Kabini trip",
+   "summary": "Virat Kohli has criticised fans for surrounding his car and banging on its windows during a family trip to Kabini, leaving his children frightened. While appreciating the love and support, the former India captain said…",
+   "url": "https://sports.yahoo.com/general/articles/people-stopped-car-banged-windows-121800715.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:50 AM ET",
-   "publishedAt": "2026-12-27T11:50:48.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/84e53c7c5996161840cf973fa1fb559e.jpg",
+   "time": "Dec 27, 7:18 AM ET",
+   "publishedAt": "2026-12-27T12:18:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/08b87f1e6c0050f34b22434aa69ca71a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Colin Cowherd says LeBron James showed off a Michael Jordan trait during 76ers vs Lakers",
-   "summary": "Michael Jordan and LeBron James are two of the greatest players in the history of basketball. MJ is still widely regarded as the GOAT, while James is still going strong at the age of 41, which is something nobody has…",
-   "url": "https://sports.yahoo.com/nba/articles/colin-cowherd-says-lebron-james-115000522.html",
+   "headline": "'Fluid attacking moves with Chuckle Brothers defending' - Your opinions",
+   "summary": "",
+   "url": "https://sports.yahoo.com/soccer/articles/fluid-attacking-moves-chuckle-brothers-121657447.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:50 AM ET",
-   "publishedAt": "2026-12-27T11:50:00.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/69bdf62b31448ffad4015818384eeddc.jpg",
+   "time": "Dec 27, 7:16 AM ET",
+   "publishedAt": "2026-12-27T12:16:57.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/d9f4f3b8702dbfb992bf2b26454c4984.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Report: Donnarumma seriously considering Serie A return amid Inter links",
-   "summary": "Fabrizio Romano reports that Gianluigi Donnarumma is increasingly likely to consider a return to Serie A in the summer, with Inter emerging as a potential option, as the Nerazzurri will be looking for...",
-   "url": "https://sports.yahoo.com/soccer/articles/report-donnarumma-seriously-considering-serie-114900533.html",
+   "headline": "What did you make of Millwall defeat?",
+   "summary": "[BBC] Cardiff City suffered just a second home defeat of the 2026-27 season when beaten 1-0 by Millwall on Saturday. What do the Bluebirds need to do to get back on track at Birmingham on Tuesday, and with a game at…",
+   "url": "https://sports.yahoo.com/soccer/articles/did-millwall-defeat-121550362.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:49 AM ET",
-   "publishedAt": "2026-12-27T11:49:00.000Z",
-   "image": "https://media.zenfs.com/en/football_italia_articles_132/a814b80e2f2044b0cab4eb88a3ce48ab.jpg_up.jpg",
+   "time": "Dec 27, 7:15 AM ET",
+   "publishedAt": "2026-12-27T12:15:50.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/4625e8bd3ebc43cf69e0940d3d755be7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "‘Gavi and Marc Bernal need to be patient’ – Midfield duo told to embrace the competition at Barcelona",
-   "summary": "“The first team means competition, having to fight for your place every match.”",
-   "url": "https://sports.yahoo.com/soccer/articles/gavi-marc-bernal-patient-midfield-114804420.html",
+   "headline": "5 teams that could trade up for the No. 1 pick in the 2027 NFL Draft",
+   "summary": "With the race for the No. 1 pick heating up, here are five teams that could make a move to the top of the 2027 NFL Draft.",
+   "url": "https://sports.yahoo.com/nfl/articles/5-teams-could-trade-no-121541434.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:48 AM ET",
-   "publishedAt": "2026-12-27T11:48:04.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/42ed04743e8c64d32100a8855ee34417.jpg",
+   "time": "Dec 27, 7:15 AM ET",
+   "publishedAt": "2026-12-27T12:15:41.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/30fa51dacdb64f3663e5de1b3a5349f3bf20ee250377758d96bd65a75a8d6b72/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdraft_wire_usa_today_sports_articles_126%2F29c6fe1e75ca4c6b11c1055f880dccc7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+   "summary": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
+   "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 7:11 AM ET",
+   "publishedAt": "2026-12-27T12:11:03.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2025/07/27/39cd82fe-9afa-4218-b587-802e92ced40e/borgata-promo-code-and-review.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Panthers vs. Steelers odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
+   "summary": "We'll go through the latest prediction markets available at Kalshi for Panthers vs. Steelers in Week 16",
+   "url": "https://www.cbssports.com/prediction/news/panthers-vs-steelers-odds-week-16-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 6:15 AM ET",
+   "publishedAt": "2026-12-27T11:15:07.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1270,7 +1281,8 @@
    "time": "Dec 27, 6:00 AM ET",
    "publishedAt": "2026-12-27T11:00:26.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/10/16/cb756705-a393-49b9-bc06-537851225cae/rhamondre-stevenson-new-england-patriots-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1281,18 +1293,6 @@
    "time": "Dec 27, 6:00 AM ET",
    "publishedAt": "2026-12-27T11:00:25.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/30/93ae9412-47f3-422d-8b6d-b39d7f5dc3d4/brock-purdy-49ers-usatsi2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
-   "summary": "Pete Prisco reveals all of his Week 16 picks, including the Patriots to top the Jets on the road",
-   "url": "https://www.cbssports.com/nfl/news/priscos-week-16-nfl-picks-odds-predictions/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 11:35 PM ET",
-   "publishedAt": "2026-12-27T04:35:16.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/17/1a7d8fbf-b759-4f78-af81-c73b0b42cd31/kirk-cousins-minnesota-vikings-2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1305,17 +1305,6 @@
    "publishedAt": "2026-12-27T04:33:57.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL playoff picture, standings: Commanders keep NFC East title hopes alive, Bears and Lions punch tickets",
-   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
-   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 11:11 PM ET",
-   "publishedAt": "2026-12-27T04:11:47.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/27/940053f5-b791-4e85-a461-a690f6aeae3b/getty-manders.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1354,15 +1343,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,046",
-   "change": "+1.64%",
+   "value": "$49,715",
+   "change": "+1.03%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,599",
-   "change": "+1.71%",
+   "value": "$1,591",
+   "change": "+1.21%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1364,17 @@
   }
  ],
  "ticker": [
-  "49ers vs. Chiefs odds, NFL Week 16 predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
+  "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
+  "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
+  "Patriots vs. Jets odds, picks, prediction, spread: NFL Week 16 betting preview, best bets for Sunday",
   "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
-  "Scores injured as pro-Netanyahu protesters clash with Israeli police",
   "Serbia votes in presidential election in the wake of deadly factory blasts",
   "Israel says it targeted Hezbollah's chief of staff in strike",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
-  "Warmer temperatures arrive Sunday followed by a cold front next week",
   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-  "Couple on first date rescued after becoming lost during Christmas hike",
-  "El Nino to persist well into 2027",
-  "Rail passengers urged not to travel as 'extremely busy' services expected",
-  "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley"
+  "Few isolated showers ahead of a cold front for Central Florida | Video 12/27",
+  "Russian attacks kill 10 in Ukraine as European nations report drone crashes and incursions",
+  "Blood test giant's data breach exposes 2.45 million patients",
+  "Two women killed by intercepted Houthi missile debris in Riyadh, officials say"
  ]
 }
