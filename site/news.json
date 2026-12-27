@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-27T08:25:16.708Z",
+ "updated": "2026-12-27T09:05:41.514Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Demonstrators clash with police at Tel Aviv protest",
+   "headline": "Man charged with murdering woman on Christmas Day",
+   "summary": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
+   "url": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 3:36 AM ET",
+   "publishedAt": "2026-12-27T08:36:39.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
    "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
    "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -14,24 +25,13 @@
   },
   {
    "cat": "breaking",
-   "headline": "Rare The Hobbit book found in Oxfam sells for £5,200",
+   "headline": "Rare The Hobbit book found in charity shop sells for £5,200",
    "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
    "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "time": "Dec 27, 2:25 AM ET",
    "publishedAt": "2026-12-27T07:25:52.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
-   "summary": "A first look at what is dominating Sunday's front page headlines.",
-   "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 2:13 AM ET",
-   "publishedAt": "2026-12-27T07:13:09.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -277,8 +277,7 @@
    "time": "Dec 27, 2:31 AM ET",
    "publishedAt": "2026-12-27T07:31:29.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -403,14 +402,71 @@
   },
   {
    "cat": "world",
-   "headline": "Polls open in Serbian presidential vote after deadly factory blasts overshadow campaign",
-   "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The presidential race has seen…",
+   "headline": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+   "summary": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:56 AM ET",
+   "publishedAt": "2026-12-27T08:56:23.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b30cef649-1798360822_785b13-1798361377.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Las Vegas continues sporting transformation with NBA expansion franchise",
+   "summary": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
+   "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:54 AM ET",
+   "publishedAt": "2026-12-27T08:54:58.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26356726826355-1798358098.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+   "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:36 AM ET",
+   "publishedAt": "2026-12-27T08:36:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798360562.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 3:33 AM ET",
+   "publishedAt": "2026-12-27T08:33:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
+   "summary": "UN migration agency says 5,000 people flee the town in a single day.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:23 AM ET",
+   "publishedAt": "2026-12-27T08:23:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+   "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible…",
    "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
    "source": "France 24",
    "time": "Dec 27, 2:54 AM ET",
    "publishedAt": "2026-12-27T07:54:49.000Z",
    "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -436,57 +492,13 @@
   },
   {
    "cat": "world",
-   "headline": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
-   "summary": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 2:17 AM ET",
-   "publishedAt": "2026-12-27T07:17:03.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2fb051e6cd-1798287441.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Trump has not lost his power to shape US politics",
-   "summary": "Even as a lame-duck president, he has the capacity to determine the future of the GOP.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/27/trump-has-not-lost-his-power-to-shape-us-politics?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 2:04 AM ET",
-   "publishedAt": "2026-12-27T07:04:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2da3a7b92f-1798153127_d96f6f-1798355072.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "One killed as two trains collide in northern Egypt",
-   "summary": "At least one person was killed and another injured after two trains collided in Egypt’s Dakahlia governorate on Saturday",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/one-killed-as-two-trains-collide-in-northern-egypt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 1:59 AM ET",
-   "publishedAt": "2026-12-27T06:59:13.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798354729.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Dr Hussam Abu Safia is the living, tortured symbol of Israeli medicide",
-   "summary": "As Dr Abu Safia faces abuse in detention, Israel continues to devastate Gaza's healthcare.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/27/dr-hussam-abu-safia-is-the-living-tortured-symbol-of-israeli-medicide?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 1:58 AM ET",
-   "publishedAt": "2026-12-27T06:58:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6a4aaec89d929-1783279304-1798302958.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Hezbollah's top military commander killed in Israeli air strike",
    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "time": "Dec 27, 1:48 AM ET",
    "publishedAt": "2026-12-27T06:48:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
@@ -503,17 +515,6 @@
   },
   {
    "cat": "world",
-   "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 9:07 PM ET",
-   "publishedAt": "2026-12-27T02:07:06.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
    "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
    "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
@@ -521,19 +522,29 @@
    "time": "Dec 26, 9:05 PM ET",
    "publishedAt": "2026-12-27T02:05:49.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Wave of US military aircrafts deploy near Cuba as fears of a strike grow",
-   "summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, just a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as…",
+   "headline": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
+   "summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as…",
    "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
    "source": "France 24",
    "time": "Dec 26, 5:57 PM ET",
    "publishedAt": "2026-12-26T22:57:41.000Z",
    "image": "https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The ever-longer race to build the ‘holy grail’ of batteries is heating up, and little-known QuantumScape is betting on itself",
+   "summary": "QuantumScape recently unveiled its Osprey platform for its first all-solid-state EV battery.",
+   "url": "https://fortune.com/2026/12/27/race-build-holy-grail-batteries-heating-up-quantumscape/",
+   "source": "Fortune",
+   "time": "Dec 27, 3:05 AM ET",
+   "publishedAt": "2026-12-27T08:05:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/pal-101-3.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -657,59 +668,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Canadians rushed to take out so much cash after cyberattack warnings that some ATMs and bank branches temporarily ran out",
-   "summary": "\"When there’s some concern or fear by everyday Canadians, and their central bank tells them that they should have cash on hand, people listen and they go out.\"",
-   "url": "https://fortune.com/2026/12/26/canada-cash-shortage-cyber-warnings-atm-bank-branches-illiquidity/",
-   "source": "Fortune",
-   "time": "Dec 26, 2:24 PM ET",
-   "publishedAt": "2026-12-26T19:24:40.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-536928500-e1798307650934.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "23 Comfy Pants For When “No Pants” Isn’t An Option",
-   "summary": "Now you won't want to run home and rip off your pants halfway through the day. 🙌View Entire Post ›",
-   "url": "https://www.buzzfeed.com/cierracowan/comfy-pants-when-no-pants-isnt-an-option-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:01 AM ET",
-   "publishedAt": "2026-12-27T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/27/18/thumb/fDrwnfAbg.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Only Big-Brain Problem Solvers Can Clear All 5 Traffic Jams In 40 Moves",
-   "summary": "Gridlock Shuffle #45 · Dec 27, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-27-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:00 AM ET",
-   "publishedAt": "2026-12-27T08:00:07.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/GciNEbhjl.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Shake Off The Holiday Food Coma With Today's Surprisingly Tough Jigsaw Sudoku",
-   "summary": "Jigsaw Sudoku #27 · Dec 27, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-27-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:00 AM ET",
-   "publishedAt": "2026-12-27T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/2zbHho7Hp.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "This Is The Ultimate Test For Your Verbal IQ: Can You Get Through All 8 Of These Word Puzzles Without A Single Hint?",
-   "summary": "Wordwich #69 · Dec 27, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/wordwich-december-27-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:00 AM ET",
-   "publishedAt": "2026-12-27T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/VQgvBxOxi.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "headline": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
+   "summary": "Get ChatPlayground AI Unlimited for life for $54.97 through Jan. 3 and compare responses from 20+ AI models in one place.",
+   "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
+   "source": "Mashable",
+   "time": "Dec 27, 4:00 AM ET",
+   "publishedAt": "2026-12-27T09:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03tPYNcR1wHbRA5OqBCRyVN/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -742,17 +709,6 @@
    "time": "Dec 26, 10:00 PM ET",
    "publishedAt": "2026-12-27T03:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/07BTyyDBP63Xwr8MvO5REfE/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Wordle today: Answer, hints for December 27, 2026",
-   "summary": "Here's the answer for \"Wordle\" #2017 on December 27 as well as a few hints, tips, and clues to help you solve it yourself.",
-   "url": "https://mashable.com/entertainment/wordle-today-answer-december-27-2026",
-   "source": "Mashable",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01tET98IsQGZ9JQFipL6PoV/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -798,6 +754,61 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back",
+   "summary": "A homeowner grew tired of salespeople ignoring a clearly displayed “No Soliciting” sign. So, they started leaving one-star business reviews whenever representatives crossed their property. The unusual approach has…",
+   "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:25 AM ET",
+   "publishedAt": "2026-12-26T13:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
+   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
+   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:00 AM ET",
+   "publishedAt": "2026-12-26T13:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes",
+   "summary": "The new Harry Potter series has divided viewers between longtime fans and newcomers. Some praise its expanded storytelling and book details, while others miss the original films’ atmosphere, music and familiar magic. A…",
+   "url": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:25 AM ET",
+   "publishedAt": "2026-12-26T12:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/harry-potter-hbo-show-reddit-fan-reactions_51420f.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
+   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
+   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:00 AM ET",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Mobile Suit Gundam RG Xarx-Zero’ Unveils New Cast in Second Trailer as Franchise Convention Plans English-Interpreted Livestreams",
+   "summary": "Voice actors Nakamura Yuichi, Sakura Ayane and Ishikawa Yui have joined the cast of “Mobile Suit Gundam RG Xarx-Zero,” an upcoming anime series in Japan’s long-running giant robot franchise, which has released its…",
+   "url": "https://variety.com/2026/tv/news/gundam-rg-xarx-zero-trailer-adds-cast-con-stages-stream-live-1236984719/",
+   "source": "Variety",
+   "time": "Dec 27, 3:49 AM ET",
+   "publishedAt": "2026-12-27T08:49:28.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Mobile-Suit-Gundam-RG-Xarx-Zero1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -921,15 +932,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "J.K. Rowling’s Family Gives HBO’s ‘Harry Potter’ Series a 10/10: “This Time, We Did It Right,” Calls Snape Actor Paapa Essiedu “Phenomenal”",
-   "summary": "The author also praised the young actors taking over the roles of Harry, Hermione and Ron.",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/j-k-rowling-rates-hbo-harry-potter-series-praises-snape-1236784044/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 26, 3:58 PM ET",
-   "publishedAt": "2026-12-26T20:58:49.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2025/05/JK-Rowling-Paapa-Essiedu.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "cat": "celebs",
+   "headline": "Celebs Escape for the Holidays! Alix Earle, Chloe Bailey and More Soak Up the Sun",
+   "summary": "We're working hard this holiday season, but these stars are hardly working ... come take a peek at their festive escapes! Check out the scenic snaps -- Alix Earle was livin' her best life in Turks & Caicos, actress…",
+   "url": "https://www.tmz.com/2026/12/27/alix-earle-chloe-bailey-cute-vacation-pictures/",
+   "source": "TMZ",
+   "time": "Dec 27, 3:45 AM ET",
+   "publishedAt": "2026-12-27T08:45:50.000Z",
+   "image": "https://imagez.tmz.com/image/05/16by9/2026/12/21/05f10213ab6544ceabcf1197af44133d_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1051,17 +1062,6 @@
    "publishedAt": "2026-12-26T22:55:05.000Z",
    "image": "https://imagez.tmz.com/image/e7/16by9/2026/12/26/e72dbe09c96e4c36871cc4398c9afa46_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "TV and Film Mistakes Spotted on Social Media",
-   "summary": "While TV shows and movies have teams dedicated to making sure nothing goes wrong on the production side, things slip through the cracks from time to time. That’s where fans come in. Over the years, viewers have pointed…",
-   "url": "https://www.usmagazine.com/entertainment/pictures/tv-film-mistakes-captured-on-social-media/",
-   "source": "Us Weekly",
-   "time": "Dec 26, 5:55 PM ET",
-   "publishedAt": "2026-12-26T22:55:03.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/01/EIP_410_Unit_01563R.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1197,57 +1197,57 @@
   },
   {
    "cat": "sports",
-   "headline": "The Daily Hilario: Sunday",
-   "summary": "Your daily dose of off-topic shenanigans",
-   "url": "https://sports.yahoo.com/soccer/articles/daily-hilario-sunday-081920399.html",
+   "headline": "“Ought to Be Criminally Punished”: NFL World Reacts After Video Shows Bears Fan Knocking Packers Supporter Unconscious After Christmas Day Win",
+   "summary": "The Green Bay Packers and Chicago Bears have one of the most contentious rivalries in the NFL, with things often getting heated, not just between players but also between fans. This was evident during the Christmas Day…",
+   "url": "https://sports.yahoo.com/nfl/articles/ought-criminally-punished-nfl-world-085557808.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:19 AM ET",
-   "publishedAt": "2026-12-27T08:19:20.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/04f9fd33c93a04c1960f1d55b4843c8d.jpg",
+   "time": "Dec 27, 3:55 AM ET",
+   "publishedAt": "2026-12-27T08:55:57.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/2f05d8c2bdc8a0cf3a94568ce8a55171.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Ego should not come in': Kapil Dev drops blunt reality check on Gautam Gambhir & demands BCCI to offer 5-year cooling break before ex-players coach India",
-   "summary": "Kapil Dev backed Gautam Gambhir's service to India but urged him to keep personal ego out, suggesting a 5–7 year gap before retired players take coaching jobs.",
-   "url": "https://sports.yahoo.com/cricket/articles/ego-not-come-kapil-dev-081715835.html",
+   "headline": "Chiakha ready for move amid links to Celtic - gossip",
+   "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
+   "url": "https://sports.yahoo.com/soccer/articles/chiakha-ready-move-amid-links-084012420.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:17 AM ET",
-   "publishedAt": "2026-12-27T08:17:15.000Z",
-   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/a653f2c321345feb59b2d2b4fb8d46b2",
+   "time": "Dec 27, 3:53 AM ET",
+   "publishedAt": "2026-12-27T08:53:29.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/f441e2f9b250e4304a3449d9e869419c.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Tilak Varma eyes 2027 ODI World Cup spot, sends clear message to selectors",
-   "summary": "Tilak Varma is nine runs short of 2,000 T20I runs and is aiming for an ODI place. He hopes to strengthen his case in India’s Zimbabwe series, after averaging 22.67 in five ODIs. The batter says he can adapt to any…",
-   "url": "https://sports.yahoo.com/cricket/articles/tilak-varma-eyes-2027-odi-081700027.html",
+   "headline": "Miami vs Utah Fiesta Bowl Prediction: College Football Playoff",
+   "summary": "Miami and Utah kick off the College Football Playoff Quarterfinals with two fantastic quarterbacks and huge expectations. Here's the CFN prediction and preview.",
+   "url": "https://sports.yahoo.com/college-football/articles/miami-vs-utah-fiesta-bowl-084923029.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:17 AM ET",
-   "publishedAt": "2026-12-27T08:17:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/ebce805e41b2366d1bd46d4b8c4ddfc7.jpg",
+   "time": "Dec 27, 3:49 AM ET",
+   "publishedAt": "2026-12-27T08:49:23.000Z",
+   "image": "https://media.zenfs.com/en/college_football_news_725/fa927f2493d70572e1464fda67583df9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Watch Commanders’ Dan Quinn give his epic victory speech after beating Vikings",
-   "summary": "Dan Quinn had the locker room hyped up after the Washington Commanders pulled off a stunning 17-10 win over the Minnesota Vikings on Saturday night. Quinn has been the Commanders’ head coach since 2024, going through…",
-   "url": "https://sports.yahoo.com/nfl/articles/watch-commanders-dan-quinn-epic-081315802.html",
+   "headline": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
+   "summary": "Manchester City coach Enzo Maresca admits Gianluigi Donnarumma might need ‘rest’ after making another mistake in a 2-1 win against Newcastle.Italy captain Donnarumma is under fire after committing...",
+   "url": "https://sports.yahoo.com/soccer/articles/maresca-admits-donnarumma-might-rest-084900747.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:13 AM ET",
-   "publishedAt": "2026-12-27T08:13:15.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/f60557d3d90d869cc5f737c42dd3cfe1.jpg_up.jpg",
+   "time": "Dec 27, 3:49 AM ET",
+   "publishedAt": "2026-12-27T08:49:00.000Z",
+   "image": "https://media.zenfs.com/en/football_italia_articles_132/dee66e0d3f4c9993a9dbd78487df3546.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "World Cup glory, captaincy shocks and retirement drama: Indian cricket’s roller-coaster ride in 2026",
-   "summary": "India celebrated T20 World Cup success in 2026, while leadership shifts and selection disputes dominated headlines. Rohit Sharma and Virat Kohli focused on the 2027 ODI World Cup. Ajit Agarkar departed as chief…",
-   "url": "https://sports.yahoo.com/cricket/articles/world-cup-glory-captaincy-shocks-081300410.html",
+   "headline": "Enzo Maresca admits Gianluigi Donnarumma could be dropped after Newcastle United blunder",
+   "summary": "Manchester City head coach Enzo Maresca has said goalkeeper Gianluigi Donnarumma may need a rest after his latest error in the 2-1 Boxing Day win at Newcastle United.The Italy international’s rushed...",
+   "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-admits-gianluigi-donnarumma-084800761.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:13 AM ET",
-   "publishedAt": "2026-12-27T08:13:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/f0517e96aa71ff6cc19b63c391f00d1c.jpg",
+   "time": "Dec 27, 3:48 AM ET",
+   "publishedAt": "2026-12-27T08:48:00.000Z",
+   "image": "https://media.zenfs.com/en/sportsview_articles_932/255835e12e344791d2d14c35a35ff1b3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,638",
-   "change": "+1.06%",
+   "value": "$49,710",
+   "change": "+1.23%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,594",
-   "change": "+1.74%",
+   "value": "$1,596",
+   "change": "+1.84%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Serbia votes in presidential election in the wake of deadly factory blasts",
+  "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+  "Polls open in Serbian presidential vote in wake of deadly factory blast",
   "Hezbollah's top military commander killed in Israeli air strike",
   "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
-  "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
   "Warmer temperatures arrive Sunday followed by a cold front next week",
   "U.S. warship spotted near Cuba as Trump weighs military action",
   "Orlando Health says cyberattack contained",
-  "Demonstrators clash with police at Tel Aviv protest",
-  "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-  "Rare The Hobbit book found in Oxfam sells for £5,200",
-  "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence"
+  "Las Vegas continues sporting transformation with NBA expansion franchise",
+  "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+  "Man charged with murdering woman on Christmas Day",
+  "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border"
  ]
 }
