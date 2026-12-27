@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:25:50.156Z",
+ "updated": "2026-12-27T06:03:33.534Z",
  "items": [
   {
    "cat": "breaking",
@@ -254,7 +254,8 @@
    "time": "Dec 26, 5:51 PM ET",
    "publishedAt": "2026-12-26T22:51:29.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/eb0c7fd4-5b2e-4699-9af2-da67d1ef1578/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -425,6 +426,17 @@
   },
   {
    "cat": "world",
+   "headline": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+   "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 12:06 AM ET",
+   "publishedAt": "2026-12-27T05:06:12.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798347934.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Israel releases footage of deadly airstrike in southern Syria",
    "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
@@ -454,17 +466,6 @@
    "time": "Dec 26, 10:44 PM ET",
    "publishedAt": "2026-12-27T03:44:05.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-   "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 10:21 PM ET",
-   "publishedAt": "2026-12-27T03:21:40.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -668,13 +669,35 @@
   },
   {
    "cat": "viral",
+   "headline": "These Korean Sheet Masks Make Me Look Like I Actually Get 8 Hours Of Sleep",
+   "summary": "I'm getting a steady stream of compliments from coworkers and friends.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/clairegallam/these-korean-sheet-masks-make-me-look-like-i-actually-get-8",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 1:01 AM ET",
+   "publishedAt": "2026-12-27T06:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/17/thumb/w7TgiF2ZR.png?crop=800:533;0,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "37 Things For People Who Only *Thought* They Had Everything",
+   "summary": "Just a handful of products you didn't know were missing from your life.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/things-people-only-thought-had-everything-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 12:31 AM ET",
+   "publishedAt": "2026-12-27T05:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/15/20/thumb/COeGL-_OI.png?crop=1080:720;0,214&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "If You’re In Your “Cheap Genius” Era, You’ll Love These 41 Affordable Swaps For Expensive Products",
    "summary": "You're going to pat yourself on the back soooo many times when you switch over to this $10 swap for the Laneige sleeping mask and this reviewer-beloved $12 satin beanie.View Entire Post ›",
    "url": "https://www.buzzfeed.com/emmalord9/cheap-genius-product-swaps",
    "source": "BuzzFeed",
    "time": "Dec 27, 12:01 AM ET",
    "publishedAt": "2026-12-27T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/02/thumb/69XcDeuSn.jpg?crop=1245%3A830%3B2%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/02/thumb/b7ofUKYTe.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -685,29 +708,7 @@
    "source": "BuzzFeed",
    "time": "Dec 26, 11:31 PM ET",
    "publishedAt": "2026-12-27T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/02/thumb/-7qzeDLw5.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "27 Bras That Won’t Have You Cursing The Person Who Invented Them",
-   "summary": "High-impact sports bras, comfy bralettes — these picks are here to lift you up in more ways than one.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/annefelicitas/bras-wont-have-you-cursing-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 11:31 PM ET",
-   "publishedAt": "2026-12-27T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/23/21/thumb/0oLnih_ki.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Answer Some Questions, And We'll Determine Which Hogwarts Ghost You're 100% Most Like",
-   "summary": "Are you playing tricks on the students or moping around in a bathroom?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/famousgamer4912/which-hogwarts-ghost-are-you",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 11:21 PM ET",
-   "publishedAt": "2026-12-27T04:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/08/thumb/E05J-GEBi.jpg?crop=1245%3A830%3B2%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/xLvoAIvDW.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -999,6 +1000,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "'Abbott Elementary' Star Janelle James Reveals the 'Isolating' Part of Fame",
+   "summary": "Abbott Elementary star Janelle James is opening up about the isolating aspect of fame. “I never had any inclination that this would be great,” James, 47, exclusively told Us. “I never had any inclination that this…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/abbott-elementarys-janelle-james-reveals-isolation-of-fame/",
+   "source": "Us Weekly",
+   "time": "Dec 26, 6:17 PM ET",
+   "publishedAt": "2026-12-26T23:17:45.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2306141518janellejamesexclusive.jpg?crop=0px%2C141px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Score an Extra 20% Off Sephora’s Sale Section, From Perfumes to Serums",
    "summary": "Whether you missed the Sephora Savings Event back in November or Santa didn't bring you everything on your list, you just got a second chance at scoring deals at Sephora. Now through January 3,...",
    "url": "https://www.eonline.com/news/1439102/sephora-sale-on-sale-deals-skincare-makeup-hair-more?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1021,6 +1033,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "TV and Film Mistakes Spotted on Social Media",
+   "summary": "While TV shows and movies have teams dedicated to making sure nothing goes wrong on the production side, things slip through the cracks from time to time. That’s where fans come in. Over the years, viewers have pointed…",
+   "url": "https://www.usmagazine.com/entertainment/pictures/tv-film-mistakes-captured-on-social-media/",
+   "source": "Us Weekly",
+   "time": "Dec 26, 5:55 PM ET",
+   "publishedAt": "2026-12-26T22:55:03.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/01/EIP_410_Unit_01563R.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Why Alabama Barker Doesn't Plan to Share Christmas Haul After Controversy",
+   "summary": "Travis Barker’s daughter, Alabama Barker, is wary about revealing her sure-to-be luxurious Christmas gifts after enduring previous controversy. “Honestly, I would honestly honestly honestly love to give a Christmas…",
+   "url": "https://www.usmagazine.com/stylish/news/why-alabama-barker-wont-share-2026-christmas-gift-haul/",
+   "source": "Us Weekly",
+   "time": "Dec 26, 5:49 PM ET",
+   "publishedAt": "2026-12-26T22:49:19.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Alabama-Barker-GettyImages-2306154698.jpg?crop=0px%2C139px%2C1334px%2C754px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Jacob Elordi, Lewis Hamilton Join Major Kardashian-Jenner Tradition",
    "summary": "The only nice list better than Santa’s is Kris Jenner’s—and Lewis Hamilton and Jacob Elordi have officially made the cut. Kim Kardashian and Kendall Jenner’s boyfriends just joined in on the...",
    "url": "https://www.eonline.com/news/1439108/jacob-elordi-lewis-hamilton-join-kardashian-gingerbread-house-tradition?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1029,39 +1063,6 @@
    "publishedAt": "2026-12-26T22:39:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/52e888bd-a111-4028-b5f2-181cebe847ad_1798323671.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lily Collins Reacts to ‘Emily in Paris’ Fans Pointing Out an Editing Mistake",
-   "summary": "Emily in Paris star Lily Collins just addressed the major editing mistake fans spotted in the show’s final season. “Watching the new season of Emily in Paris and noticed the use of a dummy in this scene,” a TikTok user…",
-   "url": "https://www.usmagazine.com/entertainment/news/lily-collins-addresses-emily-in-paris-season-6-editing-mistake/",
-   "source": "Us Weekly",
-   "time": "Dec 26, 5:35 PM ET",
-   "publishedAt": "2026-12-26T22:35:40.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/EIP_Unit_02454RC.jpg?crop=657px%2C612px%2C2788px%2C1578px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
-   "summary": "Jessica Simpson and her estranged husband, Eric Johnson, reunited for Christmas ... putting their split aside for their kids. Taking to his Instagram, Jessica's dad Joe Simpson shared photos of Jessica, Eric, their 3…",
-   "url": "https://www.tmz.com/2026/12/26/jessica-simpson-eric-johnson-reunite-family-christmas/",
-   "source": "TMZ",
-   "time": "Dec 26, 5:10 PM ET",
-   "publishedAt": "2026-12-26T22:10:34.000Z",
-   "image": "https://imagez.tmz.com/image/00/16by9/2026/12/26/0063cc9ab8394fea97cce88e94108cef_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Inside Emma Watson's Life Out of the Spotlight After Acting Hiatus",
-   "summary": "Emma Watson has spent the better part of a decade stepping back from the camera — and she is making that distance count. The former Harry Potter star has earned a graduate degree, developed plans for a new institute…",
-   "url": "https://www.usmagazine.com/celebrity-news/news/emma-watsons-life-out-of-the-spotlight-amid-acting-break/",
-   "source": "Us Weekly",
-   "time": "Dec 26, 5:01 PM ET",
-   "publishedAt": "2026-12-26T22:01:51.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emma-Watson-GettyImages-2266267400.jpg?crop=0px%2C109px%2C1334px%2C754px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1197,57 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Amad verdict! Poch coy on winger's Man Utd future as January window looms",
-   "summary": "Mauricio Pochettino has addressed speculation surrounding Amad's future ahead of the January transfer window. The Manchester United head coach also explained why he refuses to make public promises over potential new…",
-   "url": "https://sports.yahoo.com/soccer/articles/amad-verdict-poch-coy-wingers-051644139.html",
+   "headline": "Cowboys’ Rookie receiver dealt unfortunate season-ending injury update",
+   "summary": "The Dallas Cowboys are set to welcome the Jacksonville Jaguars for Sunday Night Football as Brian Schottenheimer’s team looks to snap its losing streak. While Jacksonville received a positive update with quarterback…",
+   "url": "https://sports.yahoo.com/nfl/articles/cowboys-rookie-receiver-dealt-unfortunate-055122672.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:16 AM ET",
-   "publishedAt": "2026-12-27T05:16:44.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/4a9a316f86e748840a3fa4bedba894ec.jpg",
+   "time": "Dec 27, 12:51 AM ET",
+   "publishedAt": "2026-12-27T05:51:22.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/aba1dc5c259ec7dbf06a1990c00fe66f.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Kirk Cousins interception streak: Vikings QB’s latest turnover costs Minnesota game vs. Commanders",
-   "summary": "Cousins brought his unenviable turnover streak to new heights with his late-game giveaway vs. Washington.",
-   "url": "https://sports.yahoo.com/nfl/articles/kirk-cousins-interception-streak-vikings-051436876.html",
+   "headline": "Silly goals! - Maresca ready to rest blunder-prone Donnarumma as Doku defends Man City keeper",
+   "summary": "Enzo Maresca has admitted he may rest goalkeeper Gianluigi Donnarumma after another costly blunder in Manchester City's 2-1 win at Newcastle United. Match-winner Jeremy Doku also spoke out after City rallied around the…",
+   "url": "https://sports.yahoo.com/soccer/articles/silly-goals-maresca-ready-rest-054951904.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:14 AM ET",
-   "publishedAt": "2026-12-27T05:14:36.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/76abaca57442256b461713bb9d1de1bc",
+   "time": "Dec 27, 12:49 AM ET",
+   "publishedAt": "2026-12-27T05:49:51.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/34b472be2c6ec17a2a51ecd4afac3ae9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Vikings loss to the Commanders in Week 16 costs them the NFC North",
-   "summary": "The Vikings officially cannot win the NFC North any longer in 2026.",
-   "url": "https://sports.yahoo.com/nfl/articles/vikings-loss-commanders-week-16-051100330.html",
+   "headline": "Anton Forsberg makes 31 saves as Kings start crucial stretch by beating Mammoth 4-0",
+   "summary": "LOS ANGELES (AP) — Kevin Fiala and Adrian Kempe each scored twice, Anton Forsberg made 31 saves and the Los Angeles Kings beat the Utah Mammoth 4-0 on Saturday night.Forsberg had his first shutout of the season for the…",
+   "url": "https://sports.yahoo.com/nhl/articles/anton-forsberg-makes-31-saves-054941200.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:11 AM ET",
-   "publishedAt": "2026-12-27T05:11:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f1d334d0dee55ffcb806e04da1e2da79724caeaa90e38254f0c53969a076407c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fminnesota_vikings_wire_usa_today_sports_articles_625%2F7c18961f6cf811528de19f4a4a60e124.jpg",
+   "time": "Dec 27, 12:49 AM ET",
+   "publishedAt": "2026-12-27T05:49:41.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/c50960eb9519c10d692b05a2551e4ae4fd458480ae135ddef7e0e598ef9f837d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F790be570e83ff682c17711513c3757c3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL Week 16 coverage map: Full TV schedule for CBS, Fox regional broadcasts",
-   "summary": "Here is a full TV schedule for CBS and Fox's regional broadcasts for Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-week-16-coverage-map-051001795.html",
+   "headline": "Cooper Flagg joins Luka Doncic as only Mavericks players with 40-15 double-double",
+   "summary": "Cooper Flagg joined Luka Doncic in franchise history after lighting up the nets in the Dallas Mavericks’ 117-109 win over the Phoenix Suns on Saturday night. Flagg is going through the second season of his NBA career…",
+   "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-joins-luka-doncic-054719460.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:10 AM ET",
-   "publishedAt": "2026-12-27T05:10:01.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/1bb5f03d1003f581a7e45db77efc6630",
+   "time": "Dec 27, 12:47 AM ET",
+   "publishedAt": "2026-12-27T05:47:19.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/93c40aa1924692da894fc59afe6cbd73.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Antonio Williams scores game-winning TD in Week 16 upset of Minnesota",
-   "summary": "Antonio Williams became the third receiver to hit the century mark against Minnesota in 2026, posting 103 yards a score in Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/antonio-williams-scores-game-winning-050814243.html",
+   "headline": "Michael Hage named Player of the Game vs. Frölunda HC at 2027 Spengler Cup",
+   "summary": "Despite the United States Collegiate Select Team losing to Frölunda HC, Michigan's Michael Hage was named the Player of the Game at the 2026 Spengler Cup.",
+   "url": "https://sports.yahoo.com/college-sports/articles/michael-hage-named-player-game-054658202.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:08 AM ET",
-   "publishedAt": "2026-12-27T05:08:14.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/10796d0064216480e69748aca2e34b6a3466545838bee0f6d721fdbba5883e32/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F02e3c460559e7ac78e00d355dd3a5862.jpg",
+   "time": "Dec 27, 12:46 AM ET",
+   "publishedAt": "2026-12-27T05:46:58.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b1e44c2f6632d9fb668583858a70b4b57eab96c114f66f0b87381b1859bd5d65/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwolverines_wire_usa_today_articles_790%2Fcfee0987e3e4faae44b4f60829e65e91.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1326,8 +1327,7 @@
    "time": "Dec 26, 8:12 PM ET",
    "publishedAt": "2026-12-27T01:12:55.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/draft-tracker-16x9-.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,175",
-   "change": "+0.43%",
+   "value": "$49,232",
+   "change": "+0.48%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,577",
-   "change": "+1.12%",
+   "value": "$1,578",
+   "change": "+1.13%",
    "dir": "up",
    "note": "24h"
   },
@@ -1377,15 +1377,15 @@
  "ticker": [
   "Israel says it targeted Hezbollah's chief of staff in strike",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
-  "2027 NFL Draft Tracker: Indiana WR Nick Marsh Officially Declares",
   "Warmer temperatures arrive Sunday followed by a cold front next week",
   "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
   "U.S. warship spotted near Cuba as Trump weighs military action",
+  "Pedestrian struck by two vehicles in fatal DeBary crash",
   "Orlando Health says cyberattack contained",
   "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
   "People killed in crush at Cameroon stadium before Tiakola concert",
   "England faces more water restrictions this summer unless heavy rain falls",
-  "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
-  "Restriction on international athletes sends shock waves through college sports"
+  "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+  "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive"
  ]
 }
