@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-27T09:43:55.446Z",
+ "updated": "2026-12-27T10:15:53.607Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+   "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
+   "source": "NPR",
+   "time": "Dec 27, 5:01 AM ET",
+   "publishedAt": "2026-12-27T10:01:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "American Culture Quiz: Test yourself on country confessions and breakfast backlash",
+   "summary": "The American Culture Quiz is a weekly test of our national traits, trends, history and people. This time, test your knowledge of country confessions, breakfast backlash and more.",
+   "url": "https://www.foxnews.com/lifestyle/american-culture-quiz-test-yourself-country-confessions-breakfast-backlash",
+   "source": "Fox News",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:21.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/quiz-collage-dec27.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Rare The Hobbit book found in charity shop sells for £5,200",
+   "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
+   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 4:59 AM ET",
+   "publishedAt": "2026-12-27T09:59:54.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/37ba/live/d3349190-01db-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Man charged with murdering woman on Christmas Day",
@@ -21,17 +54,6 @@
    "time": "Dec 27, 2:58 AM ET",
    "publishedAt": "2026-12-27T07:58:57.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Deluxe albums are keeping us hooked - for better or worse",
-   "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
-   "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 2:36 AM ET",
-   "publishedAt": "2026-12-27T07:36:04.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -91,17 +113,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-   "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
-   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
-   "source": "Fox News",
-   "time": "Dec 26, 9:42 PM ET",
-   "publishedAt": "2026-12-27T02:42:33.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
    "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
    "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
@@ -123,16 +134,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and…",
-   "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
-   "source": "NBC News",
-   "time": "Dec 26, 6:41 PM ET",
-   "publishedAt": "2026-12-26T23:41:02.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
-   "top": true
+   "cat": "orlando",
+   "headline": "'Innocent mistake': Pilot causes hourslong delay after boarding wrong plane on Christmas Day",
+   "summary": "Several passengers were delayed for hours on Christmas Day after officials said a pilot accidentally boarded the wrong plane.",
+   "url": "https://www.wesh.com/article/pilot-boards-wrong-plane-delta-delay/74797734",
+   "source": "WESH 2",
+   "time": "Dec 27, 5:04 AM ET",
+   "publishedAt": "2026-12-27T10:04:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/wcvb/23805968-23805968.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "This is Florida’s most rat-infested city, new report indicates",
+   "summary": "Pest-control company Orkin has released its latest ranking of the “rattiest” cities in America — and a few metros in Florida managed to make the list.",
+   "url": "https://www.clickorlando.com/news/florida/2026/12/27/this-is-floridas-most-rat-infested-city-new-report-indicates/",
+   "source": "WKMG News 6",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/29888654-c104-4dbc-853b-a638a59e235c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "summary": "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday.",
+   "url": "https://www.wesh.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
+   "source": "WESH 2",
+   "time": "Dec 27, 4:44 AM ET",
+   "publishedAt": "2026-12-27T09:44:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/3f190003-83a0-42cd-a373-0d51ac083ae3.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -155,28 +187,6 @@
    "publishedAt": "2026-12-27T04:23:46.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/ucf-cactus-win.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "3 months in, Old Town Kissimmee’s new owners share plans for the future",
-   "summary": "Three months after taking ownership of Old Town Kissimmee, Todd Rambilas and his wife are outlining plans to renovate the longtime Central Florida attraction, fill vacant spaces, and expand its lineup of community…",
-   "url": "https://www.wesh.com/article/3-months-in-old-town-kissimmees-new-owners-share-plans-for-the-future/74797029",
-   "source": "WESH 2",
-   "time": "Dec 26, 11:15 PM ET",
-   "publishedAt": "2026-12-27T04:15:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/2655e390-7abc-453f-aae6-9f91e9bf6948/e222b12f-6d29-4629-964a-87313eee75c9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "UCF secures Cactus Bowl win, first winning season since 2022",
-   "summary": "UCF got its first winning season in the Big 12 on Saturday as the Knights faced Minnesota at the Cactus Bowl in Arizona, taking the game 24-3.",
-   "url": "https://www.wesh.com/article/ucf-minnesota-cactus-bowl-winning-season/74796987",
-   "source": "WESH 2",
-   "time": "Dec 26, 10:52 PM ET",
-   "publishedAt": "2026-12-27T03:52:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/2745f7c7-eb36-4368-b9b8-639cef35e804.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -220,8 +230,7 @@
    "time": "Dec 26, 7:27 PM ET",
    "publishedAt": "2026-12-27T00:27:21.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-27-2026%2Ft_8e3ded8e1f224d95a887601e0cdb2c5a_name_file_1920x1080_5400_v4_.jpg?auth=58fe0c186c81a2a957517ce45f2f96e293eb22b9112aecaafca6b5c0ad0f1b4e&smart=true&width=1920&height=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -257,16 +266,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Orlando Health says cyberattack contained",
-   "summary": "Orlando Health says it is actively defending some of its systems against Artex, an AI-enabled hacking tool, after taking certain systems offline to protect patients and employees.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
-   "source": "WKMG News 6",
-   "time": "Dec 26, 4:54 PM ET",
-   "publishedAt": "2026-12-26T21:54:13.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/04ef5fe1-51d2-4c71-aeef-859f1606ca92/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
+   "cat": "politics",
+   "headline": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
+   "summary": "Uber driver Emily Williams fears Waymo's robotaxi expansion could cost rideshare and taxi drivers their livelihoods as autonomous vehicles spread.",
+   "url": "https://www.foxnews.com/politics/existential-threat-huge-bonus-high-stakes-battle-intensifies-controls-future-transit",
+   "source": "Fox News",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:52.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ride-share-waymo.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "The president is now in charge of picking the head of the Copyright Office",
+   "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
+   "source": "NPR",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4245x2830+0+0/resize/4245x2830!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fdb%2Fef%2F04abe640484e9e5e2af1eeb2a7ee%2Fap24318749787861.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -277,7 +296,8 @@
    "time": "Dec 27, 2:31 AM ET",
    "publishedAt": "2026-12-27T07:31:29.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7638x5092+0+0/resize/7638x5092!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F50%2F4a%2F97f7ac994bd5bb3b320b3d03fe0f%2Fap26358647747288.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -288,7 +308,8 @@
    "time": "Dec 26, 11:50 PM ET",
    "publishedAt": "2026-12-27T04:50:12.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -321,7 +342,8 @@
    "time": "Dec 26, 10:04 PM ET",
    "publishedAt": "2026-12-27T03:04:37.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -379,38 +401,72 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Texas state Rep. wins reelection by 5 votes after recount",
-   "summary": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to further contest the…",
-   "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
-   "source": "The Hill",
-   "time": "Dec 26, 6:14 PM ET",
-   "publishedAt": "2026-12-26T23:14:56.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26307617677385-e1793819523891.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Cornyn launches a Substack as he prepares to exit Senate",
-   "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we…",
-   "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
-   "source": "The Hill",
-   "time": "Dec 26, 5:00 PM ET",
-   "publishedAt": "2026-12-26T22:00:15.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273658561397-e1797965987388.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+   "cat": "world",
+   "headline": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+   "summary": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The…",
+   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+   "source": "France 24",
+   "time": "Dec 27, 5:08 AM ET",
+   "publishedAt": "2026-12-27T10:08:35.000Z",
+   "image": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
-   "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
-   "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount…",
-   "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+   "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
+   "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+   "source": "NPR",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Prague: Swimmers brave chilly Czech river for a traditional race",
+   "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took…",
+   "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
    "source": "France 24",
-   "time": "Dec 27, 4:31 AM ET",
-   "publishedAt": "2026-12-27T09:31:58.000Z",
-   "image": "https://s.france24.com/media/display/732be554-01d7-11f2-bf28-b345180e84f4/w:1024/p:16x9/EN-20261227-100150-100308-CS.jpg",
+   "time": "Dec 27, 4:55 AM ET",
+   "publishedAt": "2026-12-27T09:55:05.000Z",
+   "image": "https://s.france24.com/media/display/0991b418-01da-11f2-8095-dda51d11c6f2/w:1024/p:16x9/EN-20261227-101237-101353-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel: Gadi Eisenkot holds emergency meeting",
+   "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime…",
+   "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+   "source": "France 24",
+   "time": "Dec 27, 4:52 AM ET",
+   "publishedAt": "2026-12-27T09:52:58.000Z",
+   "image": "https://s.france24.com/media/display/312f6912-01d9-11f2-b7cd-93f4f5b28d02/w:1024/p:16x9/EN-20261227-100641-101024-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Pro-Netanyahu supporters clash with police, set fires",
+   "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime…",
+   "url": "https://www.france24.com/en/pro-netanyahu-supporters-clash-with-police-set-fires",
+   "source": "France 24",
+   "time": "Dec 27, 4:51 AM ET",
+   "publishedAt": "2026-12-27T09:51:51.000Z",
+   "image": "https://s.france24.com/media/display/ec602920-01d8-11f2-827e-b345180e84f4/w:1024/p:16x9/EN-20261227-100433-100629-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
+   "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 4:41 AM ET",
+   "publishedAt": "2026-12-27T09:41:08.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -470,17 +526,6 @@
   },
   {
    "cat": "world",
-   "headline": "Las Vegas continues sporting transformation with NBA expansion franchise",
-   "summary": "NBA heading to Las Vegas in first league expansion for more than 20 years, as city set to complete Major League lineup.",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 3:54 AM ET",
-   "publishedAt": "2026-12-27T08:54:58.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26356726826355-1798358098.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -491,49 +536,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Polls open for Serbian presidential vote in wake of deadly factory blast",
-   "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible…",
-   "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
-   "source": "France 24",
-   "time": "Dec 27, 2:54 AM ET",
-   "publishedAt": "2026-12-27T07:54:49.000Z",
-   "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-   "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-   "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 2:26 AM ET",
-   "publishedAt": "2026-12-27T07:26:19.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning are",
-   "summary": "Lebanese authorities reported a series of Israeli strikes in the east of the country on Sunday, outside the area named in an Israeli military evacuation warning issued before an attack on a building in the town of Nabi…",
-   "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
-   "source": "France 24",
-   "time": "Dec 27, 1:03 AM ET",
-   "publishedAt": "2026-12-27T06:03:18.000Z",
-   "image": "https://s.france24.com/media/display/febab658-01d8-11f2-843b-b345180e84f4/w:1024/p:16x9/AP26361291750822.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "summary": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-   "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-   "source": "CBS News",
-   "time": "Dec 26, 9:05 PM ET",
-   "publishedAt": "2026-12-27T02:05:49.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "‘What makes companies money tends to stick’: Top economist Nick Bloom says hybrid work survived the return-to-office wave because it pays",
+   "summary": "From Lego’s unassigned desks to ‘core weeks’ at the maker of Uncrustables, companies are still working out what the office is for.",
+   "url": "https://fortune.com/2026/12/27/top-economist-nick-bloom-future-of-work-return-to-office-mandates-hybrid-remote-work/",
+   "source": "Fortune",
+   "time": "Dec 27, 4:30 AM ET",
+   "publishedAt": "2026-12-27T09:30:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2245818941-e1798147635391.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -643,7 +654,8 @@
    "time": "Dec 26, 4:04 PM ET",
    "publishedAt": "2026-12-26T21:04:40.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304303&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -657,102 +669,47 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 26, 2:30 PM ET",
-   "publishedAt": "2026-12-26T19:30:00.000Z",
-   "image": "https://images.mktw.net/im-85577589",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "The Little Treat Fairy Told Me You Deserve One Of These 37 Cheap And Fun Products",
-   "summary": "She was oddly specific about the toasty caramel bath soak and the reverse coloring book, for what it's worth.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/little-treat-fairy-products-deserve-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 4:31 AM ET",
-   "publishedAt": "2026-12-27T09:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/20/thumb/9PR2J_tAp.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You’re Always The Last To Find Out About Trendy New Products, These Are 36 Worth Knowing About",
-   "summary": "You're going to jump on the bandwagon sooooo fast when you see this adorable set of Summer Friday minis and this chic mockneck sweater.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/trendy-new-products-know-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 4:01 AM ET",
-   "publishedAt": "2026-12-27T09:01:05.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/01/thumb/Wz5ozgQko.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
-   "summary": "Get ChatPlayground AI Unlimited for life for $54.97 through Jan. 3 and compare responses from 20+ AI models in one place.",
-   "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
+   "headline": "Can Kindle Mode turn your Amazon Alexa Tablet into an e-reader? We tried it.",
+   "summary": "The new Amazon Alexa Tablets come with Kindle Mode for an improved reading experience on your tablet. Here's what you need to know about Kindle Mode and how it works.",
+   "url": "https://mashable.com/tech/kindle-mode-alexa-tablet",
    "source": "Mashable",
-   "time": "Dec 27, 4:00 AM ET",
-   "publishedAt": "2026-12-27T09:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/03tPYNcR1wHbRA5OqBCRyVN/hero-image.jpg",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:20.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/066FLJWyVWp1DZVFDn9rgoy/hero-image.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "A Pop-Tart Heating Pad For Period Cramps, A Lounging Cat Night-Light, And 32 Other Offbeat Products You Shouldn’t Miss",
-   "summary": "Life is wayyyyy too short to afford to be boring.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/other-offbeat-products-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:31 AM ET",
-   "publishedAt": "2026-12-27T08:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/19/thumb/PnUrwWKoE.png?crop=994:663;0,197&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "23 Comfy Pants For When “No Pants” Isn’t An Option",
-   "summary": "Now you won't want to run home and rip off your pants halfway through the day. 🙌View Entire Post ›",
-   "url": "https://www.buzzfeed.com/cierracowan/comfy-pants-when-no-pants-isnt-an-option-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:01 AM ET",
-   "publishedAt": "2026-12-27T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/27/18/thumb/fDrwnfAbg.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Hurdle hints and answers for December 27, 2026",
-   "summary": "Hints and answers to today's Hurdle all in one place.",
-   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-27-2026",
+   "headline": "Head into 2027 with 20TB of lifetime cloud storage and no more monthly fees",
+   "summary": "Be proactive about your cloud storage and lock in this 20TB lifetime subscription to Scramble Cloud Storage.",
+   "url": "https://mashable.com/tech/dec-27-scramble-cloud-cloud-storage-lifetime-subscription-20tb",
    "source": "Mashable",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/04cXEiAx7q2YIeId83WMn7J/hero-image.jpg",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/02sNatjivwRZ2RsR9aQpY2b/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "NYT Connections hints today: Meanings for each word for Dec. 27, 2026",
-   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1295.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-27-2026",
+   "headline": "Become a more discerning AI user in 2027 with this $27.97 tool",
+   "summary": "Compare leading AI models without juggling multiple subscriptions. AskAnyModel AI Pro offers lifetime access for $27.97 with code GET12 through January 3.",
+   "url": "https://mashable.com/tech/dec-27-askanymodel-ai-pro-plan-lifetime-subscription",
    "source": "Mashable",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00fr6tL1mDbeQPkri0uWGnr/hero-image.jpg",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/059YMIlDQ68XMo3nnch68qO/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "NYT Connections hints today: Clues, answers for December 27, 2026",
-   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-27-2026",
+   "headline": "The 15 best Netflix TV shows of 2026",
+   "summary": "From \"East of Eden\" and \"Beef\" to \"The Boroughs\" and \"The Body,\" here are the best Netflix TV shows released in 2026.",
+   "url": "https://mashable.com/entertainment/best-netflix-tv-shows-2026",
    "source": "Mashable",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/07BTyyDBP63Xwr8MvO5REfE/hero-image.jpg",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01XWAfHkHSQy9A1zcps0Z0B/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -798,6 +755,50 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back",
+   "summary": "A homeowner grew tired of salespeople ignoring a clearly displayed “No Soliciting” sign. So, they started leaving one-star business reviews whenever representatives crossed their property. The unusual approach has…",
+   "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:25 AM ET",
+   "publishedAt": "2026-12-26T13:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
+   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
+   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:00 AM ET",
+   "publishedAt": "2026-12-26T13:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes",
+   "summary": "The new Harry Potter series has divided viewers between longtime fans and newcomers. Some praise its expanded storytelling and book details, while others miss the original films’ atmosphere, music and familiar magic. A…",
+   "url": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:25 AM ET",
+   "publishedAt": "2026-12-26T12:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/harry-potter-hbo-show-reddit-fan-reactions_51420f.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
+   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
+   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:00 AM ET",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "movies",
@@ -896,8 +897,7 @@
    "time": "Dec 26, 7:19 PM ET",
    "publishedAt": "2026-12-27T00:19:21.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-16T115842.911.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1198,24 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Steve Smith creates WTC history, becomes only the second batter after Joe Root to achieve historic feat",
-   "summary": "Steve Smith became the second batter after Joe Root to pass 5,000 World Test Championship runs, reaching the milestone against New Zealand at the MCG. Australia resumed at 81 for three, but Smith and Cameron Green fell…",
-   "url": "https://sports.yahoo.com/general/articles/steve-smith-creates-wtc-history-093500443.html",
+   "headline": "Is Jalen Coker playing today? Week 16 updates for the Panthers WR",
+   "summary": "Keep it here for the latest updates on the Week 16 status of Panthers WR Jalen Coker.",
+   "url": "https://sports.yahoo.com/nfl/articles/jalen-coker-playing-today-week-100606852.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 4:35 AM ET",
-   "publishedAt": "2026-12-27T09:35:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/2d7ccd4e0cfdb4186f8bf09c522ada7f.jpg",
+   "time": "Dec 27, 5:06 AM ET",
+   "publishedAt": "2026-12-27T10:06:06.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/5c69a4a070a9c0e48157c7c2bcb3c0834fe3b533a068c0af77cbc3c2559b4762/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcarolina_panthers_wire_usa_today_sports_articles_855%2F45cf566b4279383b4f864d178d58e370.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "From asylum-seeker hotel to elite cycling team",
-   "summary": "Tesfay has secured a contract with Team Amani and aims to compete in the Tour de France Femme.",
-   "url": "https://sports.yahoo.com/cycling/articles/asylum-seeker-hotel-elite-cycling-080305946.html",
+   "headline": "What channel is Browns vs. Ravens on today? Time/schedule for Week 16",
+   "summary": "We have the details for how you can watch the Browns fight for a playoff spot in Week 16.",
+   "url": "https://sports.yahoo.com/nfl/articles/channel-browns-vs-ravens-today-100553143.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 4:31 AM ET",
-   "publishedAt": "2026-12-27T09:31:17.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/a7bc3c292cbfa69af4f9d7752cb276e9.png_up.jpg",
+   "time": "Dec 27, 5:05 AM ET",
+   "publishedAt": "2026-12-27T10:05:53.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9e2746aa37eae72a2a827a0c321f463418f4f154462a7ad9fa3ee90fe6ac8428/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcleveland_browns_wire_usa_today_sports_articles_724%2Fb6f81743e64b679f05a51e1fc48a4722.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Titans vs Raiders picks as Cam Ward, Fernando Mendoza face off for first time",
+   "summary": "Our experts' predictions are in for Tennessee Titans vs. Las Vegas Raiders on Sunday. Here are who our experts are picking to win the Week 16 NFL game.",
+   "url": "https://sports.yahoo.com/nfl/articles/titans-vs-raiders-picks-cam-100512946.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 5:05 AM ET",
+   "publishedAt": "2026-12-27T10:05:12.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/66fd2065f087be12999e7956121ba5dd6cc62153788cb35b2675154639ad2947/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-tennessean%2F593e3253805b0fb3f8103e0570c08c03.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "LSU women's basketball vs Alcorn State how to watch, score prediction",
+   "summary": "Kim Mulkey and No. 6 LSU host Alcorn State Sunday, Dec. 27. Here's how to tune in, plus our prediction for the final score.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/lsu-womens-basketball-vs-alcorn-100343606.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 5:03 AM ET",
+   "publishedAt": "2026-12-27T10:03:43.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/fe7e15215e4ada0bd1111d10736d7e40042522fb83640d66ab19e1c9bd824459/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-daily-advertiser%2F2ecd29a7fe70fd0440eec106f9da0356.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Vote for Montgomery-area Athlete of the Week, presented by The Vance Law Firm",
+   "summary": "Cast your vote for the Montgomery Advertiser's Athlete of the Week for Dec. 20-24 presented by The Vance Law Firm.",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/vote-montgomery-area-athlete-week-100336068.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 5:03 AM ET",
+   "publishedAt": "2026-12-27T10:03:36.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/10f25b3c51796ad1f4e319dd4ee7bc8ce786d73f95976aea9077f4075cb26cd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-montgomery-advertiser%2Fbef0e77436004ce41f929b77ac8d09ed.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1295,39 +1328,6 @@
    "publishedAt": "2026-12-27T01:12:55.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/draft-tracker-16x9-.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "College Football Transfer Portal, Bowl Opt-Outs Tracker: USC Loses Starting LB",
-   "summary": "The college football regular season has come to a close, and players have already found their way to the transfer portal.",
-   "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
-   "source": "FOX Sports",
-   "time": "Dec 26, 8:07 PM ET",
-   "publishedAt": "2026-12-27T01:07:02.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/transfer-portal-16x9-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
-   "summary": "The Broncos' game-ending fumble might not have been a fumble at all",
-   "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:10 PM ET",
-   "publishedAt": "2026-12-27T00:10:50.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/8bbe52c1-d40b-4092-9a36-34ba628d206a/bryant.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Use FanDuel promo code to get $150 in bonus bets on Commanders vs. Vikings, NFL Week 16 betting",
-   "summary": "Sign up to wager on NFL Week 16 and more with the latest FanDuel promo code to get your bonus bets",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-commanders-vikings-nfl-week-16-betting/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:09 PM ET",
-   "publishedAt": "2026-12-27T00:09:39.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,731",
-   "change": "+1.58%",
+   "value": "$49,611",
+   "change": "+1.55%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,595",
-   "change": "+1.99%",
+   "value": "$1,590",
+   "change": "+1.81%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Hezbollah confirms death of chief of staff in Israeli strike",
+  "At least nine killed in stadium crush before French rapper's Cameroon concert",
+  "Pro-Netanyahu supporters clash with police, set fires",
   "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-  "Polls open for Serbian presidential vote in wake of deadly factory blast",
+  "Serbia votes in presidential election in the wake of deadly factory blasts",
+  "Israel says it targeted Hezbollah's chief of staff in strike",
+  "U.S. lawmakers warn Trump against military action in Cuba",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
-  "Warmer temperatures arrive Sunday followed by a cold front next week",
-  "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
-  "U.S. warship spotted near Cuba as Trump weighs military action",
-  "Orlando Health says cyberattack contained",
-  "Man charged with murdering woman on Christmas Day",
-  "Beirut flights to resume after street protests stopped air travel",
-  "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-  "Photos: Chaos lingers at Beirut airport despite road reopening efforts"
+  "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+  "'Innocent mistake': Pilot causes hourslong delay after boarding wrong plane on Christmas Day",
+  "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
+  "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
+  "American Culture Quiz: Test yourself on country confessions and breakfast backlash"
  ]
 }
