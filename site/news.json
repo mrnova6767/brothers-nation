@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27T02:15:50.322Z",
+ "updated": "2026-12-27T03:10:48.512Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Pending closure of New York City's Plaza Hotel raises questions",
+   "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs.",
+   "url": "https://www.cbsnews.com/news/new-york-city-plaza-hotel-pending-closure-repairs/",
+   "source": "CBS News",
+   "time": "Dec 26, 9:50 PM ET",
+   "publishedAt": "2026-12-27T02:50:00.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/703ab1b6-e085-4580-aba8-52985e4da1d2/thumbnail/1200x630/7cd79f019ed061c18ffd0451115dc632/gettyimages-2304204202.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+   "summary": "The IDF targeted Hezbollah chief of staff Bilal Abu Issa near Mount Lebanon, its first strike on a senior figure since Gadi Eisenkot became prime minister.",
+   "url": "https://www.foxnews.com/world/israeli-military-targets-hezbollahs-chief-staff-major-strike-south-beirut",
+   "source": "Fox News",
+   "time": "Dec 26, 9:42 PM ET",
+   "publishedAt": "2026-12-27T02:42:33.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/idf-beirut-strike-aftermath.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "North America's largest cathedral revives a cherished tradition",
+   "summary": "The Cathedral of St. John the Divine in New York City, the largest cathedral in North America, is bringing back its giant Nativity puppets for the first time since a fire destroyed the original puppets in 2019. Evyn…",
+   "url": "https://www.cbsnews.com/video/north-americas-largest-cathedral-revives-a-cherished-tradition/",
+   "source": "CBS News",
+   "time": "Dec 26, 9:40 PM ET",
+   "publishedAt": "2026-12-27T02:40:09.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/c49e4e95-30d4-43a6-bdd9-64f937fcf6d6/thumbnail/1200x630/140d220b481d611492f672a07099440c/cbsn-fusion-38577-1-north-americas-largest-cathedral-revives-a-cherished-tradition-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+   "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
+   "url": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+   "source": "CBS News",
+   "time": "Dec 26, 9:18 PM ET",
+   "publishedAt": "2026-12-27T02:18:37.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/c0adc327-8e57-4154-a050-d095e1c38795/thumbnail/1200x630/0880a93b46f98a91bc2548ce61e3db71/cbsn-fusion-new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+   "summary": "Chandler Reliford of Illinois died after a tick bite led to Powassan virus, seizures and paralysis, as U.S. cases hit a record high in 2025, data show.",
+   "url": "https://www.foxnews.com/health/illinois-man-23-dies-contracting-rare-powassan-virus-single-tick-bite",
+   "source": "Fox News",
+   "time": "Dec 26, 9:11 PM ET",
+   "publishedAt": "2026-12-27T02:11:01.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/blacklegged-tick-ixodes-scapularis.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -11,18 +67,6 @@
    "publishedAt": "2026-12-27T02:07:06.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-   "summary": "At least one person was killed and more than a dozen wounded as Russia renewed its attacks on Ukraine following the expiration of a two-day Christmas ceasefire. Kamal Afzali has more.",
-   "url": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
-   "source": "CBS News",
-   "time": "Dec 26, 9:00 PM ET",
-   "publishedAt": "2026-12-27T02:00:57.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/2e4ef1e9-6688-4193-befa-125115e4a1b4/thumbnail/1200x630/b6f5bcc8ad41d2e191329a462216b6d9/cbsn-fusion-russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
   },
   {
    "cat": "breaking",
@@ -37,18 +81,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Tensions between U.S., Cuba continue to rise",
-   "summary": "As President Trump weighs possible military action against Cuba, a U.S. Navy warship was spotted off Cuba's coast this week, stoking fears in the region. Olivia Rinaldi has the latest.",
-   "url": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/",
-   "source": "CBS News",
-   "time": "Dec 26, 8:49 PM ET",
-   "publishedAt": "2026-12-27T01:49:03.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/ad21f555-5fed-4dc9-ac29-c11f0c233ebd/thumbnail/1200x630/677daa016f045aa53919d6f9cd29afb2/cbsn-fusion-tensions-between-us-cuba-continue-to-rise-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
    "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
    "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
    "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
@@ -57,28 +89,6 @@
    "publishedAt": "2026-12-27T01:27:18.000Z",
    "image": "https://s.abcnews.com/images/US/Katie-Timmerman-ht-gmh-261223_1798060169607_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
-   "summary": "Joe Burrow threw four touchdowns, his 14th such career game, as the Cincinnati Bengals beat the Indianapolis Colts 41-23 to seize control of the AFC North.",
-   "url": "https://www.foxnews.com/outkick-sports/bengals-steamroll-colts-take-control-afc-north-joe-burrow-throws-four-touchdowns",
-   "source": "Fox News",
-   "time": "Dec 26, 8:25 PM ET",
-   "publishedAt": "2026-12-27T01:25:10.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/joe-burrow-bengals-colts-nfl-game.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
-   "summary": "Anthony Richardson threw four interceptions and lost a fumble against the Cincinnati Bengals, then hurt his left elbow as the Colts fell behind by 18.",
-   "url": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers",
-   "source": "Fox News",
-   "time": "Dec 26, 7:52 PM ET",
-   "publishedAt": "2026-12-27T00:52:22.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/anthony-richardson-colts-bengals-fox-news_.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -126,15 +136,39 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
-   "summary": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats…",
-   "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
-   "source": "NBC News",
-   "time": "Dec 26, 6:35 PM ET",
-   "publishedAt": "2026-12-26T23:35:44.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/251211-Lincoln-Memorial-Promenade-rendering-vsb-2151-033e99.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Pedestrian dies after being struck by SUV in Volusia County crash, FHP says",
+   "summary": "A man is dead after he got hit by an SUV that was traveling north on U.S. Highway 17 and Dawson Brown Road.",
+   "url": "https://www.fox35orlando.com/news/pedestrian-dies-after-being-struck-suv-volusia-county-crash-fhp-says",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 26, 9:34 PM ET",
+   "publishedAt": "2026-12-27T02:34:34.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2023/02/b5783f9d-26d52ce7-5ed504e8-A2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Three children killed in a stabbing at Florida apartment",
+   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said.",
+   "url": "https://www.wesh.com/article/three-children-are-among-4-killed-stabbing-florida/74797099",
+   "source": "WESH 2",
+   "time": "Dec 26, 9:33 PM ET",
+   "publishedAt": "2026-12-27T02:33:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/kmbc/35620236-35620236.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "3 months in, Old Town Kissimmee’s new owners share plans for the future",
+   "summary": "Three months after taking ownership of Old Town Kissimmee, Todd Rambilas and his wife are outlining plans to renovate the longtime Central Florida attraction, fill vacant spaces, and expand its lineup of community…",
+   "url": "https://www.wesh.com/article/3-months-in-old-town-kissimmees-new-owners-share-plans-for-the-future/74797029",
+   "source": "WESH 2",
+   "time": "Dec 26, 9:17 PM ET",
+   "publishedAt": "2026-12-27T02:17:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/6d13befc-150f-4117-84d3-be26f32c00cf/ebede346-92a0-414e-9640-6ec4520ec09a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -157,29 +191,6 @@
    "publishedAt": "2026-12-27T01:58:10.000Z",
    "image": "https://www.wftv.com/resizer/v2/FGEGX2T7NZATZK7JT64YYG2OLU.png?auth=c7757f1f8a392734cc6771b8e6af7b2073c1867a7defcd2e3da9c58fa0bf4bb4&smart=true&width=539&height=303",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Pedestrian struck, killed by SUV in Volusia County, FHP says",
-   "summary": "A pedestrian was struck and killed by an SUV Saturday evening in Volusia County, according to the Florida Highway Patrol.",
-   "url": "https://www.wesh.com/article/us-17-pedestrian-fatal-crash-volusia-county/74797053",
-   "source": "WESH 2",
-   "time": "Dec 26, 8:49 PM ET",
-   "publishedAt": "2026-12-27T01:49:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/fhp-trooper-1024x576-65b6d904a85e7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "20 women killed in Nigeria stampede",
-   "summary": "The incident happened at the state government house where locals had gathered for a food distribution event",
-   "url": "https://www.wesh.com/article/20-women-killed-in-second-nigeria-stampede/74797032",
-   "source": "WESH 2",
-   "time": "Dec 26, 8:35 PM ET",
-   "publishedAt": "2026-12-27T01:35:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/c621160b-6027-4ed9-ab2b-29b27a2705be.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -249,17 +260,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Woman charged in death of 3-month-old baby who died after being placed on toilet ‘out of spite,’ police say",
-   "summary": "A Florida woman is facing two charges in the death of a 3-month-old boy who was found face first in a toilet after she told police she was “spiteful” when she placed the child on a toilet, according to arrest documents.",
-   "url": "https://www.fox35orlando.com/news/woman-charged-death-3-month-old-baby-who-died-after-being-placed-toilet-out-spite-police-say",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 26, 5:40 PM ET",
-   "publishedAt": "2026-12-26T22:40:02.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1226_jones-stlucie.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Orlando Health says cyberattack contained",
    "summary": "Orlando Health says it is actively defending some of its systems against Artex, an AI-enabled hacking tool, after taking certain systems offline to protect patients and employees.",
    "url": "https://www.clickorlando.com/news/local/2026/12/26/orlando-health-says-cyberattack-contained/",
@@ -276,8 +276,8 @@
    "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
    "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
    "source": "CBS News",
-   "time": "Dec 26, 8:59 PM ET",
-   "publishedAt": "2026-12-27T01:59:00.000Z",
+   "time": "Dec 26, 10:04 PM ET",
+   "publishedAt": "2026-12-27T03:04:37.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
@@ -313,6 +313,17 @@
    "publishedAt": "2026-12-27T00:23:35.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2156779684.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "12/26: CBS Weekend News",
+   "summary": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+   "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+   "source": "CBS News",
+   "time": "Dec 26, 6:30 PM ET",
+   "publishedAt": "2026-12-26T23:30:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/4aed9ebf-a013-4eb5-b968-95d2679fa244/thumbnail/1200x630/d51d2b2de277d36441ebadd0f43fe203/1798338188035.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -393,15 +404,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "12/26: CBS Saturday Morning",
-   "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
-   "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
-   "source": "CBS News",
-   "time": "Dec 26, 9:00 AM ET",
-   "publishedAt": "2026-12-26T14:00:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/59fabd6c-6280-44fc-ad48-c0b475258eb9/thumbnail/1200x630/91ea78040ec5fc9004e15d2fc48d8477/thumb-xmas-ukraine-window-broken.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "world",
+   "headline": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 9:30 PM ET",
+   "publishedAt": "2026-12-27T02:30:37.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -444,7 +455,7 @@
    "source": "BBC News",
    "time": "Dec 26, 7:40 PM ET",
    "publishedAt": "2026-12-27T00:40:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -482,17 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "Dominican Republic seizes Cuba-bound fuel shipment",
-   "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 7:00 PM ET",
-   "publishedAt": "2026-12-27T00:00:02.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T015010Z_1340071638_RC2REPALJQTL_RTRMADP_3_CHRISTMAS-SEASON-CUBA-1798324854.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
    "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
@@ -522,7 +522,8 @@
    "time": "Dec 26, 4:11 PM ET",
    "publishedAt": "2026-12-26T21:11:33.000Z",
    "image": "https://s.france24.com/media/display/1ed2bbca-0170-11f2-adde-dda51d11c6f2/w:1024/p:16x9/AFP-20261226-HL-DYOVKOV-3428977-v1-HighRes-UkraineKyivRussianBallisticMissileAt.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -669,69 +670,91 @@
   },
   {
    "cat": "viral",
-   "headline": "Your Bathroom Is About To Become The Best Room In The House Thanks To These 27 Walmart Products",
-   "summary": "You'll want nature to call more often, now that your bathroom is looking it's absolute best.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/courtneylynneh/your-bathroom-is-about-to-become-the-best-room-in-the-house",
+   "headline": "10 Snow Removal Tools Older Adults Said Were Easy To Use",
+   "summary": "To help you and your loved one stay safe this season, we rounded up some of the best snow removal tools endorsed by older reviewers.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/griffinwynne1/snow-removal-tools-older-adults-said",
    "source": "BuzzFeed",
-   "time": "Dec 26, 9:01 PM ET",
-   "publishedAt": "2026-12-27T02:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/19/thumb/2-fZLlIU5.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 26, 10:01 PM ET",
+   "publishedAt": "2026-12-27T03:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/23/thumb/k2RNdi-7d.jpg?crop=681:454;0,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "15 Affordable Hot Tools For At-Home Hairstyling",
-   "summary": "It's getting scary expensive out here — for both hot tools and salons — but have no fear: everything here is under $40 and delivers immaculate results.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jordanagrigs/hot-tools-for-at-home-hairstyling-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 8:31 PM ET",
-   "publishedAt": "2026-12-27T01:31:04.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/14/01/thumb/HI1rd7Plv.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "People Are Revealing The Supposed \"Rich People Only\" Luxuries That Don't Actually Cost A Fortune, And I'm Feeling Personally Attacked",
-   "summary": "\"I thought only the richest of the rich kids owned them.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/rich-people-things-that-are-affordable",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 8:31 PM ET",
-   "publishedAt": "2026-12-27T01:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/11/05/thumb/cu8BkF3Si.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Can Tell What Your Attachment Style Is Based On Your Answers To These Questions",
-   "summary": "\"I know what my problem is; I've taken an internet quiz.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sparklypepper757/attachment-styles-quiz",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 8:21 PM ET",
-   "publishedAt": "2026-12-27T01:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/19/thumb/xau-DnxG7.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Put MS Office 2024 Pro Plus lifetime license on your PC for just $39.97",
-   "summary": "Get a Microsoft Office 2024 Professional Plus lifetime license for one Windows PC for $39.97 (reg. $249.99) through Jan. 3.",
-   "url": "https://mashable.com/tech/dec-26-microsoft-office-2024-professional",
+   "headline": "Hurdle hints and answers for December 27, 2026",
+   "summary": "Hints and answers to today's Hurdle all in one place.",
+   "url": "https://mashable.com/entertainment/hurdle-hints-answers-december-27-2026",
    "source": "Mashable",
-   "time": "Dec 26, 6:00 PM ET",
-   "publishedAt": "2026-12-26T23:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01hLLDDkhowcBrKOBMbh0jE/hero-image.jpg",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/04cXEiAx7q2YIeId83WMn7J/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "So did we all get AI slop for Christmas?",
-   "summary": "The internet rallies around a year of AI-generated Christmas present and seasonal slop.",
-   "url": "https://mashable.com/life/ai-slop-christmas-gift-social-media-reactions",
+   "headline": "NYT Connections hints today: Meanings for each word for Dec. 27, 2026",
+   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1295.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-27-2026",
    "source": "Mashable",
-   "time": "Dec 26, 2:15 PM ET",
-   "publishedAt": "2026-12-26T19:15:13.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/047ClVfwixXbPBNQ8OxYdEs/hero-image.jpg",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00fr6tL1mDbeQPkri0uWGnr/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "NYT Connections hints today: Clues, answers for December 27, 2026",
+   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-27-2026",
+   "source": "Mashable",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/07BTyyDBP63Xwr8MvO5REfE/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Wordle today: Answer, hints for December 27, 2026",
+   "summary": "Here's the answer for \"Wordle\" #2017 on December 27 as well as a few hints, tips, and clues to help you solve it yourself.",
+   "url": "https://mashable.com/entertainment/wordle-today-answer-december-27-2026",
+   "source": "Mashable",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01tET98IsQGZ9JQFipL6PoV/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "42 Beauty Products To Help You Get Ready Quickly And Efficiently",
+   "summary": "You'll be ready to leave your house in 3, 2, 1...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hbraga/beauty-products-get-ready-quickly-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 9:31 PM ET",
+   "publishedAt": "2026-12-27T02:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/07/16/thumb/yKlWm-Tkf.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"Coping Isn't Living\": Folks Are Revealing The Everyday Things They Refuse To Do Anymore Thanks To A Movie Scene That Scarred Them For Life",
+   "summary": "\"After that, I started dating again, got married, bought a house, got a dog. It all fell apart, but my heart will stay open.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/haein_jung/people-share-movie-tv-scenes-that-changed-their-lives",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 9:31 PM ET",
+   "publishedAt": "2026-12-27T02:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/16/thumb/H5JcVJAEf.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "I Can Guess Which \"Hunger Games\" Character You Are Based On Your Favorite 2026 Movie From Each Month Of The Year",
+   "summary": "From January movie nights to your favorite summer blockbusters, your film taste might reveal more about your personality than you think!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/laurenohmacht/pick-your-favorite-movie-from-each-month-of-this-year-and-il",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 9:21 PM ET",
+   "publishedAt": "2026-12-27T02:21:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/21/thumb/r678x-PMU.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -743,17 +766,6 @@
    "publishedAt": "2026-12-26T18:57:53.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/XQC-Codex-Easter-Egg.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Geronimo Stilton fans are upset over an AI-generated Christmas special",
-   "summary": "Rainbow's Geronimo Stilton Christmas special, The Lost Christmas Treasure, is drawing backlash from fans over its apparent AI use.",
-   "url": "https://mashable.com/life/geronimo-stilton-ai-generated-christmas-special-backlash",
-   "source": "Mashable",
-   "time": "Dec 26, 1:27 PM ET",
-   "publishedAt": "2026-12-26T18:27:38.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/06uqS00TBbCkCGdSyWbE5CN/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -779,17 +791,6 @@
   },
   {
    "cat": "viral",
-   "headline": "The internet reacts to a new era of Harry Potter",
-   "summary": "Christmas Day ushered in a new era for the Wizarding World franchise. The internet weighs in on the controversial project.",
-   "url": "https://mashable.com/life/harry-potter-show-reactions",
-   "source": "Mashable",
-   "time": "Dec 26, 11:42 AM ET",
-   "publishedAt": "2026-12-26T16:42:04.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/01ljJvacTvtVEC6m2AnzjJp/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Free browser game T-DAY is basically reverse D-Day for baby turtles",
    "summary": "T-DAY drops you onto a beach as a newly hatched sea turtle, with seagulls and sea lions in the way.",
    "url": "https://www.dexerto.com/gaming/free-browser-game-t-day-is-basically-reverse-d-day-for-baby-turtles-3439353/",
@@ -798,6 +799,28 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Where to Watch the 2026 Kennedy Center Honors Ceremony Streaming Online for Free",
+   "summary": "This year's honorees are Paul Anka, David Foster, Andy Garcia, David Mamet and Barbara Mandrell.",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/watch-kennedy-center-honors-2026-ceremony-stream-online-free-1236781575/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 26, 9:58 PM ET",
+   "publishedAt": "2026-12-27T02:58:00.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/watch-2026-kennedy-center-honors-online-stream.jpg?w=1024&h=683&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Harry Potter’ Voldemort Hand Actor Teases Makeup Process In Behind-The-Scenes Post",
+   "summary": "Although HBO has yet to cast “He Who Must Not Be Named,” Voldemort made a brief appearance in Harry Potter‘s first episode. Following the show’s Christmas premiere, British actor Ashley Bagley revealed that he stood in…",
+   "url": "https://deadline.com/2026/12/harry-potter-voldemort-hand-actor-makeup-process-1237258940/",
+   "source": "Deadline",
+   "time": "Dec 26, 9:51 PM ET",
+   "publishedAt": "2026-12-27T02:51:15.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Harry-Potter_14141f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -910,26 +933,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Olivia Rodrigo Ruled The U.S. Album Chart Like No One Else In 2026",
-   "summary": "The Music Year 2026 will be remembered as the time the USA was “Choosin’ Texas” as its No. 1 single for a historic, absolutely monumental 30 weeks. But the Queen of the Album Chart was a former Disney Channel…",
-   "url": "https://deadline.com/2026/12/olivia-rodrigo-album-most-weeks-no-1-2026-1237258897/",
-   "source": "Deadline",
-   "time": "Dec 26, 3:53 PM ET",
-   "publishedAt": "2026-12-26T20:53:18.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Olivia-Rodrigo-2026.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Gwyneth Paltrow and Chris Martin’s kids Apple, 22, and Moses, 20, pose for rare sibling snapshot",
+   "summary": "Paltrow previously said the siblings had forged \"a bond\" after some \"friction.\"",
+   "url": "https://pagesix.com/2026/12/26/celebrity-news/gwyneth-paltrow-chris-martins-kids-apple-moses-appear-in-sibling-snapshot/",
+   "source": "Page Six",
+   "time": "Dec 26, 9:57 PM ET",
+   "publishedAt": "2026-12-27T02:57:21.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgwyneth-paltrow-chris-martins-kids-153105468.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-   "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and announced its release on social…",
-   "url": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
-   "source": "Variety",
-   "time": "Dec 26, 2:55 PM ET",
-   "publishedAt": "2026-12-26T19:55:51.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/03/Doja-Cat_Zero-Bond-at-Wynn-Las-Vegas-Preview-Weekend_Courtesy-of-Zach-Hilty_BFA.com_.jpeg-e1773078763850.jpeg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "TV legend’s cause of death revealed 2 months after he died at 79",
+   "summary": "He is best known for his role as Billy Batson on the '70s live-action superhero series \"Shazam!\"",
+   "url": "https://pagesix.com/2026/12/26/celebrity-news/shazam-actor-michael-grays-cause-of-death-revealed/",
+   "source": "Page Six",
+   "time": "Dec 26, 9:34 PM ET",
+   "publishedAt": "2026-12-27T02:34:47.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fshazam-screening-panel-michael-gray-153118008.jpg?w%3D683",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -977,17 +1000,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "‘Grateful’ Candace Cameron Bure celebrates first Christmas as a grandma with sweet family photo",
-   "summary": "The \"Full House\" star became a two-time grandma this year.",
-   "url": "https://pagesix.com/2026/12/26/parents/candace-cameron-bure-celebrates-first-christmas-as-a-grandma/",
-   "source": "Page Six",
-   "time": "Dec 26, 6:19 PM ET",
-   "publishedAt": "2026-12-26T23:19:19.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgrateful-candace-cameron-bure-celebrates-153106504.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Score an Extra 20% Off Sephora’s Sale Section, From Perfumes to Serums",
    "summary": "Whether you missed the Sephora Savings Event back in November or Santa didn't bring you everything on your list, you just got a second chance at scoring deals at Sephora. Now through January 3,...",
    "url": "https://www.eonline.com/news/1439102/sephora-sale-on-sale-deals-skincare-makeup-hair-more?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1007,17 +1019,6 @@
    "publishedAt": "2026-12-26T22:55:05.000Z",
    "image": "https://imagez.tmz.com/image/e7/16by9/2026/12/26/e72dbe09c96e4c36871cc4398c9afa46_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "‘Star Trek’ icon William Shatner says he was broke and homeless after show’s cancellation",
-   "summary": "After Star Trek was canceled in 1969, actor William Shatner was broke, divorced, and living in a truck, unable to cash a $15 check.",
-   "url": "https://pagesix.com/2026/12/26/entertainment/star-trek-icon-william-shatner-says-he-was-broke-and-homeless-after-shows-cancellation/",
-   "source": "Page Six",
-   "time": "Dec 26, 5:55 PM ET",
-   "publishedAt": "2026-12-26T22:55:03.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwalter-koenig-pavel-chekov-william-153109831.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1197,6 +1198,28 @@
   },
   {
    "cat": "sports",
+   "headline": "Hall hits 500-assist milestone during Hurricanes' 5-goal third period in 8-2 win over Penguins",
+   "summary": "(AP) — Logan Stankoven and Jordan Martinook scored 20 seconds apart in a five-goal third period to help the Carolina Hurricanes seal an 8-2 win over Pittsburgh on Saturday night, extending the Penguins’ road misery in…",
+   "url": "https://sports.yahoo.com/nhl/articles/hall-hits-500-assist-milestone-030023906.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:23.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/157d305b02c84dc9fc6a419c5b75d38ac2b14e5a5c13638a7b8f65e0f9d3cc22/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F9e256b2062fc1c05408658b6bbaba106.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2027 PDC Darts World Championship: Draw, schedule, results, format and prize money",
+   "summary": "Everything you need to know about the 2027 PDC Darts World Championship.",
+   "url": "https://sports.yahoo.com/general/articles/2027-pdc-darts-world-championship-015858115.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 10:00 PM ET",
+   "publishedAt": "2026-12-27T03:00:00.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/855862b0cea496e929416d070bc564e5",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "Illinois Defeats North Carolina In Duke's Mayo Bowl",
    "summary": "Illinois defeated North Carolina in the Duke's Mayo Bowl, and coach Bret Bielema celebrated the victory as his family joined him for a mayonnaise dunking.",
    "url": "https://www.foxsports.com/stories/college-football/illinois-defeats-north-carolina-dukes-mayo-bowl",
@@ -1206,61 +1229,6 @@
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311834768-e1798337074410.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Derrick Rose Hall of Fame debate takes center stage now that he’s officially on ballot",
-   "summary": "When the Naismith Basketball Hall of Fame unveiled its Class of 2027 nominees on Dec. 22, Derrick Rose immediately became the ballot’s most polarizing name. Alongside undeniable locks like Diana Taurasi and returning…",
-   "url": "https://sports.yahoo.com/nba/articles/derrick-rose-hall-fame-debate-020712556.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 9:07 PM ET",
-   "publishedAt": "2026-12-27T02:07:12.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/7714cbd03127aa70b4c783131a8c6231.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "3 lessons learned from Colts 41-23 loss to Bengals",
-   "summary": "Following the Colts' 41-23 loss to the Bengals, here are three lessons learned from their performance.",
-   "url": "https://sports.yahoo.com/nfl/articles/3-lessons-learned-colts-41-020703060.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 9:07 PM ET",
-   "publishedAt": "2026-12-27T02:07:03.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f57bcc78df39d57f3cf627a7cca1962b6e9abafb7309954dcfa893d03fee14cb/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findianapolis_colts_wire_usa_today_sports_articles_945%2F3741a6a8801c2bb914b85e4a613ad2f3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Julius Randle scores 33, leads Nets to 113-110 win over Pelicans",
-   "summary": "NEW YORK (AP) — Julius Randle scored 33 points, Trey Murphy finished with 27, and the Brooklyn Nets outlasted the New Orleans Pelicans 113-110 on Saturday night.Randle shot 12 for 24 from the field and had nine…",
-   "url": "https://sports.yahoo.com/nba/articles/julius-randle-scores-33-leads-020700154.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 9:07 PM ET",
-   "publishedAt": "2026-12-27T02:07:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f6710c524cac2e23dd6d472927b7b7ecfb2a3020d1156e698310476e6e5fe42d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F4e0685a44beb226990befd3278a8474f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bengals receiver Ja'Marr Chase reunites with Colts' mascot, Blue",
-   "summary": "Bengals receiver Ja'Marr Chase reunited with Indianapolis Colts mascot Blue after the teams' NFL Week 16 game at Lucas Oil Stadium.",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-receiver-jamarr-chase-reunites-020435693.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 9:04 PM ET",
-   "publishedAt": "2026-12-27T02:04:35.000Z",
-   "image": "https://media.zenfs.com/en/cincinnati-com-the-enquirer/0826b3c701bee31cfbaa1f6dff9977fa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Austin FC sign midfielder Matthew Van Horn",
-   "summary": "By Dylan ButlerTRANSFER TRACKER STATUS: SigningATX receive: Matthew Van HornCOL receive: Up to $350k GAMAustin FC have signed midfielder Matthew Van Horn through the 2027 MLS Sprint Season with option...",
-   "url": "https://sports.yahoo.com/soccer/articles/austin-fc-sign-midfielder-matthew-020400925.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 9:04 PM ET",
-   "publishedAt": "2026-12-27T02:04:00.000Z",
-   "image": "https://media.zenfs.com/en/major_league_soccer_188/af18094208954bbd5962f73bc8aa51de.png_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1315,8 +1283,7 @@
    "time": "Dec 26, 8:12 PM ET",
    "publishedAt": "2026-12-27T01:12:55.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/draft-tracker-16x9-.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1295,39 @@
    "publishedAt": "2026-12-27T01:07:02.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/transfer-portal-16x9-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
+   "summary": "Here's what the NFL playoff picture looks like amid the Week 16 action.",
+   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+   "source": "FOX Sports",
+   "time": "Dec 26, 7:49 PM ET",
+   "publishedAt": "2026-12-27T00:49:15.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
+   "summary": "The Broncos' game-ending fumble might not have been a fumble at all",
+   "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 7:10 PM ET",
+   "publishedAt": "2026-12-27T00:10:50.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/8bbe52c1-d40b-4092-9a36-34ba628d206a/bryant.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Use FanDuel promo code to get $150 in bonus bets on Commanders vs. Vikings, NFL Week 16 betting",
+   "summary": "Sign up to wager on NFL Week 16 and more with the latest FanDuel promo code to get your bonus bets",
+   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-commanders-vikings-nfl-week-16-betting/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 7:09 PM ET",
+   "publishedAt": "2026-12-27T00:09:39.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,16 +1354,16 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,167",
-   "change": "−1.54%",
+   "value": "$49,214",
+   "change": "−0.50%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,577",
-   "change": "−0.59%",
-   "dir": "down",
+   "value": "$1,576",
+   "change": "+0.31%",
+   "dir": "up",
    "note": "24h"
   },
   {
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Pedestrian dies after being struck by SUV in Volusia County crash, FHP says",
+  "Three children killed in a stabbing at Florida apartment",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
-  "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
-  "Tensions between U.S., Cuba continue to rise",
-  "20 women killed in Nigeria stampede",
-  "2027 NFL Draft Tracker: Indiana WR Nick Marsh Officially Declares",
+  "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
   "U.S. warship spotted near Cuba as Trump weighs military action",
   "Israel says it targeted Hezbollah's chief of staff in strike",
   "Orlando Health says cyberattack contained",
-  "70,000 gallons of diesel seized from ship headed to Cuba",
-  "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
-  "Pedestrian killed by SUV on U.S. Highway 17 near Dawson Brown Road",
-  "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?"
+  "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+  "Pending closure of New York City's Plaza Hotel raises questions",
+  "North America's largest cathedral revives a cherished tradition",
+  "Could Sudan’s eastern front trigger a wider regional conflict?",
+  "3 months in, Old Town Kissimmee’s new owners share plans for the future"
  ]
 }
