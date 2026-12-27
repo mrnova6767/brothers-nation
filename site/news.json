@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:57:20.757Z",
+ "updated": "2026-12-27T21:22:59.096Z",
  "items": [
   {
    "cat": "breaking",
@@ -136,6 +136,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "Trump says he plans to stop Somali immigrants from sending money home, cites national security",
+   "summary": "Trump is moving to block money Somali immigrants send home, claiming it could reach criminals and terrorists.",
+   "url": "https://www.wesh.com/article/trump-bans-somali-remittances-national-security/74799194",
+   "source": "WESH 2",
+   "time": "Dec 27, 4:17 PM ET",
+   "publishedAt": "2026-12-27T21:17:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/b91952d2-b167-4622-b17b-0981e795850e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "One of America's largest malls got a scare when gunfire sent visitors scurrying for cover",
    "summary": "Gunshots sent shoppers running for cover at American Dream mall in New Jersey. Police say no one was injured and no arrests had been made by Sunday morning.",
    "url": "https://www.wesh.com/article/american-dream-mall-gunfire-new-jersey/74799085",
@@ -154,17 +165,6 @@
    "time": "Dec 27, 3:37 PM ET",
    "publishedAt": "2026-12-27T20:37:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/b4dbe59a-e4ca-400f-8cfc-e8208073ad13.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Eisenkot vows a 'firm hand' after violent anti-government protests in Israel",
-   "summary": "Israeli Prime Minister Gadi Eisenkot says Israel will not tolerate violence after protests in Tel Aviv turned chaotic.",
-   "url": "https://www.wesh.com/article/israeli-protestt-new-government-eisenkot/74797790",
-   "source": "WESH 2",
-   "time": "Dec 27, 3:13 PM ET",
-   "publishedAt": "2026-12-27T20:13:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/8f493a73-f300-41b7-a04e-20df85445b48.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -198,8 +198,7 @@
    "time": "Dec 27, 1:43 PM ET",
    "publishedAt": "2026-12-27T18:43:22.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/screenshot-2026-12-27-150209.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -269,8 +268,19 @@
   },
   {
    "cat": "politics",
+   "headline": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and…",
+   "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "source": "NPR",
+   "time": "Dec 27, 4:12 PM ET",
+   "publishedAt": "2026-12-27T21:12:10.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7865x5243+0+0/resize/7865x5243!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F07%2F73%2F6f9527824a78a7cca7626797667a%2Fap26357701591926.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-   "summary": "The White House is reportedly warning some Congressional Republicans about a recently passed chip export control package, arguing in messages that it would spark a Chinese attack against Taiwan, according to a new…",
+   "summary": "The White House is reportedly warning some congressional Republicans about a recently passed chip export control package, arguing in messages that it would spark a Chinese attack against Taiwan, according to a new…",
    "url": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/",
    "source": "The Hill",
    "time": "Dec 27, 3:14 PM ET",
@@ -389,15 +399,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Post-Trump, we could see the most wide open presidential race in more than a generation",
-   "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
-   "url": "https://www.npr.org/2026/12/27/nx-s1-6090083/post-trump-we-could-see-the-most-wide-open-presidential-race-in-more-than-a-generation",
-   "source": "NPR",
-   "time": "Dec 27, 8:09 AM ET",
-   "publishedAt": "2026-12-27T13:09:53.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "world",
+   "headline": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
+   "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on…",
+   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
+   "source": "France 24",
+   "time": "Dec 27, 4:11 PM ET",
+   "publishedAt": "2026-12-27T21:11:34.000Z",
+   "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -405,10 +415,33 @@
    "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 27, 3:52 PM ET",
-   "publishedAt": "2026-12-27T20:52:19.000Z",
+   "time": "Dec 27, 4:08 PM ET",
+   "publishedAt": "2026-12-27T21:08:48.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Serbia’s student-backed Saicic projected to win presidential election",
+   "summary": "Victory would cement gains by Serbia’s student-led movement, which defeated Aleksandar Vucic’s party in October.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:50 PM ET",
+   "publishedAt": "2026-12-27T20:50:19.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T200423Z_491332687_RC2KGPALFIIN_RTRMADP_3_SERBIA-ELECTION-PRESIDENT-1798402261.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+   "summary": "The president claims Somali immigrants send stolen welfare funds to armed groups back home, without providing evidence.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:45 PM ET",
+   "publishedAt": "2026-12-27T20:45:19.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2023-02-27T030105Z_359168_RC28SY9Y5TFD_RTRMADP_3_CLIMATE-CHANGE-KENYA-SOMALIA-1798402820.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -424,6 +457,17 @@
   },
   {
    "cat": "world",
+   "headline": "Houthis launch 14 ballistic missiles, drones towards Yemen’s Taiz",
+   "summary": "Fighting has continued to intensify in the besieged city, as officials call for stricter protection.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/chk-houthis-launch-14-ballistic-missiles-drones-towards-yemens-taiz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 3:37 PM ET",
+   "publishedAt": "2026-12-27T20:37:26.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b316758c0ef-1798399832.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Can Iraq’s PM bring armed factions under government control?",
    "summary": "He has pledged to end their activities within six months.",
    "url": "https://www.aljazeera.com/video/inside-story/2026/12/27/can-iraqs-pm-bring-armed-factions-under-government-control?traffic_source=rss",
@@ -431,28 +475,6 @@
    "time": "Dec 27, 2:53 PM ET",
    "publishedAt": "2026-12-27T19:53:49.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798397570.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Sudan declares Ethiopia an aggressor state over alleged attacks",
-   "summary": "Sudan’s has declared Ethiopia an aggressor state, accusing it of launching attacks from its territory on December 25.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 2:27 PM ET",
-   "publishedAt": "2026-12-27T19:27:35.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798399625.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
-   "summary": "Caribbean leaders join other governments in calling for restraint as Trump weighs military action against the island.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 2:20 PM ET",
-   "publishedAt": "2026-12-27T19:20:39.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3150d8c7bc-1798394072.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -491,17 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-   "summary": "Youri Tielemans and Marcus Rashford goals help United climb off the bottom of the Premier League; Chelsea beat Coventry.",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 2:04 PM ET",
-   "publishedAt": "2026-12-27T19:04:23.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2311909862-1798394451.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
    "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
@@ -521,17 +532,6 @@
    "publishedAt": "2026-12-27T17:51:10.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Hasina faces arrest threat from Bangladeshi government",
-   "summary": "Bangladesh is warning that ousted Prime Minister Sheikh Hasina will be arrested immediately if she attempts to return from exile in India. Her party says she plans to cross the border on Monday, despite having been…",
-   "url": "https://www.france24.com/en/hasina-faces-arrest-threat-from-bangladeshi-government",
-   "source": "France 24",
-   "time": "Dec 27, 10:59 AM ET",
-   "publishedAt": "2026-12-27T15:59:07.000Z",
-   "image": "https://s.france24.com/media/display/621e17b6-020c-11f2-b277-93f4f5b28d02/w:1024/p:16x9/EN-20261227-150459-150757-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "money",
@@ -667,6 +667,17 @@
   },
   {
    "cat": "viral",
+   "headline": "This Is Your Official Permission To Cancel Your Plans And Do One Of These 31 Cozy Home Activities Instead",
+   "summary": "\"Can't make it! I need to do a hair mask while watercolor painting and making s'mores indoors.\" —YouView Entire Post ›",
+   "url": "https://www.buzzfeed.com/courtneylynneh/cozy-home-activities",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 4:01 PM ET",
+   "publishedAt": "2026-12-27T21:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/8YXqVyoUT.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Say Goodbye To A Boring Home And Start The New Year With These 47 Cool And Quirky Pieces Of Decor",
    "summary": "It's about to be a quirked-up 2027.View Entire Post ›",
    "url": "https://www.buzzfeed.com/colingorenstein/cool-and-quirky-pieces-of-decor",
@@ -696,17 +707,6 @@
    "time": "Dec 27, 3:31 PM ET",
    "publishedAt": "2026-12-27T20:31:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/07/14/thumb/Tz8-1P0lf.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "What Kind Of Table Are You?",
-   "summary": "So many types of tables, so little time...View Entire Post ›",
-   "url": "https://www.buzzfeed.com/trendysundae703/what-kind-of-table-are-you",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 3:21 PM ET",
-   "publishedAt": "2026-12-27T20:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/22/thumb/-sRf_eyfA5.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -799,7 +799,18 @@
   },
   {
    "cat": "movies",
-   "headline": "Jack Black Says Inde Navarrette Should Win Best Actress at the Oscars for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
+   "headline": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+   "summary": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the career-establishing hits of Jimmy Buffett and Dan Fogelberg, has died at age 84. The death was…",
+   "url": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
+   "source": "Variety",
+   "time": "Dec 27, 4:04 PM ET",
+   "publishedAt": "2026-12-27T21:04:51.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-468147814-e1798304900125.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
    "summary": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the Wall” podcast, the “School of…",
    "url": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
    "source": "Variety",
@@ -920,15 +931,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Uncle Nearest Criminal Charges Shock Entertainment Industry Investors and Associates of Couple at Center of Whiskey Brand Scandal",
-   "summary": "The shock was profound on Dec. 7 as news of the federal indictment and arrests spread through Hollywood and private investment circles on both coasts. Three days before, Fawn Weaver, the dynamic serial entrepreneur and…",
-   "url": "https://variety.com/2026/biz/news/uncle-nearest-fawn-keith-weaver-charges-fraud-shock-1236984661/",
-   "source": "Variety",
-   "time": "Dec 27, 12:30 PM ET",
-   "publishedAt": "2026-12-27T17:30:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2308731212.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Catholic Priest Accused of Trying to Meet Minor for Sex Complained About Church Scandal",
+   "summary": "Edward Gerard Becker -- a Catholic priest who once complained about the Church's sex abuse scandal -- has been arrested after allegedly trying to meet a minor for sex. Becker -- who had joined the Our Lady of Fatima…",
+   "url": "https://www.tmz.com/2026/12/27/edward-gerard-becker-accused-of-trying-to-meet-minor/",
+   "source": "TMZ",
+   "time": "Dec 27, 4:10 PM ET",
+   "publishedAt": "2026-12-27T21:10:05.000Z",
+   "image": "https://imagez.tmz.com/image/5e/16by9/2026/12/27/5edddd953ad04c8db369aa9779ea3513_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -955,7 +966,7 @@
   {
    "cat": "celebs",
    "headline": "Nick Cannon proves he’s the ultimate Santa by bringing holiday cheer to plethora of kids, baby mamas for Christmas 2026",
-   "summary": "The \"Raising the Cannons\" star documented his busy Christmas day spread along multiple baby mamas and children.",
+   "summary": "The \"Raising the Cannons\" star documented his busy Christmas day spread across multiple baby mamas and children.",
    "url": "https://pagesix.com/2026/12/27/celebrity-news/nick-cannon-proves-hes-the-ultimate-santa-by-bringing-holiday-cheer-to-plethora-of-kids-baby-mamas-for-christmas-2026/",
    "source": "Page Six",
    "time": "Dec 27, 3:27 PM ET",
@@ -1018,17 +1029,6 @@
    "publishedAt": "2026-12-27T19:27:44.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-facebook-com-savannahguthrie-photos-120340877.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Kanye West Drops Footage of 'Wedding' Ceremony With Bianca Censori",
-   "summary": "Kanye West has just dropped a first-look video of his wedding ceremony with Bianca Censori ... and you can totally tell that the rapper was behind the planning of their big day. Taking to X, Ye shared a roughly…",
-   "url": "https://www.tmz.com/2026/12/27/kanye-west-wedding-ceremony-with-bianca-censori/",
-   "source": "TMZ",
-   "time": "Dec 27, 2:12 PM ET",
-   "publishedAt": "2026-12-27T19:12:07.000Z",
-   "image": "https://imagez.tmz.com/image/1c/16by9/2026/12/24/1ca3f3cf31cf43d99443d90f337fd3eb_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1198,58 +1198,80 @@
   },
   {
    "cat": "sports",
-   "headline": "Shawn Bell takes over University of Houston offense with one goal: keep winning",
-   "summary": "A former Baylor quarterback, Bell has coached several positions and called plays at UH. He'll work with Keisean Henderson as the Cougars' starter.",
-   "url": "https://sports.yahoo.com/college-football/articles/shawn-bell-takes-over-university-205239952.html",
+   "headline": "NFL Week 16 Winners and Losers: Aaron Glenn giving Jets reasons to keep him for another season",
+   "summary": "The Jets have won four out of five, and a report said Aaron Glenn is likely to return in 2027.",
+   "url": "https://sports.yahoo.com/nfl/article/nfl-week-16-winners-and-losers-aaron-glenn-giving-jets-reasons-to-keep-him-for-another-season-211745973.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:52 PM ET",
-   "publishedAt": "2026-12-27T20:52:39.000Z",
-   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/e343494cad394959b55f96f676c3a36a.jpg",
+   "time": "Dec 27, 4:17 PM ET",
+   "publishedAt": "2026-12-27T21:17:45.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/11102a56-fc0f-4a66-b996-9fee856b89c4",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Brooks Koepka, Motor City TGL debut becomes Jackson Koivun show",
-   "summary": "Motor City made easy work of Rory McIlroy's Boston Common in the TGL opener. For Koepka, it was unlike anything he's experienced.",
-   "url": "https://sports.yahoo.com/golf/articles/brooks-koepka-motor-city-tgl-205005994.html",
+   "headline": "Mayfield completes first 14 passes as Buccaneers shut down Falcons 26-9 to complete season sweep",
+   "summary": "ATLANTA (AP) — Baker Mayfield completed his first 14 passes, including a touchdown toss to Emeka Egbuka, and the Tampa Bay Buccaneers beat Atlanta 26-9 on Sunday for their first sweep of the season series since…",
+   "url": "https://sports.yahoo.com/nfl/articles/mayfield-completes-first-14-passes-211702425.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:50 PM ET",
-   "publishedAt": "2026-12-27T20:50:05.000Z",
-   "image": "https://media.zenfs.com/en/the-palm-beach-post/19b25b5385efebf06c507d2b1cc0cbfa.jpg",
+   "time": "Dec 27, 4:17 PM ET",
+   "publishedAt": "2026-12-27T21:17:02.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9a9eaa52737df2c9e630676956fd485d5964934f614a128696c2397a9c0c9320/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fedc02e76d2c2ed4444a9b8eb0f95b662.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "When Dereck Lively II is hoping to return from injury as he hits G League for practice",
-   "summary": "Dereck Lively II has yet to make his 2026-27 season debut for the Dallas Mavericks as he continues to rehab from a foot injury. It’s been over a year now since Lively last stepped on the court , but his return appears…",
-   "url": "https://sports.yahoo.com/nba/articles/dereck-lively-ii-hoping-return-205002637.html",
+   "headline": "2027 NFL Draft Order: Which Team Is On Track To Hold No. 1 Overall Pick?",
+   "summary": "Here's how the 2027 NFL Draft order looks after Week 15.",
+   "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-order",
+   "source": "FOX Sports",
+   "time": "Dec 27, 4:17 PM ET",
+   "publishedAt": "2026-12-27T21:17:01.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/nfl-draft-order.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College Football Bowl Game Schedule 2026-27: Complete list, scores, matchups, dates, times, TV channels",
+   "summary": "Here's the rundown of 50 bowl games (including 11 in the College Football Playoff) that are scheduled from mid-December to early February.",
+   "url": "https://sports.yahoo.com/college-football/articles/college-football-bowl-game-schedule-020302112.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:50 PM ET",
-   "publishedAt": "2026-12-27T20:50:02.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/a55752b31580e55184eff7a9ff7d13d4.jpg_up.jpg",
+   "time": "Dec 27, 4:15 PM ET",
+   "publishedAt": "2026-12-27T21:15:00.000Z",
+   "image": "https://media.zenfs.com/en/nbcsports.com/5c9b6b3220aef5d0df5da32ec5a12c72.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Panthers, Steelers trade turnovers in absurd sequence, with 2 forced fumbles and an interception in 4 snaps",
-   "summary": "No one in Pittsburgh could hold on to the ball in the third quarter.",
-   "url": "https://sports.yahoo.com/nfl/article/panthers-steelers-trade-turnovers-in-absurd-sequence-with-2-forced-fumbles-and-an-interception-in-4-snaps-204806428.html",
+   "headline": "More quality in the final third, you say? Arteta’s Arsenal come unstuck at Crystal Palace",
+   "summary": "Crystal Palace 1-1 Arsenal: Axel Disasi’s late header cancelled out Kai Havertz’s volley as the home side earned a deserved point against the champions on Sunday night",
+   "url": "https://sports.yahoo.com/soccer/articles/more-quality-final-third-arteta-210430907.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:48 PM ET",
-   "publishedAt": "2026-12-27T20:48:06.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/614a077cf889d0319c6c08d1623ccd3420268324b457c192b0dff346a6e203bf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F5957e44d-444a-4999-bb07-de1f694e5476",
+   "time": "Dec 27, 4:14 PM ET",
+   "publishedAt": "2026-12-27T21:14:13.000Z",
+   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/bdc17c69e31f782af79eee6651e271bd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL playoff picture: What Jets win over Patriots means in Week 16",
-   "summary": "The Jets played spoiler in Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-playoff-picture-jets-win-204803421.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 3:48 PM ET",
-   "publishedAt": "2026-12-27T20:48:03.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/9ddac47bbeb5de2c82fa12adc4857fcf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
+   "summary": "Mauricio Pochettino's Red Devils picked up their first clean sheet of the Premier League season with a 2-0 win at Old Trafford",
+   "url": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 3:54 PM ET",
+   "publishedAt": "2026-12-27T20:54:51.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/27/4a540e5e-9a5d-48d5-b194-754c04b147fe/marcus-rashford.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Army vs. Virginia Tech odds, prediction, time: 2026 Military Bowl picks from proven model",
+   "summary": "SportsLine's model has locked in best bets for the Military Bowl 2026 on Monday between the Army Black Knights and Virginia Tech Hokies",
+   "url": "https://www.cbssports.com/betting/news/army-virginia-tech-odds-prediction-time-2026-military-bowl-picks/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 3:51 PM ET",
+   "publishedAt": "2026-12-27T20:51:54.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/0a6cf47a-bad2-456e-8202-c8620c4fe3f6/jeffrey-overton-jr-cbs.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1306,28 +1328,6 @@
    "publishedAt": "2026-12-27T20:03:40.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/15/0bc4eb19-c3f1-4cd9-9909-39a21f8756a3/imagn-jahmyr-gibbs-lions.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "49ers vs. Chiefs odds, predictions in NFL Week 16: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-   "summary": "Use the latest Polymarket promo code to make predictions for 49ers vs. Chiefs in NFL Week 16 action",
-   "url": "https://www.cbssports.com/prediction/news/49ers-vs-chiefs-odds-predictions-in-nfl-week-16-use-polymarket-promo-code-cbssports-for-70-bonus/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 2:55 PM ET",
-   "publishedAt": "2026-12-27T19:55:12.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/14/60e10f2d-b181-4d83-a88f-ba7d52e14daf/christian-mccaffrey-cbs.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "49ers vs. Chiefs prediction, odds, time: 2026 Week 16 NFL picks from proven model",
-   "summary": "SportsLine's model reveals its San Francisco 49ers vs. Kansas City Chiefs picks for their Sunday showdown",
-   "url": "https://www.cbssports.com/betting/news/49ers-chiefs-prediction-odds-time-nfl-week-16-picks-best-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 2:51 PM ET",
-   "publishedAt": "2026-12-27T19:51:12.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/25/e21ae009-3919-4d8d-b927-79fd13c5a52d/christian-mccaffrey-49ers.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,847",
-   "change": "+0.86%",
+   "value": "$49,748",
+   "change": "+0.96%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,594",
-   "change": "+1.00%",
+   "value": "$1,589",
+   "change": "+0.97%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Serbia's student-led movement declares victory in presidential election",
   "At least 21 dead in stampede ahead of French rapper's concert",
   "US Navy warship spotted near Cuba",
   "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
   "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Chiefs vs. 49ers or Any NFL Week 16 Matchup",
   "Livvy Dunne Engaged to MLB Star Paul Skenes After 3 Years of Dating",
   "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-  "Woman injured in Altamonte Mall stabbing; suspect in custody, officials say",
   "‘Making the Band’ star Denosh Bennett dead at 50",
-  "Serbia's student-led movement declares victory in presidential election",
+  "Trump says he plans to stop Somali immigrants from sending money home, cites national security",
+  "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
   "Elizabeth Holmes has a new legal team",
-  "Large herd of elk completely takes over a Colorado town and brings the traffic to a grinding halt",
-  "One of America's largest malls got a scare when gunfire sent visitors scurrying for cover"
+  "Large herd of elk completely takes over a Colorado town and brings the traffic to a grinding halt"
  ]
 }
