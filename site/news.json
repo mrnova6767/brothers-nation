@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:05:41.514Z",
+ "updated": "2026-12-27T09:43:55.446Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,8 +7,8 @@
    "summary": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
    "url": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 27, 3:36 AM ET",
-   "publishedAt": "2026-12-27T08:36:39.000Z",
+   "time": "Dec 27, 4:20 AM ET",
+   "publishedAt": "2026-12-27T09:20:18.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
@@ -25,13 +25,13 @@
   },
   {
    "cat": "breaking",
-   "headline": "Rare The Hobbit book found in charity shop sells for £5,200",
-   "summary": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-   "url": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss",
+   "headline": "Deluxe albums are keeping us hooked - for better or worse",
+   "summary": "Artists are adding to albums to keep us listening, but some critics question the quality of the music.",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrr57p8l2o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 27, 2:25 AM ET",
-   "publishedAt": "2026-12-27T07:25:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cf51/live/5497fb00-01c8-11f2-9e32-c3993facf4d4.jpg",
+   "time": "Dec 27, 2:36 AM ET",
+   "publishedAt": "2026-12-27T07:36:04.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/59f9/live/ad4bf430-01d3-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -402,8 +402,64 @@
   },
   {
    "cat": "world",
+   "headline": "Hezbollah confirms death of chief of staff in Israeli strike",
+   "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount…",
+   "url": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+   "source": "France 24",
+   "time": "Dec 27, 4:31 AM ET",
+   "publishedAt": "2026-12-27T09:31:58.000Z",
+   "image": "https://s.france24.com/media/display/732be554-01d7-11f2-bf28-b345180e84f4/w:1024/p:16x9/EN-20261227-100150-100308-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Beirut flights to resume after street protests stopped air travel",
+   "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+   "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 4:18 AM ET",
+   "publishedAt": "2026-12-27T09:18:03.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+   "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 4:15 AM ET",
+   "publishedAt": "2026-12-27T09:15:20.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 4:13 AM ET",
+   "publishedAt": "2026-12-27T09:13:58.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
+   "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
+   "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 4:00 AM ET",
+   "publishedAt": "2026-12-27T09:00:30.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360445621965-1798356443.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-   "summary": "The Italian goalkeeper's mistake against Newcastle was his sixth error that led directly to a goal this season.",
+   "summary": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
    "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "Dec 27, 3:56 AM ET",
@@ -425,17 +481,6 @@
   },
   {
    "cat": "world",
-   "headline": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
-   "summary": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 3:36 AM ET",
-   "publishedAt": "2026-12-27T08:36:45.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798360562.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
@@ -447,18 +492,7 @@
   },
   {
    "cat": "world",
-   "headline": "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border",
-   "summary": "UN migration agency says 5,000 people flee the town in a single day.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 3:23 AM ET",
-   "publishedAt": "2026-12-27T08:23:42.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26344644846106-1797324628.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Polls open in Serbian presidential vote in wake of deadly factory blast",
+   "headline": "Polls open for Serbian presidential vote in wake of deadly factory blast",
    "summary": "Polls opened on Sunday in Serbia for a presidential election with a student-led movement seeking to cement its historic October electoral victory over the long-ruling nationalist party. The race has seen little visible…",
    "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign",
    "source": "France 24",
@@ -467,17 +501,6 @@
    "image": "https://s.france24.com/media/display/ef5a9406-0126-11f2-9600-b345180e84f4/w:1024/p:16x9/6941b6a99daff854993b6d14ed9ec30e89a59a3e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 2:45 AM ET",
-   "publishedAt": "2026-12-27T07:45:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -492,25 +515,13 @@
   },
   {
    "cat": "world",
-   "headline": "Hezbollah's top military commander killed in Israeli air strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 1:48 AM ET",
-   "publishedAt": "2026-12-27T06:48:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
-   "summary": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area…",
+   "headline": "Live: Lebanese authorities report series of Israeli strikes in east, outside warning are",
+   "summary": "Lebanese authorities reported a series of Israeli strikes in the east of the country on Sunday, outside the area named in an Israeli military evacuation warning issued before an attack on a building in the town of Nabi…",
    "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
    "source": "France 24",
    "time": "Dec 27, 1:03 AM ET",
    "publishedAt": "2026-12-27T06:03:18.000Z",
-   "image": "https://s.france24.com/media/display/54e253ac-01ba-11f2-b4a0-dda51d11c6f2/w:1024/p:16x9/AP26360749655859.jpg",
+   "image": "https://s.france24.com/media/display/febab658-01d8-11f2-843b-b345180e84f4/w:1024/p:16x9/AP26361291750822.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -523,17 +534,6 @@
    "publishedAt": "2026-12-27T02:05:49.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/26/22f00627-e31c-4490-9207-3aa6f74f8de2/thumbnail/1200x630/f33b77b53f97c2f38bdc527902486707/gettyimages-2310747980.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Wave of US military aircrafts deploy near Cuba as fears of strike grow",
-   "summary": "The US military has repositioned at least 22 tanker planes from around the country to Florida, a stone's throw from Cuba, over the last day, an AFP review of flight data showed Saturday. The movements came as…",
-   "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis",
-   "source": "France 24",
-   "time": "Dec 26, 5:57 PM ET",
-   "publishedAt": "2026-12-26T22:57:41.000Z",
-   "image": "https://s.france24.com/media/display/e69d9596-015f-11f2-895b-dda51d11c6f2/w:1024/p:16x9/274bb77c8d12c7766365a0841f35fd357bcc903b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,6 +669,28 @@
   },
   {
    "cat": "viral",
+   "headline": "The Little Treat Fairy Told Me You Deserve One Of These 37 Cheap And Fun Products",
+   "summary": "She was oddly specific about the toasty caramel bath soak and the reverse coloring book, for what it's worth.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/little-treat-fairy-products-deserve-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 4:31 AM ET",
+   "publishedAt": "2026-12-27T09:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/20/thumb/9PR2J_tAp.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You’re Always The Last To Find Out About Trendy New Products, These Are 36 Worth Knowing About",
+   "summary": "You're going to jump on the bandwagon sooooo fast when you see this adorable set of Summer Friday minis and this chic mockneck sweater.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/trendy-new-products-know-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 4:01 AM ET",
+   "publishedAt": "2026-12-27T09:01:05.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/01/thumb/Wz5ozgQko.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Get lifetime access to 20+ AI models like ChatGPT and Gemini for just $54.97",
    "summary": "Get ChatPlayground AI Unlimited for life for $54.97 through Jan. 3 and compare responses from 20+ AI models in one place.",
    "url": "https://mashable.com/tech/dec-27-chatplayground-ai-unlimited-plan-lifetime-subscriptions",
@@ -677,6 +699,28 @@
    "publishedAt": "2026-12-27T09:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/03tPYNcR1wHbRA5OqBCRyVN/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "A Pop-Tart Heating Pad For Period Cramps, A Lounging Cat Night-Light, And 32 Other Offbeat Products You Shouldn’t Miss",
+   "summary": "Life is wayyyyy too short to afford to be boring.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/other-offbeat-products-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 3:31 AM ET",
+   "publishedAt": "2026-12-27T08:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/19/thumb/PnUrwWKoE.png?crop=994:663;0,197&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "23 Comfy Pants For When “No Pants” Isn’t An Option",
+   "summary": "Now you won't want to run home and rip off your pants halfway through the day. 🙌View Entire Post ›",
+   "url": "https://www.buzzfeed.com/cierracowan/comfy-pants-when-no-pants-isnt-an-option-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 3:01 AM ET",
+   "publishedAt": "2026-12-27T08:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/27/18/thumb/fDrwnfAbg.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -754,50 +798,6 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back",
-   "summary": "A homeowner grew tired of salespeople ignoring a clearly displayed “No Soliciting” sign. So, they started leaving one-star business reviews whenever representatives crossed their property. The unusual approach has…",
-   "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 8:25 AM ET",
-   "publishedAt": "2026-12-26T13:25:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
-   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
-   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 8:00 AM ET",
-   "publishedAt": "2026-12-26T13:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes",
-   "summary": "The new Harry Potter series has divided viewers between longtime fans and newcomers. Some praise its expanded storytelling and book details, while others miss the original films’ atmosphere, music and familiar magic. A…",
-   "url": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 7:25 AM ET",
-   "publishedAt": "2026-12-26T12:25:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/harry-potter-hbo-show-reddit-fan-reactions_51420f.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
-   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
-   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 7:00 AM ET",
-   "publishedAt": "2026-12-26T12:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "movies",
@@ -896,7 +896,8 @@
    "time": "Dec 26, 7:19 PM ET",
    "publishedAt": "2026-12-27T00:19:21.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-16T115842.911.jpg?w=1440&h=810&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -930,6 +931,28 @@
    "publishedAt": "2026-12-26T21:47:25.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/UFP25_R3_Rec709_2p4gamma_6188x3240_20260826.0274641_R2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Timothée Chalamet's Wildest Styles To Celebrate His 31st Bday!",
+   "summary": "Another swaggy year around the sun for Timothée Chalamet -- today he's kicking off #31, so we've got his wildest styles he's thrown up over the years ... From camo cargo shorts topped off with a crochet button-down…",
+   "url": "https://www.tmz.com/2026/12/27/timothee-chalamet-31st-birthday/",
+   "source": "TMZ",
+   "time": "Dec 27, 4:00 AM ET",
+   "publishedAt": "2026-12-27T09:00:55.000Z",
+   "image": "https://imagez.tmz.com/image/ce/16by9/2026/12/16/ce1cb71e171b4943bc6aaa063a9c5006_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Erika Jayne: Designer Fighting to See Her Amex Records Amid Malicious Prosecution Lawsuit",
+   "summary": "The costume designer suing Erika Jayne for malicious prosecution wants American Express to turn over records involving the 'Real Housewives of Beverly Hills' star's fraud claim ... TMZ has learned. In court docs…",
+   "url": "https://www.tmz.com/2026/12/27/costume-designer-demands-to-see-erika-jayne-amex-records/",
+   "source": "TMZ",
+   "time": "Dec 27, 4:00 AM ET",
+   "publishedAt": "2026-12-27T09:00:40.000Z",
+   "image": "https://imagez.tmz.com/image/7f/16by9/2026/12/18/7fdedbf403ed4026aaf0b88d2a8a864b_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1040,28 +1063,6 @@
    "publishedAt": "2026-12-26T23:17:45.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2306141518janellejamesexclusive.jpg?crop=0px%2C141px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Score an Extra 20% Off Sephora’s Sale Section, From Perfumes to Serums",
-   "summary": "Whether you missed the Sephora Savings Event back in November or Santa didn't bring you everything on your list, you just got a second chance at scoring deals at Sephora. Now through January 3,...",
-   "url": "https://www.eonline.com/news/1439102/sephora-sale-on-sale-deals-skincare-makeup-hair-more?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 26, 6:00 PM ET",
-   "publishedAt": "2026-12-26T23:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/c8dbea0c-5b08-42c9-ba83-ea8ece4e98ce_1798313722.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Illinois Man, 23, Dies from Rare Disease More Than a Year After Tick Bite",
-   "summary": "Chandler Reliford -- a 23-year-old Illinois man -- has died from a rare disease more than a year after he was bitten by a tick. Chandler contracted Powassan virus in June 2025 ... marking the first case of the disease…",
-   "url": "https://www.tmz.com/2026/12/26/chandler-reliford-powassan-virus-death/",
-   "source": "TMZ",
-   "time": "Dec 26, 5:55 PM ET",
-   "publishedAt": "2026-12-26T22:55:05.000Z",
-   "image": "https://imagez.tmz.com/image/e7/16by9/2026/12/26/e72dbe09c96e4c36871cc4398c9afa46_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1197,57 +1198,24 @@
   },
   {
    "cat": "sports",
-   "headline": "“Ought to Be Criminally Punished”: NFL World Reacts After Video Shows Bears Fan Knocking Packers Supporter Unconscious After Christmas Day Win",
-   "summary": "The Green Bay Packers and Chicago Bears have one of the most contentious rivalries in the NFL, with things often getting heated, not just between players but also between fans. This was evident during the Christmas Day…",
-   "url": "https://sports.yahoo.com/nfl/articles/ought-criminally-punished-nfl-world-085557808.html",
+   "headline": "Steve Smith creates WTC history, becomes only the second batter after Joe Root to achieve historic feat",
+   "summary": "Steve Smith became the second batter after Joe Root to pass 5,000 World Test Championship runs, reaching the milestone against New Zealand at the MCG. Australia resumed at 81 for three, but Smith and Cameron Green fell…",
+   "url": "https://sports.yahoo.com/general/articles/steve-smith-creates-wtc-history-093500443.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:55 AM ET",
-   "publishedAt": "2026-12-27T08:55:57.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/2f05d8c2bdc8a0cf3a94568ce8a55171.png",
+   "time": "Dec 27, 4:35 AM ET",
+   "publishedAt": "2026-12-27T09:35:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/2d7ccd4e0cfdb4186f8bf09c522ada7f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Chiakha ready for move amid links to Celtic - gossip",
-   "summary": "Injury issues for Celtic as linked striker says he is ready to move away from Norway...",
-   "url": "https://sports.yahoo.com/soccer/articles/chiakha-ready-move-amid-links-084012420.html",
+   "headline": "From asylum-seeker hotel to elite cycling team",
+   "summary": "Tesfay has secured a contract with Team Amani and aims to compete in the Tour de France Femme.",
+   "url": "https://sports.yahoo.com/cycling/articles/asylum-seeker-hotel-elite-cycling-080305946.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 3:53 AM ET",
-   "publishedAt": "2026-12-27T08:53:29.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/f441e2f9b250e4304a3449d9e869419c.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Miami vs Utah Fiesta Bowl Prediction: College Football Playoff",
-   "summary": "Miami and Utah kick off the College Football Playoff Quarterfinals with two fantastic quarterbacks and huge expectations. Here's the CFN prediction and preview.",
-   "url": "https://sports.yahoo.com/college-football/articles/miami-vs-utah-fiesta-bowl-084923029.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 3:49 AM ET",
-   "publishedAt": "2026-12-27T08:49:23.000Z",
-   "image": "https://media.zenfs.com/en/college_football_news_725/fa927f2493d70572e1464fda67583df9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Maresca admits Donnarumma might need ‘rest’ after latest howler",
-   "summary": "Manchester City coach Enzo Maresca admits Gianluigi Donnarumma might need ‘rest’ after making another mistake in a 2-1 win against Newcastle.Italy captain Donnarumma is under fire after committing...",
-   "url": "https://sports.yahoo.com/soccer/articles/maresca-admits-donnarumma-might-rest-084900747.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 3:49 AM ET",
-   "publishedAt": "2026-12-27T08:49:00.000Z",
-   "image": "https://media.zenfs.com/en/football_italia_articles_132/dee66e0d3f4c9993a9dbd78487df3546.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Enzo Maresca admits Gianluigi Donnarumma could be dropped after Newcastle United blunder",
-   "summary": "Manchester City head coach Enzo Maresca has said goalkeeper Gianluigi Donnarumma may need a rest after his latest error in the 2-1 Boxing Day win at Newcastle United.The Italy international’s rushed...",
-   "url": "https://sports.yahoo.com/soccer/articles/enzo-maresca-admits-gianluigi-donnarumma-084800761.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 3:48 AM ET",
-   "publishedAt": "2026-12-27T08:48:00.000Z",
-   "image": "https://media.zenfs.com/en/sportsview_articles_932/255835e12e344791d2d14c35a35ff1b3.jpg",
+   "time": "Dec 27, 4:31 AM ET",
+   "publishedAt": "2026-12-27T09:31:17.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/a7bc3c292cbfa69af4f9d7752cb276e9.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1259,8 +1227,7 @@
    "time": "Dec 26, 11:35 PM ET",
    "publishedAt": "2026-12-27T04:35:16.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/17/1a7d8fbf-b759-4f78-af81-c73b0b42cd31/kirk-cousins-minnesota-vikings-2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,6 +1295,39 @@
    "publishedAt": "2026-12-27T01:12:55.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/draft-tracker-16x9-.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College Football Transfer Portal, Bowl Opt-Outs Tracker: USC Loses Starting LB",
+   "summary": "The college football regular season has come to a close, and players have already found their way to the transfer portal.",
+   "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
+   "source": "FOX Sports",
+   "time": "Dec 26, 8:07 PM ET",
+   "publishedAt": "2026-12-27T01:07:02.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/transfer-portal-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
+   "summary": "The Broncos' game-ending fumble might not have been a fumble at all",
+   "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 7:10 PM ET",
+   "publishedAt": "2026-12-27T00:10:50.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/8bbe52c1-d40b-4092-9a36-34ba628d206a/bryant.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Use FanDuel promo code to get $150 in bonus bets on Commanders vs. Vikings, NFL Week 16 betting",
+   "summary": "Sign up to wager on NFL Week 16 and more with the latest FanDuel promo code to get your bonus bets",
+   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-commanders-vikings-nfl-week-16-betting/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 7:09 PM ET",
+   "publishedAt": "2026-12-27T00:09:39.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,710",
-   "change": "+1.23%",
+   "value": "$49,731",
+   "change": "+1.58%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,596",
-   "change": "+1.84%",
+   "value": "$1,595",
+   "change": "+1.99%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Hezbollah confirms death of chief of staff in Israeli strike",
   "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-  "Polls open in Serbian presidential vote in wake of deadly factory blast",
-  "Hezbollah's top military commander killed in Israeli air strike",
-  "Prisco's Week 16 NFL picks: Chargers edge Dolphins, Browns over Ravens",
+  "Polls open for Serbian presidential vote in wake of deadly factory blast",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
   "Warmer temperatures arrive Sunday followed by a cold front next week",
+  "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
   "U.S. warship spotted near Cuba as Trump weighs military action",
   "Orlando Health says cyberattack contained",
-  "Las Vegas continues sporting transformation with NBA expansion franchise",
-  "Crowd crushes at Christmas charity events kill dozens in Nigeria",
   "Man charged with murdering woman on Christmas Day",
-  "Thousands flee Sudan’s Gallabat as army, RSF battle near Ethiopia border"
+  "Beirut flights to resume after street protests stopped air travel",
+  "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+  "Photos: Chaos lingers at Beirut airport despite road reopening efforts"
  ]
 }
