@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T11:27:04.146Z",
+ "updated": "2026-12-27T11:57:35.390Z",
  "items": [
   {
    "cat": "breaking",
@@ -9,7 +9,7 @@
    "source": "BBC News",
    "time": "Dec 27, 6:17 AM ET",
    "publishedAt": "2026-12-27T11:17:00.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c10/live/072c9440-01e4-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -136,6 +136,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "Few isolated showers ahead of a cold front for Central Florida | Video 12/27",
+   "summary": "Track the cool week ahead with meteorologist Victoria Wisnierwski",
+   "url": "https://www.wesh.com/article/few-isolated-showers-ahead-of-a-cold-front-for-central-florida-video-1227/74797877",
+   "source": "WESH 2",
+   "time": "Dec 27, 6:36 AM ET",
+   "publishedAt": "2026-12-27T11:36:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/186e579e-83c5-4b15-ad04-48f63bca90ed/4bcc5e3b-0748-44f7-bc7a-ad0765ff2d86.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "Couple on first date rescued after becoming lost during Christmas hike",
    "summary": "An evening hike on Christmas took an unexpected turn for one couple after officials said they were unable to find their way down a trail and called for help.",
    "url": "https://www.wesh.com/article/couple-first-date-christmas-rescue/74797827",
@@ -155,18 +166,6 @@
    "publishedAt": "2026-12-27T11:00:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/1859c3d6-6b8b-4478-aaeb-f931aaa79665.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "summary": "Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu…",
-   "url": "https://www.wesh.com/article/israeli-protestt-new-government-eisenkot/74797790",
-   "source": "WESH 2",
-   "time": "Dec 27, 5:48 AM ET",
-   "publishedAt": "2026-12-27T10:48:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/8f493a73-f300-41b7-a04e-20df85445b48.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -232,7 +231,8 @@
    "time": "Dec 26, 7:27 PM ET",
    "publishedAt": "2026-12-27T00:27:21.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-27-2026%2Ft_8e3ded8e1f224d95a887601e0cdb2c5a_name_file_1920x1080_5400_v4_.jpg?auth=58fe0c186c81a2a957517ce45f2f96e293eb22b9112aecaafca6b5c0ad0f1b4e&smart=true&width=1920&height=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -266,6 +266,28 @@
    "publishedAt": "2026-12-26T22:51:29.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/eb0c7fd4-5b2e-4699-9af2-da67d1ef1578/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump's SAVE America Act crusade failed. The GOP is still paying the price",
+   "summary": "A top priority of President Trump’s was conspicuously left off the agenda as the Senate wrapped up an eleventh-hour flurry of legislative business: the SAVE America Act. The legislation was introduced in many different…",
+   "url": "https://thehill.com/homenews/senate/6301705-senate-save-act-failure/",
+   "source": "The Hill",
+   "time": "Dec 27, 6:00 AM ET",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_072126gn02_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus",
+   "summary": "Incoming Senate Majority Leader Chuck Schumer (D-N.Y.) will have his hands full next year trying to keep his Democratic caucus unified as up to a half dozen Democratic colleagues will be exploring possible presidential…",
+   "url": "https://thehill.com/homenews/6298392-schumers-biggest-2027-headache-half-a-dozen-white-house-hopefuls-in-his-caucus/",
+   "source": "The Hill",
+   "time": "Dec 27, 6:00 AM ET",
+   "publishedAt": "2026-12-27T11:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/2028Democrats_Bolton_illo_SamanthaWong_GregNash.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -380,26 +402,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Texas state Rep. wins reelection by 5 votes after recount",
-   "summary": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to further contest the…",
-   "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
-   "source": "The Hill",
-   "time": "Dec 26, 6:14 PM ET",
-   "publishedAt": "2026-12-26T23:14:56.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26307617677385-e1793819523891.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+   "cat": "world",
+   "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+   "summary": "President Joseph Aoun condemns attacks as a 'dangerous escalation and a flagrant violation of Lebanon's sovereignty'.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:24 AM ET",
+   "publishedAt": "2026-12-27T11:24:35.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T205844Z_799056674_RC2WFPAGYBYR_RTRMADP_3_LEBANON-ISRAEL-1798333925.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Cornyn launches a Substack as he prepares to exit Senate",
-   "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we…",
-   "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
-   "source": "The Hill",
-   "time": "Dec 26, 5:00 PM ET",
-   "publishedAt": "2026-12-26T22:00:15.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273658561397-e1797965987388.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+   "cat": "world",
+   "headline": "El Nino to persist well into 2027",
+   "summary": "A heatwave in southern Bolivia has killed 13 people over the past three days, according to President Rodrigo Paz, who linked the extreme temperatures to the El Niño climate phenomenon. Elsewhere in South America, El…",
+   "url": "https://www.france24.com/en/el-nino-to-persist-well-into-2027",
+   "source": "France 24",
+   "time": "Dec 27, 6:17 AM ET",
+   "publishedAt": "2026-12-27T11:17:39.000Z",
+   "image": "https://s.france24.com/media/display/20b5adce-01e5-11f2-80b1-216aed18483f/w:1024/p:16x9/EN-20261227-111240-111438-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley",
+   "summary": "Video captured the moment Israeli air strikes hit a building in the village of Nabi Chit in eastern Lebanon.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:16 AM ET",
+   "publishedAt": "2026-12-27T11:16:44.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798370157.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Serbia to choose a president",
+   "summary": "Serbians are heading to the polls this Sunday to elect their next president, as a student-led movement seeks to build on its historic victory over the long-ruling nationalist party in October’s parliamentary elections…",
+   "url": "https://www.france24.com/en/serbia-to-choose-a-president",
+   "source": "France 24",
+   "time": "Dec 27, 6:16 AM ET",
+   "publishedAt": "2026-12-27T11:16:30.000Z",
+   "image": "https://s.france24.com/media/display/d7d7af44-01e4-11f2-b551-216aed18483f/w:1024/p:16x9/EN-20261227-110909-111101-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -414,15 +458,36 @@
   },
   {
    "cat": "world",
-   "headline": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
-   "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+   "headline": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+   "summary": "Iranians from all walks of life fear difficult year ahead after 2026 is defined by protests, war and internet shutdowns.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 27, 5:33 AM ET",
-   "publishedAt": "2026-12-27T10:33:45.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798367588.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
+   "time": "Dec 27, 6:11 AM ET",
+   "publishedAt": "2026-12-27T11:11:06.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2256821155-1798369077.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Gaza doctor Abu Safia completes two years in Israeli detention: All to know",
+   "summary": "The 53-year-old doctor has been held without charge and subjected to torture despite repeated calls for release.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 6:09 AM ET",
+   "publishedAt": "2026-12-27T11:09:07.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2025/10/Screenshot-2025-10-29-at-12.43.30-PM-1-1761731504.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Bazar no more: Historic Paris department store BHV shuts for good",
+   "summary": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, will shut its doors for good on Sunday after 170 years of…",
+   "url": "https://www.france24.com/en/france/20261227-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+   "source": "France 24",
+   "time": "Dec 27, 5:55 AM ET",
+   "publishedAt": "2026-12-27T10:55:41.000Z",
+   "image": "https://s.france24.com/media/display/d9706a8a-d237-11f1-a7bb-bf69a9ce9852/w:1024/p:16x9/192c39288ce960fa87f09c5d46641ed9a4298040.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -437,28 +502,6 @@
   },
   {
    "cat": "world",
-   "headline": "Cuba approves homegrown Alzheimer’s drug",
-   "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 5:14 AM ET",
-   "publishedAt": "2026-12-27T10:14:17.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "At least nine killed in stadium crush before French rapper's Cameroon concert",
-   "summary": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The…",
-   "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
-   "source": "France 24",
-   "time": "Dec 27, 5:08 AM ET",
-   "publishedAt": "2026-12-27T10:08:35.000Z",
-   "image": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure of optimism.",
    "url": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
@@ -467,39 +510,6 @@
    "publishedAt": "2026-12-27T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3772x2348+0+0/resize/3772x2348!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F40%2Ffc%2Fcf65f0af460993ba33decfe7ee57%2Fgettyimages-167251908.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Prague: Swimmers brave chilly Czech river for a traditional race",
-   "summary": "Hundreds of people braved the chilly waters of Prague’s Vltava River on Saturday for an annual post-Christmas swimming race, marking its 80th edition. A total of 311 competitors, including 208 men and 103 women, took…",
-   "url": "https://www.france24.com/en/prague-swimmers-brave-chilly-czech-river-for-a-traditional-race",
-   "source": "France 24",
-   "time": "Dec 27, 4:55 AM ET",
-   "publishedAt": "2026-12-27T09:55:05.000Z",
-   "image": "https://s.france24.com/media/display/0991b418-01da-11f2-8095-dda51d11c6f2/w:1024/p:16x9/EN-20261227-101237-101353-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Israel: Gadi Eisenkot holds emergency meeting",
-   "summary": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”. The meeting comes after supporters of former prime…",
-   "url": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
-   "source": "France 24",
-   "time": "Dec 27, 4:52 AM ET",
-   "publishedAt": "2026-12-27T09:52:58.000Z",
-   "image": "https://s.france24.com/media/display/312f6912-01d9-11f2-b7cd-93f4f5b28d02/w:1024/p:16x9/EN-20261227-100641-101024-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Yemen gov’t forces launch air raids on Houthi targets in several provinces",
-   "summary": "Yemeni forces, backed by the Saudi coalition, claim a series of attacks on Houthi targets.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 4:41 AM ET",
-   "publishedAt": "2026-12-27T09:41:08.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2daa9ca06e-1798154908.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -514,17 +524,6 @@
   },
   {
    "cat": "world",
-   "headline": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-   "summary": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 4:15 AM ET",
-   "publishedAt": "2026-12-27T09:15:20.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360447869738-1798356449.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
@@ -532,7 +531,8 @@
    "time": "Dec 27, 4:13 AM ET",
    "publishedAt": "2026-12-27T09:13:58.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -669,46 +669,57 @@
   },
   {
    "cat": "viral",
-   "headline": "Are You More A Fox Or A Bunny?",
+   "headline": "Before You Make Your New Year's Resolutions, Take This Quiz And Find Out What Your 2027 Could Have In Store",
+   "summary": "Or at least, it'll give it a good guess.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/buzzfeeduk/2027-predictions-ai-quiz",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 6:34 AM ET",
+   "publishedAt": "2026-12-27T11:34:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/13/thumb/zWvxVoe5V.jpg?crop=2111%3A1407%3B9%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "26 Products Reviewers Who Are “Always Cold” Swear By",
+   "summary": "Say bye-bye to \"brrrrrr.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/maitlandquitmeyer/products-reviewers-who-are-always-cold-love",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 6:31 AM ET",
+   "publishedAt": "2026-12-27T11:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/01/thumb/Razpk4lTv.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Can You Identify The UBER Popular '80s Movie Based On Four Freeze Frames?",
+   "summary": "If you remember the days of rewinding a movie BEFORE you watched it, you'll pass this with flying colors.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/80s-movies-freeze-frames-trivia-quiz-fs",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 6:31 AM ET",
+   "publishedAt": "2026-12-27T11:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2025-12/15/17/thumb/r_gzFlvze.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "“You Played His Game”: 19-Year-Old Finds a Way Around His Dad’s Strict Thermostat Rule",
+   "summary": "A 19-year-old frustrated with his father’s summer thermostat rule decided to pay the electric bill himself. His plan gave him control of the temperature and earned praises from Reddit users. A Reddit user shared the…",
+   "url": "https://dailydot.com/19-year-old-pays-electric-bill-controls-thermostat/",
+   "source": "The Daily Dot",
+   "time": "Dec 27, 6:30 AM ET",
+   "publishedAt": "2026-12-27T11:30:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/19-year-old-electric-bill-thermostat-reddit-post.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Take This Quiz, And I'll Reveal If You're A Fox Or A Bunny",
    "summary": "Wait... did we ever figure out what the fox says?View Entire Post ›",
    "url": "https://www.buzzfeed.com/janedoe_2010/are-you-a-fox-or-a-bunny",
    "source": "BuzzFeed",
    "time": "Dec 27, 6:21 AM ET",
    "publishedAt": "2026-12-27T11:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/13/thumb/V8JplXNzp.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "34 Products Under $10 From Amazon Our Readers Loved In 2026",
-   "summary": "And let me tell you, this stuff is loved for plenty of reasons. Cheers to 2027!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jordanagrigs/products-under-10-from-amazon-our-readers-loved-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 6:01 AM ET",
-   "publishedAt": "2026-12-27T11:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/08/thumb/u7b4wJanp.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Millennials Are Revealing The Unexpected Moment They Suddenly Felt Old And Out Of Touch, And It's Gonna Hit Anyone Born Before 1995 Like A Freight Train",
-   "summary": "\"I was so confused.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/haein_jung/millennials-out-of-touch-moments",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 6:01 AM ET",
-   "publishedAt": "2026-12-27T11:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/13/thumb/fUehggsr2.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Lizzo Shared Before-And-After Photos Of Her Hair Transplant, And The Transformation Is Kinda Wild",
-   "summary": "“The scarring from the traction alopecia was from years ago, and the hair you see currently is from the past 3 years of trying to correct the loss. Surgery might not be for everyone but I felt like it was the best…",
-   "url": "https://www.buzzfeed.com/leylamohammed/lizzo-posts-hair-transplant-results-after-traction-alopecia",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 5:53 AM ET",
-   "publishedAt": "2026-12-27T10:53:57.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/27/09/thumb/y_Ilsrp5T.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/13/thumb/Oa1k3s5cR.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -786,17 +797,6 @@
    "time": "Dec 26, 12:27 PM ET",
    "publishedAt": "2026-12-26T17:27:59.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/perg.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Free browser game T-DAY is basically reverse D-Day for baby turtles",
-   "summary": "T-DAY drops you onto a beach as a newly hatched sea turtle, with seagulls and sea lions in the way.",
-   "url": "https://www.dexerto.com/gaming/free-browser-game-t-day-is-basically-reverse-d-day-for-baby-turtles-3439353/",
-   "source": "Dexerto",
-   "time": "Dec 26, 11:30 AM ET",
-   "publishedAt": "2026-12-26T16:30:08.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -1197,57 +1197,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Anthony Richardson: Some days you have bad plays, unfortunately mine were really bad",
-   "summary": "Colts quarterback Anthony Richardson acknowledged after Saturday's loss to the Bengals that he couldn't have played much worse.",
-   "url": "https://sports.yahoo.com/nfl/articles/anthony-richardson-days-bad-plays-111758818.html",
+   "headline": "'Qualification for WTC Final is definitely on our mind': Yashasvi Jaiswal reveals India's big target for Border-Gavaskar Trophy",
+   "summary": "Yashasvi Jaiswal said India will target World Test Championship final qualification in the upcoming five-Test Border-Gavaskar Trophy against Australia, beginning January 21. He recalled his successful 201-run opening…",
+   "url": "https://sports.yahoo.com/cricket/articles/qualification-wtc-final-definitely-mind-115300941.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:17 AM ET",
-   "publishedAt": "2026-12-27T11:17:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/a0252e0e308f42e2b326457ae8702b63876c68b740657ce18938e1b8667a52f0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fa7ed4038b11048b957347c68c9dc00b0.jpg",
+   "time": "Dec 27, 6:53 AM ET",
+   "publishedAt": "2026-12-27T11:53:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/01360cf2783ca7879c8d30d44d9b970f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Real Madrid set to hold renewal talks with star attacker in the summer of 2027",
-   "summary": "Real Madrid are set to make some key moves in the next few weeks, starting with the imminent announcement of JJ Gabriel.The former Man United prodigy is set to become Real Madrid’s first signing of ...",
-   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-set-hold-renewal-111600921.html",
+   "headline": "Dominik Szoboszlai slams 'scared' referee after controversial Hull City goal costs Liverpool points",
+   "summary": "Liverpool midfielder Dominik Szoboszlai has hit out at the officiating during the Reds' frustrating Boxing Day draw against Hull City. The Hungarian international suggested that referee Darren England may have been…",
+   "url": "https://sports.yahoo.com/soccer/articles/dominik-szoboszlai-slams-scared-referee-115048179.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:16 AM ET",
-   "publishedAt": "2026-12-27T11:16:00.000Z",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/ec982798369fea81b898e007123159c8.jpg",
+   "time": "Dec 27, 6:50 AM ET",
+   "publishedAt": "2026-12-27T11:50:48.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/84e53c7c5996161840cf973fa1fb559e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Nebraska's bowl game history heading into the ReliaQuest Bowl",
-   "summary": "Nebraska football prepares for its 56th bowl game appearance as the Cornhuskers face the Florida Gators in Tampa.",
-   "url": "https://sports.yahoo.com/college-football/articles/nebraskas-bowl-game-history-heading-111553782.html",
+   "headline": "Colin Cowherd says LeBron James showed off a Michael Jordan trait during 76ers vs Lakers",
+   "summary": "Michael Jordan and LeBron James are two of the greatest players in the history of basketball. MJ is still widely regarded as the GOAT, while James is still going strong at the age of 41, which is something nobody has…",
+   "url": "https://sports.yahoo.com/nba/articles/colin-cowherd-says-lebron-james-115000522.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:15 AM ET",
-   "publishedAt": "2026-12-27T11:15:53.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e1de707ba7585d20d0d0618e5d80363cec7b4366deea94e39f25405212720353/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcornhuskers_wire_usa_today_articles_194%2F4abad5f11389c82ec0bb6897b0926cee.jpg",
+   "time": "Dec 27, 6:50 AM ET",
+   "publishedAt": "2026-12-27T11:50:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/69bdf62b31448ffad4015818384eeddc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bucky Irving confirms Buccaneers exit with cryptic Instagram post",
-   "summary": "Bucky Irving has shared another message with Buccaneers fans as questions continue to surround his future in Tampa Bay.",
-   "url": "https://sports.yahoo.com/nfl/articles/bucky-irving-confirms-buccaneers-exit-111359229.html",
+   "headline": "Report: Donnarumma seriously considering Serie A return amid Inter links",
+   "summary": "Fabrizio Romano reports that Gianluigi Donnarumma is increasingly likely to consider a return to Serie A in the summer, with Inter emerging as a potential option, as the Nerazzurri will be looking for...",
+   "url": "https://sports.yahoo.com/soccer/articles/report-donnarumma-seriously-considering-serie-114900533.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:13 AM ET",
-   "publishedAt": "2026-12-27T11:13:59.000Z",
-   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/89530c13d14a5a4ef99d04333e002e0d.jpg",
+   "time": "Dec 27, 6:49 AM ET",
+   "publishedAt": "2026-12-27T11:49:00.000Z",
+   "image": "https://media.zenfs.com/en/football_italia_articles_132/a814b80e2f2044b0cab4eb88a3ce48ab.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jutta Leerdam Returns To The Ice For The First Time Since Winter Olympics, Three Months After Announcing Career Break",
-   "summary": "Jutta Leerdam returned to the ice on Saturday for the first time since the Winter Olympics, marking her comeback three months after announcing a break from competitive skating. Leerdam delivered an impressive…",
-   "url": "https://sports.yahoo.com/olympics/articles/jutta-leerdam-returns-ice-first-111354585.html",
+   "headline": "‘Gavi and Marc Bernal need to be patient’ – Midfield duo told to embrace the competition at Barcelona",
+   "summary": "“The first team means competition, having to fight for your place every match.”",
+   "url": "https://sports.yahoo.com/soccer/articles/gavi-marc-bernal-patient-midfield-114804420.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 6:13 AM ET",
-   "publishedAt": "2026-12-27T11:13:54.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/86e222724cbc1e8ab07477d8e5487ad1.jpg",
+   "time": "Dec 27, 6:48 AM ET",
+   "publishedAt": "2026-12-27T11:48:04.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/42ed04743e8c64d32100a8855ee34417.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,712",
-   "change": "+0.89%",
+   "value": "$50,046",
+   "change": "+1.64%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,592",
-   "change": "+1.22%",
+   "value": "$1,599",
+   "change": "+1.71%",
    "dir": "up",
    "note": "24h"
   },
@@ -1376,16 +1376,16 @@
  ],
  "ticker": [
   "49ers vs. Chiefs odds, NFL Week 16 predictions: Use Polymarket promo code CBSSPORTS for up to $70 bonus",
-  "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-  "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
   "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+  "Scores injured as pro-Netanyahu protesters clash with Israeli police",
   "Serbia votes in presidential election in the wake of deadly factory blasts",
   "Israel says it targeted Hezbollah's chief of staff in strike",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
+  "Warmer temperatures arrive Sunday followed by a cold front next week",
   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
   "Couple on first date rescued after becoming lost during Christmas hike",
+  "El Nino to persist well into 2027",
   "Rail passengers urged not to travel as 'extremely busy' services expected",
-  "Premier League: Manchester City put pressure on Arsenal in Boxing Day return",
-  "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently"
+  "Israel launches wave of attacks on eastern Lebanon’s Bekaa Valley"
  ]
 }
