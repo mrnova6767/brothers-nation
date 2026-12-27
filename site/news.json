@@ -1,6 +1,62 @@
 {
- "updated": "2026-12-27T00:21:31.397Z",
+ "updated": "2026-12-27T01:29:51.352Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+   "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
+   "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
+   "source": "ABC News",
+   "time": "Dec 26, 8:27 PM ET",
+   "publishedAt": "2026-12-27T01:27:18.000Z",
+   "image": "https://s.abcnews.com/images/US/Katie-Timmerman-ht-gmh-261223_1798060169607_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
+   "summary": "Anthony Richardson threw four interceptions and lost a fumble against the Cincinnati Bengals, then hurt his left elbow as the Colts fell behind by 18.",
+   "url": "https://www.foxnews.com/outkick-sports/anthony-richardson-bid-revive-colts-career-crashes-2026-nfl-single-game-high-turnovers",
+   "source": "Fox News",
+   "time": "Dec 26, 7:52 PM ET",
+   "publishedAt": "2026-12-27T00:52:22.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/anthony-richardson-colts-bengals-fox-news_.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+   "summary": "Bret Bielema and the Illinois Illini earned the Duke's Mayo Bowl mayo bath after beating Bill Belichick's Tar Heels 35-14 Saturday in Charlotte.",
+   "url": "https://www.foxnews.com/outkick-sports/illinois-defeats-unc-dukes-mayo-bowl-robbing-nation-seeing-bill-belichick-take-mayo-bath",
+   "source": "Fox News",
+   "time": "Dec 26, 7:37 PM ET",
+   "publishedAt": "2026-12-27T00:37:25.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/belichick-bielema-mayo.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+   "summary": "A first look at what is dominating Sunday's front page headlines.",
+   "url": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 7:30 PM ET",
+   "publishedAt": "2026-12-27T00:30:37.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1db5/live/fc9b7a80-0186-11f2-9143-4faa76b4ecf1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Storms threaten post-holiday rush home",
+   "summary": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
+   "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
+   "source": "NBC News",
+   "time": "Dec 26, 7:07 PM ET",
+   "publishedAt": "2026-12-27T00:07:14.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798330030031_wnn_jki_holiday_storms_261226_S3_1920x1080-9a7iij.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
@@ -21,8 +77,18 @@
    "time": "Dec 26, 6:41 PM ET",
    "publishedAt": "2026-12-26T23:41:23.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c483/live/55225190-0184-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "summary": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and…",
+   "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+   "source": "NBC News",
+   "time": "Dec 26, 6:41 PM ET",
+   "publishedAt": "2026-12-26T23:41:02.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798328456828_wnn_jts_cuba_us_tensions_261226_S3_1920x1080-yd5z69.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -70,103 +136,50 @@
    "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-   "summary": "Riley Green has a blunt message for anti-hunting critics after his bow hunting elk photo from Utah sparked nasty Instagram comments from strangers.",
-   "url": "https://www.foxnews.com/entertainment/riley-green-blunt-message-anti-hunting-critics-nasty-comments-posts",
-   "source": "Fox News",
-   "time": "Dec 26, 5:59 PM ET",
-   "publishedAt": "2026-12-26T22:59:36.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/riley-green-performs-today-rockefeller.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
-   "summary": "Northwestern and Virginia coaches resorted to walkie-talkies and signals after a headset outage hit the Pinstripe Bowl in the Bronx with two minutes left.",
-   "url": "https://www.foxnews.com/outkick-sports/headset-outage-leads-chaotic-ending-pinstripe-bowl-northwestern-virginia",
-   "source": "Fox News",
-   "time": "Dec 26, 5:50 PM ET",
-   "publishedAt": "2026-12-26T22:50:19.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pinstripe-bowl.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Four killed, including three children, in stabbing in Florida apartment",
-   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
-   "url": "https://abcnews.com/US/wireStory/killed-including-children-stabbing-florida-apartment-139188590",
-   "source": "ABC News",
-   "time": "Dec 26, 5:10 PM ET",
-   "publishedAt": "2026-12-26T22:10:19.000Z",
-   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Powerful storm heads towards the Northeast this weekend",
-   "summary": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-   "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-   "source": "ABC News",
-   "time": "Dec 26, 5:02 PM ET",
-   "publishedAt": "2026-12-26T22:02:34.000Z",
-   "image": "https://s.abcnews.com/images/US/storm-new-york-ap-jt-261226_1798314208183_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Cool Haaland, hapless Donnarumma - Newcastle v Man City player ratings",
-   "summary": "How Newcastle and Man City players rated following their Premier League match.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cmzxxd5jvzkxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 5:00 PM ET",
-   "publishedAt": "2026-12-26T22:00:02.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/20c2/live/b04ad9c0-017a-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "This week on \"Sunday Morning\" (Dec. 27)",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "source": "CBS News",
-   "time": "Dec 26, 4:55 PM ET",
-   "publishedAt": "2026-12-26T21:55:50.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/445d2f74-6403-41b9-9bf0-a4b0e0ec69af/thumbnail/1200x630/9a82e14afb42c470e47d4b6c0f099a90/visual-passage-sun.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "UCF heads to Arizona for Cactus Bowl matchup with Minnesota",
+   "summary": "UCF is chasing its first winning season in the Big 12 as the Knights head to the Cactus Bowl in Arizona to face a Minnesota team with nine straight bowl wins.",
+   "url": "https://www.wesh.com/article/ucf-minnesota-cactus-bowl-winning-season/74796987",
+   "source": "WESH 2",
+   "time": "Dec 26, 8:15 PM ET",
+   "publishedAt": "2026-12-27T01:15:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/2745f7c7-eb36-4368-b9b8-639cef35e804.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Trump says reort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts",
+   "headline": "Trump says resort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts",
    "summary": "Incoming House Judiciary Committee Chairman Jamie Raskin calls Trump’s decision a “clear and blatant violation” of the emoluments clauses of the Constitution.",
    "url": "https://www.wesh.com/article/trump-doral-peanuts-a-day-g20-summit/74796857",
    "source": "WESH 2",
-   "time": "Dec 26, 7:17 PM ET",
-   "publishedAt": "2026-12-27T00:17:00.000Z",
+   "time": "Dec 26, 7:55 PM ET",
+   "publishedAt": "2026-12-27T00:55:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/990f5395-346d-4a31-8893-58a82fef4692.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Warmer Sunday with iso. shower chance | Seasonably cool next week",
-   "summary": "Iso. shower chance Sunday evening",
-   "url": "https://www.wesh.com/article/orlando-florida-weather-forecast-warmer-sunday-with-iso-shower-chance-seasonably-cool-next-week/74796831",
+   "headline": "3 children, woman killed in St. Petersburg stabbing, police say",
+   "summary": "Three children and a woman were killed in a stabbing that left three others injured, including two children and the suspect, according to St. Petersburg police.",
+   "url": "https://www.wesh.com/article/st-petersburg-stabbing-children-woman-killed/74796042",
    "source": "WESH 2",
-   "time": "Dec 26, 6:48 PM ET",
-   "publishedAt": "2026-12-26T23:48:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/a88bb98c-fc7c-4f15-8f20-41be9c341559/77ff017e-bd95-4de5-9a3f-96f35fef77b4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "time": "Dec 26, 7:41 PM ET",
+   "publishedAt": "2026-12-27T00:41:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/bc235133-f31d-4990-b051-2bddd584dd1a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
-   "headline": "Central Florida nonprofits say donations and volunteers are needed after the holidays",
-   "summary": "It's the season of giving, but for many nonprofits, the biggest need comes after the holidays.",
-   "url": "https://www.wesh.com/article/central-florida-nonprofits-need-donations-after-holidays/74796547",
-   "source": "WESH 2",
-   "time": "Dec 26, 6:32 PM ET",
-   "publishedAt": "2026-12-26T23:32:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/03bdb937-6306-4895-ac43-26ed55e30523/b3331ed8-62f9-46c8-b7ec-ac34bb7fa52e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "headline": "Warmer temperatures arrive Sunday followed by a cold front next week",
+   "summary": "Expect sunny skies and mild weather through early next week followed by cooler temperatures starting Wednesday.",
+   "url": "https://www.wftv.com/news/local/warmer-temperatures-arrive-sunday-followed-by-cold-front-next-week/56X7FK6AOJCX7BA5GXHYZ736MQ/",
+   "source": "WFTV 9",
+   "time": "Dec 26, 7:27 PM ET",
+   "publishedAt": "2026-12-27T00:27:21.000Z",
+   "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-27-2026%2Ft_8e3ded8e1f224d95a887601e0cdb2c5a_name_file_1920x1080_5400_v4_.jpg?auth=58fe0c186c81a2a957517ce45f2f96e293eb22b9112aecaafca6b5c0ad0f1b4e&smart=true&width=1920&height=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -232,8 +245,7 @@
    "time": "Dec 26, 5:51 PM ET",
    "publishedAt": "2026-12-26T22:51:29.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/KMWHTC6OIZFNBBGLUNDXGNTN3E.png?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -259,20 +271,42 @@
    "top": true
   },
   {
-   "cat": "orlando",
-   "headline": "Volusia County Animal Services urges families to microchip pets received during holidays",
-   "summary": "New pet owners in Volusia County are encouraged to get puppies and kittens microchipped following the holidays.",
-   "url": "https://www.wftv.com/news/local/volusia-county-animal-services-urges-families-microchip-pets-received-during-holidays/LAGBG555MJF3JJ56ZM6IJE2XJQ/",
-   "source": "WFTV 9",
-   "time": "Dec 26, 1:07 PM ET",
-   "publishedAt": "2026-12-26T18:07:00.000Z",
-   "image": "https://www.wftv.com/resizer/v2/AWRKZ5M7GFASFC4XXP6SEPRQZY.jpg?auth=845a360cc10f7bf8852ee06f21b9546eb0c7cbb7016785ef5237f5a721e91ed3&smart=true&width=2600&height=822",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "cat": "politics",
+   "headline": "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
+   "summary": "Hindi Omar Mohamed, subpoenaed in the Ilhan Omar immigration probe, sought to withdraw from grand jury testimony, citing a brain aneurysm, her lawyer says.",
+   "url": "https://www.foxnews.com/politics/doj-intensifies-criminal-probe-rep-ilhan-omar-citizenship-relative-fights-subpoena",
+   "source": "Fox News",
+   "time": "Dec 26, 8:04 PM ET",
+   "publishedAt": "2026-12-27T01:04:09.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/1200/675/ilahn-omar-back-on-hill.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
+   "summary": "New York State Sen. Cordell Cleare faces a Manhattan Supreme Court suit alleging $56,500 in back rent and denied access to her rent-stabilized apartment.",
+   "url": "https://www.foxnews.com/politics/ny-dem-state-sen-cordell-cleare-sued-unpaid-rent-since-2018-583-rent-stabilized-harlem-unit-report",
+   "source": "Fox News",
+   "time": "Dec 26, 7:30 PM ET",
+   "publishedAt": "2026-12-27T00:30:55.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cordell-cleare-1851-seventh-ave-harlem-apartment.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+   "summary": "The Israeli army said that the soldier, who was abducted by Hamas over three years ago, was killed two days later by an airstrike while being held in a building in Gaza. Staff Sgt. Tamir Nimrodi was one of 251 people…",
+   "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+   "source": "The Hill",
+   "time": "Dec 26, 7:23 PM ET",
+   "publishedAt": "2026-12-27T00:23:35.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/06/GettyImages-2156779684.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
    "headline": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-   "summary": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States as a U.S. Navy warship is spotted off the coast of Cuba on Christmas Eve.",
+   "summary": "Rep. Robert Garcia, D-Calif., claims Cuba \"poses no immediate threat\" to the United States after a U.S. Navy warship was spotted off the coast of Cuba Christmas Eve.",
    "url": "https://www.foxnews.com/politics/democrat-warns-war-cuba-illegal-unconstitutional-us-pressure-mounts",
    "source": "Fox News",
    "time": "Dec 26, 6:27 PM ET",
@@ -327,17 +361,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Sunday shows preview: lawmakers speak out as Trump weighs Cuba intervention, Congress prepares for changing leadership",
-   "summary": "Lawmakers are sounding the alarm amid escalating threats from the Trump administration to launch a military intervention against Cuba. President Trump has repeatedly threatened to intervene in the country’s communist…",
-   "url": "https://thehill.com/homenews/sunday-talk-shows/6302783-sunday-shows-cuba-trump-congress/",
-   "source": "The Hill",
-   "time": "Dec 26, 4:36 PM ET",
-   "publishedAt": "2026-12-26T21:36:10.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/09/CubaTensions_Beitsch_AP_JuliaDemareeNikhinson.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Cuba needs change, but not at \"too high\" a cost, Cuban journalist says",
    "summary": "Cuban journalist Boris González Arenas said Cubans feel powerless to influence their government's actions, leaving them as spectators in the conflict.",
    "url": "https://www.cbsnews.com/news/cubans-worry-food-healthcare-us-conflict/",
@@ -356,28 +379,6 @@
    "time": "Dec 26, 2:36 PM ET",
    "publishedAt": "2026-12-26T19:36:39.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/karen-bass-speech.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Millions faced retirement fund nightmare after cyber incident; expert shares 7 ways to protect your savings",
-   "summary": "Principal Financial customers can log in again after its outage, but passkeys, two-factor authentication and strong passwords can help protect a 401(k).",
-   "url": "https://www.foxnews.com/politics/millions-faced-retirement-fund-nightmare-cyber-incident-expert-shares-7-ways-protect-savings",
-   "source": "Fox News",
-   "time": "Dec 26, 2:00 PM ET",
-   "publishedAt": "2026-12-26T19:00:07.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/retiree-data-protection-002.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump's intel chief backs feds' plan to ensure New York City subway safety",
-   "summary": "DNI Jay Clayton says the federal government will step in if New York City officials can't deliver subway safety after chef Jacky Liang's fatal beating.",
-   "url": "https://www.foxnews.com/politics/trumps-intel-chief-backs-feds-plan-ensure-new-york-city-subway-safety",
-   "source": "Fox News",
-   "time": "Dec 26, 12:44 PM ET",
-   "publishedAt": "2026-12-26T17:44:10.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jay-clayton-dni.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
@@ -401,6 +402,28 @@
    "publishedAt": "2026-12-26T12:38:21.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 7:40 PM ET",
+   "publishedAt": "2026-12-27T00:40:13.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 26, 7:38 PM ET",
+   "publishedAt": "2026-12-27T00:38:41.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -459,17 +482,6 @@
   },
   {
    "cat": "world",
-   "headline": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
-   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 6:50 PM ET",
-   "publishedAt": "2026-12-26T23:50:12.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
    "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
@@ -477,17 +489,6 @@
    "time": "Dec 26, 6:06 PM ET",
    "publishedAt": "2026-12-26T23:06:43.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Korean food is having a global moment - but is struggling at home",
-   "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-   "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 26, 6:05 PM ET",
-   "publishedAt": "2026-12-26T23:05:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -536,6 +537,50 @@
   },
   {
    "cat": "money",
+   "headline": "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
+   "summary": "The power of long-term compounding growth is a magical machine for building wealth. Don’t meddle with it.",
+   "url": "https://www.fool.com/investing/2026/12/26/stocks-have-plunged-in-december-heres-what-long-term-investors-should-do-next/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 8:20 PM ET",
+   "publishedAt": "2026-12-27T01:20:03.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ff5b6a1f34030b64cb8cc9158f61e28f8304b3860-1500x1000.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Why FuelCell Energy Stock Slid 12.9% This Week",
+   "summary": "A Santa rally helped lift many stocks higher this week. But not this one.",
+   "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-fuelcell-energy-stock-slid-12-9-this-week/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 8:03 PM ET",
+   "publishedAt": "2026-12-27T01:03:36.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc608edc6523c713633ddf50ab8ac8081c367a06e-2233x1343.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
+   "summary": "Claude is winning over businesses at a breathtaking pace, but I think a wave of newly unlocked shares and slower growth will keep Anthropic's stock behind the S&P 500 in 2027.",
+   "url": "https://www.fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 26, 7:53 PM ET",
+   "publishedAt": "2026-12-27T00:53:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The U.S. naval blockade is strangling Iran’s economy, and even Tehran’s budget official is assuming zero oil revenue will come in next year",
+   "summary": "An official at Iran’s Planning and Budget Organization described the coming budget as the most difficult since Iran nationalized its oil industry in March 1951.",
+   "url": "https://fortune.com/2026/12/26/iran-economy-zero-oil-revenue-2027-budget-us-naval-blockade/",
+   "source": "Fortune",
+   "time": "Dec 26, 7:04 PM ET",
+   "publishedAt": "2026-12-27T00:04:13.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/10174495-e1798326152301.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "A 3% Position in Palantir Stock 4 Years Ago Could Be a Third of a Portfolio Today. Here's How Much I'd Keep.",
    "summary": "Even investors who started with a small position in the growth stock may have good reason to take some profits.",
    "url": "https://www.fool.com/investing/2026/12/26/a-3-position-in-palantir-stock-4-years-ago-could-be-a-third-of-a-portfolio-today-here-s-how-much-i-d-keep/?.tsrc=rss",
@@ -558,28 +603,6 @@
   },
   {
    "cat": "money",
-   "headline": "Whirlpool Paid Dividends for Most of the Past Decade and Still Shrank $1,000 to Less Than $200",
-   "summary": "Whirlpool cut its payout, then suspended it, while the S&P 500 sprinted ahead. Behind the housing freeze, steel costs, and four straight earnings misses sits one decision that will tell investors whether a recovery is…",
-   "url": "https://247wallst.com/investing/2026/12/26/whirlpool-paid-dividends-for-most-of-the-past-decade-and-still-shrank-1000-to-less-than-200/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 4:05 PM ET",
-   "publishedAt": "2026-12-26T21:05:45.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2018/06/imageforentry935.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Why Energy Fuels Stock Rocketed 14.2% Higher This Week",
-   "summary": "It's not only the focus on rare-earth elements that has investors interested in powering their portfolios with this stock.",
-   "url": "https://www.fool.com/coverage/market-movers/2026/12/26/why-energy-fuels-stock-rocketed-14-2-higher-this-week/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 4:05 PM ET",
-   "publishedAt": "2026-12-26T21:05:24.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F0fd295daf648517bf82dd24bd4840b18a9eba791-2166x1384.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -588,17 +611,6 @@
    "publishedAt": "2026-12-26T21:04:40.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577490-1798303854860-2026-12-26T055813Z_1807321151_RC2BFPACF8Z6_RTRMADP_3_USA-DEFENCE-CUBA_1.JPG?v=1798304303&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "If a Recession Is Coming, History Says This Is the Single Best Investing Move to Make Right Now",
-   "summary": "Recessions usually come with bear markets, and the best thing to do is to prepare for both in advance.",
-   "url": "https://www.fool.com/investing/2026/12/26/if-a-recession-is-coming-history-says-this-is-the-single-best-investing-move-to-make-right-now/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 3:50 PM ET",
-   "publishedAt": "2026-12-26T20:50:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4c52f4865a1676f9a6c3cbb60efd4143302e949e-2006x1495.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -656,50 +668,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "As the U.S. military closes in, Trump says the quiet part out loud: ‘Cuba doesn’t have oil.’ And that means the Venezuela model won’t apply",
-   "summary": "\"Through oversight and appropriations, the new Congress would shape military engagement.\"",
-   "url": "https://fortune.com/2026/12/26/us-military-cuba-attack-regime-change-trump-venezuela-model-economy-reconstruction/",
-   "source": "Fortune",
-   "time": "Dec 26, 12:32 PM ET",
-   "publishedAt": "2026-12-26T17:32:17.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/10098562-e1798301148205.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "41 Travel Products So Convenient That Putting Them Into Your Cart For Your Next Trip Will Be A No-Brainer",
-   "summary": "You will shudder thinking of a time you *didn't* travel with this nausea relief inhaler and this holy grail duffel bag on your side.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/travel-products-no-brainer-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 7:01 PM ET",
-   "publishedAt": "2026-12-27T00:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/15/thumb/fV7RkpMZz.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "39 Personal Care Products That Understood The Assignment...And Got An A+",
-   "summary": "Gold stars all around for these products that actually deliver on their promises.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/lily_burrill/personal-care-products-that-understood-the-assignment-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 6:31 PM ET",
-   "publishedAt": "2026-12-26T23:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/19/thumb/AuTangR9q.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "As A Shopping Editor, I Wouldn't Be Doing My Job If I Didn't Tell You These 44 Excellent Products Exist",
-   "summary": "Calling everyone who hates when their food touches — \"Food Cubbys\" are a thing.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/amandadavis3/as-a-shopping-editor-i-wouldnt-be-doing-my-job-if-i-didnt-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 6:01 PM ET",
-   "publishedAt": "2026-12-26T23:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/29/19/thumb/Yg1MUq2JW.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
    "cat": "viral",
    "headline": "Put MS Office 2024 Pro Plus lifetime license on your PC for just $39.97",
    "summary": "Get a Microsoft Office 2024 Professional Plus lifetime license for one Windows PC for $39.97 (reg. $249.99) through Jan. 3.",
@@ -709,17 +677,6 @@
    "publishedAt": "2026-12-26T23:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/01hLLDDkhowcBrKOBMbh0jE/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"The Only Difference Was The Plate\": Restaurant Chefs Are Sharing The Common Menu Items That Are Actually \"Total Rip-Offs\" And Require, Like, Zero Effort To Make",
-   "summary": "\"I'm mad at the audacity of calling that a meal.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/michelelbird/rip-off-menu-items",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 5:31 PM ET",
-   "publishedAt": "2026-12-26T22:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/16/20/thumb/CbS6o8SkO.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -797,6 +754,83 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back",
+   "summary": "A homeowner grew tired of salespeople ignoring a clearly displayed “No Soliciting” sign. So, they started leaving one-star business reviews whenever representatives crossed their property. The unusual approach has…",
+   "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:25 AM ET",
+   "publishedAt": "2026-12-26T13:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
+   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
+   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 8:00 AM ET",
+   "publishedAt": "2026-12-26T13:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes",
+   "summary": "The new Harry Potter series has divided viewers between longtime fans and newcomers. Some praise its expanded storytelling and book details, while others miss the original films’ atmosphere, music and familiar magic. A…",
+   "url": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:25 AM ET",
+   "publishedAt": "2026-12-26T12:25:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/harry-potter-hbo-show-reddit-fan-reactions_51420f.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
+   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
+   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
+   "source": "The Daily Dot",
+   "time": "Dec 26, 7:00 AM ET",
+   "publishedAt": "2026-12-26T12:00:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Italian Filmmaker Pier Paolo Pasolini’s Brutal Murder Is Being Investigated Again, 51 Years Later",
+   "summary": "A teenager confessed, then recanted. Prosecutors are now taking another look at one of the country's most notorious cold cases.",
+   "url": "https://www.hollywoodreporter.com/news/general-news/pier-paolo-pasolinis-murder-investigated-51-years-later-1236784076/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 26, 8:00 PM ET",
+   "publishedAt": "2026-12-27T01:00:00.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-537125579.jpg?w=1440&h=810&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "James Garner’s Daughter Praises David Boreanaz’s “Brilliant Job” With ‘Rockford Files’ Reboot After “Helping Him” Get Into Character",
+   "summary": "More than 50 years after Jim Rockford was sprung from the clink, The Rockford Files reboot was blessed with the spirit of James Garner. The late Oscar-nominated actor’s daughter Gigi Garner recently revealed that she…",
+   "url": "https://deadline.com/2026/12/james-garner-daughter-praises-david-boreanaz-rockford-files-1237258929/",
+   "source": "Deadline",
+   "time": "Dec 26, 7:59 PM ET",
+   "publishedAt": "2026-12-27T00:59:12.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Rockford-Files-2-shot.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+   "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions, analysis and praise from TV critics…",
+   "url": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+   "source": "Variety",
+   "time": "Dec 26, 7:48 PM ET",
+   "publishedAt": "2026-12-27T00:48:40.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/arabella-stanton-dominic-mclaughlin-alastair-stout_21fdb8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -899,38 +933,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-   "summary": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We were both happy that we found…",
-   "url": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-   "source": "Variety",
-   "time": "Dec 26, 2:15 PM ET",
-   "publishedAt": "2026-12-26T19:15:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/11/4251_D045_01304_RC-copy-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Khloe Kardashian Introduces 2 New Family Members in Adorable Photos",
+   "summary": "Can you keep up? Khloe Kardashian's family welcomed two new members this holiday season—kittens Coco Bean and Cutie Pie. The Kardashians star, with help from her and ex Tristan Thompson's kids...",
+   "url": "https://www.eonline.com/news/1439107/khloe-kardashian-introduces-2-new-family-members-cats-coco-bean-cutie-pie?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 26, 8:00 PM ET",
+   "publishedAt": "2026-12-27T01:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261218/a8ab2b49-79f5-4c1e-bfb7-560387eabcd9_1797626023.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
-   "summary": "You’re a (ratings) wizard, Harry! Harry Potter and the Philosopher’s Stone premiered on Christmas Day, helping an HBO series reach its biggest UK audience in more than seven years when comparing overnight viewing…",
-   "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/",
-   "source": "Deadline",
-   "time": "Dec 26, 12:57 PM ET",
-   "publishedAt": "2026-12-26T17:57:33.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/11/textless-16x9-thumb-e1797358575484.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Demi Moore twins with her 3 daughters and granddaughter in heartwarming Christmas photos",
+   "summary": "The Golden Globe winner shares her three daughters with ex-husband Bruce Willis.",
+   "url": "https://pagesix.com/2026/12/26/parents/demi-moore-poses-with-her-3-daughters-granddaughter-for-christmas/",
+   "source": "Page Six",
+   "time": "Dec 26, 7:57 PM ET",
+   "publishedAt": "2026-12-27T00:57:22.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fdemi-moore-twins-3-daughters-153110442_e5b951.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
-   "summary": "The four-time Oscar winner's only daughter with actress Frances Fisher, along with several of her half-siblings are remembering their father.",
-   "url": "https://www.hollywoodreporter.com/movies/movie-news/clint-eastwood-children-francesca-eastwood-tributes-death-1236784013/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 26, 12:44 PM ET",
-   "publishedAt": "2026-12-26T17:44:41.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-856871902.jpg?crop=29px%2C108px%2C2857px%2C1600px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "cat": "celebs",
+   "headline": "‘Mountain Monster’ star Jeff Headlee dead at 69",
+   "summary": "TMZ has confirmed that \"Mountain Monster\" star Jeff Headlee, has died at the age of 69.",
+   "url": "https://pagesix.com/2026/12/26/entertainment/mountain-monster-star-jeff-headlee-dead-at-69/",
+   "source": "Page Six",
+   "time": "Dec 26, 7:47 PM ET",
+   "publishedAt": "2026-12-27T00:47:35.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F3777116019168030-set-pb-100006090074143-153111382.jpg?w%3D768",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1000,17 +1033,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "J.K. Rowling slams original ‘Harry Potter’ films as new HBO series drops: ‘This time, we did it right’",
-   "summary": "Rowling has fallen out with the original trio of actors from the film franchise over her transphobic views.",
-   "url": "https://pagesix.com/2026/12/26/entertainment/j-k-rowling-slams-original-harry-potter-films-as-new-hbo-series-drops/",
-   "source": "Page Six",
-   "time": "Dec 26, 5:25 PM ET",
-   "publishedAt": "2026-12-26T22:25:13.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fj-k-rowling-attends-world-153104983.jpg?w%3D650",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Jessica Simpson & Estranged Husband Eric Johnson Reunite for Family Christmas",
    "summary": "Jessica Simpson and her estranged husband, Eric Johnson, reunited for Christmas ... putting their split aside for their kids. Taking to his Instagram, Jessica's dad Joe Simpson shared photos of Jessica, Eric, their 3…",
    "url": "https://www.tmz.com/2026/12/26/jessica-simpson-eric-johnson-reunite-family-christmas/",
@@ -1022,17 +1044,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Old Navy’s Sale Is Too Good to Be True—$19 Jeans, $6 PJs & $14 Fleece",
-   "summary": "If the holidays left you feeling broke but you're still in a shopping mood, Old Navy is the perfect place to indulge in some guilt-free retail therapy. With up to an extra 75% off hundreds of sale...",
-   "url": "https://www.eonline.com/news/1439101/best-old-navy-boxing-day-deals-s19-jeans-s6-pjs-s14-fleece?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 26, 5:00 PM ET",
-   "publishedAt": "2026-12-26T22:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/98c2c729-fc6e-4920-852e-6c04a482274b_1798312706.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Ilhan Omar Investigation: Feds Issue 80 Subpoenas",
    "summary": "A whopping total of at least 80 subpoenas have been issued by the DOJ and the Department of Homeland Security as part of their investigation into Rep. Ilhan Omar. The sweeping move comes amid the criminal probe being…",
    "url": "https://www.tmz.com/2026/12/26/ilhan-omar-investigation-subpoenas/",
@@ -1041,17 +1052,6 @@
    "publishedAt": "2026-12-26T21:45:47.000Z",
    "image": "https://imagez.tmz.com/image/b0/16by9/2026/12/26/b0b360b9e9e5439e8949029eeb330e46_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Zakk Wylde breaks silence after backlash over ‘disrespectful’ national anthem performance at NFL Christmas Day game",
-   "summary": "Wylde previously performed the national anthem at a similar NFL game in 2024.",
-   "url": "https://pagesix.com/2026/12/26/entertainment/zakk-wylde-speaks-out-after-backlash-over-national-anthem-performance/",
-   "source": "Page Six",
-   "time": "Dec 26, 4:13 PM ET",
-   "publishedAt": "2026-12-26T21:13:17.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dha8sgcbmsp-153103483.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1198,14 +1198,92 @@
   },
   {
    "cat": "sports",
-   "headline": "Fenway Bowl: James Madison-Pitt ends with 3 ejections after bizarre brawl that included freshman's jumping slap",
-   "summary": "There were four seconds left on the clock, but the officials opted to simply end the game.",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/fenway-bowl-james-madison-pitt-ends-with-3-ejections-after-bizarre-brawl-that-included-freshmans-jumping-slap-001611603.html",
+   "headline": "Michael Porter Jr.'s biggest adjustment since Pelicans trade? Finding food in New Orleans",
+   "summary": "Finding unfried food has apparently been a challenge for the Pelicans' newest player.",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/michael-porter-jrs-biggest-adjustment-since-pelicans-trade-finding-food-in-new-orleans-012658129.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 7:16 PM ET",
-   "publishedAt": "2026-12-27T00:16:11.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/326eb64324f3e68dfa1e2dece665e7a50cb0be372ef208d354fee5c25a33908c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe02e6b65-0b4d-4254-9bc1-768ff6e1997a",
+   "time": "Dec 26, 8:26 PM ET",
+   "publishedAt": "2026-12-27T01:26:58.000Z",
+   "image": "https://d29szjachogqwa.cloudfront.net/images/2026-12/18d913f1-4a0e-44c5-9a1a-ebe51f667bea",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Louisiana, Indiana both lose important defenders at same position to transfer portal",
+   "summary": "As the Indiana football team suffered a crushing College Football Playoff (CFP) loss to the BYU Cougars in the first round of the tournament, the roster, along with that of the Louisiana football program, takes a hit…",
+   "url": "https://sports.yahoo.com/college-football/articles/louisiana-indiana-both-lose-important-012252007.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 8:22 PM ET",
+   "publishedAt": "2026-12-27T01:22:52.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/9e4119fa041b0326e13702fedd96ca8a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tarik Biberovic is set to make his Mavericks debut. Here’s what Dusty May said about him",
+   "summary": "The Dallas Mavericks have been a solidly good team this season , currently boasting an 18-11 record and on a three-game win streak. And they’re going to have an intriguing addition to the lineup for the team’s game…",
+   "url": "https://sports.yahoo.com/nba/articles/tarik-biberovic-set-mavericks-debut-012236059.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 8:22 PM ET",
+   "publishedAt": "2026-12-27T01:22:36.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/cf6a5fbdce282fede02f95b25ad1308e.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL playoff picture, standings: Bills inch closer to No. 1 seed, Bears and Lions punch tickets",
+   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "url": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-standings-scenarios-week-16-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 8:22 PM ET",
+   "publishedAt": "2026-12-27T01:22:03.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/25/bda12516-e867-4690-ae32-fc9522feb09e/josh-allen-buffalo-bills-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL DFS, Week 16: Daily Fantasy picks, lineups for the Sunday afternoon main slate",
+   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Sunday afternoon main slate",
+   "url": "https://www.cbssports.com/betting/news/nfl-dfs-week-16-2026-daily-fantasy-football-picks-lineups-draftkings-fanduel-sunday-afternoon/",
+   "source": "CBS Sports",
+   "time": "Dec 26, 8:15 PM ET",
+   "publishedAt": "2026-12-27T01:15:20.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/d2e5d04f-3f47-411b-904a-b5ded4921ed7/ashton-jeanty-las-vegas-raiders-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2027 NFL Draft Tracker: Indiana WR Nick Marsh Officially Declares",
+   "summary": "Here's a look at everyone who has declared for the 2027 NFL Draft.",
+   "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-declarations-tracker-missouri-qb-austin-simmons-declares",
+   "source": "FOX Sports",
+   "time": "Dec 26, 8:12 PM ET",
+   "publishedAt": "2026-12-27T01:12:55.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/draft-tracker-16x9-.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "College Football Transfer Portal, Bowl Opt-Outs Tracker: USC Loses Starting LB",
+   "summary": "The college football regular season has come to a close, and players have already found their way to the transfer portal.",
+   "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
+   "source": "FOX Sports",
+   "time": "Dec 26, 8:07 PM ET",
+   "publishedAt": "2026-12-27T01:07:02.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/transfer-portal-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Playoff Picture, Bracket: AFC & NFC Seeds Amid Week 16 Battles",
+   "summary": "Here's what the NFL playoff picture looks like amid the Week 16 action.",
+   "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
+   "source": "FOX Sports",
+   "time": "Dec 26, 7:49 PM ET",
+   "publishedAt": "2026-12-27T00:49:15.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1216,52 +1294,7 @@
    "time": "Dec 26, 7:15 PM ET",
    "publishedAt": "2026-12-27T00:15:55.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/09/08/8c9b2f2a-2dd9-45bb-932a-45e8faf837ef/betmgm-promo-code-september-2026.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Ravens DC Anthony Weaver reveals what surprised him about Shedeur Sander",
-   "summary": "Ravens coordinator Anthony Weaver warns his defense to prepare for Shedeur Sanders' mobility and playmaking.",
-   "url": "https://sports.yahoo.com/nfl/articles/ravens-dc-anthony-weaver-reveals-001516483.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 7:15 PM ET",
-   "publishedAt": "2026-12-27T00:15:16.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/8fa2656a7f3d2de28c052e1e129d6410884993a9d0ec9133599276db7a102312/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbaltimore_ravens_wire_usa_today_sports_articles_532%2F8c2d04e0424c360bc8bc568e602f3434.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "OPEN THREAD: Cactus Bowl between Minnesota and UCF",
-   "summary": "Can we keep the bowl streak alive?",
-   "url": "https://sports.yahoo.com/college-football/articles/open-thread-cactus-bowl-between-001500144.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 7:15 PM ET",
-   "publishedAt": "2026-12-27T00:15:00.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/b1d8abbbe6c2a839b9c04e90ba6d9970.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Victor Wembanyama listed as doubtful for Sunday's home game against the Hawks",
-   "summary": "The 7-foot-4 center suffered a left ankle sprain in Friday's 93-91 win over the Knicks in New York, the Spurs announced Saturday.",
-   "url": "https://sports.yahoo.com/nba/articles/victor-wembanyama-listed-doubtful-sundays-001321765.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 7:13 PM ET",
-   "publishedAt": "2026-12-27T00:13:21.000Z",
-   "image": "https://media.zenfs.com/en/san_antonio_express_news_hearst_574/458b9abcbfa09a74b8a2a7749cbe486a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "3 NFL teams that must target Ty Benefield in NFL Draft after LSU departure",
-   "summary": "Ty “Buck” Benefield needed only one season in Baton Rouge to prove he belongs near the top of the 2027 NFL Draft. After transferring from Boise State, the 6-foot-3, 208-pound defender did not miss a beat against SEC…",
-   "url": "https://sports.yahoo.com/nfl/articles/3-nfl-teams-must-target-001254121.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 26, 7:12 PM ET",
-   "publishedAt": "2026-12-27T00:12:54.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/2b33f027ebc855f0b3c688cf17aa0647.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1272,17 +1305,6 @@
    "time": "Dec 26, 7:10 PM ET",
    "publishedAt": "2026-12-27T00:10:50.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/26/8bbe52c1-d40b-4092-9a36-34ba628d206a/bryant.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Use DraftKings promo code to get $150 bonus bets for Commanders vs. Vikings, NFL, college football",
-   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for college football bowl, NFL betting on Saturday",
-   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-commanders-vs-vikings-nfl-college-football/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:07 PM ET",
-   "publishedAt": "2026-12-27T00:07:57.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1298,17 +1320,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Commanders-Vikings",
-   "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-commanders-vikings/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:01 PM ET",
-   "publishedAt": "2026-12-27T00:01:32.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/10/7f0153d4-ed18-4843-a3f4-dba13bcb1e58/kirk-cousins-vikings.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Commanders vs. Vikings",
    "summary": "Kalshi Promo Code FOX55 Unlocks a $55 Bonus for Commanders vs. Vikings.",
    "url": "https://www.foxsports.com/stories/predictions/kalshi-promo-code-fox55-unlocks-55-bonus-commanders-vs-vikings",
@@ -1316,17 +1327,6 @@
    "time": "Dec 26, 7:00 PM ET",
    "publishedAt": "2026-12-27T00:00:34.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/02a21cab-02a21cab-jettas-scaled-e1798327310632.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus for Commanders vs. Vikings",
-   "summary": "Polymarket Promo Code FOX70 Unlocks a $70 Bonus for Commanders vs. Vikings.",
-   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox70-unlocks-70-bonus-commanders-vs-vikings",
-   "source": "FOX Sports",
-   "time": "Dec 26, 7:00 PM ET",
-   "publishedAt": "2026-12-27T00:00:06.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/daniels-scaled-e1798328323263.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,388",
-   "change": "−0.82%",
+   "value": "$49,227",
+   "change": "−1.48%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,580",
-   "change": "−0.27%",
+   "value": "$1,578",
+   "change": "−0.81%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "2027 NFL Draft Tracker: Indiana WR Nick Marsh Officially Declares",
+  "3 children, woman killed in St. Petersburg stabbing, police say",
+  "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+  "Warmer temperatures arrive Sunday followed by a cold front next week",
   "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
-  "Use BetMGM bonus code CBSSPORTS to get $1,500 bonus bets for Commanders vs. Vikings, NFL Week 16",
-  "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
   "US Navy warship spotted near Cuba",
-  "Pedestrian struck by two vehicles in fatal DeBary crash",
   "Israel says it targeted Hezbollah's chief of staff in strike",
   "Orlando Health says cyberattack contained",
-  "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World”",
-  "Trump says reort charged 'peanuts a day' for G20 summit. A top Democrat wants the receipts",
-  "Arab bus driver attacked by group of yeshiva Jews",
-  "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-  "Dominican Republic seizes Cuba-bound fuel shipment"
+  "Stocks Have Plunged in December. Here's What Long-Term Investors Should Do Next.",
+  "UCF heads to Arizona for Cactus Bowl matchup with Minnesota",
+  "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
+  "Why FuelCell Energy Stock Slid 12.9% This Week"
  ]
 }
