@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-27T03:10:48.512Z",
+ "updated": "2026-12-27T03:53:58.504Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
+   "summary": "Pitt defensive tackle Josh Pittman delivered a bizarre Superman-style punch during a scuffle in the final seconds of the Fenway Bowl at Fenway Park.",
+   "url": "https://www.foxnews.com/outkick-sports/pitt-player-throws-wild-superman-cheapshot-during-bowl-game-scrum-immediately-runs-away",
+   "source": "Fox News",
+   "time": "Dec 26, 10:45 PM ET",
+   "publishedAt": "2026-12-27T03:45:54.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/pitt-jmu-1.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Pending closure of New York City's Plaza Hotel raises questions",
@@ -70,17 +81,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
-   "summary": "Macklin Celebrini says the San Jose Sharks had no knowledge of Tekashi 6ix9ine's history before the locker room visit and apologizes to unhappy fans.",
-   "url": "https://www.foxnews.com/outkick-sports/sharks-captain-macklin-celebrini-addresses-controversial-tekashi-6ix9ine-locker-room-visit",
-   "source": "Fox News",
-   "time": "Dec 26, 9:00 PM ET",
-   "publishedAt": "2026-12-27T02:00:15.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/celebrini-6ix9ine.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
    "summary": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
    "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
@@ -137,26 +137,47 @@
   },
   {
    "cat": "orlando",
-   "headline": "Pedestrian dies after being struck by SUV in Volusia County crash, FHP says",
-   "summary": "A man is dead after he got hit by an SUV that was traveling north on U.S. Highway 17 and Dawson Brown Road.",
-   "url": "https://www.fox35orlando.com/news/pedestrian-dies-after-being-struck-suv-volusia-county-crash-fhp-says",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 26, 9:34 PM ET",
-   "publishedAt": "2026-12-27T02:34:34.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2023/02/b5783f9d-26d52ce7-5ed504e8-A2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "headline": "UCF secures Cactus Bowl win, first winning season since 2022",
+   "summary": "UCF got its first winning season in the Big 12 on Saturday as the Knights faced Minnesota at the Cactus Bowl in Arizona, taking the game 24-3.",
+   "url": "https://www.wesh.com/article/ucf-minnesota-cactus-bowl-winning-season/74796987",
+   "source": "WESH 2",
+   "time": "Dec 26, 10:52 PM ET",
+   "publishedAt": "2026-12-27T03:52:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/2745f7c7-eb36-4368-b9b8-639cef35e804.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Three children killed in a stabbing at Florida apartment",
-   "summary": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said.",
-   "url": "https://www.wesh.com/article/three-children-are-among-4-killed-stabbing-florida/74797099",
+   "headline": "Ocala family loses everything after fire burns through home Christmas morning",
+   "summary": "A Christmas Day fire tore through an Ocala home just after midnight Friday, leaving the Cooper family without a house, a car or the gifts under their tree.",
+   "url": "https://www.fox35orlando.com/news/ocala-family-loses-everything-after-fire-burns-through-home-christmas-morning",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 26, 10:35 PM ET",
+   "publishedAt": "2026-12-27T03:35:59.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Body of hiker found after not reaching destination during Christmas Eve storm",
+   "summary": "The body of a hiker who went missing while attempting to reach Mount Washington's summit Thursday night was found in a river on Saturday.",
+   "url": "https://www.wesh.com/article/body-of-hiker-found-mount-washington/74797139",
    "source": "WESH 2",
-   "time": "Dec 26, 9:33 PM ET",
-   "publishedAt": "2026-12-27T02:33:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/kmbc/35620236-35620236.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "time": "Dec 26, 10:22 PM ET",
+   "publishedAt": "2026-12-27T03:22:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/72fd9577-fd82-469f-a8c0-415858ab1b27.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Orlando Magic defeat Toronto Raptors 94-84 behind Desmond Bane’s 29 points",
+   "summary": "Orlando Magic beat Toronto Raptors 94-84 as Desmond Bane hit his league-leading 123rd three-pointer.",
+   "url": "https://www.wftv.com/news/local/orlando-magic-defeat-toronto-raptors-94-84-behind-desmond-banes-29-points/TU3KX4FLDVACPFYEZJMXPAE34E/",
+   "source": "WFTV 9",
+   "time": "Dec 26, 10:19 PM ET",
+   "publishedAt": "2026-12-27T03:19:40.000Z",
+   "image": "https://www.wftv.com/resizer/v2/SVH5POOYZ5DT3OLPNH63JAJENI.jpg?auth=c52bea982c78c4e3b328ff5820293cf44efd18fe12a81cb93264f142b1a38530&smart=true&width=7705&height=5137",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
    "top": true
   },
   {
@@ -165,20 +186,9 @@
    "summary": "Three months after taking ownership of Old Town Kissimmee, Todd Rambilas and his wife are outlining plans to renovate the longtime Central Florida attraction, fill vacant spaces, and expand its lineup of community…",
    "url": "https://www.wesh.com/article/3-months-in-old-town-kissimmees-new-owners-share-plans-for-the-future/74797029",
    "source": "WESH 2",
-   "time": "Dec 26, 9:17 PM ET",
-   "publishedAt": "2026-12-27T02:17:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/6d13befc-150f-4117-84d3-be26f32c00cf/ebede346-92a0-414e-9640-6ec4520ec09a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "70,000 gallons of diesel seized from ship headed to Cuba",
-   "summary": "The Trump administration has stepped up a pressure campaign against the island’s communist government.",
-   "url": "https://www.wesh.com/article/dominican-republic-seizes-70000-gallons-of-diesel-headed-to-cuba/74797077",
-   "source": "WESH 2",
-   "time": "Dec 26, 9:10 PM ET",
-   "publishedAt": "2026-12-27T02:10:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/14e8c671-096f-4da2-a64a-f29549234f12.jpg",
+   "time": "Dec 26, 10:15 PM ET",
+   "publishedAt": "2026-12-27T03:15:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/2655e390-7abc-453f-aae6-9f91e9bf6948/e222b12f-6d29-4629-964a-87313eee75c9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -238,24 +248,13 @@
   },
   {
    "cat": "orlando",
-   "headline": "Pedestrian dies in dual-vehicle collision on Dirksen Drive",
-   "summary": "A 72-year-old Sanford man was killed after being struck by two vehicles while crossing Dirksen Drive in DeBary.",
-   "url": "https://www.wftv.com/news/local/pedestrian-dies-dual-vehicle-collision-dirksen-drive/IQY5MGX4JNDCPIUPFEZWJIF6GQ/",
-   "source": "WFTV 9",
-   "time": "Dec 26, 6:08 PM ET",
-   "publishedAt": "2026-12-26T23:08:58.000Z",
-   "image": "https://www.wftv.com/resizer/v2/D622L6J2BBB2DH5SK66HVANMTM.jpeg?auth=dd0a1a8453e80ab4d326c4a4042cfaaf571bd787ecc0903b32ba9481e41338c7&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Pedestrian struck by two vehicles in fatal DeBary crash",
    "summary": "A 72-year-old man from Sanford died after being struck by two westbound vehicles while crossing Dirksen Drive in DeBary on Christmas night.",
    "url": "https://www.clickorlando.com/news/local/2026/12/26/pedestrian-struck-by-two-vehicles-in-fatal-debary-crash/",
    "source": "WKMG News 6",
    "time": "Dec 26, 5:51 PM ET",
    "publishedAt": "2026-12-26T22:51:29.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/KMWHTC6OIZFNBBGLUNDXGNTN3E.png?api_key=clickorlando_488cff2bcc157b2e",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/eb0c7fd4-5b2e-4699-9af2-da67d1ef1578/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
@@ -269,6 +268,17 @@
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/04ef5fe1-51d2-4c71-aeef-859f1606ca92/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "US raises pressure on Cuba amid signs of possible military action",
+   "summary": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen…",
+   "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
+   "source": "The Hill",
+   "time": "Dec 26, 10:34 PM ET",
+   "publishedAt": "2026-12-27T03:34:16.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Elsewhere-Cuba_082921_AP_AlexBrandon.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -349,18 +359,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Israel says it targeted Hezbollah's chief of staff in strike",
-   "summary": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-   "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-   "source": "CBS News",
-   "time": "Dec 26, 5:32 PM ET",
-   "publishedAt": "2026-12-26T22:32:03.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "politics",
    "headline": "Cornyn launches a Substack as he prepares to exit Senate",
    "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we…",
    "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
@@ -368,17 +366,6 @@
    "time": "Dec 26, 5:00 PM ET",
    "publishedAt": "2026-12-26T22:00:15.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273658561397-e1797965987388.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
-   "summary": "The end of the Republican majority also marks the end of a Louisiana duo at the helm of the House GOP: the philosophical and unlikely Speaker Mike Johnson and the skillful Majority Leader Steve Scalise. Following a…",
-   "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
-   "source": "The Hill",
-   "time": "Dec 26, 5:00 PM ET",
-   "publishedAt": "2026-12-26T22:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/JohnsonScalise_Brooks_illo_SamanthaWong_GregNash.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -404,6 +391,51 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
+   "cat": "politics",
+   "headline": "12/26: CBS Saturday Morning",
+   "summary": "The holiday truce between Russia and Ukraine is over. President Trump says he'll sign a bill restricting China's chip access. All this and more.",
+   "url": "https://www.cbsnews.com/video/122626-cbs-saturday-morning/",
+   "source": "CBS News",
+   "time": "Dec 26, 9:00 AM ET",
+   "publishedAt": "2026-12-26T14:00:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/59fabd6c-6280-44fc-ad48-c0b475258eb9/thumbnail/1200x630/91ea78040ec5fc9004e15d2fc48d8477/thumb-xmas-ukraine-window-broken.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 10:44 PM ET",
+   "publishedAt": "2026-12-27T03:44:05.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 10:21 PM ET",
+   "publishedAt": "2026-12-27T03:21:40.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798341678.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
+   "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israeli military says.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 26, 10:11 PM ET",
+   "publishedAt": "2026-12-27T03:11:59.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b305698-1798330008.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
    "cat": "world",
    "headline": "Could Sudan’s eastern front trigger a wider regional conflict?",
    "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
@@ -427,35 +459,13 @@
   },
   {
    "cat": "world",
-   "headline": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
-   "summary": "Lebanon’s national carrier cancels 36 flights as Hezbollah supporters block access to Beirut airport.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 8:53 PM ET",
-   "publishedAt": "2026-12-27T01:53:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-26T163607Z_694327993_RC2RFPAK8U7U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1798329030.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Clashes erupt at anti-government protests in Israel",
-   "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 8:37 PM ET",
-   "publishedAt": "2026-12-27T01:37:04.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798335410.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
    "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "time": "Dec 26, 7:40 PM ET",
    "publishedAt": "2026-12-27T00:40:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d33f/live/f5cf7410-01a2-11f2-9837-c380dafa2d95.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -466,19 +476,8 @@
    "source": "BBC News",
    "time": "Dec 26, 7:38 PM ET",
    "publishedAt": "2026-12-27T00:38:41.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Arab bus driver attacked by group of yeshiva Jews",
-   "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 7:12 PM ET",
-   "publishedAt": "2026-12-27T00:12:17.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798330331.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -670,6 +669,28 @@
   },
   {
    "cat": "viral",
+   "headline": "If You’ve Been Eyeing These 38 Viral TikTok Products, This Is Your Excuse To Finally Click “Add To Cart”",
+   "summary": "It's time to confirm whether the hype is real. (Spoiler alert: it is.)View Entire Post ›",
+   "url": "https://www.buzzfeed.com/diviniatarin/this-is-your-excuse-to-finally-buy-these-viral-items-an",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 10:31 PM ET",
+   "publishedAt": "2026-12-27T03:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/06/22/thumb/54vGGW3fw.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "“As A Child Who Grew Up Without My Dad, That Scene Broke Me”: People Are Sharing The Specific Episodes From Comedy TV Shows That Emotionally Wrecked Them",
+   "summary": "I can't believe this plot was in a Hey Arnold! episode.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alysaurus688/gut-wrenching-tv-episodes",
+   "source": "BuzzFeed",
+   "time": "Dec 26, 10:16 PM ET",
+   "publishedAt": "2026-12-27T03:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/16/22/thumb/VQzSYGkdB.jpg?crop=2991%3A1994%3B4%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "10 Snow Removal Tools Older Adults Said Were Easy To Use",
    "summary": "To help you and your loved one stay safe this season, we rounded up some of the best snow removal tools endorsed by older reviewers.View Entire Post ›",
    "url": "https://www.buzzfeed.com/griffinwynne1/snow-removal-tools-older-adults-said",
@@ -725,35 +746,13 @@
   },
   {
    "cat": "viral",
-   "headline": "42 Beauty Products To Help You Get Ready Quickly And Efficiently",
-   "summary": "You'll be ready to leave your house in 3, 2, 1...View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hbraga/beauty-products-get-ready-quickly-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 9:31 PM ET",
-   "publishedAt": "2026-12-27T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/07/16/thumb/yKlWm-Tkf.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"Coping Isn't Living\": Folks Are Revealing The Everyday Things They Refuse To Do Anymore Thanks To A Movie Scene That Scarred Them For Life",
+   "headline": "\"I Took Some Critical Thinking Classes\": People Are Sharing The Things They Swore Off Forever After Watching A Pivotal Movie (Or TV) Scene, And The Responses Floored Me",
    "summary": "\"After that, I started dating again, got married, bought a house, got a dog. It all fell apart, but my heart will stay open.\"View Entire Post ›",
    "url": "https://www.buzzfeed.com/haein_jung/people-share-movie-tv-scenes-that-changed-their-lives",
    "source": "BuzzFeed",
    "time": "Dec 26, 9:31 PM ET",
    "publishedAt": "2026-12-27T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/16/thumb/H5JcVJAEf.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Can Guess Which \"Hunger Games\" Character You Are Based On Your Favorite 2026 Movie From Each Month Of The Year",
-   "summary": "From January movie nights to your favorite summer blockbusters, your film taste might reveal more about your personality than you think!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/laurenohmacht/pick-your-favorite-movie-from-each-month-of-this-year-and-il",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 9:21 PM ET",
-   "publishedAt": "2026-12-27T02:21:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/21/thumb/r678x-PMU.jpg?crop=3000%3A2000%3B0%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/16/thumb/J3W7DVg3w.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1198,24 +1197,47 @@
   },
   {
    "cat": "sports",
-   "headline": "Hall hits 500-assist milestone during Hurricanes' 5-goal third period in 8-2 win over Penguins",
-   "summary": "(AP) — Logan Stankoven and Jordan Martinook scored 20 seconds apart in a five-goal third period to help the Carolina Hurricanes seal an 8-2 win over Pittsburgh on Saturday night, extending the Penguins’ road misery in…",
-   "url": "https://sports.yahoo.com/nhl/articles/hall-hits-500-assist-milestone-030023906.html",
+   "headline": "68 Ventures Bowl Takeaways: Marshall Surges Past Central Michigan with Strong Fourth Quarter",
+   "summary": "A dominant fourth quarter showing propelled Marshall over Central Michigan to win the 68 Ventures Bowl, 41-24. This was a tied game at the end of the third quarter, but some costly errors by the Chippewas were their…",
+   "url": "https://sports.yahoo.com/college-football/articles/68-ventures-bowl-takeaways-marshall-034539537.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/157d305b02c84dc9fc6a419c5b75d38ac2b14e5a5c13638a7b8f65e0f9d3cc22/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F9e256b2062fc1c05408658b6bbaba106.jpg",
+   "time": "Dec 26, 10:45 PM ET",
+   "publishedAt": "2026-12-27T03:45:39.000Z",
+   "image": "https://media.zenfs.com/en/last_word_on_sports_293/386c058272caa5e31cbe90f792b03ec0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "What’s happening in the AFC playoff picture behind the Bills?",
+   "summary": "Here is what is happening behind the Bills in the AFC playoff picture.",
+   "url": "https://sports.yahoo.com/nfl/articles/happening-afc-playoff-picture-behind-034155025.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 10:41 PM ET",
+   "publishedAt": "2026-12-27T03:41:55.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a4bf7495b159768d91d07079828b8fa6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "2027 PDC Darts World Championship: Draw, schedule, results, format and prize money",
-   "summary": "Everything you need to know about the 2027 PDC Darts World Championship.",
-   "url": "https://sports.yahoo.com/general/articles/2027-pdc-darts-world-championship-015858115.html",
+   "headline": "Best images of Duke's Mayo Bowl coach baths through the years",
+   "summary": "Bret Bielema of Illinois is the latest coach to be doused after his team won the Duke's Mayo Bowl.",
+   "url": "https://sports.yahoo.com/college-football/articles/best-images-dukes-mayo-bowl-034105321.html",
    "source": "Yahoo Sports",
-   "time": "Dec 26, 10:00 PM ET",
-   "publishedAt": "2026-12-27T03:00:00.000Z",
-   "image": "https://media.zenfs.com/en/the_sporting_news_articles_584/855862b0cea496e929416d070bc564e5",
+   "time": "Dec 26, 10:41 PM ET",
+   "publishedAt": "2026-12-27T03:41:05.000Z",
+   "image": "https://media.zenfs.com/en/list_wire_usa_today_articles_325/a6bda6a6b87c4c9aa027cb06325d2c17.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Boston Celtics made example of Miami Heat at TD Garden on Christmas Day",
+   "summary": "The contest was seen as a major measuring stick game between the Eastern Conference's top two ball clubs.",
+   "url": "https://sports.yahoo.com/nba/articles/boston-celtics-made-example-miami-033819500.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 26, 10:38 PM ET",
+   "publishedAt": "2026-12-27T03:38:19.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1129e7485268031c927e3e6df9f7b24b683f2a0b51039f53796ca6aa9958df55/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fceltics_wire_usa_today_sports_articles_699%2Faa4275307d192ba45b27f948b42230bb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1306,28 +1328,6 @@
    "publishedAt": "2026-12-27T00:49:15.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Refs in Bills-Broncos game may have botched call on late Pat Bryant fumble that led to Buffalo's win",
-   "summary": "The Broncos' game-ending fumble might not have been a fumble at all",
-   "url": "https://www.cbssports.com/nfl/news/refs-bills-broncos-game-botched-call-late-pat-bryant-fumble/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:10 PM ET",
-   "publishedAt": "2026-12-27T00:10:50.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/8bbe52c1-d40b-4092-9a36-34ba628d206a/bryant.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Use FanDuel promo code to get $150 in bonus bets on Commanders vs. Vikings, NFL Week 16 betting",
-   "summary": "Sign up to wager on NFL Week 16 and more with the latest FanDuel promo code to get your bonus bets",
-   "url": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-150-in-bonus-bets-commanders-vikings-nfl-week-16-betting/",
-   "source": "CBS Sports",
-   "time": "Dec 26, 7:09 PM ET",
-   "publishedAt": "2026-12-27T00:09:39.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/19/4c8adda4-8362-4e8f-aed3-0890d0db3758/fanduel-promo-code.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,214",
-   "change": "−0.50%",
-   "dir": "down",
+   "value": "$49,290",
+   "change": "+0.03%",
+   "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,576",
-   "change": "+0.31%",
+   "value": "$1,579",
+   "change": "+0.56%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Pedestrian dies after being struck by SUV in Volusia County crash, FHP says",
-  "Three children killed in a stabbing at Florida apartment",
+  "68 Ventures Bowl Takeaways: Marshall Surges Past Central Michigan with Strong Fourth Quarter",
+  "Orlando Magic defeat Toronto Raptors 94-84 behind Desmond Bane’s 29 points",
+  "Israel says Hezbollah’s chief of staff targeted in strike near Beirut",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
   "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
   "U.S. warship spotted near Cuba as Trump weighs military action",
-  "Israel says it targeted Hezbollah's chief of staff in strike",
   "Orlando Health says cyberattack contained",
   "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-  "Pending closure of New York City's Plaza Hotel raises questions",
-  "North America's largest cathedral revives a cherished tradition",
-  "Could Sudan’s eastern front trigger a wider regional conflict?",
-  "3 months in, Old Town Kissimmee’s new owners share plans for the future"
+  "UCF secures Cactus Bowl win, first winning season since 2022",
+  "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
+  "Protesters tear down posters of Shah Rukh Khan’s latest film",
+  "Ocala family loses everything after fire burns through home Christmas morning"
  ]
 }
