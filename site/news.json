@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:03:33.534Z",
+ "updated": "2026-12-27T06:57:36.419Z",
  "items": [
   {
    "cat": "breaking",
@@ -198,7 +198,8 @@
    "time": "Dec 26, 10:19 PM ET",
    "publishedAt": "2026-12-27T03:19:40.000Z",
    "image": "https://www.wftv.com/resizer/v2/SVH5POOYZ5DT3OLPNH63JAJENI.jpg?auth=c52bea982c78c4e3b328ff5820293cf44efd18fe12a81cb93264f142b1a38530&smart=true&width=7705&height=5137",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -254,8 +255,7 @@
    "time": "Dec 26, 5:51 PM ET",
    "publishedAt": "2026-12-26T22:51:29.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/eb0c7fd4-5b2e-4699-9af2-da67d1ef1578/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -278,8 +278,7 @@
    "time": "Dec 26, 11:50 PM ET",
    "publishedAt": "2026-12-27T04:50:12.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/5150baf8-4478-412b-bfe4-e809ddf17321/thumbnail/1200x630/bf777ef5e2dd918f5704652015d96433/gettyimages-2310832927.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -404,6 +403,40 @@
   },
   {
    "cat": "world",
+   "headline": "Hezbollah's top military commander killed in Israeli air strike",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 1:48 AM ET",
+   "publishedAt": "2026-12-27T06:48:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Live: Hezbollah confirms senior commander killed in Israeli strike near Beirut",
+   "summary": "A senior Hezbollah military commander, Mohammad Ali Sharaf also known as 'Hajj Abu Issa', was killed in an Israeli strike south of Beirut, the group confirmed on Sunday. Saturday's strike in the Mount ​Lebanon area…",
+   "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut",
+   "source": "France 24",
+   "time": "Dec 27, 1:03 AM ET",
+   "publishedAt": "2026-12-27T06:03:18.000Z",
+   "image": "https://s.france24.com/media/display/54e253ac-01ba-11f2-b4a0-dda51d11c6f2/w:1024/p:16x9/AP26360749655859.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Panic inside New Jersey shopping mall amid reports of active shooter",
+   "summary": "Boxing Day shoppers took cover after a gunman opened fire inside the American Dream Mall in New Jersey.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/panic-inside-new-jersey-shopping-mall-amid-reports-of-active-shooter?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 1:03 AM ET",
+   "publishedAt": "2026-12-27T06:03:04.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798351363.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "People killed in crush at Cameroon stadium before Tiakola concert",
    "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
    "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
@@ -411,17 +444,6 @@
    "time": "Dec 27, 12:20 AM ET",
    "publishedAt": "2026-12-27T05:20:03.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2cf5/live/0432b3d0-01a5-11f2-a80c-658aed1e6a74.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Hezbollah's top military commander killed in Israeli air strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 12:17 AM ET",
-   "publishedAt": "2026-12-27T05:17:18.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -449,23 +471,12 @@
   {
    "cat": "world",
    "headline": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-   "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+   "summary": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
    "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "Dec 26, 10:55 PM ET",
    "publishedAt": "2026-12-27T03:55:34.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b3087bd6a2b-1798342589.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-   "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 26, 10:44 PM ET",
-   "publishedAt": "2026-12-27T03:44:05.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798343006.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -525,15 +536,37 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
-   "summary": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities. The…",
-   "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
-   "source": "France 24",
-   "time": "Dec 26, 2:35 PM ET",
-   "publishedAt": "2026-12-26T19:35:39.000Z",
-   "image": "https://s.france24.com/media/display/87041980-0163-11f2-bfbb-216aed18483f/w:1024/p:16x9/767e9919e183a89bef29e738fa1a66829d035ae4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 27, 1:27 AM ET",
+   "publishedAt": "2026-12-27T06:27:00.000Z",
+   "image": "https://images.mktw.net/im-81259084",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
+   "summary": "Investors who wait for the economy to improve before buying stocks could miss out on some substantial gains.",
+   "url": "https://www.fool.com/investing/2026/12/27/warren-buffett-wrote-if-you-wait-for-the-robins-spring-will-be-over-history-says-when-the-stock-market-usually-bottoms-in-a-recession/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 27, 1:03 AM ET",
+   "publishedAt": "2026-12-27T06:03:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F37e1f30a7810808ccf3868cf44dbfa9b3efbd747-3000x2060.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+   "url": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "source": "CNBC",
+   "time": "Dec 27, 1:00 AM ET",
+   "publishedAt": "2026-12-27T06:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108312842-1779916097001-gettyimages-2275065586-cfoto-chinaeve260511_npITq.jpeg?v=1779917032&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -566,17 +599,6 @@
    "time": "Dec 26, 8:03 PM ET",
    "publishedAt": "2026-12-27T01:03:36.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc608edc6523c713633ddf50ab8ac8081c367a06e-2233x1343.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
-   "summary": "Claude is winning over businesses at a breathtaking pace, but I think a wave of newly unlocked shares and slower growth will keep Anthropic's stock behind the S&P 500 in 2027.",
-   "url": "https://www.fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 26, 7:53 PM ET",
-   "publishedAt": "2026-12-27T00:53:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb777ca9affcc44f336b1c3f984d525207e814498-1300x867.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
@@ -646,26 +668,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "summary": "“I cannot get my head around spending.”",
-   "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 26, 2:15 PM ET",
-   "publishedAt": "2026-12-26T19:15:00.000Z",
-   "image": "https://images.mktw.net/im-38260927",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
-   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 26, 1:45 PM ET",
-   "publishedAt": "2026-12-26T18:45:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "26 Walmart Products That Will Turn Your Home Into The Coziest Spot On The Block",
+   "summary": "From the blankets you snuggle up under to the aromas you breathe in.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/cierracowan/walmart-products-that-will-turn-your-home-into-the",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 1:30 AM ET",
+   "publishedAt": "2026-12-27T06:30:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/16/thumb/6Ffl9LRKz.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -697,18 +708,7 @@
    "source": "BuzzFeed",
    "time": "Dec 27, 12:01 AM ET",
    "publishedAt": "2026-12-27T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/02/thumb/b7ofUKYTe.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Hey '90s Kids, How Much About The Iconic Decade Do You REALLY Remember?",
-   "summary": "\"Oh my God, I am totally buggin'.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/nicolebeckett/remember-the-90s-trivia-quiz",
-   "source": "BuzzFeed",
-   "time": "Dec 26, 11:31 PM ET",
-   "publishedAt": "2026-12-27T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/03/thumb/xLvoAIvDW.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/02/02/thumb/69XcDeuSn.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1198,57 +1198,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Cowboys’ Rookie receiver dealt unfortunate season-ending injury update",
-   "summary": "The Dallas Cowboys are set to welcome the Jacksonville Jaguars for Sunday Night Football as Brian Schottenheimer’s team looks to snap its losing streak. While Jacksonville received a positive update with quarterback…",
-   "url": "https://sports.yahoo.com/nfl/articles/cowboys-rookie-receiver-dealt-unfortunate-055122672.html",
+   "headline": "Vikings' offense has more crucial breakdowns at home as the boos grow louder",
+   "summary": "MINNEAPOLIS (AP) — The Minnesota Vikings came home for the holidays, with two prime-time games teed up for them to take control of the NFC North.All they got were two gut-wrenching losses, elimination from the division…",
+   "url": "https://sports.yahoo.com/nfl/articles/vikings-offense-more-crucial-breakdowns-065140646.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:51 AM ET",
-   "publishedAt": "2026-12-27T05:51:22.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/aba1dc5c259ec7dbf06a1990c00fe66f.jpg_up.jpg",
+   "time": "Dec 27, 1:51 AM ET",
+   "publishedAt": "2026-12-27T06:51:40.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb74ef982d52def36251eda6377f33320b157db165130257b1da57e86730d5ea/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F04813a8ebb8f2ada5540621c70837843.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Silly goals! - Maresca ready to rest blunder-prone Donnarumma as Doku defends Man City keeper",
-   "summary": "Enzo Maresca has admitted he may rest goalkeeper Gianluigi Donnarumma after another costly blunder in Manchester City's 2-1 win at Newcastle United. Match-winner Jeremy Doku also spoke out after City rallied around the…",
-   "url": "https://sports.yahoo.com/soccer/articles/silly-goals-maresca-ready-rest-054951904.html",
+   "headline": "Why the Warriors don’t have an easy answer for their Draymond Green paradox",
+   "summary": "Rarely will you see an NBA player say they deserve to be traded. Sure, there will be trade demands, either filtered through an agent or an insider and then neatly placed behind a tweet that begins with “sources say,”…",
+   "url": "https://sports.yahoo.com/nba/articles/why-warriors-don-t-easy-064415160.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:49 AM ET",
-   "publishedAt": "2026-12-27T05:49:51.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/34b472be2c6ec17a2a51ecd4afac3ae9.jpg",
+   "time": "Dec 27, 1:44 AM ET",
+   "publishedAt": "2026-12-27T06:44:15.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/62ab1c0a6376e6118624917aa6fa8bab.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Anton Forsberg makes 31 saves as Kings start crucial stretch by beating Mammoth 4-0",
-   "summary": "LOS ANGELES (AP) — Kevin Fiala and Adrian Kempe each scored twice, Anton Forsberg made 31 saves and the Los Angeles Kings beat the Utah Mammoth 4-0 on Saturday night.Forsberg had his first shutout of the season for the…",
-   "url": "https://sports.yahoo.com/nhl/articles/anton-forsberg-makes-31-saves-054941200.html",
+   "headline": "Cullen Jones, From Surviving a Near-Drowning to Olympic Champion",
+   "summary": "Discover how Olympic swimmer Cullen Jones overcame a childhood drowning incident and became an advocate for swimming education and water safety.",
+   "url": "https://sports.yahoo.com/olympics/articles/cullen-jones-surviving-near-drowning-064300871.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:49 AM ET",
-   "publishedAt": "2026-12-27T05:49:41.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/c50960eb9519c10d692b05a2551e4ae4fd458480ae135ddef7e0e598ef9f837d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F790be570e83ff682c17711513c3757c3.jpg",
+   "time": "Dec 27, 1:43 AM ET",
+   "publishedAt": "2026-12-27T06:43:00.000Z",
+   "image": "https://media.zenfs.com/en/great_big_story_articles_867/0a3560c728372538cc48ce088cda8f66.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Cooper Flagg joins Luka Doncic as only Mavericks players with 40-15 double-double",
-   "summary": "Cooper Flagg joined Luka Doncic in franchise history after lighting up the nets in the Dallas Mavericks’ 117-109 win over the Phoenix Suns on Saturday night. Flagg is going through the second season of his NBA career…",
-   "url": "https://sports.yahoo.com/nba/articles/cooper-flagg-joins-luka-doncic-054719460.html",
+   "headline": "Desmond Bane reveals what Magic must clean up before back-to-back vs. Bucks",
+   "summary": "Desmond Bane wants to see a cleaner performance after the Orlando Magic squeezed out a 94-84 win over the Toronto Raptors on Saturday night. Bane has been playing in the NBA since 2020, going through his second season…",
+   "url": "https://sports.yahoo.com/nba/articles/desmond-bane-reveals-magic-must-064010968.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:47 AM ET",
-   "publishedAt": "2026-12-27T05:47:19.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/93c40aa1924692da894fc59afe6cbd73.jpg_up.jpg",
+   "time": "Dec 27, 1:40 AM ET",
+   "publishedAt": "2026-12-27T06:40:10.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/f8945a85b30c91d9a408990db1a6ca0d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Michael Hage named Player of the Game vs. Frölunda HC at 2027 Spengler Cup",
-   "summary": "Despite the United States Collegiate Select Team losing to Frölunda HC, Michigan's Michael Hage was named the Player of the Game at the 2026 Spengler Cup.",
-   "url": "https://sports.yahoo.com/college-sports/articles/michael-hage-named-player-game-054658202.html",
+   "headline": "3 Vikings most to blame for stunning Saturday loss to Commanders",
+   "summary": "Coach Kevin O’Connell’s Minnesota Vikings are now 10-5 on the season, tied with Mike Macdonald’s Seattle Seahawks for the sixth seed in the NFC Playoffs, after a 17-10 home loss to the Washington Commanders that…",
+   "url": "https://sports.yahoo.com/nfl/articles/3-vikings-most-blame-stunning-063128904.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 12:46 AM ET",
-   "publishedAt": "2026-12-27T05:46:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/b1e44c2f6632d9fb668583858a70b4b57eab96c114f66f0b87381b1859bd5d65/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwolverines_wire_usa_today_articles_790%2Fcfee0987e3e4faae44b4f60829e65e91.jpg",
+   "time": "Dec 27, 1:31 AM ET",
+   "publishedAt": "2026-12-27T06:31:28.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/bfd9c0c67ce7cc7662cffe0f50f37401.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,38 +1354,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,232",
-   "change": "+0.48%",
+   "value": "$49,288",
+   "change": "+0.79%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,578",
-   "change": "+1.13%",
+   "value": "$1,581",
+   "change": "+1.55%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,646.70",
-   "change": "+0.78%",
+   "value": "$3,651.50",
+   "change": "+0.91%",
    "dir": "up",
    "note": "Dec 24"
   }
  ],
  "ticker": [
-  "Israel says it targeted Hezbollah's chief of staff in strike",
+  "Hezbollah's top military commander killed in Israeli air strike",
+  "Orlando Magic defeat Toronto Raptors 94-84 behind Desmond Bane’s 29 points",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
   "Warmer temperatures arrive Sunday followed by a cold front next week",
   "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
   "U.S. warship spotted near Cuba as Trump weighs military action",
-  "Pedestrian struck by two vehicles in fatal DeBary crash",
   "Orlando Health says cyberattack contained",
   "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
-  "People killed in crush at Cameroon stadium before Tiakola concert",
-  "England faces more water restrictions this summer unless heavy rain falls",
-  "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-  "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive"
+  "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+  "Panic inside New Jersey shopping mall amid reports of active shooter",
+  "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When the Stock Market Usually Bottoms in a Recession.",
+  "China's lookalike cars are forcing Western automakers into a fight on two fronts"
  ]
 }
