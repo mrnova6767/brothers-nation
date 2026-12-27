@@ -1,9 +1,89 @@
 {
- "updated": "2026-12-27T14:05:24.637Z",
+ "updated": "2026-12-27T14:41:01.167Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Rail passengers urged not to travel as 'extremely busy' services expected",
+   "headline": "This week on \"Sunday Morning\" (Dec. 27)",
+   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
+   "url": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:37 AM ET",
+   "publishedAt": "2026-12-27T14:37:20.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/24/445d2f74-6403-41b9-9bf0-a4b0e0ec69af/thumbnail/1200x630/9a82e14afb42c470e47d4b6c0f099a90/visual-passage-sun.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Look Back at 2026: The year's top music",
+   "summary": "\"Sunday Morning\" checks out the top hits of the past year.",
+   "url": "https://www.cbsnews.com/video/look-back-at-2026-the-years-top-music/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:36 AM ET",
+   "publishedAt": "2026-12-27T14:36:01.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/7d93e2af-3d00-471c-81ea-6492ebefac46/thumbnail/1200x630/5767092a09333b612a14192bc6deb2d8/look-back-music-1920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "How more public lands are being unlocked for development",
+   "summary": "The Trump administration is changing the ground rules for the use of public lands, while also limiting public input - from proposed data centers on federal land, to efforts at repealing the \"Roadless Rule\" governing…",
+   "url": "https://www.cbsnews.com/news/how-more-public-lands-are-being-unlocked-for-development/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:33 AM ET",
+   "publishedAt": "2026-12-27T14:33:19.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/55f6be40-d68a-446d-bfbc-abc80e70d04c/thumbnail/1200x630/564c49c7c59a03538e59cec3892a191f/boulder-city-nv-1280.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
+   "summary": "A nor’easter is set to slam the East Coast Sunday, putting millions at risk ahead of a busy holiday travel week. The storm, which will bring continued rain showers and heavy winds, is expected to move out by Tuesday.",
+   "url": "https://www.today.com/video/nor-easter-to-bring-heavy-rains-winds-to-millions-of-travelers-275920965807",
+   "source": "NBC News",
+   "time": "Dec 27, 9:24 AM ET",
+   "publishedAt": "2026-12-27T14:24:39.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798381476142_tdy_sun_noreaster_holiday_travel_261227_S3_1920x1080-z6d5p7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Tom Brady drops inspiring message on resilience as calendar gets ready to flip into 2027",
+   "summary": "Tom Brady shared a resilience message with millions of followers, saying losing never defined him and telling critics to wait until they see the comeback.",
+   "url": "https://www.foxnews.com/outkick-sports/tom-brady-drops-inspiring-message-resilience-calendar-flips-2027",
+   "source": "Fox News",
+   "time": "Dec 27, 9:10 AM ET",
+   "publishedAt": "2026-12-27T14:10:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/tom-brady-super-bowl-lx-attendance.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Bucky Irving states that he'll never play for Buccaneers again in latest cryptic post about his NFL future",
+   "summary": "Bucky Irving says he will not play for the Tampa Bay Buccaneers again in a since-deleted Instagram post after weeks of cryptic posts hinting at retirement.",
+   "url": "https://www.foxnews.com/outkick-sports/bucky-irving-states-hell-never-play-buccaneers-again-latest-cryptic-post-nfl-future",
+   "source": "Fox News",
+   "time": "Dec 27, 9:08 AM ET",
+   "publishedAt": "2026-12-27T14:08:10.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bucky-irving-rush-attempt-bucs.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Why Taiwan matters to America's national security as experts weigh threats from China",
+   "summary": "Experts weigh Taiwan's importance to US economic and national security interests, from its dominance in advanced semiconductor manufacturing to its strategic location amid China's military buildup.",
+   "url": "https://www.foxnews.com/world/why-taiwan-matters-americas-national-security-experts-weigh-threats-from-china",
+   "source": "Fox News",
+   "time": "Dec 27, 9:08 AM ET",
+   "publishedAt": "2026-12-27T14:08:00.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/taiwan-binoculars-china.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
    "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
@@ -11,39 +91,6 @@
    "publishedAt": "2026-12-27T14:00:47.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Four things Marco Rubio says ‘left-wing extremism’ really wants to abolish",
-   "summary": "Marco Rubio accepted \"Patriot of the Year\" at Fox Nation's Patriot Awards, invoking Roosevelt's four freedoms and a warning about left-wing extremism.",
-   "url": "https://www.foxnews.com/media/four-things-marco-rubio-says-left-wing-extremism-really-wants-abolish",
-   "source": "Fox News",
-   "time": "Dec 27, 8:57 AM ET",
-   "publishedAt": "2026-12-27T13:57:52.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/marco-rubio-patriot-awards-thumb.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Spacewalkers make second attempt to disconnect jammed coolant line",
-   "summary": "Spacewalkers are attempting an improvised \"plan B\" to restore lost cooling to critical space station systems.",
-   "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
-   "source": "CBS News",
-   "time": "Dec 27, 8:34 AM ET",
-   "publishedAt": "2026-12-27T13:34:51.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/de097243-91e1-4dc3-a840-59549f81b9ec/thumbnail/1200x630/4ccdbb6fec1d097b3c7e4a1b62371592/111521-iss-spectacular.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Your iPhone just got smarter with 5 new Siri tricks",
-   "summary": "Apple's iOS 27.3 lets Siri organize trip photos, move up to 1,000 emails at once and reschedule a meeting, but not every iPhone supports these AI tricks.",
-   "url": "https://www.foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
-   "source": "Fox News",
-   "time": "Dec 27, 8:32 AM ET",
-   "publishedAt": "2026-12-27T13:32:39.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/iPhone-Photo-1_001.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -55,17 +102,6 @@
    "publishedAt": "2026-12-27T13:26:35.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f2c2/live/56842940-ffc8-11f1-917d-9db92e78d1e1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
-   "summary": "A gunman remains at large after firing inside New Jersey's American Dream mall, triggering a shelter-in-place order and a five-hour police sweep.",
-   "url": "https://www.foxnews.com/us/shooting-major-nj-mall-draws-massive-police-response-suspect-escapes",
-   "source": "Fox News",
-   "time": "Dec 27, 8:02 AM ET",
-   "publishedAt": "2026-12-27T13:02:10.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/american-dream-mall-shooting-east-rutherford.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -86,7 +122,7 @@
    "source": "BBC News",
    "time": "Dec 27, 5:29 AM ET",
    "publishedAt": "2026-12-27T10:29:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0202/live/1db9fb50-0200-11f2-a9ee-63164e9a10c6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -101,37 +137,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-   "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up here.",
-   "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-   "source": "NPR",
-   "time": "Dec 27, 5:01 AM ET",
-   "publishedAt": "2026-12-27T10:01:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+0/resize/3000x1688!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fc3%2Ff9%2Fee8fc6f64ad8b2890cd0e1ad126a%2F9fd46c61-0f9b-4643-95e6-ff0a555a9ceb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "\"48 Hours\" show schedule",
-   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
-   "source": "CBS News",
-   "time": "Dec 27, 2:05 AM ET",
-   "publishedAt": "2026-12-27T07:05:15.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2022/09/22/23f1bcdf-10e4-46e5-914c-8b0bfca1a801/thumbnail/1200x630/029a84c9bdee7c9364620d11e3c20150/48hrs-thumbprint.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
-   "summary": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
-   "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
-   "source": "CBS News",
-   "time": "Dec 27, 2:05 AM ET",
-   "publishedAt": "2026-12-27T07:05:14.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2025/12/06/59e7daf8-f471-4608-b0b4-91dfae34a8e9/thumbnail/1200x630/3ad366af377ad6cd4720b0bd9be05a59/bish-tiktok.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Orlando weather: Cold front brings evening showers before cooler, drier air arrives",
+   "summary": "",
+   "url": "https://www.fox35orlando.com/weather/orlando-weather-cold-front-brings-evening-showers-before-cooler-drier-air-arrives",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 27, 9:11 AM ET",
+   "publishedAt": "2026-12-27T14:11:15.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/slot0-79.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -256,15 +270,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Ocala family loses everything after fire burns through home Christmas morning",
-   "summary": "A Christmas Day fire tore through an Ocala home just after midnight Friday, leaving the Cooper family without a house, a car or the gifts under their tree.",
-   "url": "https://www.fox35orlando.com/news/ocala-family-loses-everything-after-fire-burns-through-home-christmas-morning",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 26, 10:35 PM ET",
-   "publishedAt": "2026-12-27T03:35:59.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/image.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Putin says he has ‘a certain chemistry’ with Trump",
+   "summary": "Russian President Vladimir Putin said Sunday he wishes his \"joint work\" alongside President Trump will end up with \"positive expected results.\" “We have a certain chemistry. I trust President Trump, and I hope he…",
+   "url": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
+   "source": "The Hill",
+   "time": "Dec 27, 9:08 AM ET",
+   "publishedAt": "2026-12-27T14:08:46.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26323232078136-e1795092352566.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "The year in space: 2026 was an eventful one",
+   "summary": "Among the top stories for the year that was, there is one from NASA space exploration, one from the commercial space sector, and one from space science.",
+   "url": "https://thehill.com/opinion/technology/6299360-artemis-ii-moon-mission-success/",
+   "source": "The Hill",
+   "time": "Dec 27, 9:00 AM ET",
+   "publishedAt": "2026-12-27T14:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26142822832864.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -275,8 +300,7 @@
    "time": "Dec 27, 8:13 AM ET",
    "publishedAt": "2026-12-27T13:13:49.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b145ead6bd844.35124382-e1798376570998.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -335,28 +359,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Live updates: US raises pressure on Cuba, Democrats prepare to take control in Congress",
-   "summary": "Tensions continue to rise between the United States and Cuba with numerous indications that both sides are preparing for a confrontation. President Trump has been signaling his intent to carry out military action in…",
-   "url": "https://thehill.com/homenews/administration/6302864-live-updates-us-raises-pressure-on-cuba-democrats-prepare-to-take-control-in-congress/",
-   "source": "The Hill",
-   "time": "Dec 27, 7:54 AM ET",
-   "publishedAt": "2026-12-27T12:54:56.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26360697232965-e1798374768645.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump's SAVE America Act crusade failed. The GOP is still paying the price",
-   "summary": "A top priority of President Trump’s was conspicuously left off the agenda as the Senate wrapped up an eleventh-hour flurry of legislative business: the SAVE America Act. The legislation was introduced in many different…",
-   "url": "https://thehill.com/homenews/senate/6301705-senate-save-act-failure/",
-   "source": "The Hill",
-   "time": "Dec 27, 6:00 AM ET",
-   "publishedAt": "2026-12-27T11:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_072126gn02_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
    "summary": "Uber driver Emily Williams fears Waymo's robotaxi expansion could cost rideshare and taxi drivers their livelihoods as autonomous vehicles spread.",
    "url": "https://www.foxnews.com/politics/existential-threat-huge-bonus-high-stakes-battle-intensifies-controls-future-transit",
@@ -402,6 +404,62 @@
   },
   {
    "cat": "world",
+   "headline": "Top news headlines of 2026 month-by-month",
+   "summary": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year.",
+   "url": "https://www.cbsnews.com/news/top-news-headlines-of-2026-month-by-month/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:24 AM ET",
+   "publishedAt": "2026-12-27T14:24:43.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/26/89f5c0c2-b991-459b-b8fc-c90be5a06fca/thumbnail/1200x630/0e9b7605f14f3ef95001ad203eddcc03/abdul-senate-mi-1280.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+   "summary": "From a winter supermoon that lit up the night sky to solstice celebrations at Stonehenge and santas cropping up in unexpected places, FRANCE 24 looks back at some of the week’s most striking images.",
+   "url": "https://www.france24.com/en/americas/20261227-the-week-in-pictures-solstice-at-stonehenge-a-winter-supermoon-and-santa-comes-to-town",
+   "source": "France 24",
+   "time": "Dec 27, 9:23 AM ET",
+   "publishedAt": "2026-12-27T14:23:39.000Z",
+   "image": "https://s.france24.com/media/display/30f53e86-0111-11f2-b711-216aed18483f/w:1024/p:16x9/Semaine-solstice.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Look Back at 2026: Top headlines month-by-month",
+   "summary": "From the global repercussions of war, to the largest blue wave in half a century, \"Sunday Morning\" host Jane Pauley looks back at key events of the past year.",
+   "url": "https://www.cbsnews.com/video/look-back-at-2026-top-headlines-month-by-month/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:23 AM ET",
+   "publishedAt": "2026-12-27T14:23:17.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/27/27109c23-4d71-446d-b93d-f404d0c184c4/thumbnail/1200x630/a9edfd8332111946e766cf234615b2bf/top-headlines-1920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Almanac: December 27",
+   "summary": "\"Sunday Morning\" looks back at historical events on this date.",
+   "url": "https://www.cbsnews.com/video/almanac-december-27-2026/",
+   "source": "CBS News",
+   "time": "Dec 27, 9:18 AM ET",
+   "publishedAt": "2026-12-27T14:18:03.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/aab59c61-6783-4251-ad09-2f0ed4d98850/thumbnail/1200x630/bf6903b5853a0641324ebe7cac3258cb/almanac-charles-darwin-1920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Tracking the US warship spotted off Cuba",
+   "summary": "On December 24 and 25, Al Jazeera tracked the USS Hershel 'Woody' Williams as it approached the Cuban coast.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/tracking-the-us-warship-spotted-off-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 9:02 AM ET",
+   "publishedAt": "2026-12-27T14:02:39.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T231617Z_1975810226_RC2BFPAAQZFJ_RTRMADP_3_USA-DEFENCE-CUBA-1798250826.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Hezbollah commander killed near Beirut",
    "summary": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount…",
    "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut",
@@ -409,8 +467,7 @@
    "time": "Dec 27, 8:36 AM ET",
    "publishedAt": "2026-12-27T13:36:18.000Z",
    "image": "https://s.france24.com/media/display/45e9fc3c-01f7-11f2-a229-c96e65c7c051/w:1024/p:16x9/EN-20261227-140149-140321-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -432,8 +489,7 @@
    "time": "Dec 27, 8:17 AM ET",
    "publishedAt": "2026-12-27T13:17:31.000Z",
    "image": "https://s.france24.com/media/display/cd3f8a54-01f6-11f2-bd72-b345180e84f4/w:1024/p:16x9/EN-20261227-131411-131557-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -445,18 +501,6 @@
    "publishedAt": "2026-12-27T13:16:36.000Z",
    "image": "https://s.france24.com/media/display/96e8b746-01f6-11f2-a1ef-216aed18483f/w:1024/p:16x9/EN-20261227-130212-130517-CS.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-   "summary": "Cuban President Miguel Díaz-Canel says his country will not surrender in the face of US aggression, amid growing speculation over a possible American military intervention on the island. Speaking to state-run newspaper…",
-   "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
-   "source": "France 24",
-   "time": "Dec 27, 8:15 AM ET",
-   "publishedAt": "2026-12-27T13:15:52.000Z",
-   "image": "https://s.france24.com/media/display/6eff4786-01f6-11f2-9519-93f4f5b28d02/w:1024/p:16x9/EN-20261227-121040-121248-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
   },
   {
    "cat": "world",
@@ -492,48 +536,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Manchester United vs Nottingham Forest LIVE: Premier League",
-   "summary": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
-   "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 8:00 AM ET",
-   "publishedAt": "2026-12-27T13:00:54.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-08T215244Z_38436136_UP1EMC81ORVPZ_RTRMADP_3_SOCCER-CHAMPIONS-MUN-RBL-1798376575.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "cat": "money",
+   "headline": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+   "summary": "Wall Street hopes Santa delivers a year-end rally as we continue to look for opportunities outside of tech.",
+   "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+   "source": "CNBC",
+   "time": "Dec 27, 9:17 AM ET",
+   "publishedAt": "2026-12-27T14:17:41.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575664-1797878586460-gettyimages-2310393861-ANTHROPIC_NASDAQ_100.jpeg?v=1797878709&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Funeral taking place for Hezbollah commander killed in Israeli strike",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 7:53 AM ET",
-   "publishedAt": "2026-12-27T12:53:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2488/live/fe05b970-01f5-11f2-aefa-21b6bf996b48.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+   "summary": "Parents can kelp kids recognize nervousness, feel supported and learn to cope, says child life specialist and therapist Kelsey Mora. Here are her tips by age.",
+   "url": "https://www.cnbc.com/make-it/2026/12/27/how-to-help-a-nervous-child-by-age.html",
+   "source": "CNBC",
+   "time": "Dec 27, 9:15 AM ET",
+   "publishedAt": "2026-12-27T14:15:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108574954-1797626872149-gettyimages-1319230839-vspr9737-edit-edit-edit.jpeg?v=1797626966&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-   "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-   "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 7:01 AM ET",
-   "publishedAt": "2026-12-27T12:01:12.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
-   "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
-   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
-   "source": "CBS News",
-   "time": "Dec 27, 5:20 AM ET",
-   "publishedAt": "2026-12-27T10:20:13.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
+   "summary": "“If they can afford a $1,000 dog, they don’t need my help.”",
+   "url": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 27, 9:15 AM ET",
+   "publishedAt": "2026-12-27T14:15:00.000Z",
+   "image": "https://images.mktw.net/im-45176413",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -559,6 +592,17 @@
   },
   {
    "cat": "money",
+   "headline": "Lovable, valued at $13.3 billion, lets non-coders build iPhone apps. Apple still has to approve them",
+   "summary": "More than 4,000 people have used Lovable to generate phone app builds since its Dec. 17 launch, but the startup has no approval rate to share yet.",
+   "url": "https://fortune.com/2026/12/27/lovable-iphone-android-apps-non-coders-apple-app-review/",
+   "source": "Fortune",
+   "time": "Dec 27, 8:43 AM ET",
+   "publishedAt": "2026-12-27T13:43:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2158694811.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
    "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
    "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
@@ -578,17 +622,6 @@
    "publishedAt": "2026-12-27T13:35:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4b94d60af61ec105db116c55530575df69073d91-2120x1414.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "AbbVie is up 28% in 2026, with 24 Buys and 1 Sell. Here’s Where The Stock is Headed.",
-   "summary": "Two blockbuster drugs have buried the Humira patent cliff, and Wall Street still leaves room on the table. What would AbbVie need to deliver in 2027 to turn a steady performer into a standout, and what could derail it?",
-   "url": "https://247wallst.com/investing/2026/12/27/abbvie-is-up-28-in-2026-with-24-buys-and-1-sell/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 27, 8:33 AM ET",
-   "publishedAt": "2026-12-27T13:33:50.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2019/01/gettyimages-1010456164.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -635,37 +668,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Gen Zers are more disconnected and distrustful of coworkers than their older colleagues—and they’re so lonely they’re taking days off work",
-   "summary": "Thanks to the pandemic, Gen Z workers missed out on the “in-office rituals”—and now they’re so isolated it’s hurting their careers.",
-   "url": "https://fortune.com/article/gen-z-more-disconnected-distrustful-of-coworkers-than-older-colleagues-lonely-taking-off-work/",
-   "source": "Fortune",
-   "time": "Dec 27, 7:21 AM ET",
-   "publishedAt": "2026-12-27T12:21:50.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/06/GettyImages-2253410640-e1780586963767.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "\"$120,000 A Year, And Her Only Job Was Running Some Transactions\": People Are Sharing Their \"Career Cheat Codes\" That Landed Them High-Paying Gigs With Minimal Effort, And I Had…",
+   "summary": "\"It takes about 10 minutes, then she goes back to watching TV. She makes $130k and has no engineering degree or anything.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jake_farrington/low-effort-high-pay-jobs-reddit",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 9:31 AM ET",
+   "publishedAt": "2026-12-27T14:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/05/22/thumb/0rWTvlei6.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "She was the ‘most hated woman in economics.’ Now she feels vindicated by her ‘anti-fascist’ approach—and her new bestseller",
-   "summary": "The UMass Amherst economist says what got called greedflation is a system, not greedy CEOs—and that letting it run is how democracies lose voters to the far right.",
-   "url": "https://fortune.com/2026/12/27/isabella-weber-greedflation-krugman-vindicated-anti-fascist-economics/",
-   "source": "Fortune",
-   "time": "Dec 27, 7:00 AM ET",
-   "publishedAt": "2026-12-27T12:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/images_7f6239.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "22 Interesting Snacks And Treats You Can Score On Amazon",
+   "summary": "Hold on, you can get Masala Munch on Amazon? 👀View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/interesting-snacks-treats-dec-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 9:31 AM ET",
+   "publishedAt": "2026-12-27T14:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/17/15/thumb/J7azlM-jH.jpg?crop=1999:1333;0,597&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 27, 1:27 AM ET",
-   "publishedAt": "2026-12-27T06:27:00.000Z",
-   "image": "https://images.mktw.net/im-81259084",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "Realtors Are Sharing The \"Subtle\" Red Flags They Look For When Seeing A Home For The First Time, And They're So Smart",
+   "summary": "\"My grandfather sold real estate for decades. The first two things he looked for were these...\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/rossyoder/red-flags-homebuying-realtors-fs2",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 9:16 AM ET",
+   "publishedAt": "2026-12-27T14:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-10/30/21/enhanced/dbe9641c05db/original-2001-1730324366-2.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -675,29 +708,7 @@
    "source": "BuzzFeed",
    "time": "Dec 27, 9:01 AM ET",
    "publishedAt": "2026-12-27T14:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/04/thumb/4nwniOAov.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Live A Day As A Tea Leaf, And I'll Reveal What Kind Of Tea You Are",
-   "summary": "You've got one busy day ahead of you, little leaf. Let's see which tea leaf you will become!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/chicaahana/we-turned-you-into-a-tea-leaf-now-lets-see-what-happens-duri",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 8:50 AM ET",
-   "publishedAt": "2026-12-27T13:50:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/18/thumb/jtCsIiAy1.jpg?crop=3000%3A2000%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "31 Beauty Products So Good That You Will Savor Them Down To The Last Drop",
-   "summary": "Trust me, you're gonna WISH this ultra-hydrating Korean collagen cream came in a bigger tub. 🙏View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mariagutierrezorozco/beauty-products-savor-drop-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 8:31 AM ET",
-   "publishedAt": "2026-12-27T13:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/19/thumb/29jF2H5Zx.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/03/thumb/CXF1zN0gv.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -710,17 +721,6 @@
    "publishedAt": "2026-12-27T13:29:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/reddit-mother-regrets-having-sons-wants-daughter.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "26 Next-Level Stationery And School Supplies You’ll Wanna Steal From Your Kids",
-   "summary": "I wouldn't blame you if you decided to \"borrow\" their stacking octopus markers.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bekoconnell/stationery-school-supplies-kids-adults-dec-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 27, 8:01 AM ET",
-   "publishedAt": "2026-12-27T13:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/03/thumb/KkhAqJ-VS.jpg?crop=3000:2000;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -798,6 +798,17 @@
    "publishedAt": "2026-12-27T10:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/01XWAfHkHSQy9A1zcps0Z0B/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Deadline’s International Disruptors: A Look Back At 2026’s Most Dynamic Global Execs",
+   "summary": "In an entertainment landscape constantly being reshaped by shifting business models and evolving audience habits, disruption has become the name of the game to cut through. The business continues to look beyond U.S…",
+   "url": "https://deadline.com/2026/12/international-disruptors-2026-jo-nesbo-mercedes-ron-1237257486/",
+   "source": "Deadline",
+   "time": "Dec 27, 9:15 AM ET",
+   "publishedAt": "2026-12-27T14:15:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Jo-Nesbo-Mercedes-Ron-and-Megan-Park.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -911,17 +922,6 @@
   },
   {
    "cat": "movies",
-   "headline": "J.K. Rowling Sparks Backlash Over Response To Anti-Trans Parody Account",
-   "summary": "As Harry Potter makes its way to HBO, J.K. Rowling is continuing to stir up anti-trans sentiment on social media. After sharing her family’s response to the series on X, the author came under fire for her interaction…",
-   "url": "https://deadline.com/2026/12/jk-rowling-backlash-response-trans-parody-account-1237258919/",
-   "source": "Deadline",
-   "time": "Dec 26, 7:13 PM ET",
-   "publishedAt": "2026-12-27T00:13:43.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2024/11/GettyImages-1388427452-e1746217660238.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
    "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role — and why he told Robert Pattinson…",
    "url": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
@@ -930,6 +930,39 @@
    "publishedAt": "2026-12-26T22:28:28.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/The-Fashion-Awards-2024-Presented-by-Pandora-Arrivals-Primetime-Screening-The-70th-BFI-London-Film-Festival-Primetime-Photocall-The-83rd-Venice-International-Film-Festival-1000.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Florida Teen Girl Accused of Stabbing Dad to Death in Fight Over Cell Phone",
+   "summary": "A 16-year-old Florida girl has been arrested after allegedly stabbing her father to death and injuring her mother and sister in a fight over a cell phone. Sienna Osorio is accused of stabbing her 53-year-old father…",
+   "url": "https://www.tmz.com/2026/12/27/sienna-osorio-accused-of-stabbing-dad-to-death/",
+   "source": "TMZ",
+   "time": "Dec 27, 9:29 AM ET",
+   "publishedAt": "2026-12-27T14:29:55.000Z",
+   "image": "https://imagez.tmz.com/image/69/16by9/2026/12/27/693494028bd34d2da521ccf28097e9c4_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "NYC Subway Death: Jacky Liang's Family Travels to China to Tell His Mother He Was Killed",
+   "summary": "Slain NYC chef Jacky Liang's family is traveling to China to tell his mother face-to-face that he was brutally murdered ... his cousin has shared. Speaking with Fox News, Jiming Wu -- who lives in Brooklyn -- said…",
+   "url": "https://www.tmz.com/2026/12/27/jacky-liang-telling-his-mom-about-death/",
+   "source": "TMZ",
+   "time": "Dec 27, 9:07 AM ET",
+   "publishedAt": "2026-12-27T14:07:05.000Z",
+   "image": "https://imagez.tmz.com/image/71/16by9/2026/12/27/713f9884c40f404d8466214cad0f0de0_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Sen. Erik Bottcher getting a hands-on show of support from NYC gay men over bathhouse bill",
+   "summary": "Bathhouse culture is scorching hot in New York City right now, with at least eight new enterprises opening in the past two years.",
+   "url": "https://pagesix.com/2026/12/27/society/sen-erik-bottcher-getting-a-hands-on-show-of-support-from-nyc-gay-men-over-bathhouse-bill/",
+   "source": "Page Six",
+   "time": "Dec 27, 9:06 AM ET",
+   "publishedAt": "2026-12-27T14:06:47.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fnew-york-city-council-erik-153015339_b48bdb.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -977,28 +1010,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Timothée Chalamet's Wildest Styles To Celebrate His 31st Bday!",
-   "summary": "Another swaggy year around the sun for Timothée Chalamet -- today he's kicking off #31, so we've got his wildest styles he's thrown up over the years ... From camo cargo shorts topped off with a crochet button-down…",
-   "url": "https://www.tmz.com/2026/12/27/timothee-chalamet-31st-birthday/",
-   "source": "TMZ",
-   "time": "Dec 27, 4:00 AM ET",
-   "publishedAt": "2026-12-27T09:00:55.000Z",
-   "image": "https://imagez.tmz.com/image/ce/16by9/2026/12/16/ce1cb71e171b4943bc6aaa063a9c5006_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Erika Jayne: Designer Fighting to See Her Amex Records Amid Malicious Prosecution Lawsuit",
-   "summary": "The costume designer suing Erika Jayne for malicious prosecution wants American Express to turn over records involving the 'Real Housewives of Beverly Hills' star's fraud claim ... TMZ has learned. In court docs…",
-   "url": "https://www.tmz.com/2026/12/27/costume-designer-demands-to-see-erika-jayne-amex-records/",
-   "source": "TMZ",
-   "time": "Dec 27, 4:00 AM ET",
-   "publishedAt": "2026-12-27T09:00:40.000Z",
-   "image": "https://imagez.tmz.com/image/7f/16by9/2026/12/18/7fdedbf403ed4026aaf0b88d2a8a864b_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Riley Green hits back at anti-hunting critics after shooting elk in Utah",
    "summary": "The country singer opened up about the backlash he receives for recreational hunting.",
    "url": "https://pagesix.com/2026/12/26/celebrity-news/riley-green-hits-back-at-anti-hunting-critics-after-shooting-elk-in-utah/",
@@ -1017,17 +1028,6 @@
    "time": "Dec 26, 9:57 PM ET",
    "publishedAt": "2026-12-27T02:57:21.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fgwyneth-paltrow-chris-martins-kids-153105468.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "TV legend’s cause of death revealed 2 months after he died at 79",
-   "summary": "He is best known for his role as Billy Batson on the '70s live-action superhero series \"Shazam!\"",
-   "url": "https://pagesix.com/2026/12/26/celebrity-news/shazam-actor-michael-grays-cause-of-death-revealed/",
-   "source": "Page Six",
-   "time": "Dec 26, 9:34 PM ET",
-   "publishedAt": "2026-12-27T02:34:47.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fshazam-screening-panel-michael-gray-153118008.jpg?w%3D683",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
@@ -1062,6 +1062,17 @@
    "publishedAt": "2026-12-27T00:00:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/79c1e10a-69ed-4433-b413-428c495fed7b_1798322892.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "tech",
+   "headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time…",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "source": "The Verge",
+   "time": "Dec 27, 9:00 AM ET",
+   "publishedAt": "2026-12-27T14:00:00.000Z",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&strip=all&crop=13.6,11.040267362631,68.799993896484,78.639467684466",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=theverge.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1175,125 +1186,113 @@
   },
   {
    "cat": "sports",
-   "headline": "Giants-Lions MNF matchup expected to garner high ratings",
-   "summary": "A Week 16 game between the New York Giants and Detroit Lions is expected to draw big ratings for ESPN's Monday Night Football.",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-lions-mnf-matchup-expected-135506482.html",
+   "headline": "‘Investigate Him Again,’ ‘Pure Cardio’ — NBA World Clowns Gary Trent Jr. Following Brutal Scoreless Outing in Trail Blazers Return",
+   "summary": "Gary Trent Jr. missed all seven of his shots and did not score Saturday in his first game back with the Portland Trail Blazers, a 123-113 loss to the Washington Wizards.",
+   "url": "https://sports.yahoo.com/nba/articles/investigate-him-again-pure-cardio-143653077.html",
    "source": "Yahoo Sports",
+   "time": "Dec 27, 9:36 AM ET",
+   "publishedAt": "2026-12-27T14:36:53.000Z",
+   "image": "https://media.zenfs.com/en/pro_football_network_512/5c89856c17581e32a73009cef6b52f4f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jeremy Doku demands more from himself despite firing Man City past Newcastle with stunning curler",
+   "summary": "Manchester City winger Jeremy Doku has admitted he needs to become more prolific in front of goal despite firing his side to a hard-fought victory on Tyneside. The Belgian international was the difference-maker as Enzo…",
+   "url": "https://sports.yahoo.com/soccer/articles/jeremy-doku-demands-more-himself-143414390.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 9:34 AM ET",
+   "publishedAt": "2026-12-27T14:34:14.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/01f797ca9f2119435ed3f77b757706b7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Wild Kyle Shanahan stat highlights struggles against Patrick Mahomes, Chiefs",
+   "summary": "The San Francisco 49ers have Super Bowl expectations, but Shanahan needs to beat the Chiefs in Week 16.",
+   "url": "https://sports.yahoo.com/nfl/articles/wild-kyle-shanahan-stat-highlights-143406198.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 9:34 AM ET",
+   "publishedAt": "2026-12-27T14:34:06.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/648ee66ec5a7b918a1ee6e8b0a53757b133e40bc42cf0c8db095c38cd2549874/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fda2037638a10c02a74bf4503245a4cfa.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Some Steelers believe Mike McCarthy 'froze' during Ravens tie, per report",
+   "summary": "Mike McCarthy's decision-making is under more scrutiny.",
+   "url": "https://sports.yahoo.com/nfl/articles/steelers-believe-mike-mccarthy-froze-143032222.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 27, 9:30 AM ET",
+   "publishedAt": "2026-12-27T14:30:32.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/eb810e29d43df6f570058479d907b3e4660f187103e00f45738287fab2a4491a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2F85af38a0413c11aa63e66848d6596088.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for NFL Week 16",
+   "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-nfl-week-16/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 9:11 AM ET",
+   "publishedAt": "2026-12-27T14:11:17.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/04/d02d6629-37f3-4fc7-9e0b-80078e4a2bc5/patrick-mahomes-chiefs.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 16 from proven model",
+   "summary": "SportsLine's model reveals its Week 16 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoff-lineups-sleeper-picks-start-sit-advice-week-16-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 9:06 AM ET",
+   "publishedAt": "2026-12-27T14:06:21.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/01/78673969-6e00-4b6a-bcbd-1bb3e2063170/jaylen-warren-steelers.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Week 16 NFL odds, lines, totals, spreads for every game, including Panthers-Steelers, 49ers-Chiefs, and more",
+   "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
+   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-odds-lines-spreads-totals/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 9:00 AM ET",
+   "publishedAt": "2026-12-27T14:00:15.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/25/16a4efa4-dcec-450e-a0ed-2fd5e70c71af/patrick-mahomes.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Week 16 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+   "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 16 NFL schedule",
+   "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-exact-score-picks-best-bets-today-week-16-2026/",
+   "source": "CBS Sports",
    "time": "Dec 27, 8:55 AM ET",
-   "publishedAt": "2026-12-27T13:55:06.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/1fcc0d99dfb56e63edf7aab08359f330ec0edbeb010a96ee8f559ab153aa5a87/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_york_giants_wire_usa_today_sports_articles_591%2F48e751a1809b964f6bdc4c9f61eb5617.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "publishedAt": "2026-12-27T13:55:23.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/24/8a11f09e-dfb1-482b-a9a2-5e8629f67bbd/brock-bowers-raiders-cbs-imagn.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Cleveland Browns sign former Wisconsin DT to practice squad",
-   "summary": "Fresh off the success of Mason Reiger with the Philadelphia Eagles, another former Wisconsin alumni may now have a chance in the NFL.",
-   "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-sign-former-wisconsin-135221203.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 8:52 AM ET",
-   "publishedAt": "2026-12-27T13:52:21.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d48c565f33bd0ef3c8daada1f48c697baf9165ebb4cf1a29e066cc7173dc4dde/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbadgers_wire_usa_today_articles_739%2Fae955c5cdfc928e27c7f08e093fb3e83.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Oregon QB Dylan Raiola addresses his future with Ducks after Dante Moore’s decision to return",
-   "summary": "Dylan Raiola met with reporters in San Antonio on Saturday and would not say where he plans to play next season. The Oregon Ducks quarterback was asked about his future ahead of Tuesday’s Alamo Bowl against the Houston…",
-   "url": "https://sports.yahoo.com/college-football/articles/oregon-qb-dylan-raiola-addresses-135121239.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 8:51 AM ET",
-   "publishedAt": "2026-12-27T13:51:21.000Z",
-   "image": "https://media.zenfs.com/en/gridiron_heroics_307/626be24adccbc8268cc65abf84ffecdd",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy Football Week 16 Start 'Em, Sit 'Em: Xavier Restrepo vs. Elic Ayomanor",
-   "summary": "Evaluating who to play in fantasy this week between Tennessee Titans WRs Elic Ayomanor and Xavier Restrepo.",
-   "url": "https://sports.yahoo.com/fantasy/articles/fantasy-football-week-16-start-135033652.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 8:50 AM ET",
-   "publishedAt": "2026-12-27T13:50:33.000Z",
-   "image": "https://media.zenfs.com/en/fantasy_sports_on_si_football_456/62ed549f8b336d09676a803713a4a100.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Liverpool legend warns starlet of potential Bundesliga move",
-   "summary": "Rio Ngumoha Faces Defining Liverpool Decision Amid Bayern Munich InterestThere is always a moment in the life of a gifted young footballer when promise gives way to choice. For Rio Ngumoha, that momen...",
-   "url": "https://sports.yahoo.com/soccer/articles/liverpool-legend-warns-starlet-potential-135000995.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 27, 8:50 AM ET",
-   "publishedAt": "2026-12-27T13:50:00.000Z",
-   "image": "https://media.zenfs.com/en/anfield_index_166/f1f183149c5390fca5b7659132969dff.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How to Watch Jaguars vs. Cowboys: TV Channel, Live Stream, Time",
-   "summary": "Jaguars vs. Cowboys kicks off Sunday, Dec. 27, at 8:20 p.m. ET on NBC. Get the streaming info and players to watch for this game in Arlington.",
-   "url": "https://www.foxsports.com/stories/nfl/how-to-watch-jaguars-vs-cowboys-tv-channel-live-stream-time-dec-27-2026",
+   "headline": "How to Watch Panthers vs. Steelers: TV Channel, Live Stream, Time",
+   "summary": "Panthers vs. Steelers kicks off Sunday, Dec. 27, at 1 p.m. ET on FOX. Get the FOX One streaming info and players to watch for this game in Pittsburgh.",
+   "url": "https://www.foxsports.com/stories/nfl/how-to-watch-panthers-vs-steelers-tv-channel-live-stream-time-dec-27-2026",
    "source": "FOX Sports",
+   "time": "Dec 27, 8:54 AM ET",
+   "publishedAt": "2026-12-27T13:54:52.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/ae41e5b7c4e8a4ca46faf74f2bd1e2be06149d6fa12fff01fe0860838ee805c1.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Week 16 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
+   "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 16 NFL parlay",
+   "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-spread-predictions-best-bets-today-for-week-16-2026/",
+   "source": "CBS Sports",
    "time": "Dec 27, 8:44 AM ET",
-   "publishedAt": "2026-12-27T13:44:47.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/514a6eea7d5afe65693d2753dc5d7f55c18572c75765a74754321cc20e5f54c7.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Week 16 NFL odds, picks, predictions: Computer model backs Browns and Buccaneers",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 16 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-lines-spread-predictions-best-bets-today-for-week-16-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 8:35 AM ET",
-   "publishedAt": "2026-12-27T13:35:13.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/06/022deebc-9ab6-4689-8c8e-49a496b203ae/imagn-kc-concepcion-dylan-sampson-browns.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
-   "summary": "Irving reportedly will not play again this season, but the running back said in a since-deleted post that he's done with Tampa for good",
-   "url": "https://www.cbssports.com/nfl/news/bucky-irving-says-he-will-not-play-for-buccaneers-again/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 8:34 AM ET",
-   "publishedAt": "2026-12-27T13:34:40.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/27/667bcd81-42a6-40c3-963f-ff417f00c784/irving.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Browns vs. Ravens odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-   "summary": "The Ravens host the Browns in an NFL Week 16 AFC North battle, and we're looking at the prediction markets available for the game on Kalshi",
-   "url": "https://www.cbssports.com/prediction/news/browns-vs-ravens-odds-week-16-nfl-predictions-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 8:15 AM ET",
-   "publishedAt": "2026-12-27T13:15:22.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL picks against the spread, Week 16 2026: Expert ATS picks, predictions, best bets, player props for Dec. 27",
-   "summary": "The SportsLine experts have locked in their top Week 16 picks from this week's NFL schedule. See who they are backing and fading here",
-   "url": "https://www.cbssports.com/betting/news/nfl-picks-against-the-spread-week-16-2026-expert-ats-picks-predictions-best-bets-player-props-for-dec-27/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 7:48 AM ET",
-   "publishedAt": "2026-12-27T12:48:16.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/07/11c2c495-85f1-4926-82bc-1e91143ea61a/rice-mahomes.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Borgata Sportsbook promo code 2026: Bet $20, get $100 instantly in bonus bets",
-   "summary": "Borgata Sportsbook promo code for new users: CBS100 to bet $20, get $100 instantly in bonus bets",
-   "url": "https://www.cbssports.com/betting/news/borgata-promo-code/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 7:11 AM ET",
-   "publishedAt": "2026-12-27T12:11:03.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/07/27/39cd82fe-9afa-4218-b587-802e92ced40e/borgata-promo-code-and-review.jpg",
+   "publishedAt": "2026-12-27T13:44:22.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/10/04/d0a1f9bc-edef-4f04-967a-c6e147546945/parker-washington-jaguars.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1306,6 +1305,18 @@
    "publishedAt": "2026-12-27T04:33:57.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Illinois Defeats North Carolina In Duke's Mayo Bowl",
+   "summary": "Illinois defeated North Carolina in the Duke's Mayo Bowl, and coach Bret Bielema celebrated the victory as his family joined him for a mayonnaise dunking.",
+   "url": "https://www.foxsports.com/stories/college-football/illinois-defeats-north-carolina-dukes-mayo-bowl",
+   "source": "FOX Sports",
+   "time": "Dec 26, 9:11 PM ET",
+   "publishedAt": "2026-12-27T02:11:24.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311834768-e1798337074410.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   }
  ],
  "markets": [
@@ -1332,15 +1343,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,595",
-   "change": "+0.28%",
+   "value": "$49,927",
+   "change": "+1.10%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,586",
-   "change": "+0.50%",
+   "value": "$1,598",
+   "change": "+1.36%",
    "dir": "up",
    "note": "24h"
   },
@@ -1353,17 +1364,17 @@
   }
  ],
  "ticker": [
+  "Look Back at 2026: The year's top music",
+  "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
+  "Bucky Irving states that he'll never play for Buccaneers again in latest cryptic post about his NFL future",
+  "Tracking the US warship spotted off Cuba",
   "Fire damages Ocala home’s garage on Christmas morning",
-  "Hezbollah commander killed near Beirut",
-  "Bucky Irving says he will not play for Buccaneers again: 'Nobody in this world can change how I feel'",
-  "Ex PM Hasina to return to Bangladesh",
-  "US warship spotted off Cuba, Cuban president promeses he will not surrender",
-  "Browns vs. Ravens odds, Week 16 NFL predictions: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-  "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+  "How to Watch Panthers vs. Steelers: TV Channel, Live Stream, Time",
   "Israel says it targeted Hezbollah's chief of staff in strike",
-  "Rail passengers urged not to travel as 'extremely busy' services expected",
-  "Wall Street’s big year-end worry: Will Santa skip town for the 4th year in a row?",
-  "Four things Marco Rubio says ‘left-wing extremism’ really wants to abolish",
-  "Brevard County man accused of stabbing guest during Christmas gathering"
+  "Illinois Defeats North Carolina In Duke's Mayo Bowl",
+  "This week on \"Sunday Morning\" (Dec. 27)",
+  "How more public lands are being unlocked for development",
+  "The week in pictures: Solstice at Stonehenge, a winter supermoon and Santa comes to town",
+  "Almanac: December 27"
  ]
 }
