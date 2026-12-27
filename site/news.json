@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-27T10:15:53.607Z",
+ "updated": "2026-12-27T10:55:35.842Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
+   "summary": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
+   "url": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 5:29 AM ET",
+   "publishedAt": "2026-12-27T10:29:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f73f/live/5ea26530-014c-11f2-b31d-41f86b6a9378.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
+   "summary": "Lawmakers have urged President Donald Trump not to launch military action against Cuba, amid a growing show of American military strength including a U.S. warship spotted off the island’s coast and a wave of military…",
+   "url": "https://www.nbcnews.com/world/cuba/lawmakers-warn-trump-military-action-cuba-warship-planes-florida-rcna616569",
+   "source": "NBC News",
+   "time": "Dec 27, 5:23 AM ET",
+   "publishedAt": "2026-12-27T10:23:45.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
@@ -43,17 +66,6 @@
    "time": "Dec 27, 4:20 AM ET",
    "publishedAt": "2026-12-27T09:20:18.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6a4/live/0fcadf60-0128-11f2-b23c-992667df8a33.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Police use stun grenades and water cannon to disperse demonstrators in Tel Aviv",
-   "summary": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-   "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 2:58 AM ET",
-   "publishedAt": "2026-12-27T07:58:57.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -123,15 +135,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Storms threaten post-holiday rush home",
-   "summary": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
-   "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
-   "source": "NBC News",
-   "time": "Dec 26, 7:07 PM ET",
-   "publishedAt": "2026-12-27T00:07:14.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798330030031_wnn_jki_holiday_storms_261226_S3_1920x1080-9a7iij.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "summary": "Israeli police reported “severe violence” as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former Prime Minister Benjamin Netanyahu…",
+   "url": "https://www.wesh.com/article/israeli-protestt-new-government-eisenkot/74797790",
+   "source": "WESH 2",
+   "time": "Dec 27, 5:48 AM ET",
+   "publishedAt": "2026-12-27T10:48:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/8f493a73-f300-41b7-a04e-20df85445b48.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "summary": "A drone that crashed in southeastern Poland was likely Russian and had been sent off course by the Ukrainian military, the Polish defense minister said Sunday.",
+   "url": "https://www.wesh.com/article/russia-drone-crash-southeastern-poland/74797767",
+   "source": "WESH 2",
+   "time": "Dec 27, 5:25 AM ET",
+   "publishedAt": "2026-12-27T10:25:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/1accd70a-65d3-4fa2-a114-2cbf2616198b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -139,8 +163,8 @@
    "summary": "Several passengers were delayed for hours on Christmas Day after officials said a pilot accidentally boarded the wrong plane.",
    "url": "https://www.wesh.com/article/pilot-boards-wrong-plane-delta-delay/74797734",
    "source": "WESH 2",
-   "time": "Dec 27, 5:04 AM ET",
-   "publishedAt": "2026-12-27T10:04:00.000Z",
+   "time": "Dec 27, 5:16 AM ET",
+   "publishedAt": "2026-12-27T10:16:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/ibmig/cms/image/wcvb/23805968-23805968.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
@@ -154,28 +178,6 @@
    "publishedAt": "2026-12-27T10:00:00.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/29888654-c104-4dbc-853b-a638a59e235c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-   "summary": "The Israeli military said it struck a senior member of Hezbollah’s military wing in the Mount Lebanon area near Beirut on Saturday.",
-   "url": "https://www.wesh.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
-   "source": "WESH 2",
-   "time": "Dec 27, 4:44 AM ET",
-   "publishedAt": "2026-12-27T09:44:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/3f190003-83a0-42cd-a373-0d51ac083ae3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Restriction on international athletes sends shock waves through college sports",
-   "summary": "Its effects could crush some teams",
-   "url": "https://www.wesh.com/article/restriction-international-athletes-college-sports/74790289",
-   "source": "WESH 2",
-   "time": "Dec 26, 11:31 PM ET",
-   "publishedAt": "2026-12-27T04:31:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/c1fdcd30-ebc8-40f9-a568-a89a87f4f950.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -313,17 +315,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-   "summary": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
-   "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-   "source": "NPR",
-   "time": "Dec 26, 11:25 PM ET",
-   "publishedAt": "2026-12-27T04:25:20.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "US raises pressure on Cuba amid signs of possible military action",
    "summary": "The United States is increasing pressure on Cuba, as President Trump and his administration continue to signal intent to carry out possible military action against the island nation in the coming days. Over a dozen…",
    "url": "https://thehill.com/policy/defense/6302868-trump-signals-cuba-military-action/",
@@ -332,18 +323,6 @@
    "publishedAt": "2026-12-27T03:34:16.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Elsewhere-Cuba_082921_AP_AlexBrandon.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "U.S. lawmakers warn Trump against military action in Cuba",
-   "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-   "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-   "source": "CBS News",
-   "time": "Dec 26, 10:04 PM ET",
-   "publishedAt": "2026-12-27T03:04:37.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/13/fe825a8e-fa0c-4613-a2ee-7dc868c53ff6/thumbnail/1200x630/3372ee0731237c71147b4b392c9e8921/gettyimages-2308965824.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
   },
   {
    "cat": "politics",
@@ -401,6 +380,62 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
+   "cat": "politics",
+   "headline": "Texas state Rep. wins reelection by 5 votes after recount",
+   "summary": "Republican Texas state Rep. Keresa Richardson won her reelection bid by a mere five votes against Democrat Brittany Black after a hand recount, following a challenge from the Democrat who plans to further contest the…",
+   "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
+   "source": "The Hill",
+   "time": "Dec 26, 6:14 PM ET",
+   "publishedAt": "2026-12-26T23:14:56.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26307617677385-e1793819523891.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Cornyn launches a Substack as he prepares to exit Senate",
+   "summary": "Outgoing Sen. John Cornyn (R-Texas) launched a Substack and wrote his first note on the platform expressing his plans to share “lessons” as well as “concerns” and “warning signs” after leaving the Senate. “As we…",
+   "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+   "source": "The Hill",
+   "time": "Dec 26, 5:00 PM ET",
+   "publishedAt": "2026-12-26T22:00:15.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26273658561397-e1797965987388.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+   "summary": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 5:33 AM ET",
+   "publishedAt": "2026-12-27T10:33:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798367588.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
+   "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
+   "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
+   "source": "CBS News",
+   "time": "Dec 27, 5:20 AM ET",
+   "publishedAt": "2026-12-27T10:20:13.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/27/c0b3ff96-5038-4260-81eb-62208f1ed1f1/thumbnail/1200x630/4e633a8a89fb296956a59c62f641a1ae/gettyimages-2310851909.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Cuba approves homegrown Alzheimer’s drug",
+   "summary": "NeuralCIM is approved as health system struggles under US fuel blockade.",
+   "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 5:14 AM ET",
+   "publishedAt": "2026-12-27T10:14:17.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/s1-1798365412.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
    "cat": "world",
    "headline": "At least nine killed in stadium crush before French rapper's Cameroon concert",
    "summary": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform. The…",
@@ -409,8 +444,7 @@
    "time": "Dec 27, 5:08 AM ET",
    "publishedAt": "2026-12-27T10:08:35.000Z",
    "image": "https://s.france24.com/media/display/feb8a530-01d7-11f2-96fc-b345180e84f4/w:1024/p:16x9/AFP-20261227-E3FN4C3-v1-HighRes-CameroonMusicDisaster.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -454,8 +488,7 @@
    "time": "Dec 27, 4:51 AM ET",
    "publishedAt": "2026-12-27T09:51:51.000Z",
    "image": "https://s.france24.com/media/display/ec602920-01d8-11f2-827e-b345180e84f4/w:1024/p:16x9/EN-20261227-100433-100629-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -482,7 +515,7 @@
   {
    "cat": "world",
    "headline": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
-   "summary": "The killing of Bilal Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+   "summary": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
    "url": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
    "source": "Al Jazeera",
    "time": "Dec 27, 4:15 AM ET",
@@ -502,38 +535,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Photos: Chaos lingers at Beirut airport despite road reopening efforts",
-   "summary": "Travellers navigate dusty roadsides while volunteers offer help during chaos near Beirut airport after road closures.",
-   "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 4:00 AM ET",
-   "publishedAt": "2026-12-27T09:00:30.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26360445621965-1798356443.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
-   "summary": "Italian goalkeeper's mistake against Newcastle is his sixth error to lead directly to a goal this season.",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 3:56 AM ET",
-   "publishedAt": "2026-12-27T08:56:23.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b30cef649-1798360822_785b13-1798361377.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 3:33 AM ET",
-   "publishedAt": "2026-12-27T08:33:11.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2a86/live/d0243600-0167-11f2-a655-b7e2774b9899.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "This 27-year-old Gen Z founder says AI companies are paying him up to $10,000 for handmade art—and they find him on LinkedIn",
+   "summary": "\"The most relatable thing they could do is hire a human,\" says Casey Rickey, who uses AI to sell handmade collages to AI companies.",
+   "url": "https://fortune.com/2026/12/27/gen-z-founder-casey-rickey-ai-companies-handmade-art-linkedin/",
+   "source": "Fortune",
+   "time": "Dec 27, 5:00 AM ET",
+   "publishedAt": "2026-12-27T10:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/11/casey-rickey.png?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -636,17 +646,6 @@
   },
   {
    "cat": "money",
-   "headline": "The bond market is warning China’s economy is in ‘freefall’ and recession risk is on Wall Street’s radar, forcing the central bank to change its tone",
-   "summary": "\"The Chinese 10-year government bond yield fell to a new record low of 1.49% on Friday—which suggests that the economy is in a freefall!\"",
-   "url": "https://fortune.com/2026/12/26/bond-market-record-low-yields-china-economy-freefall-recession-risk-central-bank/",
-   "source": "Fortune",
-   "time": "Dec 26, 5:13 PM ET",
-   "publishedAt": "2026-12-26T22:13:11.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2310979712-e1798316814840.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
    "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
    "url": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
@@ -667,6 +666,50 @@
    "publishedAt": "2026-12-26T19:58:00.000Z",
    "image": "https://images.mktw.net/im-55163284",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "After An “Irresponsible” Industry Hairstylist Left Her Struggling With Traction Alopecia, Lizzo Got A Hair Transplant — And The Before-And-After Photos Need To Be Seen",
+   "summary": "“The scarring from the traction alopecia was from years ago, and the hair you see currently is from the past 3 years of trying to correct the loss. Surgery might not be for everyone but I felt like it was the best…",
+   "url": "https://www.buzzfeed.com/leylamohammed/lizzo-posts-hair-transplant-results-after-traction-alopecia",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 5:53 AM ET",
+   "publishedAt": "2026-12-27T10:53:57.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/27/09/thumb/y_Ilsrp5T.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Some Of These Are Prescription Drugs, Some Are Roman Emperors — Good Luck!",
+   "summary": "Did he conquer Gaul, or does he come in 20 mg tablets?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mandyfinch/roman-emperor-or-prescription-drug-you-have-60-seconds-to-de",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 5:51 AM ET",
+   "publishedAt": "2026-12-27T10:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/22/thumb/CzSEqR_xI.jpg?crop=2999%3A1999%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You Can Name These 15 Vintage Toys, You Grew Up Before The Internet Existed",
+   "summary": "I’m pretty sure I saw one of these toys in a history museum once.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alysaurus688/vintage-toy-trivia-quiz",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 5:31 AM ET",
+   "publishedAt": "2026-12-27T10:31:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/12/17/thumb/S_xnOppB77.jpg?crop=3000%3A2000%3B0%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If You *Hate* Winter, These 36 Products May Tackle Some Of Your Biggest Complaints",
+   "summary": "How am I supposed to feel merry and bright in these conditions?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/diviniatarin/items-to-tackle-your-complaints-if-you-hate-winter",
+   "source": "BuzzFeed",
+   "time": "Dec 27, 5:31 AM ET",
+   "publishedAt": "2026-12-27T10:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/qAO7di6TF.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -755,50 +798,6 @@
    "publishedAt": "2026-12-26T16:30:08.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/26/T-DAY.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Homeowner Gets Fed Up With Salespeople Ignoring Their ‘No Soliciting’ Sign and Finds a Clever Way to Hit Back",
-   "summary": "A homeowner grew tired of salespeople ignoring a clearly displayed “No Soliciting” sign. So, they started leaving one-star business reviews whenever representatives crossed their property. The unusual approach has…",
-   "url": "https://dailydot.com/homeowner-revenge-salespeople-ignore-no-soliciting-sign/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 8:25 AM ET",
-   "publishedAt": "2026-12-26T13:25:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/homeowner-no-soliciting-sign-yelp-revenge-reddit.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘He Wasn’t Your BF, He Was Your SON’: TikToker’s Ex Revealed a Pattern She Never Expected as the Internet Asks Why She ‘Accepted’ It",
-   "summary": "A TikTok creator’s story about an ex-boyfriend who repeatedly relied on her money has viewers questioning his behavior. From shopping trips to fast food, she says he kept spending her cash despite claiming he had none…",
-   "url": "https://dailydot.com/tiktoker-ex-boyfriend-spent-her-money-first-date/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 8:00 AM ET",
-   "publishedAt": "2026-12-26T13:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/tiktoker-pecanbruh-ex-boyfriend-spending-her-money.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Excited to Watch It, but…’: Harry Potter Book Fans Debate the New HBO Show After Its First Two Episodes",
-   "summary": "The new Harry Potter series has divided viewers between longtime fans and newcomers. Some praise its expanded storytelling and book details, while others miss the original films’ atmosphere, music and familiar magic. A…",
-   "url": "https://dailydot.com/harry-potter-hbo-show-fan-reactions-first-two-episodes/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 7:25 AM ET",
-   "publishedAt": "2026-12-26T12:25:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/harry-potter-hbo-show-reddit-fan-reactions_51420f.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘My Head Was Going to Explode’: TikToker’s Night Out Turns Into Every 2000s Kid’s Dream as She Bumps Into the Internet’s ‘Biggest Crush’",
-   "summary": "A night out turned into an unexpected Disney Channel reunion for one TikTok creator. She recognized Gregg Sulkin from Wizards of Waverly Place before discovering another familiar face from Jessie. TikTok creator…",
-   "url": "https://dailydot.com/tiktoker-meets-gregg-sulkin-tony-jessie-disney-channel-bar/",
-   "source": "The Daily Dot",
-   "time": "Dec 26, 7:00 AM ET",
-   "publishedAt": "2026-12-26T12:00:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/jadynstjohn-gregg-sulkin-tony-jessie-disney-channel-meeting_b244ea.jpeg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1198,57 +1197,58 @@
   },
   {
    "cat": "sports",
-   "headline": "Is Jalen Coker playing today? Week 16 updates for the Panthers WR",
-   "summary": "Keep it here for the latest updates on the Week 16 status of Panthers WR Jalen Coker.",
-   "url": "https://sports.yahoo.com/nfl/articles/jalen-coker-playing-today-week-100606852.html",
+   "headline": "Michigan hockey stars shine on Day 1 of 2027 IIHF World Junior Championships",
+   "summary": "On Day 1 of the 2027 IIHF World Junior Championships, all seven Michigan hockey players contributed on Sunday to help their countries secure convincing wins.",
+   "url": "https://sports.yahoo.com/nhl/articles/michigan-hockey-stars-shine-day-104610442.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 5:06 AM ET",
-   "publishedAt": "2026-12-27T10:06:06.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5c69a4a070a9c0e48157c7c2bcb3c0834fe3b533a068c0af77cbc3c2559b4762/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcarolina_panthers_wire_usa_today_sports_articles_855%2F45cf566b4279383b4f864d178d58e370.jpg",
+   "time": "Dec 27, 5:46 AM ET",
+   "publishedAt": "2026-12-27T10:46:10.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/ecb02a2e42ecd051e98512cb48dd0ec8afe8683bb12f727c2f5f5cb16b58b949/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwolverines_wire_usa_today_articles_790%2Fbd063ff6212341ff045a6901a98e116c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "What channel is Browns vs. Ravens on today? Time/schedule for Week 16",
-   "summary": "We have the details for how you can watch the Browns fight for a playoff spot in Week 16.",
-   "url": "https://sports.yahoo.com/nfl/articles/channel-browns-vs-ravens-today-100553143.html",
+   "headline": "Is Patriots QB Tommy DeVito playing today?",
+   "summary": "What's the status of Patriots quarterback Tommy DeVito for Sunday's Week 16 game against the Jets?",
+   "url": "https://sports.yahoo.com/nfl/articles/patriots-qb-tommy-devito-playing-104602678.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 5:05 AM ET",
-   "publishedAt": "2026-12-27T10:05:53.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9e2746aa37eae72a2a827a0c321f463418f4f154462a7ad9fa3ee90fe6ac8428/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcleveland_browns_wire_usa_today_sports_articles_724%2Fb6f81743e64b679f05a51e1fc48a4722.png",
+   "time": "Dec 27, 5:46 AM ET",
+   "publishedAt": "2026-12-27T10:46:02.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/05ba10db64626172e32c57278fbc0c534c804adba61e352213ecde0617edb684/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnew_england_patriots_wire_usa_today_sports_articles_330%2F7d2f8d2bc15dfd88d6b32ba498780c33.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Titans vs Raiders picks as Cam Ward, Fernando Mendoza face off for first time",
-   "summary": "Our experts' predictions are in for Tennessee Titans vs. Las Vegas Raiders on Sunday. Here are who our experts are picking to win the Week 16 NFL game.",
-   "url": "https://sports.yahoo.com/nfl/articles/titans-vs-raiders-picks-cam-100512946.html",
+   "headline": "Notre Dame set to get two defensive starters back vs. Iowa",
+   "summary": "The Fighting Irish will be a healthier group entering Friday's Cotton Bowl.",
+   "url": "https://sports.yahoo.com/college-football/articles/notre-dame-set-two-defensive-104555302.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 5:05 AM ET",
-   "publishedAt": "2026-12-27T10:05:12.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/66fd2065f087be12999e7956121ba5dd6cc62153788cb35b2675154639ad2947/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-tennessean%2F593e3253805b0fb3f8103e0570c08c03.jpg",
+   "time": "Dec 27, 5:45 AM ET",
+   "publishedAt": "2026-12-27T10:45:55.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/7673be3b080d0668640ceb51007e4bcc6c9e773936b264c59ce5f5372a3213d3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawkeyes_wire_usa_today_articles_405%2Fdc2b8b0b5773fde1303a193ce637ef0c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "LSU women's basketball vs Alcorn State how to watch, score prediction",
-   "summary": "Kim Mulkey and No. 6 LSU host Alcorn State Sunday, Dec. 27. Here's how to tune in, plus our prediction for the final score.",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/lsu-womens-basketball-vs-alcorn-100343606.html",
+   "headline": "Commanders keep play-off hopes alive as Bengals win",
+   "summary": "The Washington Commanders keep their play-off hopes alive and the Cincinnati Bengals close in on confirming a post-season place as they both secure victories.",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-seal-play-off-spot-101354854.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 5:03 AM ET",
-   "publishedAt": "2026-12-27T10:03:43.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fe7e15215e4ada0bd1111d10736d7e40042522fb83640d66ab19e1c9bd824459/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-daily-advertiser%2F2ecd29a7fe70fd0440eec106f9da0356.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "time": "Dec 27, 5:44 AM ET",
+   "publishedAt": "2026-12-27T10:44:08.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/44dfcb15c409cbbd86687d86b7e0ffbd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
-   "headline": "Vote for Montgomery-area Athlete of the Week, presented by The Vance Law Firm",
-   "summary": "Cast your vote for the Montgomery Advertiser's Athlete of the Week for Dec. 20-24 presented by The Vance Law Firm.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/vote-montgomery-area-athlete-week-100336068.html",
+   "headline": "Will 2027 finally see Ireland end hoodoo on biggest stage?",
+   "summary": "From World Cups and Lions tours in Australia, to huge Six Nations games at the Aviva Stadium, there is plenty to look forward to in 2027 for Irish Rugby.",
+   "url": "https://sports.yahoo.com/general/articles/2027-finally-see-ireland-end-104256488.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 5:03 AM ET",
-   "publishedAt": "2026-12-27T10:03:36.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/10f25b3c51796ad1f4e319dd4ee7bc8ce786d73f95976aea9077f4075cb26cd6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-montgomery-advertiser%2Fbef0e77436004ce41f929b77ac8d09ed.jpg_up.jpg",
+   "time": "Dec 27, 5:42 AM ET",
+   "publishedAt": "2026-12-27T10:42:56.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,611",
-   "change": "+1.55%",
+   "value": "$49,746",
+   "change": "+0.91%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,590",
-   "change": "+1.81%",
+   "value": "$1,592",
+   "change": "+1.07%",
    "dir": "up",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "At least nine killed in stadium crush before French rapper's Cameroon concert",
-  "Pro-Netanyahu supporters clash with police, set fires",
-  "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+  "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+  "Commanders keep play-off hopes alive as Bengals win",
+  "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+  "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
   "Serbia votes in presidential election in the wake of deadly factory blasts",
   "Israel says it targeted Hezbollah's chief of staff in strike",
-  "U.S. lawmakers warn Trump against military action in Cuba",
   "Illinois Defeats North Carolina In Duke's Mayo Bowl",
   "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+  "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
   "'Innocent mistake': Pilot causes hourslong delay after boarding wrong plane on Christmas Day",
-  "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-  "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
-  "American Culture Quiz: Test yourself on country confessions and breakfast backlash"
+  "Cuba approves homegrown Alzheimer’s drug",
+  "At least nine killed in stadium crush before French rapper's Cameroon concert"
  ]
 }
