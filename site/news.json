@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-28T10:05:21.950Z",
+ "updated": "2026-12-28T10:57:57.164Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
+   "summary": "Trump said on Monday that the US carried out a \"precision strike\" on Cuba.",
+   "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 28, 5:52 AM ET",
+   "publishedAt": "2026-12-28T10:52:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c1ba/live/f63be0e0-02a7-11f2-842d-97e6dbca8917.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+   "summary": "BBC Scotland's chief sports writer, Tom English, guides us through a dramatic and event-filled 12 months in Scottish football.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 28, 5:48 AM ET",
+   "publishedAt": "2026-12-28T10:48:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/07f7/live/2c0f1940-feec-11f1-857b-116d6e26972c.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "NBC News’ José Díaz-Balart examines past U.S.-Cuba military tensions",
+   "summary": "NBC News’ José Díaz-Balart reports on the tense history between the U.S. and Cuba, including their most direct military confrontation nearly 65 years ago.",
+   "url": "https://www.nbcnews.com/video/nbc-news-jose-diaz-balart-examines-past-u-s-cuba-military-tensions-275943493706",
+   "source": "NBC News",
+   "time": "Dec 28, 5:17 AM ET",
+   "publishedAt": "2026-12-28T10:17:27.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798453041290_nbc_spec_past_tensions_jdb_261228_S3_1920x1080-km0mb1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Surprise sisters to epic journeys - five remarkable stories we heard this year",
@@ -11,6 +44,39 @@
    "publishedAt": "2026-12-28T10:02:37.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/dbca/live/a4810570-97c0-11f1-9963-d1f200dff659.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Americans make tons of time for Harry Potter. But what about the Bible?",
+   "summary": "Only 17% of Americans surveyed have read the entire Bible, the American Bible Society found, even though Harry Potter fans finish more books and several movies.",
+   "url": "https://www.foxnews.com/opinion/americans-make-tons-time-harry-potter-bible",
+   "source": "Fox News",
+   "time": "Dec 28, 5:00 AM ET",
+   "publishedAt": "2026-12-28T10:00:37.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2020/07/931/523/Harry-Potter-and-Prisoner-of-Azkaban-copy.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "The five most important words in American politics in 2026 will lead us into 2027",
+   "summary": "A Fox News poll found just 11% of voters felt they were getting ahead financially, as words like \"rigged\" and \"enough\" redefined American politics at 250.",
+   "url": "https://www.foxnews.com/opinion/five-most-important-words-american-politics-2026-lead-us-2027",
+   "source": "Fox News",
+   "time": "Dec 28, 5:00 AM ET",
+   "publishedAt": "2026-12-28T10:00:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/dsa-protest.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "School choice movement must learn some huge lessons from Texas defeat",
+   "summary": "Texas' $1 billion Texas Education Freedom voucher program faces outright repeal bills and a veto threat after Democrats won the Texas House.",
+   "url": "https://www.foxnews.com/opinion/school-choice-movement-must-learn-huge-lessons-texas-defeat",
+   "source": "Fox News",
+   "time": "Dec 28, 5:00 AM ET",
+   "publishedAt": "2026-12-28T10:00:07.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/Gina-HInojosa-Cypress-Texas-Oct.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -36,17 +102,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Crime keeps falling. Researchers are studying ways to keep it that way",
-   "summary": "It's the fourth straight year of declining crime rates, following an uptick during the pandemic. Crime analysts are working to understand how to harness that energy for the long term.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6089181/crime-murder-continues-steady-declines",
-   "source": "NPR",
-   "time": "Dec 28, 5:00 AM ET",
-   "publishedAt": "2026-12-28T10:00:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6016x4016+0+0/resize/6016x4016!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F63%2Fcc%2Fa5851b9049328c008e51e3ad05ce%2Fgettyimages-2213338188.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
    "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps seeing patients.",
    "url": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
@@ -54,6 +109,17 @@
    "time": "Dec 28, 5:00 AM ET",
    "publishedAt": "2026-12-28T10:00:00.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4824x2714+0+0/resize/4824x2714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F87%2F02%2F6103e9544ce49951d4b5e585a981%2Finspiring-quad2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+   "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic conditions.",
+   "url": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+   "source": "NPR",
+   "time": "Dec 28, 5:00 AM ET",
+   "publishedAt": "2026-12-28T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4800x2700+0+0/resize/4800x2700!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2F02%2F5ec5fc024039a67cfddf756dbdb5%2Fnpr-gpl1-1226.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
@@ -68,71 +134,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Cuba strike 'hasn't come out of nowhere', says Frank Gardner",
-   "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-   "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 28, 4:35 AM ET",
-   "publishedAt": "2026-12-28T09:35:35.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa58/live/095bad60-02a1-11f2-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "What we know about the U.S. strikes on Cuba",
+   "summary": "On Monday, President Donald Trump announced that the United States launched military strikes on Cuba, saying in a post that the precision strikes were to \"eliminate\" Cuba's drone and missile program.",
+   "url": "https://www.wesh.com/article/what-we-know-us-strikes-cuba/74801348",
+   "source": "WESH 2",
+   "time": "Dec 28, 5:49 AM ET",
+   "publishedAt": "2026-12-28T10:49:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/0cf7859f-ab35-4dc4-8495-f55a3b384fd9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 28, 4:25 AM ET",
-   "publishedAt": "2026-12-28T09:25:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "6 hospitalized after shooting at Sikh temple in California: Sheriff",
-   "summary": "The San Joaquin County Sheriff's Office said one suspect was arrested.",
-   "url": "https://abcnews.com/US/6-hospitalized-after-shooting-sikh-temple-california-sheriff/story?id=139203332",
-   "source": "ABC News",
-   "time": "Dec 28, 4:18 AM ET",
-   "publishedAt": "2026-12-28T09:18:30.000Z",
-   "image": "https://s.abcnews.com/images/US/police-lights-rf-gty-200410_hpMain_24_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Think your taxes are too complicated to file for free? Think again",
-   "summary": "As the New Year approaches, Credit Karma Tax offers $0 federal returns and $15 state filing, even with freelance income or cryptocurrency sales.",
-   "url": "https://www.foxnews.com/deals/credit-karma-tax-filing-free",
-   "source": "Fox News",
-   "time": "Dec 28, 4:00 AM ET",
-   "publishedAt": "2026-12-28T09:00:38.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/taxes_1280.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "LIVE: US launches military strike on Cuba, Trump says",
-   "summary": "24/7 coverage of breaking news and live events",
-   "url": "https://abcnews.com/video/41463246/",
-   "source": "ABC News",
-   "time": "Dec 28, 2:45 AM ET",
-   "publishedAt": "2026-12-28T07:45:48.000Z",
-   "image": "https://s.abcnews.com/images/US/abcnewsl-abc-ml-250107_1736267930625_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "U.S. launches military strike on Cuba",
-   "summary": "The United States has launched military strikes against Cuba, President Donald Trump announced early Monday, one of the most dramatic escalations in more than six decades of hostility between Washington and the…",
-   "url": "https://www.nbcnews.com/world/latin-america/us-launches-military-strike-cuba-rcna616710",
-   "source": "NBC News",
-   "time": "Dec 28, 2:24 AM ET",
-   "publishedAt": "2026-12-28T07:24:25.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261228-cuba-rs-3e8ffd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Central Florida starts Monday with cloudy skies, cooler temps",
+   "summary": "A chilly Monday morning is bringing upper 40s and low 50s across Central Florida before clouds clear later today.",
+   "url": "https://www.wesh.com/article/central-florida-cloudy-cool-monday-weather/74801775",
+   "source": "WESH 2",
+   "time": "Dec 28, 5:25 AM ET",
+   "publishedAt": "2026-12-28T10:25:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/fc79cc9d-0001-4d77-93ac-3f8a50d6b3bf/b71b31d5-809f-4bd1-b88c-92a4c4ac1c42.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -140,10 +161,11 @@
    "summary": "Trump says the U.S. launched strikes on Cuba.",
    "url": "https://www.wesh.com/article/us-strike-on-cuba-attack/74801308",
    "source": "WESH 2",
-   "time": "Dec 28, 5:01 AM ET",
-   "publishedAt": "2026-12-28T10:01:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/632675e3-029d-4d9c-8e6d-b960243a7c6f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "time": "Dec 28, 5:11 AM ET",
+   "publishedAt": "2026-12-28T10:11:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/c75156dc-3632-4cfb-b656-9cb01c7df73f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -155,28 +177,6 @@
    "publishedAt": "2026-12-28T10:00:00.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/dd1906af-b250-4669-b4ec-7e9726873bba/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "A history of US-Cuba tensions from revolution to Trump's energy blockade",
-   "summary": "The U.S. launched precision strikes to “eliminate\" Cuba's drone and missile program, President Donald Trump said Monday following months of rising tensions between the countries.",
-   "url": "https://www.wesh.com/article/history-us-cuba-tensions-revolution-trump-energy-blockade/74801266",
-   "source": "WESH 2",
-   "time": "Dec 28, 4:54 AM ET",
-   "publishedAt": "2026-12-28T09:54:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/fe53d2e6-8631-4cf3-a542-752355b4a55e/thumb_1920x1080.0000001.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "World shares are mixed and US futures slip after US launches strikes on Cuba",
-   "summary": "U.S. futures slipped Monday and oil prices climbed after the United States announced it launched strikes on Cuba's drone and missile program.",
-   "url": "https://www.wesh.com/article/stocks-us-cuba-strike/74801357",
-   "source": "WESH 2",
-   "time": "Dec 28, 4:32 AM ET",
-   "publishedAt": "2026-12-28T09:32:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/13977e6d-3cde-4144-ad43-364a9fcc1aa2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -266,6 +266,17 @@
    "publishedAt": "2026-12-27T18:07:47.000Z",
    "image": "https://www.wftv.com/resizer/v2/FCOFUV7KHJCQLOF4CNZQ5YOCUY.jpg?auth=afab49afa41244e4226fac0d63fd4235b7fa4a2c55370dd31720a6c654bf60af&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Meet the 2028 holiday power brokers",
+   "summary": "Meet the 2028 holiday power brokers lead image",
+   "url": "https://www.politico.com/video/2026/12/28/meet-the-2028-holiday-power-brokers-2262222",
+   "source": "Politico",
+   "time": "Dec 28, 5:45 AM ET",
+   "publishedAt": "2026-12-28T10:45:00.000Z",
+   "image": "https://cf-images.us-east-1.prod.boltdns.net/v1/static/1155968404/d0a0e93f-c590-4e87-846a-3c2476f375bd/3625c5a7-8b13-493a-9d17-5a0cc73dc4fc/1280x720/match/image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
   },
   {
    "cat": "politics",
@@ -390,15 +401,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "12/27: CBS Weekend News",
-   "summary": "Big storms threaten holiday travel home; Cuba is in the crosshairs of the Trump administration.",
-   "url": "https://www.cbsnews.com/video/122726-cbs-weekend-news/",
-   "source": "CBS News",
-   "time": "Dec 27, 6:30 PM ET",
-   "publishedAt": "2026-12-27T23:30:00.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/153ad83d-3b18-4907-b5cd-f90239f33979/thumbnail/1200x630/42a860ac920be9b40e74bec4c38669bd/wnthumb1227.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "world",
+   "headline": "Cuba’s ambassador to Qatar strongly condemns US attack on Cuba",
+   "summary": "Cuba’s ambassador to Qatar tells Al Jazeera he strongly condemns US military strikes on Cuba as a ‘crime'.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/cubas-ambassador-to-qatar-strongly-condemns-us-attack-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 28, 5:29 AM ET",
+   "publishedAt": "2026-12-28T10:29:32.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798453749.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Why has the US struck Cuba and what do we know so far?",
+   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 28, 5:28 AM ET",
+   "publishedAt": "2026-12-28T10:28:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "From Fidel Castro's revolution to US strikes: Five key moments in Cuba's history",
+   "summary": "From Fidel Castro's 1959 revolution to the latest US strikes on Havana, Cuba's history has been shaped by decades of confrontation with Washington. Here are five defining moments.",
+   "url": "https://www.france24.com/en/americas/20261228-fidel-castro-revolution-us-strikes-five-key-moments-cuba-history",
+   "source": "France 24",
+   "time": "Dec 28, 5:17 AM ET",
+   "publishedAt": "2026-12-28T10:17:17.000Z",
+   "image": "https://s.france24.com/media/display/36f01d00-02a7-11f2-9a55-dda51d11c6f2/w:1024/p:16x9/AP26224592841286.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "As Yemen’s war escalates, consumers cut spending and businesses suffer",
+   "summary": "Yemen's purchasing power collapses as war and economic challenges push basic goods and services out of reach for many.",
+   "url": "https://www.aljazeera.com/features/2026/12/28/as-yemens-war-escalates-consumers-cut-spending-and-businesses-suffer?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 28, 5:15 AM ET",
+   "publishedAt": "2026-12-28T10:15:52.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26281599040977-1798439195.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -413,14 +457,14 @@
   },
   {
    "cat": "world",
-   "headline": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 28, 4:53 AM ET",
-   "publishedAt": "2026-12-28T09:53:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "US strikes Cuba: The Caribbean island explained in maps and charts",
+   "summary": "After US strikes on Havana, we break down the island's people, economy, leadership and long feud with Washington.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/us-strikes-cuba-the-caribbean-island-explained-in-maps-and-charts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 28, 4:50 AM ET",
+   "publishedAt": "2026-12-28T09:50:18.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-CUBA-AT-A-GLANCE-COVER-1798444137.png?resize=1200%2C630",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -446,17 +490,6 @@
   },
   {
    "cat": "world",
-   "headline": "US strikes on Cuba: Will Havana respond militarily?",
-   "summary": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist leadership. We discuss this with our…",
-   "url": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
-   "source": "France 24",
-   "time": "Dec 28, 4:44 AM ET",
-   "publishedAt": "2026-12-28T09:44:02.000Z",
-   "image": "https://s.france24.com/media/display/00542d30-0299-11f2-ba8d-216aed18483f/w:1024/p:16x9/AFP-20261228-E3H88KE-v2-HighRes-TopshotCubaUsPoliticsAttack.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Basketball court set on fire by flares during Turkish women’s cup final",
    "summary": "Women’s basketball cup final in Kocaeli province descended into chaos on Sunday after flares were thrown onto the court.",
    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/basketball-court-set-on-fire-by-flares-during-turkish-womens-cup-final?traffic_source=rss",
@@ -465,6 +498,17 @@
    "publishedAt": "2026-12-28T09:41:47.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798450849.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+   "summary": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+   "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 28, 4:35 AM ET",
+   "publishedAt": "2026-12-28T09:35:35.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -479,39 +523,6 @@
   },
   {
    "cat": "world",
-   "headline": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
-   "summary": "Foreign Ministry insists Taiwan's identity is separate to China, emphasising 'made in Taiwan means made in Taiwan.'",
-   "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 28, 4:06 AM ET",
-   "publishedAt": "2026-12-28T09:06:26.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2003-10-17T120000Z_946442326_PBEAHUOMODZ_RTRMADP_3_TAIPEI-1798442560.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Sudan recalls ambassador to Ethiopia as border tensions escalate",
-   "summary": "Sudan’s foreign minister has announced plans to shut the Gallabat-Metema border crossing over security concerns.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sudan-recalls-ambassador-to-ethiopia-as-border-tensions-escalate?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 28, 3:55 AM ET",
-   "publishedAt": "2026-12-28T08:55:21.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798448082.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Smoke rises and explosions heard above Cuba after US strikes",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/smoke-rises-and-explosions-heard-above-cuba-after-us-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 28, 3:35 AM ET",
-   "publishedAt": "2026-12-28T08:35:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cuba-1798446929.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
    "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
@@ -523,16 +534,48 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Trump says U.S. launched 'precision strike' against Cuba",
-   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
-   "source": "NPR",
-   "time": "Dec 28, 3:20 AM ET",
-   "publishedAt": "2026-12-28T08:20:42.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8256x5504+0+0/resize/8256x5504!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6d%2F2e%2F72f2a9d8498f92b2362e1820f213%2Fgettyimages-2307596094-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
-   "top": true
+   "cat": "money",
+   "headline": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
+   "summary": "The S&P 500 just recorded its strongest pre-Christmas rally in history, and prominent Wall Street strategists expect more gains in the new year.",
+   "url": "https://www.fool.com/investing/2026/12/28/stock-market-history-says-this-will-happen-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 28, 5:32 AM ET",
+   "publishedAt": "2026-12-28T10:32:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb22b423f78360527435daed5917b3118069fbc3d-2560x1440.png&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 28, 5:30 AM ET",
+   "publishedAt": "2026-12-28T10:30:00.000Z",
+   "image": "https://images.mktw.net/im-64126630",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Jim Cramer’s Wife Kept Asking What Happens if She Outlives Him. At 65, He Cut His Stocks in Half. Her Question Is a Warning for a 67-Year-Old With $2 Million",
+   "summary": "Jim Cramer told AARP he cut his stocks in half at 65 because his wife kept asking what happens if she outlives him. Here is her question in dollars for a 67-year-old husband with $2 million, 90% of it in stocks: one…",
+   "url": "https://247wallst.com/investing/2026/12/28/jim-cramers-wife-kept-asking-what-happens-if-she-outlives-him-at-65-he-cut-his-stocks-in-half-her-question-is-a-warning-for-a-67-year-old-with-2-million/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 28, 5:12 AM ET",
+   "publishedAt": "2026-12-28T10:12:00.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2026/09/jim2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
+   "summary": "Excessive government spending could keep interest rates elevated in 2027, creating a significant headwind for the stock market.",
+   "url": "https://www.fool.com/investing/2026/12/28/stock-market-investors-got-warning-president-trumps-economy/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 28, 5:08 AM ET",
+   "publishedAt": "2026-12-28T10:08:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fef31a4d258ecf5cb26b1726a8bd959f244e61d1b-3000x2000.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -558,6 +601,28 @@
   },
   {
    "cat": "money",
+   "headline": "Investors walked away from this $34.5 million Lagos beach resort. Its founder kept building with her own money",
+   "summary": "Founder Nicole Shuler has spent about $28 million on the NJS Royale Beach Resort near Lagos. Its restaurants and pool come first; rooms follow in July 2027.",
+   "url": "https://fortune.com/2026/12/28/njs-royale-beach-resort-lagos-nicole-shuler/",
+   "source": "Fortune",
+   "time": "Dec 28, 4:53 AM ET",
+   "publishedAt": "2026-12-28T09:53:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/lagos-beach-resort.jpeg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Asian chip stocks slide as Trump lets sweeping U.S. export-control bill become law without his signature",
+   "summary": "Asian tech stocks fell Monday following Trump’s announcement, particularly those related to chipmakers with exposure to China.",
+   "url": "https://fortune.com/2026/12/28/asian-chip-stocks-slide-trump-export-control-bill/",
+   "source": "Fortune",
+   "time": "Dec 28, 4:48 AM ET",
+   "publishedAt": "2026-12-28T09:48:32.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2229248023_641b51.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "The S&P 500 Value Index Just Changed Its Rules. Here's What Investors Need to Know.",
    "summary": "S&P rebuilt how it measures value stocks. The new selection criteria is more robust, and backtesting shows the potential for performance improvement.",
    "url": "https://www.fool.com/investing/2026/12/28/sp-500-value-index-changed-its-rules-what-investors-need-to-know/?.tsrc=rss",
@@ -565,17 +630,6 @@
    "time": "Dec 28, 4:35 AM ET",
    "publishedAt": "2026-12-28T09:35:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fbf290f827942c3e0d48196b2679927f5e827f43f-1280x853.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Broadcom Stock Is Headed for Another Winning Fourth Quarter. History Says What Tends to Happen After New Year's.",
-   "summary": "The chip designer's year-end winning streak is impressive, but its record in the first three months of the year is far more mixed.",
-   "url": "https://www.fool.com/investing/2026/12/28/broadcom-stock-is-headed-for-another-winning-fourth-quarter-history-says-what-tends-to-happen-after-new-year-s/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 28, 4:01 AM ET",
-   "publishedAt": "2026-12-28T09:01:01.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb7ae7bbf922b3f3e44b89cb8ef934574d1b01998-1290x860.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
@@ -591,17 +645,6 @@
   },
   {
    "cat": "money",
-   "headline": "Apple Beats Nvidia In AI’s Biggest Year — Dan Niles Says AI Stocks Could Hit A ‘Rough’ Patch In Q1 2027 Before The Rebound",
-   "summary": "Dan Niles expects AI stocks to struggle in early 2027 amid regulatory and funding pressures but hopes for a recovery after.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 28, 3:11 AM ET",
-   "publishedAt": "2026-12-28T08:11:42.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2261924569_e7eed2419d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Jamie Dimon blames ‘our own stupid policies’ for unaffordable housing—two-bedroom prices have jumped 44.5% since 2019",
    "summary": "Easing mortgage rules could save the buyer of a $200,000 home $37 to $61 a month, by the JPMorgan CEO’s own estimate of what red tape adds to rates.",
    "url": "https://fortune.com/2026/12/28/jamie-dimon-housing-affordability-stupid-policies-mortgage-rules/",
@@ -609,28 +652,6 @@
    "time": "Dec 28, 3:02 AM ET",
    "publishedAt": "2026-12-28T08:02:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307875959.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Wells Fargo Experts: S&P 500 Could Gain 12%-14% in 2027",
-   "summary": "A major bank’s analysts are predicting a better-than-average year for U.S. large-cap stocks in 2027. See what the latest research suggests.",
-   "url": "https://www.fool.com/investing/2026/12/28/wells-fargo-experts-s-and-p-500-could-gain-12-14-in-2027/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 28, 3:00 AM ET",
-   "publishedAt": "2026-12-28T08:00:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9df30f156307ef16c27a0daed3bb0d8bacc37742-2000x1335.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "You are the reason that you’re going to have a harder time returning your Christmas gift this year",
-   "summary": "Retail data shows customers bending the rules cost retailers $86 billion last year—six times what fraud did.",
-   "url": "https://fortune.com/2026/12/28/holiday-returns-fraud-abuse-100-billion-retailers-shoppers/",
-   "source": "Fortune",
-   "time": "Dec 28, 3:00 AM ET",
-   "publishedAt": "2026-12-28T08:00:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1259077888.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -645,37 +666,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-   "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-   "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-   "source": "CNBC",
-   "time": "Dec 27, 11:04 PM ET",
-   "publishedAt": "2026-12-28T04:04:59.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108566650-1796757393541-gettyimages-2304467518-boivin-illustra261113_npKRb.jpeg?v=1796757422&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "source": "CNBC",
-   "time": "Dec 27, 10:51 PM ET",
-   "publishedAt": "2026-12-28T03:51:54.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577123-1798084865868-gettyimages-2308778318-ksl26089664.jpeg?v=1798085035&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "Are You A Classic Black Coffee, An Extra-Sweet Frappuccino, An Oat Milk Latte, Or A Double Espresso?",
+   "summary": "There's nothing wrong with being an extra-sweet Frappuccino at heart.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/janedoe_2010/what-coffee-order-are-you",
+   "source": "BuzzFeed",
+   "time": "Dec 28, 5:51 AM ET",
+   "publishedAt": "2026-12-28T10:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/22/thumb/HD3XIP7KM.jpg?crop=1244%3A829%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "You May End Up Having Regrets In 2027, But Buying Any Of These 28 Reviewer-Loved Pet Products From Chewy Won’t Be One Of Them",
-   "summary": "Take a word from the wise (AKA other pet parents) and pick up these game-changers, including toys your pet will love and a cleaning spray to ensure your house doesn't ~smell~ like your pet.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/courtneylynneh/reviewer-loved-pet-products-from-chewy",
+   "headline": "Woman Covered Her Coworker’s Shifts for Years, Then Got Reported to the Boss for Saying No Once",
+   "summary": "A Reddit user stopped covering a coworker’s shifts after the colleague complained about her refusal. The disagreement escalated when their manager questioned her flexibility and hinted at future career opportunities…",
+   "url": "https://dailydot.com/woman-refuses-to-cover-coworkers-shifts-workplace-dispute/",
+   "source": "The Daily Dot",
+   "time": "Dec 28, 5:38 AM ET",
+   "publishedAt": "2026-12-28T10:38:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/woman-refuses-coworker-shift-coverage-workplace-dispute.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "44 Gifts To Get Yourself Post-Holidays That Probably Just Weren’t On Santa’s Radar",
+   "summary": "They probably haven't even heard of the new Kodak SlideTag in the North Pole.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/post-holiday-gifts-2026",
    "source": "BuzzFeed",
-   "time": "Dec 28, 5:01 AM ET",
-   "publishedAt": "2026-12-28T10:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/16/thumb/ZMV4ME1Ta.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 28, 5:31 AM ET",
+   "publishedAt": "2026-12-28T10:31:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/16/thumb/GkAYGkgTU.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "67 Political Things That, Yes, Happened This Year (Even Though It Feels Like It's Been A Decade)",
+   "summary": "What year is it?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/kelley_greene/political-things-that-happened-in-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 28, 5:31 AM ET",
+   "publishedAt": "2026-12-28T10:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/21/thumb/mt3CCQnXm.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Travis Barker’s Daughter Alabama Barker’s $200K Christmas Haul Has Left People Too Stunned To Speak",
+   "summary": "Featuring gifts from Kim, Khloé, Kourtney, Kylie, Kendall, and Kris.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/leylamohammed/alabama-barker-200k-2026-christmas-haul-reactions",
+   "source": "BuzzFeed",
+   "time": "Dec 28, 5:21 AM ET",
+   "publishedAt": "2026-12-28T10:21:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/28/09/thumb/JO74kTBHb.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Woman Says Her Boss Had a Coworker Call Her Crying to Say Her Partner Had Stopped Breathing, Then She Heard Giggling",
+   "summary": "A woman says her boss had a coworker call her, crying, to claim her partner had stopped breathing, then laughed when she realized it was a prank. u/pandasluvcandy made a post on Dec. 27 in r/GirlDinnerDiaries. As of…",
+   "url": "https://dailydot.com/woman-says-her-boss-had-a-coworker-call-her-crying-to-say-her-partner-had-stopped-breathing-then-she-heard-giggling/",
+   "source": "The Daily Dot",
+   "time": "Dec 28, 5:11 AM ET",
+   "publishedAt": "2026-12-28T10:11:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/An-employee-says-her-boss-orchestrated-a-prank-involving-a-fake-medical-emergency-while-she-was-off-work.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "viral",
@@ -734,39 +788,6 @@
   },
   {
    "cat": "viral",
-   "headline": "32 Personal Care Products With Wow-Worthy Results",
-   "summary": "These products take care of all your woes from scalp to toe, literally.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/rachelleyang1/personal-care-products-wow-results-an",
-   "source": "BuzzFeed",
-   "time": "Dec 28, 4:01 AM ET",
-   "publishedAt": "2026-12-28T09:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/06/thumb/Jr9ptxl2u.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "No, You Didn’t Wake Up In A New House — These 33 Products Are Just *That* Good At Transforming Your Space",
-   "summary": "An easy DIY here, maybe some statement decor there, and your guests will be like, \"Um, I think we have the wrong house.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/diviniatarin/products-that-are-amazing-at-transforming-your-space-an",
-   "source": "BuzzFeed",
-   "time": "Dec 28, 3:01 AM ET",
-   "publishedAt": "2026-12-28T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/23/19/thumb/mbDpTdUCb.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Your Brain Is Officially Elite If You Can Free All 5 Vehicles In 39 Moves",
-   "summary": "Gridlock Shuffle #46 · Dec 28, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-28-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 28, 3:00 AM ET",
-   "publishedAt": "2026-12-28T08:00:08.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/WnZIEL0Na.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "YouTube under fire as suggestive Minecraft channels rack up millions of views",
    "summary": "YouTube is facing calls to act on channels posting sexually suggestive Minecraft videos, after removing a creator’s video that called one of them out.",
    "url": "https://www.dexerto.com/youtube/youtube-under-fire-as-suggestive-minecraft-channels-rack-up-millions-of-views-3439526/",
@@ -777,26 +798,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "xQc sparks debate after revealing he uses his phone in the shower",
-   "summary": "Streamer xQc has sparked a debate about screen addiction after revealing that he regularly scrolls through his phone while showering.",
-   "url": "https://www.dexerto.com/entertainment/xqc-sparks-debate-after-revealing-he-uses-his-phone-in-the-shower-3439522/",
-   "source": "Dexerto",
-   "time": "Dec 27, 4:35 PM ET",
-   "publishedAt": "2026-12-27T21:35:11.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/02/09/xqc.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+   "cat": "movies",
+   "headline": "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Passion and Nuance”",
+   "summary": "Set to play Professor Gilderoy Lockhart in season two of HBO's reboot, Harington added about Rowling's anti-trans stance: \"I’m obviously not ignorant of it all, and I have my own feelings.\"",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/harry-potter-kit-harington-lockhart-jk-rowling-views-bond-1236786337/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 28, 5:41 AM ET",
+   "publishedAt": "2026-12-28T10:41:53.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/FotoJet-2026-12-28T103806.549.jpg?w=1440&h=810&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "top": true
   },
   {
-   "cat": "viral",
-   "headline": "GTA 6 mod replaces Vice City with GTA 5’s Los Santos and upgraded graphics",
-   "summary": "A GTA 6 mod has brought Los Santos and its surrounding countryside into Rockstar’s latest blockbuster before the game has even received an official PC release.",
-   "url": "https://www.dexerto.com/gta/gta-6-mod-replaces-vice-city-with-gta-5s-los-santos-and-upgraded-graphics-3439512/",
-   "source": "Dexerto",
-   "time": "Dec 27, 3:17 PM ET",
-   "publishedAt": "2026-12-27T20:17:06.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/27/gta.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+   "cat": "movies",
+   "headline": "Trump Attacks Cuba: First Reactions",
+   "summary": "Donald Trump’s attack on Cuba, which he described as a “precision strike” on a military facility and naval shipyard in Havana, is prompting first reactions across the world. The Cuban government itself has responded to…",
+   "url": "https://variety.com/2026/politics/global/trump-attacks-cuba-first-reactions-analysis-1236984927/",
+   "source": "Variety",
+   "time": "Dec 28, 5:38 AM ET",
+   "publishedAt": "2026-12-28T10:38:40.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Havana.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -855,17 +877,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
-   "summary": "Variety has the exclusive first look at the trailer for “Baawri,” a Hindi-language murder mystery in which Taapsee Pannu plays a police sub-inspector whose junior constable, played by Sakshi Tanwar, is also her…",
-   "url": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
-   "source": "Variety",
-   "time": "Dec 28, 1:24 AM ET",
-   "publishedAt": "2026-12-28T06:24:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Baawri-key-art.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "Norbert Putnam Dies: Muscle Shoals Legend Who Played With Elvis & Produced Joan Baez & Jimmy Buffett Was 84",
    "summary": "Norbert Putnam — or “Putt” as Elvis called him — part of the original rhythm section at Alabama’s legendary Muscle Shoals studio, where he helped shape the country soul sound; who urged folk musicians like Joan Baez to…",
    "url": "https://deadline.com/2026/12/norbert-putnam-musician-dead-bass-player-producer-1237259116/",
@@ -920,17 +931,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Savannah Guthrie’s Sister Opens Up About “Relentless” Harassment Since Mother Nancy Guthrie Went Missing",
-   "summary": "Annie Guthrie and her husband Tommaso Cioni speak out about struggling to grieve and considering moving out of their Arizona home as their activities are the focus of amateur online sleuths and conspiracy theorists.",
-   "url": "https://www.hollywoodreporter.com/news/general-news/savannah-guthrie-sister-tommaso-cioni-nancy-guthrie-interview-1236786153/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 27, 5:52 PM ET",
-   "publishedAt": "2026-12-27T22:52:58.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/02/GettyImages-472131328-1.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
    "cat": "celebs",
    "headline": "Slash's Ex-Wife Perla's CPA Claims His Financial Records Are Incomplete",
    "summary": "Slash's ex-wife Perla Ferrar claims that the rock legend's financial records are incomplete in their spousal support war ... TMZ has learned. In court docs, obtained by TMZ, Perla's CPA Nikki Hernandez claims that the…",
@@ -962,6 +962,17 @@
    "publishedAt": "2026-12-28T05:24:49.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2018-american-actor-director-clint-152929936.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Sister Wives’ Christine Breaks Down Over Strained Relationship With Meri",
+   "summary": "Sister Wives star Christine Brown got emotional over her strained relationship with former sister wife Meri Brown while trying to create boundaries. “You told me once that dealing with Kody [Brown] and getting divorced…",
+   "url": "https://www.usmagazine.com/entertainment/news/sister-wives-christine-details-strained-meri-relationship/",
+   "source": "Us Weekly",
+   "time": "Dec 27, 11:01 PM ET",
+   "publishedAt": "2026-12-28T04:01:24.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Sister-Wives-Christine-Breaks-Down-Over-Traumatic-Relationship-With-Meri-She-Was-So-Mean.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1053,17 +1064,6 @@
    "publishedAt": "2026-12-28T00:04:50.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Ryan-Lochtes-Wife-Molly-Reveals-New-Details-.jpg?crop=0px%2C57px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "MLB Prospect Pedro Montero Dead at 19 After Motorcycle Accident",
-   "summary": "The Miami Marlins have lost a rising star. Pedro Montero, a pitching prospect for the MLB team, died in a traffic accident in his home country of the Dominican Republic on Dec. 27, the Marlins...",
-   "url": "https://www.eonline.com/news/1439123/pedro-montero-miami-marlins-prospect-dead-at-19-after-motorcycle-accident?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 27, 6:42 PM ET",
-   "publishedAt": "2026-12-27T23:42:40.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261227/41f79022-9981-44c3-8a50-e0f6b94f0039_1798414421.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1199,57 +1199,46 @@
   },
   {
    "cat": "sports",
-   "headline": "Our 2027 Baseball Hall of Fame ballot: Why we picked these four names and skipped others",
-   "summary": "Voting Buster Posey for the Baseball Hall of Fame makes us realize: Thurman Munson deserved enshrinement, as well.",
-   "url": "https://sports.yahoo.com/mlb/articles/2027-baseball-hall-fame-ballot-100000770.html",
+   "headline": "Officials appointed for Yorkshire derby",
+   "summary": "The officials for Saturday’s Premier League meeting with Hull City have been announced, with Thomas Bramall set to take charge at the MKM Stadium.The match will be the ninth top flight encounter ove...",
+   "url": "https://sports.yahoo.com/soccer/articles/officials-appointed-yorkshire-derby-105300495.html",
    "source": "Yahoo Sports",
-   "time": "Dec 28, 5:00 AM ET",
-   "publishedAt": "2026-12-28T10:00:00.000Z",
-   "image": "https://media.zenfs.com/en/ct_insider_187/8060796977be517be4b6d7fce02d71a8.jpg",
+   "time": "Dec 28, 5:53 AM ET",
+   "publishedAt": "2026-12-28T10:53:00.000Z",
+   "image": "https://media.zenfs.com/en/leeds_united_articles_969/45d90cd80f6829a13a0d1fb03d9065e5.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Greenwich ice hockey hosts Darien for Winter Classic girls and boys outdoor doubleheader",
-   "summary": "The Winter Classic was first held in 2017, with the Greenwich boys facing Darien and the girls facing the Amity co-op.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/greenwich-ice-hockey-hosts-darien-100000990.html",
+   "headline": "What to know about Kenston, Medina and Brecksville Holiday wrestling tournaments",
+   "summary": "Here's a breakdown of returning individual, team champions and a schedule for the Kenston, Medina and Brecksville wrestling tournaments.",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/know-kenston-medina-brecksville-holiday-104932080.html",
    "source": "Yahoo Sports",
-   "time": "Dec 28, 5:00 AM ET",
-   "publishedAt": "2026-12-28T10:00:00.000Z",
-   "image": "https://media.zenfs.com/en/ct_insider_187/37138e43de04a4cff732bd7d1ce6a4a6.jpg",
+   "time": "Dec 28, 5:49 AM ET",
+   "publishedAt": "2026-12-28T10:49:32.000Z",
+   "image": "https://media.zenfs.com/en/akron-beacon-journal/cd78220c5a261ed89ab9ff19a544ba48.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Fans credit Taylor Swift for what Travis Kelce did vs 49ers in Chiefs win",
-   "summary": "The Kansas City Chiefs proved all the doomsayers wrong by beating the best team in the NFL, and Travis Kelce was in the mood to give it back. Patrick Mahomes, Travis Kelce, and the Kansas City Chiefs have had to catch…",
-   "url": "https://sports.yahoo.com/nfl/articles/fans-credit-taylor-swift-travis-095758000.html",
+   "headline": "29 wins in a year: Team India sets new T20I record after 3-0 Sri Lanka sweep",
+   "summary": "India's 29 victories in 2026 put them at the top of the list of most T20I wins by a full-member team in a calendar year. They had held the previous record with 28 wins in 2022. Pakistan are next on the list with 21…",
+   "url": "https://sports.yahoo.com/cricket/articles/29-wins-team-india-sets-104800795.html",
    "source": "Yahoo Sports",
-   "time": "Dec 28, 4:57 AM ET",
-   "publishedAt": "2026-12-28T09:57:58.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/aed15e0847a6eedb9174e65736cf86f2.jpg",
+   "time": "Dec 28, 5:48 AM ET",
+   "publishedAt": "2026-12-28T10:48:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/bad168846500a40c52fb826140e52f84.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Spurs need a striker - but must protect the ones they have too'",
-   "summary": "[Getty Images] Spurs need another striker in January. There are very few - inside or outside of north London - who would tell you otherwise.",
-   "url": "https://sports.yahoo.com/soccer/articles/spurs-striker-must-protect-ones-095459942.html",
+   "headline": "'We're on a good run' - Maatsen",
+   "summary": "Aston Villa defender Ian Maatsen believes that his side's recent defensive solidity is down to the \"whole team working hard for each other\". Unai Emery's side have won their past three Premier League games, keeping…",
+   "url": "https://sports.yahoo.com/soccer/articles/were-good-run-maatsen-104622494.html",
    "source": "Yahoo Sports",
-   "time": "Dec 28, 4:54 AM ET",
-   "publishedAt": "2026-12-28T09:54:59.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/952cd08799226585343c11baa46961e3.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "“Played His Game 7 Already”, “Won His Championship” – NBA Fans Diss LeBron James For Playing Lakers on Christmas But Resting Alternate Games",
-   "summary": "LeBron James missed his eighth game on Sunday against the LA Clippers. The Philadelphia 76ers superstar played Friday against the Los Angeles Lakers in a 126-104 win, scoring 24 points, grabbing 12 rebounds, and…",
-   "url": "https://sports.yahoo.com/nba/articles/played-game-7-already-won-095356450.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 28, 4:53 AM ET",
-   "publishedAt": "2026-12-28T09:53:56.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/9c4fa5af653e0f88c40b408a3d4e8870.png",
+   "time": "Dec 28, 5:46 AM ET",
+   "publishedAt": "2026-12-28T10:46:22.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/478aa325a67296e709b8ccf10b1e052c49d998f5a76ebb1dbabedffdb6e6f378/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fd4e42b8b4432005828ad6c9648498779.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1328,6 +1317,17 @@
    "publishedAt": "2026-12-28T02:41:53.000Z",
    "image": "https://a57.foxsports.com/statics.foxsports.com/static/orion/images/defaults/1294/728/story-card.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+   "summary": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 9:06 PM ET",
+   "publishedAt": "2026-12-28T02:06:09.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/63d33669-8893-4199-9f0d-eee9cc4d0aed/nohl-williams-chiefs.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,38 +1354,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,269",
-   "change": "−2.83%",
+   "value": "$48,162",
+   "change": "−3.25%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,535",
-   "change": "−3.59%",
+   "value": "$1,533",
+   "change": "−3.70%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,617.50",
-   "change": "−0.80%",
+   "value": "$3,612.00",
+   "change": "−0.95%",
    "dir": "down",
    "note": "Dec 28"
   }
  ],
  "ticker": [
-  "6 hospitalized after shooting at Sikh temple in California: Sheriff",
+  "‘Harry Potter’ Star Kit Harington Says “People Have Very Strong Feelings” About J.K. Rowling Controversy: “Requires Passion and Nuance”",
+  "Trump says US has launched strikes on Cuba in a major escalation",
   "Trump says he will not sign bill that puts tight limits on AI chip exports",
-  "Trump says U.S. launched 'precision strike' against Cuba",
   "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
   "Man arrested, accused of stabbing woman at Altamonte Mall",
   "Kate Beckinsale returns to social media after months with devastating message",
   "Making the Band Star Denosh Bennett Dead at 50 After Cancer Battle",
   "Travis Kelce Gives Nick Bosa the Middle Finger During Heated NFL Game",
-  "Surprise sisters to epic journeys - five remarkable stories we heard this year",
-  "Check out the holiday decor of Jonathan Scott’s and Zooey Deschanel’s $9.5 million L.A. home",
-  "Hospitals race to reach patients who could lose Medicaid coverage",
-  "Doctors describe their own distress trying to treat immigrant patients fearful of ICE"
+  "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+  "Meet the 2028 holiday power brokers",
+  "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
+  "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
  ]
 }
