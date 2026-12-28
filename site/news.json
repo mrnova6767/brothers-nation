@@ -1,37 +1,82 @@
 {
- "updated": "2026-12-28T00:25:21.045Z",
+ "updated": "2026-12-28T01:41:34.809Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Spacewalkers free jammed coolant line, proceed with pump swap out",
-   "summary": "Spacewalkers successfully disconnected a jammed coolant line to clear the way for replacement of a failed pump.",
-   "url": "https://www.cbsnews.com/news/spacewalk-begins-remove-stuck-coolant-line-critical-pump-bid-to-install-replacement/",
+   "headline": "Donors replace nearly 1,000 toys stolen from South Dallas church days before Christmas",
+   "summary": "A South Dallas Church lost toys for 1,700 children to a break-in, but local residents helped collect enough gifts for up to 2,500 kids by Christmas Eve.",
+   "url": "https://www.foxnews.com/media/donors-replace-nearly-1000-toys-stolen-from-south-dallas-church-days-before-christmas",
+   "source": "Fox News",
+   "time": "Dec 27, 8:22 PM ET",
+   "publishedAt": "2026-12-28T01:22:53.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/523/kid-opening-resents.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Travis Kelce flashes middle finger at Nick Bosa on national TV as refs somehow keep their flags pocketed",
+   "summary": "Travis Kelce flashed a middle finger at Nick Bosa in front of CBS cameras at Arrowhead, yet no flag flew, leaving the Chiefs star bracing for a fine.",
+   "url": "https://www.foxnews.com/outkick-sports/travis-kelce-flashes-middle-finger-nick-bosa-national-tv-refs-somehow-keep-flags-pocketed",
+   "source": "Fox News",
+   "time": "Dec 27, 8:21 PM ET",
+   "publishedAt": "2026-12-28T01:21:42.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/travis-kelce-celebrates-scoring-chiefs-colts_001.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'",
+   "summary": "A first look at what is dominating Monday's front page headlines.",
+   "url": "https://www.bbc.co.uk/news/articles/ck877d4jv8rxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 27, 7:53 PM ET",
+   "publishedAt": "2026-12-28T00:53:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b99b/live/67420df0-0253-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Times Square's legendary New Year's Eve ball takes on new meaning as countdown to 2027 begins",
+   "summary": "The Times Square New Year's Eve ball debuts new Waterford crystals celebrating \"Infinite Love, Infinite Friendship, and Infinite Adventure\" for 2027.",
+   "url": "https://www.foxnews.com/lifestyle/times-squares-legendary-new-years-eve-ball-takes-new-meaning-countdown-2027-begins",
+   "source": "Fox News",
+   "time": "Dec 27, 7:52 PM ET",
+   "publishedAt": "2026-12-28T00:52:22.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/times-square-new-years-eve-ball-2027-waterford-crystals.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Why 100 teams carry on Catalonia's human tower tradition",
+   "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies. It also takes respect and affection for…",
+   "url": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
    "source": "CBS News",
-   "time": "Dec 27, 7:17 PM ET",
-   "publishedAt": "2026-12-28T00:17:28.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/27/de097243-91e1-4dc3-a840-59549f81b9ec/thumbnail/1200x630/4ccdbb6fec1d097b3c7e4a1b62371592/111521-iss-spectacular.jpg",
+   "time": "Dec 27, 7:30 PM ET",
+   "publishedAt": "2026-12-28T00:30:20.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/1cbb2f45-0621-465d-bced-adb50b969f08/thumbnail/1200x630/518b377934511b7548a4324a4b3e3dff/human-towers-video-article.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Astronauts successfully replace failing cooling pumps outside ISS",
-   "summary": "Two astronauts ventured outside the International Space Station to replace one of the two cooling pumps that failed on the orbiting outpost.",
-   "url": "https://www.cbsnews.com/video/astronauts-successfully-replace-failing-cooling-pumps-outside-iss/",
+   "headline": "60 Minutes Transcript: Catalonia, Spain's human towers tradition",
+   "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+   "url": "https://www.cbsnews.com/news/centuries-old-tradition-of-building-human-towers-catalonia-spain-60-minutes-transcript/",
    "source": "CBS News",
-   "time": "Dec 27, 7:16 PM ET",
-   "publishedAt": "2026-12-28T00:16:33.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/cbce03a9-ade1-4eed-bc24-62dad8d54268/thumbnail/1200x630/bbb064621fd784d212d1b3dea66208d4/cbsn-fusion-astronauts-successfully-replace-failing-cooling-pumps-outside-iss-thumbnail.jpg",
+   "time": "Dec 27, 7:30 PM ET",
+   "publishedAt": "2026-12-28T00:30:18.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/9065bb22-abea-494c-9b00-8513db0e0822/thumbnail/1200x630/3cc245549f131ef523bf90f5090fe39f/human-towers-transcript.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Weekend of gunfire and fights at shopping malls following Christmas",
-   "summary": "Police in several U.S. cities are investigating a weekend of mayhem at shopping malls. At the American Dream Mall in East Rutherford, New Jersey, shots rang out, forcing thousands to evacuate. Anna Schecter has more.",
-   "url": "https://www.cbsnews.com/video/weekend-gunfire-fights-shopping-malls-following-christmas/",
+   "headline": "Hundreds build human towers, with a child at the top, as part of Catalan tradition | 60 Minutes",
+   "summary": "In Spain's Catalonia region, men and women of all ages gather to build \"castells,\" or human towers. The centuries-old tradition sees teams of hundreds join together to climb up toward the sky.",
+   "url": "https://www.cbsnews.com/video/human-towers-catalonia-tradition-60-minutes-video-2027-12-27/",
    "source": "CBS News",
-   "time": "Dec 27, 7:16 PM ET",
-   "publishedAt": "2026-12-28T00:16:03.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/024f9568-f4bf-4bcd-9f44-143faff71726/thumbnail/1200x630/9f87b54969785f26668915211f696c93/cbsn-fusion-weekend-gunfire-fights-shopping-malls-following-christmas-thumbnail.jpg",
+   "time": "Dec 27, 7:30 PM ET",
+   "publishedAt": "2026-12-28T00:30:17.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/22/1cbb2f45-0621-465d-bced-adb50b969f08/thumbnail/1200x630/518b377934511b7548a4324a4b3e3dff/human-towers-video-article.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
@@ -48,17 +93,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
-   "summary": "Colorado authorities say an arrest has been made in the decades-old killing of a 15-year-old cheerleader who disappeared after a basketball game.",
-   "url": "https://www.foxnews.com/us/male-suspect-75-charged-1970-killing-teen-cheerleader-found-near-creek-canyon",
-   "source": "Fox News",
-   "time": "Dec 27, 7:02 PM ET",
-   "publishedAt": "2026-12-28T00:02:25.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/marilee-burt-school.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Who has made Troy's Premier League team of the week?",
    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
    "url": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss",
@@ -67,17 +101,6 @@
    "publishedAt": "2026-12-27T23:56:04.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a07c/live/8c3ba020-024a-11f2-83aa-1be806eb3ef7.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
-   "summary": "A Christmas Day Jetstar flight carrying 180 people was diverted hundreds of miles after the crew narrowly missed Sydney Airport's overnight curfew.",
-   "url": "https://www.foxnews.com/world/christmas-day-travelers-stranded-hundreds-miles-from-destination-after-airport-curfew-derails-flight",
-   "source": "Fox News",
-   "time": "Dec 27, 6:50 PM ET",
-   "publishedAt": "2026-12-27T23:50:37.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/AUSTRALIA-SYDNEY-AIRPORT-INVESTIGATION-TRAVEL-4.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -103,28 +126,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Charter bus packed with passengers flips off icy California road and down embankment",
-   "summary": "One person was hospitalized after a charter bus slid off an icy road in San Diego County's Palomar Mountain State Park. No other vehicles were involved.",
-   "url": "https://www.foxnews.com/us/charter-bus-packed-passengers-flips-off-icy-california-road-down-embankment",
-   "source": "Fox News",
-   "time": "Dec 27, 6:31 PM ET",
-   "publishedAt": "2026-12-27T23:31:48.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/bus-crash-palomar-mountain-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-   "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 6:21 PM ET",
-   "publishedAt": "2026-12-27T23:21:56.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4277/live/d4e7c060-024a-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Here’s the biggest news you missed this weekend",
    "summary": "Video of a U.S. warship off the coast of Cuba emerged online as the military conducted a series of maritime and amphibious drills in the area.",
    "url": "https://www.nbcnews.com/news/us-news/weekend-rundown-december-27-rcna616374",
@@ -133,6 +134,18 @@
    "publishedAt": "2026-12-27T23:00:42.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261216-warship-cuba-ch-0722-7f1bf7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+   "summary": "Caribbean nations are offering to mediate as U.S.-Cuba tensions rise and talk of possible military intervention grows.",
+   "url": "https://www.wesh.com/article/caribbean-nations-offer-cuba-us-mediation/74799780",
+   "source": "WESH 2",
+   "time": "Dec 27, 8:11 PM ET",
+   "publishedAt": "2026-12-28T01:11:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/b9e7eff5-9471-44fd-acb7-3911f02ad5d6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -147,6 +160,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "$1,000 for retirement: New government match program starts Jan. 1",
+   "summary": "The IRS is reminding taxpayers about a new government retirement plan match program that starts Jan. 1, 2027.",
+   "url": "https://www.fox35orlando.com/news/1000-retirement-new-government-match-program-starts-jan-1",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 27, 6:56 PM ET",
+   "publishedAt": "2026-12-27T23:56:22.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/gettyimages-2286563923-irs-retirement-match.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "Rare December tropical development possible. Here’s the latest",
    "summary": "A rare late-December system is being monitored for possible subtropical development in the Atlantic. Not a Florida concern.",
    "url": "https://www.clickorlando.com/weather/2026/12/27/rare-december-tropical-development-possible-heres-the-latest/",
@@ -155,6 +179,17 @@
    "publishedAt": "2026-12-27T23:54:40.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/S7MVN22RRZAUHEUSIEJMZWBZBY.png?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Coast-to-coast rail-trail pushes past halfway mark with new funding: See the 2027 targets",
+   "summary": "The United States is closer to having one continuous walking and biking trail that will connect Washington, D.C. to Washington State.",
+   "url": "https://www.fox35orlando.com/news/great-american-rail-trail-2027-expansion-progress",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 27, 6:54 PM ET",
+   "publishedAt": "2026-12-27T23:54:37.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1227_rails-to-trails2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -180,17 +215,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Rare December area of interest tagged in Atlantic",
-   "summary": "The NHC is keeping an eye on a new area of interest",
-   "url": "https://www.wesh.com/article/rare-december-area-interest-atlantic-national-hurricane-center/74799537",
-   "source": "WESH 2",
-   "time": "Dec 27, 6:39 PM ET",
-   "publishedAt": "2026-12-27T23:39:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/781714bc-5b8d-4023-8250-df7618499e3f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Woman critically injured after stabbing at Altamonte Mall",
    "summary": "A man was arrested after police say a woman was stabbed in the atrium of Altamonte Mall. FOX 35's Stephanie Buffamonte spoke with an employee at the mall who took shelter moments after.",
    "url": "https://www.fox35orlando.com/video/fmc-2dic0mne1wou2oht",
@@ -198,17 +222,6 @@
    "time": "Dec 27, 5:34 PM ET",
    "publishedAt": "2026-12-27T22:34:32.000Z",
    "image": "https://static-media.fox.com/fmcv3/prod/fts/oe85r0frk5mkwdg7/zgy9sa49adrbezkl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Lake County sprays for increased mosquito population soon, here's what to know",
-   "summary": "Central and South Lake County may see some low-flying planes in the coming days. Officials say it's a part of the county's plan to help with increased mosquito populations.",
-   "url": "https://www.fox35orlando.com/news/lake-county-sprays-increased-mosquito-population-soon-heres-what-know",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 27, 4:53 PM ET",
-   "publishedAt": "2026-12-27T21:53:41.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2023/06/mosquito-2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
@@ -236,20 +249,9 @@
   },
   {
    "cat": "orlando",
-   "headline": "Woman injured in Altamonte Mall stabbing; suspect in custody, officials say",
-   "summary": "",
-   "url": "https://www.fox35orlando.com/news/woman-injured-altamonte-mall-stabbing-suspect-custody-officials-say",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 27, 1:43 PM ET",
-   "publishedAt": "2026-12-27T18:43:22.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/screenshot-2026-12-27-150209.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Man in custody after stabbing at Altamonte Mall, woman hospitalized",
+   "headline": "Suspect identified in stabbing at Altamonte Mall facing multiple charges, victim in stable condition",
    "summary": "Police arrested a man after a stabbing at Altamonte Mall left a woman wounded. Authorities say there is no ongoing threat.",
-   "url": "https://www.wftv.com/news/local/man-custody-after-stabbing-altamonte-mall-woman-hospitalized/A7HZGTZKXRB35JUW6RMHLOEPUQ/",
+   "url": "https://www.wftv.com/news/local/suspect-identified-stabbing-altamonte-mall-facing-multiple-charges-victim-stable-condition/A7HZGTZKXRB35JUW6RMHLOEPUQ/",
    "source": "WFTV 9",
    "time": "Dec 27, 1:07 PM ET",
    "publishedAt": "2026-12-27T18:07:47.000Z",
@@ -269,19 +271,30 @@
   },
   {
    "cat": "politics",
+   "headline": "Cuban President Díaz-Canel says a US attack would be 'unjustifiable'",
+   "summary": "Cuban President Miguel Díaz-Canel stated on Sunday that he believes a possible attack from the U.S. military against his island nation would be “unjustifiable.” “A U.S. military attack on Cuba would be unjustifiable…",
+   "url": "https://thehill.com/policy/international/6303307-cuban-president-miguel-diaz-canel-us-attack-unjustifiable/",
+   "source": "The Hill",
+   "time": "Dec 27, 7:26 PM ET",
+   "publishedAt": "2026-12-28T00:26:05.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/03/65f7b698f40220.56551042-e1798416274512.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Eisenkot faces trouble in Israel amid more violent protests",
    "summary": "Israeli Prime Minister Gadi Eisenkot promised \"firm action\" after another weekend of violent protests against his government. Israel also continued its military action abroad, saying it killed a top Hezbollah commander…",
    "url": "https://www.cbsnews.com/video/eisenkot-faces-trouble-israel-amid-more-violent-protests/",
    "source": "CBS News",
    "time": "Dec 27, 7:11 PM ET",
-   "publishedAt": "2026-12-28T00:11:59.000Z",
+   "publishedAt": "2026-12-28T00:11:00.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/28/388df3e5-e774-48ec-93f2-4600d2f202d6/thumbnail/1200x630/f500ab0a0b4f5ae4d7224a5c45c2eb53/cbsn-fusion-eisenkot-faces-trouble-israel-amid-more-violent-protests-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
-   "headline": "Pompeo says overthrowing Cuban regime would 'benefit' US and Cuba",
-   "summary": "Former Secretary of State Mike Pompeo stated he believed overthrowing Cuba’s communist government would be an “enormous benefit” to Americans and Cubans alike amid reports that the U.S. military is planning a military…",
+   "headline": "Pompeo: Overthrowing Cuban regime would 'benefit' US and Cuba",
+   "summary": "Former Secretary of State Mike Pompeo said Sunday that he believes overthrowing Cuba’s communist government would be an “enormous benefit” to Americans and Cubans alike amid reports that the U.S. military is planning…",
    "url": "https://thehill.com/policy/international/6303287-mike-pompeo-overthrowing-cuban-regime-enormous-benefit/",
    "source": "The Hill",
    "time": "Dec 27, 7:03 PM ET",
@@ -332,17 +345,6 @@
    "time": "Dec 27, 5:00 PM ET",
    "publishedAt": "2026-12-27T22:00:00.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350794972606-e1798136262510.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "This week on The Hill: Democrats plot investigations as they take power",
-   "summary": "Democrats are ready to hit the ground running next year when they take control of Congress, but first, they’ll have to get through the Speaker’s vote. The vote itself, which will occur on Jan. 3, is expected to go…",
-   "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/",
-   "source": "The Hill",
-   "time": "Dec 27, 5:00 PM ET",
-   "publishedAt": "2026-12-27T22:00:00.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/jeffrieshakeem_090326gn09_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -402,6 +404,72 @@
   },
   {
    "cat": "world",
+   "headline": "Key Malaysian political coalition heeds king, agrees to stay in government",
+   "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 7:52 PM ET",
+   "publishedAt": "2026-12-28T00:52:59.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-21T160508Z_1642718020_RC2FCPA1YLMX_RTRMADP_3_MALAYSIA-POLITICS-1798409446.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Serbia’s Saicic set to win presidential vote",
+   "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 7:37 PM ET",
+   "publishedAt": "2026-12-28T00:37:14.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798418143.jpg?resize=1620%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "After France, who will shape the Sahel?",
+   "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 7:33 PM ET",
+   "publishedAt": "2026-12-28T00:33:07.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/2026-04-21T132221Z_1806449676_RC2PP8A9ZKZD_RTRMADP_3_WESTAFRICA-SECURITY-1777109033.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US lawmakers warn against military action in Cuba as fears of attack grow",
+   "summary": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack. President Donald Trump told Fox News that Washington had “a chance to free…",
+   "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+   "source": "France 24",
+   "time": "Dec 27, 7:31 PM ET",
+   "publishedAt": "2026-12-28T00:31:23.000Z",
+   "image": "https://s.france24.com/media/display/89dddefe-01e3-11f2-a886-216aed18483f/w:1024/p:16x9/capture-5ea6aba9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "A secret look at Italy's iconic Trevi Fountain",
+   "summary": "Rome's Trevi Fountain, one of the Italian capital's most iconic symbols, started charging admission this year to help control crowds. Chris Livesay goes inside a place tourists have never seen before.",
+   "url": "https://www.cbsnews.com/video/secret-look-italys-iconic-trevi-fountain/",
+   "source": "CBS News",
+   "time": "Dec 27, 7:21 PM ET",
+   "publishedAt": "2026-12-28T00:21:47.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/cc3ebf50-f0d1-4c81-bdeb-d43986c14b7f/thumbnail/1200x630/cd895797506995f7706cd4982b86a1e4/cbsn-fusion-secret-look-italys-iconic-trevi-fountain-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+   "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
+   "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 27, 7:17 PM ET",
+   "publishedAt": "2026-12-28T00:17:14.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b3175c27bbf7-1798403522.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "100 arrested, 74 injured in anti-government protests in Tel Aviv",
    "summary": "It was the third consecutive weekly protest called by former prime minister Benjamin Netanyahu since Eisenkot's government took office on December 10.",
    "url": "https://www.cbsnews.com/news/tel-aviv-israel-protest-netanyahu-anti-government-eisenkot/",
@@ -413,17 +481,6 @@
   },
   {
    "cat": "world",
-   "headline": "Iran war live: Tehran to boost defence spending, claims to down US drone",
-   "summary": "Iran says it shot down a US drone and that two oil tankers have caught fire after hitting mines in the Strait of Hormuz.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 7:00 PM ET",
-   "publishedAt": "2026-12-28T00:00:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-14T085209Z_315266852_RC2J7PA8XPL9_RTRMADP_3_IRAN-CRISIS-HORMUZ-1797508095.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
    "summary": "Bangladesh’s ousted prime minister Sheikh Hasina pressed ahead with plans to return from exile in India on Monday, despite facing a death sentence and threats of immediate arrest. Authorities tightened security at the…",
    "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
@@ -432,39 +489,6 @@
    "publishedAt": "2026-12-27T23:43:00.000Z",
    "image": "https://s.france24.com/media/display/2f799cec-01ec-11f2-b0a5-dda51d11c6f2/w:1024/p:16x9/f1cc57c4824541b104b1c60509fae4ab157566a1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
-   "summary": "One police officer killed, another injured as Bangladeshi government promises to arrest the former prime minister.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:30 PM ET",
-   "publishedAt": "2026-12-27T23:30:10.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b318e9ead33-1798409886.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
-   "summary": "Three more people, including a teenager, remain missing after a capsizing was reported in the Esmeraldas province.",
-   "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:11 PM ET",
-   "publishedAt": "2026-12-27T23:11:19.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b318b6309b6e-1798409059.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
-   "summary": "Kai Havertz opener cancelled out by Axel Disasi's dramatic equaliser as Premier League leaders and holders frustrated.",
-   "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 27, 6:03 PM ET",
-   "publishedAt": "2026-12-27T23:03:37.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T205713Z_1460246817_UP1EMCR1M7CBP_RTRMADP_3_SOCCER-ENGLAND-CRY-ARS-1798408523.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -512,26 +536,37 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-   "summary": "Russian attacks across Ukraine killed at least 12 people, officials said Sunday, while neighbouring Moldova and Poland reported drones crashing on their territory. Both Moscow and Kyiv have increasingly relied on…",
-   "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-   "source": "France 24",
-   "time": "Dec 27, 4:11 PM ET",
-   "publishedAt": "2026-12-27T21:11:34.000Z",
-   "image": "https://s.france24.com/media/display/46d40296-0238-11f2-9d88-216aed18483f/w:1024/p:16x9/AFP-20261227-E3GJ6KJ-v1-HighRes-UkraineRussiaConflictWar.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Japan’s megabanks are betting billions on India’s credit boom",
+   "summary": "Japan's banking giants are making billion-dollar bets on India's growth as Western lenders cautiously eye expansion in the market.",
+   "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+   "source": "CNBC",
+   "time": "Dec 27, 8:22 PM ET",
+   "publishedAt": "2026-12-28T01:22:23.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575376-1797854008958-gettyimages-536044240-mumbai1431.jpeg?v=1797854019&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Serbia's student-led movement declares victory in presidential election",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 27, 4:08 PM ET",
-   "publishedAt": "2026-12-27T21:08:48.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
+   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 27, 8:02 PM ET",
+   "publishedAt": "2026-12-28T01:02:00.000Z",
+   "image": "https://images.mktw.net/im-81259084",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 27, 7:30 PM ET",
+   "publishedAt": "2026-12-28T00:30:00.000Z",
+   "image": "https://images.mktw.net/im-88436405",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -565,6 +600,17 @@
    "publishedAt": "2026-12-27T23:54:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F686dba8efcbfe57c251cc40bc234ae39c9ad99a2-2000x1200.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "A caregiving deficit will add to Social Security’s funding crunch, as depopulation leaves millions without family who could come to the rescue",
+   "summary": "More than 6 million Americans over 50 will have no living partner, child, sibling or parent by 2060, tripling from nearly 2 million in 2015.",
+   "url": "https://fortune.com/2026/12/27/caregiving-deficit-social-securitys-funding-crunch-depopulation-immigration-crackdown/",
+   "source": "Fortune",
+   "time": "Dec 27, 6:45 PM ET",
+   "publishedAt": "2026-12-27T23:45:06.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1390975112-e1798410088179.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -612,17 +658,6 @@
   },
   {
    "cat": "money",
-   "headline": "2 big things we're watching in the stock market in the week ahead",
-   "summary": "The Federal Reserve's December meeting minutes are the main event.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "source": "CNBC",
-   "time": "Dec 27, 5:30 PM ET",
-   "publishedAt": "2026-12-27T22:30:10.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108568184-17969101172026-12-09t215135z_1979370475_rc2i4pa1th5h_rtrmadp_0_usa-markets-fed.jpeg?v=1796910138&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "‘Everywhere we look, the Creator Economy is winning.’ Platforms that embrace user-generated content are beating ‘closed’ rivals, analyst says",
    "summary": "‘Open’ platforms that embrace UGC are beating ‘closed’ platforms as AI enables better content discovery and faster content creation.\"",
    "url": "https://fortune.com/2026/12/27/creator-economy-user-generated-content-platforms-social-media-influencers/",
@@ -633,80 +668,47 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "summary": "Our home of 30 years isn’t meant for aging in place, but we can’t afford to leave it.",
-   "url": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 27, 4:54 PM ET",
-   "publishedAt": "2026-12-27T21:54:00.000Z",
-   "image": "https://images.mktw.net/im-55163284",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "‘Godfather of AI’ says he would do the same thing he did in the 1980s when he pioneered artificial neural networks—but shares his only regret",
-   "summary": "\"We thought it would be a long, long time before it was comparable with people, and we thought there'd be plenty of time to worry about the risks.\"",
-   "url": "https://fortune.com/2026/12/27/geoffrey-hinton-godfather-of-ai-only-regret-superintelligence-warning/",
-   "source": "Fortune",
-   "time": "Dec 27, 2:41 PM ET",
-   "publishedAt": "2026-12-27T19:41:21.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2295070309-e1798395557175.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
-   "summary": "Why I buy stocks when the VIX spikes above 30, even when the warning signs suggest more downside ahead",
-   "url": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 27, 1:29 PM ET",
-   "publishedAt": "2026-12-27T18:29:00.000Z",
-   "image": "https://images.mktw.net/im-70688151",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "Build A Zoo And We'll Tell You What Color Embodies Your Aura",
-   "summary": "Get ready to see your OWN true colors.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/meamrosie/build-an-animal-sanctuary-and-well-tell-you-what-color-you-e",
+   "headline": "44 Small Purchases That Seem Minor But Will Actually Solve Serious Problems In Your Home",
+   "summary": "Three cheers for simply cleaning your Keurig instead of thinking you've gotta replace it.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/elizabethlilly/small-purchases-solve-big-annoyinghome-problems",
    "source": "BuzzFeed",
-   "time": "Dec 27, 7:21 PM ET",
-   "publishedAt": "2026-12-28T00:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/18/thumb/Z5VYkcBCw.jpg?crop=3000%3A2000%3B0%2C0",
+   "time": "Dec 27, 8:31 PM ET",
+   "publishedAt": "2026-12-28T01:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/12/thumb/asqrV0DLF.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Reviewers Who Live In Small Spaces Swear By These 30 Home Items",
-   "summary": "Small caves, big raves.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/colingorenstein/reviewers-live-in-small-spaces-swear-by-these-home-an",
+   "headline": "\"Thanks For Your Warm Welcome To The Neighborhood, Asshole\": 42 Of The WORST Neighbors Of 2026",
+   "summary": "Oh, the girls are FIGHTING!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/angelicaamartinez/worst-neighbors-petty-2026",
    "source": "BuzzFeed",
-   "time": "Dec 27, 7:01 PM ET",
-   "publishedAt": "2026-12-28T00:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/09/20/thumb/E0fRIwHAM.jpg?crop=1245:830;2,0&resize=1250:830",
+   "time": "Dec 27, 8:31 PM ET",
+   "publishedAt": "2026-12-28T01:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/01/thumb/eNvXUheAf.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "No, It’s Not Witchcraft — These 43 Products Are Just That Unbelievably Good At Their Jobs",
-   "summary": "You're going to be squinting at the ingredients on this collagen multi-balm stick and this holy grail stain remover just to make sure the word \"magic\" isn't on the list.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/not-witchcraft-just-good-products-an",
+   "headline": "If You've Ever Wondered When Your Brain Does Its Best Creative Work, This Quiz Will Tell You Once And For All",
+   "summary": "I just bought a typewriter!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/oddoctopus376/what-time-are-you-most-creative",
    "source": "BuzzFeed",
-   "time": "Dec 27, 6:31 PM ET",
-   "publishedAt": "2026-12-27T23:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/24/18/thumb/DSM6efKZS.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Dec 27, 8:21 PM ET",
+   "publishedAt": "2026-12-28T01:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/15/thumb/DoZBwUapM.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Pick A Mariah Carey Song From Each Of Her Albums, And We’ll Reveal Your Romantic Fate",
-   "summary": "It's tiiiiiimmmmmeeeeeeee to pick your favorite Mariah Carey songs 🎶View Entire Post ›",
-   "url": "https://www.buzzfeed.com/nicolebeckett/pick-mariah-carey-songs-romantic-fate-quiz",
+   "headline": "17 Times Celebs Low-Key Claimed They Did Something Horrible, Then Got Surprised When People Were Upset",
+   "summary": "Liam Neeson casually admitted, “There were some nights I went out deliberately into Black areas in the city looking to be set upon so that I could unleash physical violence\" on Good Morning America.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hannahmarder/stars-who-admitted-horrible-things-fs2",
    "source": "BuzzFeed",
-   "time": "Dec 27, 6:31 PM ET",
-   "publishedAt": "2026-12-27T23:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/23/thumb/bQD--Tzdj.jpg?crop=2999%3A1999%3B0%2C1",
+   "time": "Dec 27, 8:16 PM ET",
+   "publishedAt": "2026-12-28T01:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2023-11/15/22/enhanced/4e527bea2242/original-1859-1700088924-2.jpg?crop=1244:829;0,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -799,7 +801,29 @@
   },
   {
    "cat": "movies",
-   "headline": "‘Harry Potter’ Actor Kit Harington Declines to Discuss J.K. Rowling Controversy Because ‘It’s a Subject’ That Requires ‘Nuance’: ‘People Have Very Strong Feelings… I Have My Own’",
+   "headline": "Morgan Eastwood, Clint’s Youngest Child, Remembers A Father Who Was Always There For Her",
+   "summary": "Clint Eastwood had eight kids and spent much of their childhoods away on work, but he told People that by the time his youngest, Morgan, came along in 1996, he was a “much better” father. The Oscar winner said to the…",
+   "url": "https://deadline.com/2026/12/clint-eastwood-daughter-morgan-tri-1237259098/",
+   "source": "Deadline",
+   "time": "Dec 27, 8:25 PM ET",
+   "publishedAt": "2026-12-28T01:25:49.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/morgan-eastwood.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Bing Crosby Earns First No. 1 Album Since 1958 With ‘Ultimate Christmas’",
+   "summary": "The last time the late Oscar winner topped the Billboard 200 chart was in January 1958 with his 'Merry Christmas' album.",
+   "url": "https://www.hollywoodreporter.com/music/music-news/bing-crosby-first-no-1-album-since-1958-ultimate-christmas-1236786156/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 27, 8:01 PM ET",
+   "publishedAt": "2026-12-28T01:01:06.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Bing-Crosby-getty-H-2026.png?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Kit Harington Says Controversy Around J.K. Rowling and ‘Harry Potter’ Is ‘Not Something I Really Want to Get Into’: ‘People Have Very Strong Feelings… I Have My Own’",
    "summary": "Kit Harington, who will appear in Season 2 of HBO’s “Harry Potter” TV series as Gilderoy Lockhart, has issued a statement on author J.K. Rowling’s controversial beliefs regarding the transgender community, which is…",
    "url": "https://variety.com/2026/tv/news/harry-potter-kit-harington-j-k-rowling-controversy-1236984835/",
    "source": "Variety",
@@ -898,37 +922,37 @@
   },
   {
    "cat": "movies",
-   "headline": "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
-   "summary": "\"You would think that after 10 years I would be an expert in this thing called grief. But you can’t really become an expert in something that is forever changing,\" Lourd wrote.",
-   "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/billie-lourd-carrie-fisher-10-year-anniversary-death-1236786125/",
+   "headline": "Disney Becomes First Studio to Cross $6B at 2026 Global Box Office",
+   "summary": "'Avengers: Doomsday,' 'Toy Story 5' and 'The Devil Wears Prada 2' were among the studio's successes this year.",
+   "url": "https://www.hollywoodreporter.com/movies/movie-news/disney-grosses-6-billion-2026-global-box-office-doomsday-1236786123/",
    "source": "The Hollywood Reporter",
-   "time": "Dec 27, 3:15 PM ET",
-   "publishedAt": "2026-12-27T20:15:23.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-501401278.jpg?crop=0px%2C113px%2C3862px%2C2161px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
+   "time": "Dec 27, 3:27 PM ET",
+   "publishedAt": "2026-12-27T20:27:50.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/TVA2160_comp_trx_v0001.1033-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Making the Band Star Denosh Bennett Dead at 50 After Cancer Battle",
+   "summary": "Denosh Bennett’s legacy will live on. The singer and dancer, who competed on season two of MTV's Making the Band 3 in 2005, died on Dec. 25 at the age of 50 after a six-year battle with cancer,...",
+   "url": "https://www.eonline.com/news/1439124/denosh-bennett-making-the-band-alum-dead-at-50-from-cancer?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 27, 7:47 PM ET",
+   "publishedAt": "2026-12-28T00:47:29.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261227/46b1b2ab-2b0e-4110-82eb-4b342283d61a_1798418534.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
    "top": true
   },
   {
-   "cat": "movies",
-   "headline": "Michael Johnston “Felt Crazy” Working With Brendan Fraser As Fan Of ‘The Mummy’, Forgot His Lines",
-   "summary": "As Brendan Fraser returns to The Mummy franchise after nearly 20 years, his reputation as an actor has preceded him on set. Michael Johnston, who joins the Oscar winner in The Mummy: Book of the Dead, recently…",
-   "url": "https://deadline.com/2026/12/michael-johnston-forgot-lines-brendan-fraser-the-mummy-1237259017/",
-   "source": "Deadline",
-   "time": "Dec 27, 2:15 PM ET",
-   "publishedAt": "2026-12-27T19:15:19.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Michael-Johnston-The-Mummy.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Doomsday’ Rises To $1.5B; ‘Dune 3’ Worms Way To Near $400M; ‘Jumanji: Open World’ $114M Bow – Global Box Office",
-   "summary": "The onscreen mash-up between the X-Men, Fantastic Four, Avengers and Thunderbolts –we’re talkin’ Avengers: Doomsday— continues to pay dividends to Disney as the Russo brothers directed MCU title has soared to $1.54B in…",
-   "url": "https://deadline.com/2026/12/box-office-global-doomsday-dune-3-jumanji-1237259034/",
-   "source": "Deadline",
-   "time": "Dec 27, 1:36 PM ET",
-   "publishedAt": "2026-12-27T18:36:41.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Avengers-Doomsday-Dune-Part-Three-Jumanji-Open-World_c59690.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Travis Kelce Gives Nick Bosa the Middle Finger During Heated NFL Game",
+   "summary": "This wasn't in the playbook. Before the Kansas City Chiefs defeated the San Francisco 49ers at Arrowhead Stadium, with a score of 20 to 9, Travis Kelce got into a scuffle on the field with...",
+   "url": "https://www.eonline.com/news/1439118/travis-kelce-flips-off-nick-bosa-during-heated-chiefs-vs-49ers-game?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Dec 27, 7:43 PM ET",
+   "publishedAt": "2026-12-28T00:43:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261227/b0a631d9-a8ef-43e3-8526-d47157200815_1798414467.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -977,17 +1001,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Kate Beckinsale Returns to Instagram With Heartbreaking Grief Message",
-   "summary": "Kate Beckinsale is still adjusting to holidays without her parents. The Serendipity actress, whose stepdad Roy Battersby died in 2024 followed by mom Judy Loe a year later, returned to social...",
-   "url": "https://www.eonline.com/news/1439120/kate-beckinsale-returns-to-instagram-with-heartbreaking-message-on-grief?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 27, 5:58 PM ET",
-   "publishedAt": "2026-12-27T22:58:20.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/2023117/rs_1200x1200-231207103018-kate1200.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Elvis Presley Bassist Norbert Putnam Dead at 84",
    "summary": "Norbert Putnam -- the bassist for Elvis Presley -- has died. Putnam's death was announced by the Country Music Hall of Fame and Museum on Christmas Eve. While it's unclear when he passed away, he had previously been…",
    "url": "https://www.tmz.com/2026/12/27/norbert-putnam-dead/",
@@ -1017,8 +1030,7 @@
    "time": "Dec 27, 5:16 PM ET",
    "publishedAt": "2026-12-27T22:16:35.000Z",
    "image": "https://imagez.tmz.com/image/a4/16by9/2026/12/27/a4dd55dab6924995927274e574e77e8f_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1030,18 +1042,6 @@
    "publishedAt": "2026-12-27T22:15:23.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fterrence-meck-out100-celebration-held-153029749.jpg?w%3D683",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Jessica Simpson, Eric Johnson Reunite for Christmas After Breakup",
-   "summary": "Jessica Simpson enjoyed a very happy Christmas. And she also gave those learning to navigate blended families reason to ReJoyce: she and ex Eric Johnson spent the holiday together. It was...",
-   "url": "https://www.eonline.com/news/1439121/jessica-simpson-ex-eric-johnson-reunite-for-christmas-in-new-photo?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 27, 5:04 PM ET",
-   "publishedAt": "2026-12-27T22:04:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/202497/rs_1200x1200-241007122632-JessicaEricThumb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
-   "top": true
   },
   {
    "cat": "celebs",
@@ -1199,79 +1199,79 @@
   },
   {
    "cat": "sports",
-   "headline": "'Sunday Night Football' odds, prediction, time: Cowboys vs. Jaguars picks by expert on 29-19 roll",
-   "summary": "Mike Tierney reveals his picks for Jacksonville Jaguars vs. Dallas Cowboys in the 2026 Week 16 'Sunday Night Football' matchup",
-   "url": "https://www.cbssports.com/betting/news/sunday-night-football-odds-prediction-time-cowboys-jaguars-expert-picks-snf-best-bets/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 7:20 PM ET",
-   "publishedAt": "2026-12-28T00:20:26.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2025/12/12/fe5b82a5-4c70-4b8d-a537-67f29e8eb719/dak-prescott-dallas-cowboys-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "headline": "2026-27 CFP Quarterfinal Odds: Lines, Spreads, What To Know For All 4 Games",
+   "summary": "Check out the odds and what to know for the second round of the College Football Playoff, which begins on Wednesday.",
+   "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
+   "source": "FOX Sports",
+   "time": "Dec 27, 8:37 PM ET",
+   "publishedAt": "2026-12-28T01:37:07.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-7-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Titans' late rally can't save another Vegas bust | Estes",
-   "summary": "Cam Ward's Titans needed three quarters to wake up in a loss to Fernando Mendoza's Raiders in Las Vegas on Dec. 27.",
-   "url": "https://sports.yahoo.com/nfl/articles/titans-rally-cant-save-another-001624018.html",
+   "headline": "Cavaliers extend winning streak to season-high 4 games with 123-104 victory over Wizards",
+   "summary": "CLEVELAND (AP) — Donovan Mitchell scored 34 points, James Harden added 29 and the Cleveland Cavaliers beat the Washington Wizards 123-104 on Sunday night to extend their winning streak to a season-high four games.It…",
+   "url": "https://sports.yahoo.com/nba/articles/cavaliers-extend-winning-streak-season-013515583.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 7:16 PM ET",
-   "publishedAt": "2026-12-28T00:16:24.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f92425241d436b393c6c3d6c33e450af67511721b76b5d45173ffb133344809c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-tennessean%2Ff14fffa1b2498c9c065e6c4bfccb91d2.jpg",
+   "time": "Dec 27, 8:35 PM ET",
+   "publishedAt": "2026-12-28T01:35:15.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/9117be466df7f810deaa5503870df9bb4eba00e0d3e4e5c565953542e5779d39/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F752997d96d949a2c73ac1716d0540e62.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Steelers' frustration boils over: D.K. Metcalf calls out play calling, T.J. Watt says 'Clearly nothing worked'",
-   "summary": "The Steelers were booed early and often in a 16-6 loss to the Panthers",
-   "url": "https://www.cbssports.com/nfl/news/steelers-frustration-d-k-metcalf-play-calling-t-j-watt-mccarthy/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 7:14 PM ET",
-   "publishedAt": "2026-12-28T00:14:16.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/27/c2a1356d-26a8-435e-89c3-f51a917334eb/tj-watt-steelers.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Week 16 inactives for Jaguars",
-   "summary": "Jaguars have declared seven players inactive for the Week 16 game",
-   "url": "https://sports.yahoo.com/nfl/articles/week-16-inactives-jaguars-001257165.html",
+   "headline": "Chiefs throw brakes on Brock Purdy and 49ers in S.F.'s ugliest loss of season",
+   "summary": "The San Francisco 49ers lost 20-9 to the Chiefs on Sunday at Arrowhead Stadium, falling to 13-2 in a gut punch for a team hoping to make up for past wounds.",
+   "url": "https://sports.yahoo.com/nfl/articles/chiefs-throw-brakes-brock-purdy-013432450.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 7:12 PM ET",
-   "publishedAt": "2026-12-28T00:12:57.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/865fa18c1f48db4e1073acb9e5624e20098e82c1fdb3b5d14dec282a35c4d360/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F1069a22353a3a65efe293c48a318d25c.jpg",
+   "time": "Dec 27, 8:34 PM ET",
+   "publishedAt": "2026-12-28T01:34:32.000Z",
+   "image": "https://media.zenfs.com/en/san_francisco_chronicle_hearst_178/a1cbbf956ce9076e1ea4c95ebc6eedc3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "LeBron James sits out 76ers-Clippers game with lower back sciatica",
-   "summary": "(AP) — LeBron James is sitting out the Philadelphia 76ers' game at the Los Angeles Clippers on Sunday night.James, who turns 42 on Wednesday, has been managing lower back sciatica.",
-   "url": "https://sports.yahoo.com/nba/articles/lebron-james-sits-76ers-clippers-001232187.html",
+   "headline": "GVSU receiver Kellen Reed named D2 Football Player of the Year, leads All-American list",
+   "summary": "The NCAA's highest honor in Division 2 went to Kellen Reed, GVSUs star wide receiver.",
+   "url": "https://sports.yahoo.com/college-football/articles/gvsu-receiver-kellen-reed-named-013302864.html",
    "source": "Yahoo Sports",
-   "time": "Dec 27, 7:12 PM ET",
-   "publishedAt": "2026-12-28T00:12:32.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f7ffe096eae18204f015e9b6552bb37cbdfc9076e6d1337d9943fcc6fc88e7f1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F827b31331a27ffc0743b1700d4b70fcc.jpg",
+   "time": "Dec 27, 8:33 PM ET",
+   "publishedAt": "2026-12-28T01:33:02.000Z",
+   "image": "https://media.zenfs.com/en/the-holland-sentinel/6376bc91964e3cd0c3f9f06add91beae.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL DFS, Cowboys vs. Jaguars: Daily Fantasy picks, lineups, advice for 'Sunday Night Football'",
-   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Jaguars vs. Cowboys on 'Sunday Night Football'",
-   "url": "https://www.cbssports.com/betting/news/nfl-dfs-cowboys-jaguars-daily-fantasy-picks-snf-lineup-advice-sunday-night-football/",
-   "source": "CBS Sports",
-   "time": "Dec 27, 7:09 PM ET",
-   "publishedAt": "2026-12-28T00:09:45.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/10/26/da4eed4b-1f88-4147-a708-f25bada3bfb3/dak-prescott-ceedee-lamb-cowboys.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "headline": "Pirates Ace Paul Skenes And Gymnast Turned Actress Livvy Dunne Announce Engagement",
+   "summary": "Pittsburgh Pirates ace Paul Skenes has proposed to former gymnast-turned-actress Livvy Dunne.",
+   "url": "https://www.foxsports.com/stories/mlb/pirates-ace-paul-skenes-gymnast-turned-actress-livvy-dunne-announce-engagement",
+   "source": "FOX Sports",
+   "time": "Dec 27, 8:32 PM ET",
+   "publishedAt": "2026-12-28T01:32:47.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/skenes1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jaguars vs. Cowboys prediction, odds, time: 'Sunday Night Football' picks via advanced model",
-   "summary": "SportsLine's model reveals its Jacksonville Jaguars vs. Dallas Cowboys picks for their 'Sunday Night Football' matchup",
-   "url": "https://www.cbssports.com/betting/news/jaguars-cowboys-prediction-odds-time-spread-week-16-sunday-night-football-picks-best-bets/",
+   "headline": "2026 NFL Odds Week 17: Lines, Spreads, Results For All 16 Games",
+   "summary": "Check out the odds for all 16 NFL Week 17 games, beginning with Ravens-Bengals on Thursday.",
+   "url": "https://www.foxsports.com/stories/nfl/2026-nfl-odds-week-17-lines-spreads-results-all-16-games",
+   "source": "FOX Sports",
+   "time": "Dec 27, 8:30 PM ET",
+   "publishedAt": "2026-12-28T01:30:59.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/3af116a3-artboard-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
    "source": "CBS Sports",
-   "time": "Dec 27, 6:46 PM ET",
-   "publishedAt": "2026-12-27T23:46:32.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/09/13/1bec5f5e-e0e6-44c5-aa93-838142eacb94/imagn-trevor-lawrence-jaguars.jpg",
+   "time": "Dec 27, 7:55 PM ET",
+   "publishedAt": "2026-12-28T00:55:59.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
@@ -1280,32 +1280,43 @@
    "summary": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
    "url": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
    "source": "CBS Sports",
-   "time": "Dec 27, 6:41 PM ET",
-   "publishedAt": "2026-12-27T23:41:20.000Z",
+   "time": "Dec 27, 7:55 PM ET",
+   "publishedAt": "2026-12-28T00:55:38.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/27/a20fb788-e5f2-43b4-bf1f-2219b22add6f/jets.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Steelers To Start Rookie QB Drew Allar vs. Titans After Benching Will Howard",
-   "summary": "Drew Allar is getting his first NFL start with the Pittsburgh Steelers' playoff hopes on the line.",
-   "url": "https://www.foxsports.com/stories/nfl/steelers-start-rookie-qb-drew-allar-vs-titans-after-benching-will-howard",
+   "headline": "San Francisco Meets Its Match? 3 Takeaways From Chiefs' Upset Win vs. 49ers",
+   "summary": "Here's what we learned from the Chiefs' upset win over the 49ers.",
+   "url": "https://www.foxsports.com/stories/nfl/49ers-chiefs-takeaways-patrick-mahomes-brock-purdy",
    "source": "FOX Sports",
-   "time": "Dec 27, 5:42 PM ET",
-   "publishedAt": "2026-12-27T22:42:44.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/drew-allar-16x9-.jpg",
+   "time": "Dec 27, 7:53 PM ET",
+   "publishedAt": "2026-12-28T00:53:47.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/travis-kelce-takeaways.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Chiefs' Travis Kelce Gives 49ers Star Nick Bosa Middle Finger In Heated Moment",
-   "summary": "Kansas City's Travis Kelce and 49ers Nick Bosa got into a heated exchange following a late in the first quarter.",
-   "url": "https://www.foxsports.com/stories/nfl/travis-kelce-nick-bosa-chiefs-49ers-middle-finger",
-   "source": "FOX Sports",
-   "time": "Dec 27, 5:31 PM ET",
-   "publishedAt": "2026-12-27T22:31:28.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/kelce.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Jaguars-Cowboys, Sunday Night Football predictions",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Sunday's NFL Week 16 games",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-cowboys-jaguars-sunday-night-football-predictions/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 7:52 PM ET",
+   "publishedAt": "2026-12-28T00:52:08.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Aaron Glenn's status with Jets for 2027 likely decided, per report",
+   "summary": "It's starting to click for Glenn in New York, and the players reportedly believe in his message",
+   "url": "https://www.cbssports.com/nfl/news/aaron-glenn-likely-remains-jets-coach-2027-nfl-coaching-hot-seats/",
+   "source": "CBS Sports",
+   "time": "Dec 27, 7:43 PM ET",
+   "publishedAt": "2026-12-28T00:43:21.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/27/a39dc246-bb0b-4698-b1da-b77196ec2ca6/ag.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1313,20 +1324,9 @@
    "summary": "Here's what the NFL playoff picture looks like amid the Week 16 action.",
    "url": "https://www.foxsports.com/stories/nfl/nfl-playoff-picture-bracket-afc-nfc-seeds-week-16",
    "source": "FOX Sports",
-   "time": "Dec 27, 4:34 PM ET",
-   "publishedAt": "2026-12-27T21:34:30.000Z",
+   "time": "Dec 27, 7:35 PM ET",
+   "publishedAt": "2026-12-28T00:35:42.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2027 NFL Draft Order: Which Team Is On Track To Hold No. 1 Overall Pick?",
-   "summary": "Here's how the 2027 NFL Draft order looks after Week 15.",
-   "url": "https://www.foxsports.com/stories/nfl/2027-nfl-draft-order",
-   "source": "FOX Sports",
-   "time": "Dec 27, 4:23 PM ET",
-   "publishedAt": "2026-12-27T21:23:18.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/nfl-draft-order.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,227",
-   "change": "−0.32%",
+   "value": "$48,960",
+   "change": "−0.56%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,579",
-   "change": "−0.13%",
+   "value": "$1,569",
+   "change": "−0.62%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Travis Kelce flashes middle finger at Nick Bosa on national TV as refs somehow keep their flags pocketed",
+  "Group of Caribbean nations offers to mediate as tensions between the US and Cuba escalate",
+  "Making the Band Star Denosh Bennett Dead at 50 After Cancer Battle",
   "Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle",
   "MLB Prospect Pedro Montero Dead at 19 After Motorcycle Accident",
   "Trump says he will not sign chip export bill because it's 'not necessary'",
-  "Clint Eastwood’s Daughter Morgan Speaks Out on Dad's Death",
-  "Jessica Simpson, Eric Johnson Reunite for Christmas After Breakup",
   "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-  "Billie Lourd Reflects on Complicated Relationship With Grief on 10-Year Anniversary of Mom Carrie Fisher’s Death",
   "Man charged after woman stabbed at Altamonte Mall",
-  "Spacewalkers free jammed coolant line, proceed with pump swap out",
-  "Astronauts successfully replace failing cooling pumps outside ISS",
-  "Weekend of gunfire and fights at shopping malls following Christmas",
-  "‘I’m tired of being gouged’: Buying an SUV could break my ‘rate lock’ and double my $1,700 car insurance. What can I do?"
+  "Donors replace nearly 1,000 toys stolen from South Dallas church days before Christmas",
+  "Japan’s megabanks are betting billions on India’s credit boom",
+  "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+  "The Papers: 'Mothers at risk' overnight and 'Guards cut at military bases'"
  ]
 }
