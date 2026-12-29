@@ -1,6 +1,50 @@
 {
- "updated": "2026-12-29T08:41:25.036Z",
+ "updated": "2026-12-29T09:31:51.874Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Inside the $200 million Texas facility helping NASA prepare to build a home on the moon",
+   "summary": "Texas A&M opens a $200M Houston space lab with indoor moon and Mars simulators to test rovers, suits and landers as NASA prepares for Artemis IV and a permanent lunar base.",
+   "url": "https://www.foxnews.com/science/inside-200-million-texas-facility-helping-nasa-prepare-build-home-moon",
+   "source": "Fox News",
+   "time": "Dec 29, 4:23 AM ET",
+   "publishedAt": "2026-12-29T09:23:58.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/moon-widelandscape-simulator-1.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
+   "summary": "Newly released satellite images reveal the damage after U.S. F-35 jets dropped 32 precision-guided bombs on Cuban military targets in the Port of Havana.",
+   "url": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana",
+   "source": "Fox News",
+   "time": "Dec 29, 4:03 AM ET",
+   "publishedAt": "2026-12-29T09:03:17.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-bombing-001.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+   "summary": "Arvid Lindblad reflects on the highs and lows of his debut Formula 1 season, from an emotional first race in Melbourne to a painful mistake in Las Vegas.",
+   "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 29, 3:59 AM ET",
+   "publishedAt": "2026-12-29T08:59:30.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/07e0/live/7afdc2d0-fa29-11f1-89f2-4ff09550d950.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Plane crashes in Nigeria, killing 4",
+   "summary": "A plane crash in southeastern Nigeria has killed four people and injured one, according to aviation officials",
+   "url": "https://abcnews.com/International/wireStory/plane-crashes-nigeria-killing-4-139227146",
+   "source": "ABC News",
+   "time": "Dec 29, 3:50 AM ET",
+   "publishedAt": "2026-12-29T08:50:18.000Z",
+   "image": "https://s.abcnews.com/images/US/abc_news_default_2000x2000_update_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "'Reckless warmongering': Congress demands answers on Cuba strikes",
@@ -25,46 +69,24 @@
   },
   {
    "cat": "breaking",
-   "headline": "WATCH: Fmr. Navy Cdr. says Cuba drones would be an ‘effective way of terrifying the U.S.’",
-   "summary": "ABC News’ Andrew Dymburt spoke with retired U.S. Navy commander and former FBI special agent Richard Kolko on the impact of the U.S. strike on Cuba and the potential risk of retalition.",
-   "url": "https://abcnews.com/video/139223927/",
-   "source": "ABC News",
-   "time": "Dec 29, 3:19 AM ET",
-   "publishedAt": "2026-12-29T08:19:36.000Z",
-   "image": "https://s.abcnews.com/images/US/261228_abcnl_prime_kolko_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
-   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "headline": "The potential striker signings that could save a club's season",
+   "summary": "BBC Sport looks at some of the strikers who could be available this January.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cq9vvm2yjp9yo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 29, 2:58 AM ET",
-   "publishedAt": "2026-12-29T07:58:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+   "time": "Dec 29, 3:21 AM ET",
+   "publishedAt": "2026-12-29T08:21:46.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/093a/live/08a23be0-02b6-11f2-8f7a-674c63c71558.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "One of the few dogs in the world to wear contact lenses qualifies for Crufts",
-   "summary": "Working bearded collie Shahla was facing retirement three years ago, now she's competing at Crufts.",
-   "url": "https://www.bbc.co.uk/news/articles/ck0jxxxdny65o?at_medium=RSS&at_campaign=rss",
+   "headline": "The amateur goalkeepers with millions of online fans",
+   "summary": "In years gone by, most amateur players would play to a crowd of three men and a dog. Now, some have global audiences in the millions.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cm4gn9xpngz9o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 29, 2:13 AM ET",
-   "publishedAt": "2026-12-29T07:13:33.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/bb2e/live/4cf5c540-0357-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "I travelled six hours a day by bus to watch my husband die",
-   "summary": "Lack of end-of-life rural hospital care cost Eileen Jones time with her husband, she says.",
-   "url": "https://www.bbc.co.uk/news/articles/cvze72gk09n2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 2:10 AM ET",
-   "publishedAt": "2026-12-29T07:10:25.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a15e/live/cf993be0-035b-11f2-857b-116d6e26972c.jpg",
+   "time": "Dec 29, 2:32 AM ET",
+   "publishedAt": "2026-12-29T07:32:00.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8037/live/e17b1940-ed9f-11f1-99a1-253766e7ad8b.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -112,26 +134,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Detroit Lions have second player hospitalized during a game this season as collision forces safety out of game",
-   "summary": "Detroit Lions safety Brian Branch was taken by ambulance to a Detroit hospital for evaluation after a collision with Giants quarterback J.J. McCarthy.",
-   "url": "https://www.foxnews.com/outkick-sports/detroit-lions-second-player-hospitalized-during-game-season-collision-forces-safety-out",
-   "source": "Fox News",
-   "time": "Dec 28, 11:09 PM ET",
-   "publishedAt": "2026-12-29T04:09:00.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/brian-branch-touchdown-celebration-lions-vikings.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order, DHS says",
-   "summary": "DHS tells FOX News Maynor Neptaly Betancourth-Bonilla from Honduras faces a murder charge in Richardson, Texas, after a prior manslaughter case.",
-   "url": "https://www.foxnews.com/us/illegal-immigrant-accused-texas-murder-lengthy-criminal-history-deportation-order-dhs",
-   "source": "Fox News",
-   "time": "Dec 28, 10:58 PM ET",
-   "publishedAt": "2026-12-29T03:58:57.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/ice-agents-maynor-betancourth-bonilla-texas-murder-suspect.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+   "summary": "Democrats are pushing back on President Trump's overnight strikes on Cuba just days before they take control of the House and Senate.",
+   "url": "https://www.wesh.com/article/democrats-blast-trump-cuba-strikes/74805351",
+   "source": "WESH 2",
+   "time": "Dec 29, 4:26 AM ET",
+   "publishedAt": "2026-12-29T09:26:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/dc6ff41b-0050-48eb-97f2-9b7c2f50c0a6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -155,17 +166,6 @@
    "image": "https://kubrick.htvapps.com/htv-prod/images/9bc4a365-825e-41c8-a398-c2417cbc23ae.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "South Korea to end 2026 without sending a child abroad for adoption",
-   "summary": "Seoul has moved to shut down a foreign adoption program tarnished by widespread fraud and wrongful family separations.",
-   "url": "https://www.wesh.com/article/south-korea-foreign-adoptions/74807669",
-   "source": "WESH 2",
-   "time": "Dec 29, 12:19 AM ET",
-   "publishedAt": "2026-12-29T05:19:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/aba1252b-342b-44e1-a065-cb515cef844a.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -266,6 +266,17 @@
    "publishedAt": "2026-12-28T22:49:38.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/0414691d-bc6b-4e06-94f8-c58930e5df41/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+   "summary": "Thousands of Cuban Americans in Miami's Little Havana chanted for freedom from communism as U.S. strikes hit the regime's drones and missiles.",
+   "url": "https://www.foxnews.com/politics/watch-thousands-communist-exiles-chant-we-want-be-free-communists-slander-dsa-democrats",
+   "source": "Fox News",
+   "time": "Dec 29, 4:02 AM ET",
+   "publishedAt": "2026-12-29T09:02:47.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Free-Cuba-Rally_001-scaled.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -390,15 +401,60 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Cubans in Florida rejoice, see glimmer of hope in US strike",
-   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to…",
-   "url": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
-   "source": "NPR",
-   "time": "Dec 28, 6:12 PM ET",
-   "publishedAt": "2026-12-28T23:12:47.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "world",
+   "headline": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+   "summary": "Pope Leo XIV now has a pet dog: a fluffy white puppy was given to him in recent weeks, Italian media have reported. The dog – a Chow Chow named Max – lives in the Apostolic Palace.",
+   "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
+   "source": "France 24",
+   "time": "Dec 29, 4:29 AM ET",
+   "publishedAt": "2026-12-29T09:29:37.000Z",
+   "image": "https://s.france24.com/media/display/f5ed8874-0369-11f2-bbc7-b345180e84f4/w:1024/p:16x9/Capture-250.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Seven killed as ethnic violence flares in India’s Manipur",
+   "summary": "Former Manipur chief minister demands action after deadly ambush amid ongoing ethnic strife in the state.",
+   "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 4:17 AM ET",
+   "publishedAt": "2026-12-29T09:17:09.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-03T130613Z_775110828_RC2P1LA0CNZW_RTRMADP_3_INDIA-MANIPUR-1798525189.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+   "summary": "One survivor was recovered after the plane came down on Monday, authorities say.",
+   "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 29, 4:13 AM ET",
+   "publishedAt": "2026-12-29T09:13:04.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9172/live/409a7130-035a-11f2-b101-2b2b0c7800fe.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+   "summary": "Sporting icon Ronaldo says the world needs peace so people, especially younger generations, can live without anxiety.",
+   "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 4:08 AM ET",
+   "publishedAt": "2026-12-29T09:08:44.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2310167611-1798524525.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
+   "summary": "South Sudan President Salva Kiir has launched his campaign for another term after more than 15 years in power.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 4:05 AM ET",
+   "publishedAt": "2026-12-29T09:05:38.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798535128.jpg?resize=1918%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -410,6 +466,17 @@
    "publishedAt": "2026-12-29T08:19:35.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/fece748e-3d9d-4271-a3ca-642bca591e0a/thumbnail/1200x630/ad8a246c147cfdc80762eadb7e5c8c60/gettyimages-2311039666.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
+   "summary": "Pop star Rain, one of the biggest names in K-pop, is under pressure to cancel a New Year's Eve show in Myanmar as critics say the performance risks serving as a \"propaganda tool\" for the Myanmar authorities. The…",
+   "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
+   "source": "France 24",
+   "time": "Dec 29, 3:16 AM ET",
+   "publishedAt": "2026-12-29T08:16:04.000Z",
+   "image": "https://s.france24.com/media/display/17106d14-0360-11f2-9740-c96e65c7c051/w:1024/p:16x9/74f0641af529cf8bb477a30b70aa5a1f1059d480.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -435,28 +502,6 @@
   },
   {
    "cat": "world",
-   "headline": "Children in Yemen’s Sanaa live in fear of going to school",
-   "summary": "Parents in Sanaa prioritise safety over education as escalating air strikes heighten fears for their children's lives.",
-   "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 2:42 AM ET",
-   "publishedAt": "2026-12-29T07:42:50.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32cef9-1798491897.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-   "summary": "On the ground in the West Bank and Gaza, reality is already diverging from the new Israeli government’s rhetoric.",
-   "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 2:39 AM ET",
-   "publishedAt": "2026-12-29T07:39:20.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b32c170-1798488433.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Russia targeting U.K. banks could impact Americans, experts warn",
    "summary": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
@@ -468,17 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
-   "summary": "Demonstrators worldwide gather outside US embassies, waving Cuban flags and condemning Washington's military actions.",
-   "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 2:05 AM ET",
-   "publishedAt": "2026-12-29T07:05:12.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261229__E3KB8C3__v1__HighRes__PhilippinesUsCubaConflictAttackProtest-1798523245.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Palestinian death toll from the Israel-Hamas war has reached 75,000",
    "summary": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday. Israel says that it's targeting Hamas and other militants who pose a threat and responding to ceasefire…",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
@@ -486,8 +520,7 @@
    "time": "Dec 29, 1:57 AM ET",
    "publishedAt": "2026-12-29T06:57:28.000Z",
    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "world",
@@ -502,37 +535,37 @@
    "top": true
   },
   {
-   "cat": "world",
-   "headline": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-   "summary": "Bangladesh on Tuesday said it had \"grave concerns\" over the alleged involvement of Indian authorities in a bid by ousted leader Sheikh Hasina to return via the India-Bangladesh land border. Hasina, who faces a death…",
-   "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid",
-   "source": "France 24",
-   "time": "Dec 29, 1:00 AM ET",
-   "publishedAt": "2026-12-29T06:00:03.000Z",
-   "image": "https://s.france24.com/media/display/a5c54634-0350-11f2-837a-595a5dbdf734/w:1024/p:16x9/2026-12-28T081904Z-1382492988-RC2VGPAKI8NI-RTRMADP-3-BANGLADESH-POLITICS-HASINA.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Treasury yields rise as investors await Fed Minutes",
+   "summary": "",
+   "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+   "source": "CNBC",
+   "time": "Dec 29, 4:23 AM ET",
+   "publishedAt": "2026-12-29T09:23:15.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108578084-1798535415527-gettyimages-2311013032-AFP_E3J88EQ.jpeg?v=1798535425&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Why has the US struck Cuba and what do we know so far?",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 12:18 AM ET",
-   "publishedAt": "2026-12-29T05:18:53.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "Amazon Crushed the S&P 500 in 2026. Here's How It Can Repeat in 2027",
+   "summary": "Amazon Web Services is the key to Amazon's success.",
+   "url": "https://www.fool.com/investing/2026/12/29/amazon-crushed-the-s-and-p-500-in-2026-here-s-how-it-can-repeat-in-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 29, 4:16 AM ET",
+   "publishedAt": "2026-12-29T09:16:02.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F160d43dfd7350cd39035020acd24f5be2e3e1199-1290x860.png&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
-   "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
-   "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 12:11 AM ET",
-   "publishedAt": "2026-12-29T05:11:42.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "Why I’d Rather Buy VIG and VYM Than VOO and Chill For 2027",
+   "summary": "The S&P 500 looks cheap on paper, but that forward P/E rests on analyst guesses that may not hold. Two low-cost Vanguard funds sidestep the mega-cap names fueling the risk, and the reasons go beyond yield.",
+   "url": "https://247wallst.com/investing/etf/2026/12/29/why-id-rather-buy-vig-and-vym-than-voo-and-chill-for-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 29, 4:07 AM ET",
+   "publishedAt": "2026-12-29T09:07:32.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2025/08/shutterstock-2644903677-huge-licensed-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -540,10 +573,21 @@
    "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
    "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
    "source": "CNBC",
-   "time": "Dec 29, 3:38 AM ET",
-   "publishedAt": "2026-12-29T08:38:02.000Z",
+   "time": "Dec 29, 4:05 AM ET",
+   "publishedAt": "2026-12-29T09:05:36.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577727-1798470412293-108577727-17984698622026-12-28t145603z_1565337545_rc22hpawzrwo_rtrmadp_0_usa-trump-1.jpg?v=1798470662&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "From pizza delivery to a $1.5 billion brand: 7 founders whose side projects took off",
+   "summary": "A lemonade stand, an online newsletter, and a lollipop dreamed up in second grade: meet the people who turned side hustles into million-plus-dollar success stories.",
+   "url": "https://fortune.com/2026/12/29/side-hustles-million-dollar-businesses-gymshark-founders/",
+   "source": "Fortune",
+   "time": "Dec 29, 3:04 AM ET",
+   "publishedAt": "2026-12-29T08:04:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2024/04/benfrancis.png?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -569,17 +613,6 @@
   },
   {
    "cat": "money",
-   "headline": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
-   "summary": "SpaceX is set up for a strong 2027.",
-   "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 29, 12:20 AM ET",
-   "publishedAt": "2026-12-29T05:20:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Ffa223dbf29d09693cbc24357a80a17ab367e6827-2560x1707.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
    "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
    "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
@@ -587,17 +620,6 @@
    "time": "Dec 29, 12:17 AM ET",
    "publishedAt": "2026-12-29T05:17:31.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577794-1798476917876-gettyimages-2312017018-tkr13826_3eygli62.jpeg?v=1798476971&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
-   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
-   "source": "CNBC",
-   "time": "Dec 28, 11:42 PM ET",
-   "publishedAt": "2026-12-29T04:42:42.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108578019-1798508678174-gettyimages-2296772361-kbd20865_qkon9qxn.jpeg?v=1798508700&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
@@ -610,17 +632,6 @@
    "publishedAt": "2026-12-29T04:25:00.000Z",
    "image": "https://images.mktw.net/im-88436405",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Nvidia Is Down Over 20% for 2026. The S&P 500 Is Up 8%. Here's What $10,000 in Each Could Be Worth in 2030.",
-   "summary": "Nvidia should crush the S&P 500 over the next few years.",
-   "url": "https://www.fool.com/investing/2026/12/28/nvidia-is-down-over-20-for-2026-the-s-and-p-500-is-up-8-here-s-what-usd10-000-in-each-could-be-worth-in-2030/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 28, 10:50 PM ET",
-   "publishedAt": "2026-12-29T03:50:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F73a3aa3b39cea8200a33201a7f5bff312cba86e8-2752x1536.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
    "cat": "money",
@@ -656,15 +667,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "AI is so eager to please that chatbots will abandon life-saving medical advice when users push back, according to researchers",
-   "summary": "“Unlike a web search, a chatbot can be argued with. The more a patient pushed, the more the model gave way,” the researchers wrote.",
-   "url": "https://fortune.com/2026/12/28/ai-chatbots-sycophantic-research-medical-questions-llms-tech-openai-anthropic-google/",
-   "source": "Fortune",
-   "time": "Dec 28, 4:59 PM ET",
-   "publishedAt": "2026-12-28T21:59:51.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1518943735.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "TikToker Shares How She Realized Two Friends Were Taking Advantage of Her, Including One Who Secretly Kept Her House Key",
+   "summary": "A TikTok creator is looking back at two friendships she says involved jealousy, one-sided favors and broken trust. Marlyn described one friend who allegedly kept her house key and another who repeatedly damaged or lost…",
+   "url": "https://dailydot.com/tiktoker-friend-kept-house-key-friendship-story/",
+   "source": "The Daily Dot",
+   "time": "Dec 29, 4:26 AM ET",
+   "publishedAt": "2026-12-29T09:26:27.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/marlyn-tiktok-toxic-friendship-house-key-storytime.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "viral",
@@ -741,17 +752,6 @@
    "time": "Dec 28, 4:44 PM ET",
    "publishedAt": "2026-12-28T21:44:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-28T150448.928.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘Make Two Resumes’: TikToker Advises Overqualified Job Seekers to Hide Their Degrees When Applying for Certain Positions",
-   "summary": "TikTok user @diaryofadispatcher says people with higher education degrees, such as a master’s, may be getting rejected by companies like Walmart simply because they are overqualified for the positions. At the time of…",
-   "url": "https://dailydot.com/make-two-resumes-tiktoker-advises-overqualified-job-seekers-to-hide-their-degrees-when-applying-for-certain-positions/",
-   "source": "The Daily Dot",
-   "time": "Dec 28, 3:58 PM ET",
-   "publishedAt": "2026-12-28T20:58:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD372.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -862,8 +862,7 @@
    "time": "Dec 29, 12:48 AM ET",
    "publishedAt": "2026-12-29T05:48:43.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/02/XO_Kitty_n_S3_E2_00_09_55_21R.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -977,6 +976,28 @@
   },
   {
    "cat": "celebs",
+   "headline": "'Raising The Cannons' Star LaNisha Cole Got Divorced Years Before She Had Kid With Nick",
+   "summary": "Nick Cannon's baby mama LaNisha Cole divorced her ex a couple years before she had a daughter with Nick … TMZ has learned. Per court docs, obtained by TMZ, LaNisha married a man named Frederick Licht back on December…",
+   "url": "https://www.tmz.com/2026/12/29/lanisha-cole-was-divorced-before-baby-with-nick-cannon/",
+   "source": "TMZ",
+   "time": "Dec 29, 4:00 AM ET",
+   "publishedAt": "2026-12-29T09:00:44.000Z",
+   "image": "https://imagez.tmz.com/image/66/16by9/2026/12/28/66e5cb8b3c5541edb0242f7253031b37_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Celebrity Deaths in 2026: Dolly Parton, Catherine O'Hara, RJ Mitte",
+   "summary": "2026 was a long year ... so let’s take a moment to remember the celebs we sadly lost over the past 12 months. Dolly Parton and Catherine O'Hara were two icons whose impact stretched far beyond Hollywood ... Dolly died…",
+   "url": "https://www.tmz.com/2026/12/29/dolly-parton-catherine-ohara-and-more-celebrity-deaths-in-2026/",
+   "source": "TMZ",
+   "time": "Dec 29, 3:45 AM ET",
+   "publishedAt": "2026-12-29T08:45:06.000Z",
+   "image": "https://imagez.tmz.com/image/d8/16by9/2026/12/18/d8c6d4dfe9574c919d1687cbffc17439_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Emma Hernan Hot Shots To Slay Her 35th Birthday!",
    "summary": "Blessing you with Emma Hernan's hottest shots is the least we can do to kick off her 35th birthday ... After all it's the season of giving, and sharing is caring! Swipe through her sexy snaps ... Red-hot bikinis…",
    "url": "https://www.tmz.com/2026/12/29/emma-hernan-hot-pictures-for-her-birthday/",
@@ -1054,17 +1075,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "'RHOBH' PK Kemsley’s Lawyers Claim Dorit Took Piano, Artwork That Belonged to Him When She Moved Out",
-   "summary": "Dorit and PK Kemsley aren't making sweet music together anymore ... and PK's lawyers say he can't make any actual music at all -- because they say she took his piano when she moved it. Here’s the deal ... in documents…",
-   "url": "https://www.tmz.com/2026/12/28/dorit-kemsley-ex-pk-lawyer-claims-she-took-piano-and-artwork/",
-   "source": "TMZ",
-   "time": "Dec 28, 8:20 PM ET",
-   "publishedAt": "2026-12-29T01:20:59.000Z",
-   "image": "https://imagez.tmz.com/image/cb/16by9/2026/12/29/cbdb1b243b334e289179adb1a4da83e5_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Nick Cannon, Dad of 12 With 6 Women, Faces $6.6 Million Tax Debt: Report",
    "summary": "Nick Cannon is reportedly in some financial hot water amid the debut of his revealing Netflix reality TV series, Raising The Cannons. According to Internal Revenue Service (IRS) documents obtained by Page Six and…",
    "url": "https://www.usmagazine.com/celebrity-news/news/nick-cannon-facing-6-6-million-tax-debt-report/",
@@ -1085,17 +1095,6 @@
    "publishedAt": "2026-12-29T00:56:50.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2309433798-Amy-Robach-Seemingly-Makes-Subtle-Dig-at-Exes-After-Wedding-to-TJ-Holmes-e1798504817874.jpg?crop=0px%2C113px%2C1332px%2C752px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Chevy Chase's Health Issues Won't Hold Him Down, Still On For National Lampoon Event",
-   "summary": "Chevy Chase’s health issues aren’t holding him back … and the legendary actor isn’t cancelling his upcoming event tied to National Lampoon, TMZ has learned. Rip Michaels, a minority partner in National Lampoon…",
-   "url": "https://www.tmz.com/2026/12/28/chevy-chases-attending-event-despite-health-issues/",
-   "source": "TMZ",
-   "time": "Dec 28, 7:30 PM ET",
-   "publishedAt": "2026-12-29T00:30:23.000Z",
-   "image": "https://imagez.tmz.com/image/aa/16by9/2026/12/28/aaf888507a654894b3bf53934f12df81_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1243,57 +1242,35 @@
   },
   {
    "cat": "sports",
-   "headline": "The potential striker signings that could save a club's season",
-   "summary": "BBC Sport looks at some of the strikers who could be available this January.",
-   "url": "https://sports.yahoo.com/soccer/articles/potential-striker-signings-could-save-082151196.html",
+   "headline": "Carson Ware's 2027 NASCAR O'Reilly Series season preview",
+   "summary": "Check out Carson Ware's 2027 NASCAR O'Reilly Series season preview! Ware enters the 2027 campaign with Rick Ware Racing!",
+   "url": "https://sports.yahoo.com/nascar/articles/carson-wares-2027-nascar-oreilly-092418640.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 3:33 AM ET",
-   "publishedAt": "2026-12-29T08:33:33.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/9da50e0f68f7b505251f8f8363b01abc.jpg_up.jpg",
+   "time": "Dec 29, 4:24 AM ET",
+   "publishedAt": "2026-12-29T09:24:18.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/a72ed7dc5aa21605dfd169085fc0c54ec7526b3da835b6dfde45a37273d92b5d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2F25dfb8a2d19078aca79fb1cfdc95d4f4.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Look in the mirror': Mohammed Shami hits back at Samajwadi Party leader Azam Khan over estranged wife remarks",
-   "summary": "Mohammed Shami recently joined the Rashtriya Lok Dal (RLD) and was appointed the party's National General Secretary. His entry into politics has drawn criticism from opposition leaders, including Azam Khan and Congress…",
-   "url": "https://sports.yahoo.com/cricket/articles/look-mirror-mohammed-shami-hits-083300712.html",
+   "headline": "Celtic’s recruitment failures all over the pitch caused the Motherwell result",
+   "summary": "Boxing Day’s 1-1 draw with Motherwell at Celtic Park was not only down to the inability of the players on the park, but it was once again a damning indictment of our failure at recruitment level and...",
+   "url": "https://sports.yahoo.com/college-football/articles/celtic-recruitment-failures-over-pitch-092200941.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 3:33 AM ET",
-   "publishedAt": "2026-12-29T08:33:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/f24739383a1e299c91b7416cf028f097.jpg",
+   "time": "Dec 29, 4:22 AM ET",
+   "publishedAt": "2026-12-29T09:22:00.000Z",
+   "image": "https://media.zenfs.com/en/the_celtic_star_articles_180/022292a59debc77e9af077f40caad83f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Ryan Sieg's 2027 NASCAR O'Reilly Series season preview",
-   "summary": "Check out Ryan Sieg's 2027 NASCAR O'Reilly Series season preview! Sieg enters the 2027 campaign with RSS Racing!",
-   "url": "https://sports.yahoo.com/nascar/articles/ryan-siegs-2027-nascar-oreilly-083017086.html",
+   "headline": "🗞️ Today's front pages: Mbappé, Yamal and Cubarsí honoured before Cristiano",
+   "summary": "As we head through the final days of 2026, let's take a look at the front pages of the leading sports newspapers before 2027 begins. MARCAASSPORTMundo DeportivoSuperdeporteEstadio DeportivoDaily Expre...",
+   "url": "https://sports.yahoo.com/soccer/articles/todays-front-pages-mbapp-yamal-092200131.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 3:30 AM ET",
-   "publishedAt": "2026-12-29T08:30:17.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/30a9f9afa429b872955913b5c53afab70ca3fe2fd97195bf7ac14fe7f554192b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2F95ccf7318075582798c2ea793711e4db.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Dirk Schuster parts ways with Georgian club as Christian Titz close to join Europa League side",
-   "summary": "Former FC Augsburg, Kaiserslautern and Darmstadt coach Dirk Schuster leaves his Georgian side Torpedo Kutaisi after almost two years. The 58-year-old reached agreement with the four-time Georgian cham...",
-   "url": "https://sports.yahoo.com/soccer/articles/dirk-schuster-parts-ways-georgian-083000329.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 3:30 AM ET",
-   "publishedAt": "2026-12-29T08:30:00.000Z",
-   "image": "https://media.zenfs.com/en/bulinews_articles_290/a3c5817915984365b2d7ef5fdd184a26.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Novak Djokovic has message for tennis fans after beating Alexander Zverev in Riyadh, ‘end this debate’",
-   "summary": "Novak Djokovic advanced to the Six Kings Slam final on Monday after defeating Alexander Zverev in straight sets. Djokovic proved too strong for the world...",
-   "url": "https://sports.yahoo.com/tennis/articles/novak-djokovic-message-tennis-fans-083000878.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 3:30 AM ET",
-   "publishedAt": "2026-12-29T08:30:00.000Z",
-   "image": "https://media.zenfs.com/en/tennishead_808/b60b4e512c7eed3a6751cdeb643a5162.jpg",
+   "time": "Dec 29, 4:22 AM ET",
+   "publishedAt": "2026-12-29T09:22:00.000Z",
+   "image": "https://media.zenfs.com/en/onefootball_articles_802/39497484087773fe8ee450192e9a6dd0_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1372,6 +1349,29 @@
    "publishedAt": "2026-12-29T04:24:21.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/ff24190a-16x9_960.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 28, 8:39 PM ET",
+   "publishedAt": "2026-12-29T01:39:57.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+   "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+   "source": "CBS Sports",
+   "time": "Dec 28, 7:36 PM ET",
+   "publishedAt": "2026-12-29T00:36:34.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/29/a90f0e22-5b54-4b88-8257-901a4e7cd93f/kalshi-promo-code-cbssports55.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   }
  ],
  "markets": [
@@ -1398,38 +1398,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,670",
-   "change": "+1.26%",
+   "value": "$48,743",
+   "change": "+0.88%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
    "value": "$1,561",
-   "change": "+1.89%",
+   "change": "+1.62%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,631.30",
-   "change": "+0.78%",
+   "value": "$3,626.90",
+   "change": "+0.66%",
    "dir": "up",
    "note": "Dec 29"
   }
  ],
  "ticker": [
-  "Palestinian death toll from the Israel-Hamas war has reached 75,000",
+  "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
   "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
   "Famed voice actress Eve Brenner dies at 101",
-  "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
   "Potential 2028 Democrats seize on Trump’s Cuba strikes",
   "Nick Cannon, Dad of 12 With 6 Women, Faces $6.6 Million Tax Debt: Report",
+  "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
   "Suspect dead after Belle Isle officer involved shooting",
   "Trump refuses to sign tougher AI export control bill — but will let it become law",
-  "WATCH: Fmr. Navy Cdr. says Cuba drones would be an ‘effective way of terrifying the U.S.’",
-  "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-  "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo"
+  "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
+  "Inside the $200 million Texas facility helping NASA prepare to build a home on the moon",
+  "Treasury yields rise as investors await Fed Minutes",
+  "Seven killed as ethnic violence flares in India’s Manipur"
  ]
 }
