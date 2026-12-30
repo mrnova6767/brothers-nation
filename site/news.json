@@ -1,16 +1,51 @@
 {
- "updated": "2026-12-30T02:28:12.328Z",
+ "updated": "2026-12-30T03:17:11.762Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Trump’s Cuba strike threatens to stretch an already strained US military even thinner",
-   "summary": "Trump’s bombing of Cuba raised the prospect of another military campaign miles from Florida as the Pentagon struggles to keep pace with the demands of his second term.",
-   "url": "https://abcnews.com/Politics/trumps-cuba-strike-threatens-stretch-strained-military-thinner/story?id=139239667",
+   "headline": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
+   "summary": "Chevy Chase says he's on the mend after a heart issue caused weight loss, as wife Jayni Chase revealed he's enjoying a new medical marijuana prescription.",
+   "url": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still",
+   "source": "Fox News",
+   "time": "Dec 29, 10:02 PM ET",
+   "publishedAt": "2026-12-30T03:02:20.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/chevy-chase-fort-lauderdale-film-festival.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "New video games and industry trends to watch in 2027",
+   "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
+   "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 29, 9:56 PM ET",
+   "publishedAt": "2026-12-30T02:56:15.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6304/live/e10c8500-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Cuba live updates: Trump says Rubio has delivered the U.S. 'terms' to Cuba",
+   "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
    "source": "ABC News",
-   "time": "Dec 29, 9:25 PM ET",
-   "publishedAt": "2026-12-30T02:25:29.000Z",
-   "image": "https://s.abcnews.com/images/International/f35-3-ht-gmh-260320_1774016299023_hpMain_16x9_1600.jpg",
+   "time": "Dec 29, 9:41 PM ET",
+   "publishedAt": "2026-12-30T02:41:58.000Z",
+   "image": "https://s.abcnews.com/images/Politics/Trump-shield-of-americas_1798597007168_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
+   "summary": "Former Atlanta Falcons linebacker Jonathan Massaquoi died Tuesday at 38, the team announced. A cause of death has not been made public as tributes pour in.",
+   "url": "https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce",
+   "source": "Fox News",
+   "time": "Dec 29, 9:40 PM ET",
+   "publishedAt": "2026-12-30T02:40:06.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jonathan-massaquoi-falcons-preseason-2014_001.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -21,8 +56,18 @@
    "time": "Dec 29, 9:23 PM ET",
    "publishedAt": "2026-12-30T02:23:39.000Z",
    "image": "https://s.abcnews.com/images/GMA/hippo-richmondzoo-ab-261229_1798580689852_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Bucky Irving hints at NFL return after saying he would not play for Buccaneers again: 'Personal'",
+   "summary": "Bucky Irving's new Instagram post says \"this next season is personal\" as Todd Bowles says the Buccaneers may have seen his last snap of the 2026 season.",
+   "url": "https://www.foxnews.com/outkick-sports/bucky-irving-hints-nfl-return-after-saying-would-not-play-buccaneers-again-personal",
+   "source": "Fox News",
+   "time": "Dec 29, 9:23 PM ET",
+   "publishedAt": "2026-12-30T02:23:34.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bucs-bucky-irving-white-practice.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -37,36 +82,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Dem guest gets pushback from MS NOW host after arguing Iran was not an imminent threat to US",
-   "summary": "Rep. Adam Smith argued Iran posed no imminent threat before President Donald Trump launched the war, telling MS NOW host Erielle Reshef that Trump is coercing Cuba with no plan.",
-   "url": "https://www.foxnews.com/media/dem-guest-pushback-ms-now-host-claims-iran-not-imminent-threat-us",
-   "source": "Fox News",
-   "time": "Dec 29, 9:05 PM ET",
-   "publishedAt": "2026-12-30T02:05:34.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/adam-smith-congress-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Tiki Barber issues blunt warning about Malik Nabers' NFL future after costly drops in Giants' loss to Lions",
-   "summary": "Tiki Barber says Malik Nabers will be a disappointment gone in three years unless the New York Giants star fixes drops and attacks the offseason.",
-   "url": "https://www.foxnews.com/outkick-sports/tiki-barber-issues-blunt-warning-malik-nabers-nfl-future-costly-drops-giants-loss-lions",
-   "source": "Fox News",
-   "time": "Dec 29, 9:04 PM ET",
-   "publishedAt": "2026-12-30T02:04:05.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Malik-Nabers-NYG-MNF.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Bears coach Ben Johnson has blunt reaction to Packers' Zaire Franklin's leg twist that injured star RB",
-   "summary": "Bears coach Ben Johnson said he was \"not happy\" reviewing the tape of Zaire Franklin's leg twist on Kyle Monangai, who is reportedly expected to miss multiple games.",
-   "url": "https://www.foxnews.com/outkick-sports/bears-coach-ben-johnson-blunt-reaction-packers-zaire-franklin-leg-twist-injured-star-rb",
-   "source": "Fox News",
-   "time": "Dec 29, 8:52 PM ET",
-   "publishedAt": "2026-12-30T01:52:52.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kyle-monangai-injured-bears-packers.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "headline": "Trump says weapons in Cuba could have come from Iran",
+   "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other…",
+   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
+   "source": "NBC News",
+   "time": "Dec 29, 9:11 PM ET",
+   "publishedAt": "2026-12-30T02:11:45.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798596699752_f_mo_la_trump_cuba_weapons_iran_261229_S3_1920x1080-183ggc.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -99,8 +122,7 @@
    "time": "Dec 29, 7:46 PM ET",
    "publishedAt": "2026-12-30T00:46:20.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/28c70322-6fac-4310-b1f5-128e3b5151a8/thumbnail/1200x630g2/6018a69af85fe60559df6901a4936edf/timmerman-111249247-1797550068813077-r.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -114,26 +136,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Mounting questions over fatal police shooting of unarmed woman in Oregon",
-   "summary": "Bystander video appears to show the moments following the fatal police shooting of 26-year-old Katherine Timmerman in Eastern Oregon. Tom Hanson reports.",
-   "url": "https://www.cbsnews.com/video/mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon/",
-   "source": "CBS News",
-   "time": "Dec 29, 7:36 PM ET",
-   "publishedAt": "2026-12-30T00:36:00.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d6576ca4-de6b-45f5-9626-a7ed226f9e0c/thumbnail/1200x630/35ee96cecf34bd06316e560d1cfc058d/cbsn-fusion-mounting-questions-over-fatal-police-shooting-unarmed-woman-oregon-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Orlando Magic struggle offensively in 102-79 loss to Charlotte Hornets",
+   "summary": "The Charlotte Hornets defeated the Orlando Magic 102-79 at Spectrum Center, securing their fifth straight win.",
+   "url": "https://www.wftv.com/news/local/orlando-magic-struggle-offensively-102-79-loss-charlotte-hornets/G7J3ZM6KMZAL7OUX6DFMQXR2JE/",
+   "source": "WFTV 9",
+   "time": "Dec 29, 9:52 PM ET",
+   "publishedAt": "2026-12-30T02:52:21.000Z",
+   "image": "https://www.wftv.com/resizer/v2/ILO2VA4BERC3RMQJRM4CIZXXHU.png?auth=0c16ee9629cf3368f71349a6fe89e5e12915852f6ae43b0bf7880d3c7de57331&smart=true&width=5988&height=5020",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
+   "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "The Papers: 'Isolated tyrant' and 'over-65s to outnumber under-18s in UK'",
-   "summary": "The global condemnation following the US military strikes on Cuba is a focus of Wednesday's papers.",
-   "url": "https://www.bbc.co.uk/news/articles/cqdjjymzr2mvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 7:28 PM ET",
-   "publishedAt": "2026-12-30T00:28:54.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/001a/live/915dca60-03df-11f2-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "New on Netflix: One last season for ‘Emily in Paris,’ the feud heats up in ‘Hasan vs. Ronny,’ Jamie Dornan plays twins",
+   "summary": "Streaming Thursday, Dec. 24: Emily in Paris — The sixth and final season shifts the action to Greece and Monaco, forcing Emily to question whether her loyalties still lie in Paris. (Netflix)",
+   "url": "https://www.orlandoweekly.com/movies-tv/couchsurfing/new-on-netflix-one-last-season-for-emily-in-paris-the-feud-heats-up-in-hasan-vs-ronny-jamie-dornan-plays-twins/",
+   "source": "Orlando Weekly",
+   "time": "Dec 29, 9:48 PM ET",
+   "publishedAt": "2026-12-30T02:48:30.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/12/FILM_TheTwin_Netflix_002.jpg?fit=1000%2C563&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -141,11 +164,33 @@
    "summary": "Several cold weather shelters are open Tuesday with a frosty night in store for many in Central Florida.",
    "url": "https://www.wesh.com/article/central-florida-cold-weather-shelters-open-brevard-osceola-lake-flagler/74814204",
    "source": "WESH 2",
-   "time": "Dec 29, 9:07 PM ET",
-   "publishedAt": "2026-12-30T02:07:00.000Z",
+   "time": "Dec 29, 9:40 PM ET",
+   "publishedAt": "2026-12-30T02:40:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/cold-weather-shelters-65d3b6349093e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Two military jets catch fire after colliding on the ground at Tucson International Airport",
+   "summary": "Two F-16 jets collided on the ground Tuesday at Tucson International Airport, causing fires on both aircraft.",
+   "url": "https://www.wesh.com/article/two-military-jets-fire-colliding-tucson-international-airport/74814314",
+   "source": "WESH 2",
+   "time": "Dec 29, 9:37 PM ET",
+   "publishedAt": "2026-12-30T02:37:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/01e53ea3-413e-4540-a6a0-11a2d7c0b0ba.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Scammers target cruise passengers with fake payment link",
+   "summary": "Travel advisors warn Princess Cruises passengers about a phishing email scam threatening to cancel reservations unless travelers click a fake payment link.",
+   "url": "https://www.fox35orlando.com/video/fmc-ia2oqovf5iiyh6cm",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 29, 9:25 PM ET",
+   "publishedAt": "2026-12-30T02:25:35.000Z",
+   "image": "https://static-media.fox.com/fmcv3/prod/fts/zb0vx7v6j7snp01x/yzruzofqhfwohnse.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -171,17 +216,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "VIDEO: Dashcam captures Christmas Day road rage shooting on I-435 in Kansas City",
-   "summary": "Dashcam video captures a Christmas Day road rage shooting on I-435 near State Line Road. Kansas City police have identified the vehicle and driver.",
-   "url": "https://www.wesh.com/article/kansas-city-christmas-day-road-rage-shooting-i-435-dashcam/74814175",
-   "source": "WESH 2",
-   "time": "Dec 29, 8:42 PM ET",
-   "publishedAt": "2026-12-30T01:42:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/5ba57e73-9af1-485d-8146-e3b0e9f24388/4ec08f38-49df-4fed-870d-6bc553a92f65.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Loved ones mourn family killed in Conway home",
    "summary": "Friends and coworkers mourn Richard, Sherry, and Allyson Birckhead after the beloved family was killed in their Conway home while the Orange County Sheriff’s Office searches for the suspect.",
    "url": "https://www.fox35orlando.com/video/fmc-ch1wj2m270vgh9x0",
@@ -200,8 +234,7 @@
    "time": "Dec 29, 8:13 PM ET",
    "publishedAt": "2026-12-30T01:13:09.000Z",
    "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/edgewater-hit-and-run.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -213,29 +246,6 @@
    "publishedAt": "2026-12-30T00:14:01.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-30-2026%2Ft_8e1f33e12a6344b1bb7d05a29dd9f82e_name_ORCO_OLD_DOMINION_RD_911_EMERGENCY.jpeg?auth=c9f9128bd7198502c3fa69bde4fccb942a1bbf09fa2e1c005b68a38e41235592&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Cuban Americans celebrate US strikes on Cuba as international tensions rise",
-   "summary": "Cuban Americans in Miami celebrate U.S. military strikes on Cuba, while the United Nations condemns the attacks and warns against escalation",
-   "url": "https://www.wftv.com/news/local/cuban-americans-celebrate-us-strikes-cuba-international-tensions-rise/3RDV7U2RTVH4FO6DM47FF5CVX4/",
-   "source": "WFTV 9",
-   "time": "Dec 29, 7:06 PM ET",
-   "publishedAt": "2026-12-30T00:06:05.000Z",
-   "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F12-29-2026%2Ft_7588d339cf5d493b8d16a6a870d50402_name_Copy_of_Custom_Story_Image_Template__81_.png?auth=000fe270fa6a8663960d312902b896710dfe0fda1ada4dd442c4dee4b85d96bf&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "1 killed in head-on crash in Flagler County, State Road 11 shut down: FHP",
-   "summary": "",
-   "url": "https://www.fox35orlando.com/news/1-killed-head-on-crash-flagler-county-state-road-11-shut-down-fhp",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 29, 6:24 PM ET",
-   "publishedAt": "2026-12-29T23:24:07.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2023/07/fhp-generic.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
   },
   {
    "cat": "orlando",
@@ -260,15 +270,60 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Sanford police investigate multiple e-bike theft reports since Dec. 1",
-   "summary": "A Sanford man says his e-bike was stolen from his front porch on Christmas Eve, and he said he’s not the only victim in his neighborhood.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/29/sanford-police-investigate-multiple-e-bike-theft-reports-since-dec-1/",
-   "source": "WKMG News 6",
-   "time": "Dec 29, 5:05 PM ET",
-   "publishedAt": "2026-12-29T22:05:15.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/d78d089d-1e61-46fb-b721-5083e5cee3ef/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "cat": "politics",
+   "headline": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+   "summary": "Cuba is declared the \"capital of twenty-first century communism\" in a State Department report warning the island is a global hub for foreign influence and propaganda.",
+   "url": "https://www.foxnews.com/politics/asra-nomani-white-house-invokes-report-cubas-decades-long-political-terrorism-against-us",
+   "source": "Fox News",
+   "time": "Dec 29, 10:07 PM ET",
+   "publishedAt": "2026-12-30T03:07:41.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/2split-rubio-castro.png?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "time": "Dec 29, 9:58 PM ET",
+   "publishedAt": "2026-12-30T02:58:23.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
+   "summary": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
+   "url": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters",
+   "source": "Fox News",
+   "time": "Dec 29, 9:42 PM ET",
+   "publishedAt": "2026-12-30T02:42:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/hasan-piker-pramila-jayapal.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Haley criticizes President Trump for military strikes against Cuba",
+   "summary": "Former United Nations Ambassador Nikki Haley criticized President Trump for recent U.S. military strikes on a facility believed to belong to the Cuban armed forces in a social media post Tuesday. “Right now we need to…",
+   "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
+   "source": "The Hill",
+   "time": "Dec 29, 9:31 PM ET",
+   "publishedAt": "2026-12-30T02:31:33.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2024/11/AP24237095004398-e1731603067854.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "Voters said no to data centers. Now SpaceX is launching them into space.",
+   "summary": "No one owns the nighttime sky, but Elon Musk acts as though he does.",
+   "url": "https://thehill.com/opinion/technology/6304721-spacex-starmind-orbital-data-centers/",
+   "source": "The Hill",
+   "time": "Dec 29, 9:30 PM ET",
+   "publishedAt": "2026-12-30T02:30:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2282161146.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -279,18 +334,8 @@
    "time": "Dec 29, 9:11 PM ET",
    "publishedAt": "2026-12-30T02:11:17.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362545477979-e1798476159903.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "U.N. chief, U.S. allies condemn Cuba strikes at emergency meeting",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "time": "Dec 29, 8:33 PM ET",
-   "publishedAt": "2026-12-30T01:33:14.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -301,17 +346,6 @@
    "time": "Dec 29, 8:15 PM ET",
    "publishedAt": "2026-12-30T01:15:37.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26361049030827-e1798593093123.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Whitmer opts into Trump-backed scholarship tax credit",
-   "summary": "Outgoing Michigan Gov. Gretchen Whitmer (D) announced Tuesday she is opting her state into President Trump's Federal Scholarship Tax Credit program, joining a small group of Democrats to enroll in the initiative…",
-   "url": "https://thehill.com/homenews/state-watch/6307092-whitmer-opts-michigan-trump-federal-scholarship/",
-   "source": "The Hill",
-   "time": "Dec 29, 8:05 PM ET",
-   "publishedAt": "2026-12-30T01:05:57.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26266613372730-e1796911965294.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -349,17 +383,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Talarico among 4 newcomers on Arms Services panel",
-   "summary": "{beacon} Defense &National Security Defense &National Security The Big Story Talarico among 4 newcomers on Arms Services panel Sen.-elect James Talarico (D-Texas) is among the four Democratic Party newcomers on the…",
-   "url": "https://thehill.com/newsletters/defense-national-security/6307061-talarico-among-4-newcomers-on-arms-services-panel/",
-   "source": "The Hill",
-   "time": "Dec 29, 6:19 PM ET",
-   "publishedAt": "2026-12-29T23:19:37.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/talaricojames_110926gn04_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
    "summary": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
@@ -381,26 +404,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
-   "summary": "President Donald Trump cited Cuba's drone program for the U.S. strike on Havana, but an expert says the aircraft appear unlikely to reach Florida.",
-   "url": "https://www.foxnews.com/politics/cubas-drones-threaten-us-forces-even-if-they-cant-reach-florida-experts-warn",
-   "source": "Fox News",
-   "time": "Dec 29, 1:55 PM ET",
-   "publishedAt": "2026-12-29T18:55:45.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/cuba-orange-drone.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
+   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 29, 10:05 PM ET",
+   "publishedAt": "2026-12-30T03:05:57.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
-   "summary": "DNC debate overseer Minyon Moore previously directed Kamala Harris' dark money nonprofit KDH for the People, Sludge reports, citing a new tax filing.",
-   "url": "https://www.foxnews.com/politics/dnc-picks-ex-director-harris-dark-money-group-2028-debates-despite-new-restrictions",
-   "source": "Fox News",
-   "time": "Dec 29, 1:45 PM ET",
-   "publishedAt": "2026-12-29T18:45:32.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kamala-harris-october-2026.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+   "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 9:30 PM ET",
+   "publishedAt": "2026-12-30T02:30:36.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 29, 9:28 PM ET",
+   "publishedAt": "2026-12-30T02:28:36.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Nigerian presidential candidate pledges to restore fuel subsidies",
+   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 9:19 PM ET",
+   "publishedAt": "2026-12-30T02:19:40.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3457ef-1798592495.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -412,17 +457,6 @@
    "publishedAt": "2026-12-30T02:12:03.000Z",
    "image": "https://s.france24.com/media/display/9607fae2-88eb-11eb-b057-005056bf87d6/w:1024/p:16x9/000_96D4CC.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Google says cutting-edge AI code stolen in Christmas hack",
-   "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:07 PM ET",
-   "publishedAt": "2026-12-30T02:07:18.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -445,18 +479,6 @@
    "publishedAt": "2026-12-30T01:33:11.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/cb9c/live/febcdc40-03e9-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-   "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 8:21 PM ET",
-   "publishedAt": "2026-12-30T01:21:28.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
   },
   {
    "cat": "world",
@@ -493,28 +515,6 @@
   },
   {
    "cat": "world",
-   "headline": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-   "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 7:45 PM ET",
-   "publishedAt": "2026-12-30T00:45:12.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-1.01.10-PM-1-1779876258.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
-   "summary": "Border residents weigh security concerns against family ties and livelihoods.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 7:01 PM ET",
-   "publishedAt": "2026-12-30T00:01:08.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_3898-1798354875.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "UN Condemns U.S. Strikes while Miami cheers",
    "summary": "International criticism of the U.S. strikes on Cuba is growing, while reactions from Havana and Miami reflect sharply differing views of Washington's actions.",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
@@ -534,6 +534,17 @@
    "publishedAt": "2026-12-29T21:44:47.000Z",
    "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC",
+   "time": "Dec 29, 10:07 PM ET",
+   "publishedAt": "2026-12-30T03:07:50.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -636,6 +647,17 @@
   },
   {
    "cat": "money",
+   "headline": "Nordson Stock Has One Thing Left To Prove",
+   "summary": "Nordson shares have returned more than a third over the past year with dividends included, while the S&P 500 returned about 9%. The company's fastest-growing business now brings in about a quarter of its sales, and…",
+   "url": "https://www.trefis.com/stock/ndsn/articles/639178/nordson-stock-has-one-thing-left-to-prove/2026-12-29?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 29, 6:47 PM ET",
+   "publishedAt": "2026-12-29T23:47:04.000Z",
+   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/03/20033839/aluminium-silver-gold-metal-aluminum-shiny-stockpack-pixabay.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
    "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
    "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
@@ -644,28 +666,6 @@
    "publishedAt": "2026-12-29T23:45:00.000Z",
    "image": "https://images.mktw.net/im-88436405",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "How Cuba got drones to deter a U.S. attack — guaranteeing one instead",
-   "summary": "Six days before the strike, President Donald Trump told Politico there was no immediate situation requiring military action against Cuba.",
-   "url": "https://fortune.com/article/cuba-drones-deter-us-attack-state-department-counterterrorism/",
-   "source": "Fortune",
-   "time": "Dec 29, 6:06 PM ET",
-   "publishedAt": "2026-12-29T23:06:09.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/havana-shipyard-strike-damage.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "‘Hunger, desperation and overthrow of government’: A U.S. official spelled out the Cuba strategy in 1960",
-   "summary": "Since January 2026, the U.S. has ended the flow of Venezuelan oil to Cuba and used pressure to prevent other nations from trading with the island.",
-   "url": "https://fortune.com/article/cuba-sanctions-1960-hunger-desperation-oil-cutoff-us-strikes/",
-   "source": "Fortune",
-   "time": "Dec 29, 6:05 PM ET",
-   "publishedAt": "2026-12-29T23:05:32.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/havana-blackout-street-cooking.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "viral",
@@ -757,6 +757,17 @@
   },
   {
    "cat": "viral",
+   "headline": "Hans Niemann accuses Magnus Carlsen of breaking chess rules by swearing loudly during match",
+   "summary": "Hans Niemann has accused longtime rival Magnus Carlsen of breaking the rules by swearing during their match at the World Blitz Chess Championship.",
+   "url": "https://www.dexerto.com/entertainment/hans-niemann-accuses-magnus-carlsen-of-breaking-chess-rules-by-swearing-loudly-during-match-3440116/",
+   "source": "Dexerto",
+   "time": "Dec 29, 4:24 PM ET",
+   "publishedAt": "2026-12-29T21:24:35.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/magnus-hands-draw-swearing-loud.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Spore-inspired game devs call Asmongold’s AI game “extraordinarily uninspired” and threaten legal action",
    "summary": "Moteborn’s developers questioned Soul’s originality and said they could send Asmongold a cease-and-desist after he demoed the AI game on stream.",
    "url": "https://www.dexerto.com/twitch/spore-inspired-game-devs-call-asmongolds-ai-game-extraordinarily-uninspired-and-threaten-legal-action-3440109/",
@@ -786,28 +797,6 @@
    "time": "Dec 29, 3:39 PM ET",
    "publishedAt": "2026-12-29T20:39:31.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2025/04/14/STALKERS-THE-LAST-OF-US.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Warriors send Draymond Green, Kristaps Porzingis, and Moses Moody to Wizards for Anthony Davis",
-   "summary": "The Golden State Warriors have landed Anthony Davis in a blockbuster deal that involved trading Draymond Green to the Washington Wizards.",
-   "url": "https://www.dexerto.com/sports/warriors-send-draymond-green-kristaps-porzingis-and-moses-moody-to-wizards-for-anthony-davis-3440099/",
-   "source": "Dexerto",
-   "time": "Dec 29, 3:20 PM ET",
-   "publishedAt": "2026-12-29T20:20:15.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/anthony-davis.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "youtube",
-   "headline": "Hans Niemann accuses Magnus Carlsen of breaking chess rules by swearing loudly during match",
-   "summary": "Hans Niemann has accused longtime rival Magnus Carlsen of breaking the rules by swearing during their match at the World Blitz Chess Championship.",
-   "url": "https://www.dexerto.com/entertainment/hans-niemann-accuses-magnus-carlsen-of-breaking-chess-rules-by-swearing-loudly-during-match-3440116/",
-   "source": "Dexerto",
-   "time": "Dec 29, 4:24 PM ET",
-   "publishedAt": "2026-12-29T21:24:35.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/29/magnus-hands-draw-swearing-loud.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
@@ -842,6 +831,17 @@
    "publishedAt": "2026-12-28T21:08:44.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/GettyImages-2311752807.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Bomb Cyclone Forecast To Dump More Than Half A Year’s Worth Of Rain On L.A. In Just A Few Days",
+   "summary": "El Niño may have finally arrived. ABC7 Chief Meteorologist Dallas Raines warned this evening of an impending “bomb cyclone” set to hit Los Angeles in the next few days. A bomb cyclone would generate an atmospheric…",
+   "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+   "source": "Deadline",
+   "time": "Dec 29, 10:04 PM ET",
+   "publishedAt": "2026-12-30T03:04:56.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/nws-rain.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -933,17 +933,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
-   "summary": "Marlin “Boots” Southerland, who appeared on Yellowstone, died of stomach cancer on Christmas Day, his daughter Tara told TMZ. The stuntman, horseman and real-life cowboy was apparently diagnosed in September, but his…",
-   "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/",
-   "source": "Deadline",
-   "time": "Dec 29, 6:08 PM ET",
-   "publishedAt": "2026-12-29T23:08:39.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Marlin-Boots-Southerland.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar",
    "summary": "It's more than you think, but perhaps less than you've heard.",
    "url": "https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/",
@@ -974,6 +963,39 @@
    "publishedAt": "2026-12-29T22:28:50.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/willem_dafoe_conan_split.jpg?w=1296&h=730&crop=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Heidi Klum, 53, rocks thong while dancing in a pool on holiday getaway: ‘Supermodel!’",
+   "summary": "Klum previously flaunted a romantic date night with husband Tom Kaulitz.",
+   "url": "https://pagesix.com/2026/12/29/celebrity-news/heidi-klum-dances-in-pool-during-holiday-getaway/",
+   "source": "Page Six",
+   "time": "Dec 29, 9:59 PM ET",
+   "publishedAt": "2026-12-30T02:59:57.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fwww-instagram-com-p-dhihkyerx8t-153292027.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Brandi Glanville takes bitter feud with ex Eddie Cibrian to the next level with savage move",
+   "summary": "The \"Real Housewives of Beverly Hills\" alum called her ex-husband an \"Eddiot.\"",
+   "url": "https://pagesix.com/2026/12/29/celebrity-news/brandi-glanville-takes-bitter-feud-with-ex-eddie-cibrian-to-the-next-level-with-savage-move/",
+   "source": "Page Six",
+   "time": "Dec 29, 9:43 PM ET",
+   "publishedAt": "2026-12-30T02:43:00.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbrandi-glanville-takes-bitter-feud-153289089.jpg?w%3D1024",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Tristan Schukraft’s MISTR: Fires Back at Criticism of PrEP Program",
+   "summary": "Tristan Schukraft -- a telehealth mogul who also owns popular clubs like The Abbey in Los Angeles -- is being accused of using HIV medication to make a fortune ... but his company's clapping back at the hate. Here's…",
+   "url": "https://www.tmz.com/2026/12/29/tristan-schukraft-company-denies-him-exploiting-laws-to-profit-from-prep/",
+   "source": "TMZ",
+   "time": "Dec 29, 9:38 PM ET",
+   "publishedAt": "2026-12-30T02:38:03.000Z",
+   "image": "https://imagez.tmz.com/image/0c/16by9/2026/12/30/0cdffdc179944c078f43cb25ef2c48d9_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1043,17 +1065,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Keke Palmer vs. Ivana Knoll -- Snow Babes Edition",
-   "summary": "Snow days and winter-hot babes are piling up on the \"For You Page\" ... Take a good look at Keke Palmer and Ivana Knoll pulling up in mountain-top drip, who's your fave snowy babe?! Keke's rockin' red-hot outerwear, and…",
-   "url": "https://www.tmz.com/2026/12/29/keke-palmer-vs-ivana-knoll-snow-babes/",
-   "source": "TMZ",
-   "time": "Dec 29, 8:00 PM ET",
-   "publishedAt": "2026-12-30T01:00:25.000Z",
-   "image": "https://imagez.tmz.com/image/07/16by9/2026/12/29/072b07227a5a4e8294e89563884fefee_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings in furious rant: ‘It’s damaging’",
    "summary": "Collin and his famous mother have been estranged for years.",
    "url": "https://pagesix.com/2026/12/29/celebrity-news/collin-gosselin-accuses-mom-kate-of-lying-about-christmas-reunion-with-siblings/",
@@ -1063,28 +1074,6 @@
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fcollin-gosselin-accuses-mom-kate-153282486.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "celebs",
-   "headline": "Mazzy Star founder Suki Ewers’ cause of death and secret health battle revealed after music legend died at 66",
-   "summary": "The Mazzy Star musician kept her devastating diagnosis largely private, sharing her health struggles with only a small circle of loved ones.",
-   "url": "https://pagesix.com/2026/12/29/celebrity-news/mazzy-star-founder-suki-ewers-cause-of-death-secret-health-battle-revealed-after-music-legend-dies/",
-   "source": "Page Six",
-   "time": "Dec 29, 7:41 PM ET",
-   "publishedAt": "2026-12-30T00:41:34.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2FGettyImages-142884211.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Zendaya’s stylist Law Roach reveals how much ‘Dune’ actress really pays him: ‘She invested in me’",
-   "summary": "The stylist talked about his \"true partnership\" with the A-list actress, whom he's worked with since 2011.",
-   "url": "https://pagesix.com/2026/12/29/style/zendayas-stylist-law-roach-reveals-how-much-she-pays-him/",
-   "source": "Page Six",
-   "time": "Dec 29, 7:29 PM ET",
-   "publishedAt": "2026-12-30T00:29:26.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F6-29-26-show-coverage-153281027.jpg?w%3D683",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1242,6 +1231,83 @@
   },
   {
    "cat": "sports",
+   "headline": "Siena men's basketball uses great free-throw shooting to win at Fairfield",
+   "summary": "The defending champion Saints improved to 11-4 overall and 3-0 in the league by beating Fairfield, picked first in the preseason coaches' poll.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/siena-mens-basketball-uses-great-030856577.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 29, 10:08 PM ET",
+   "publishedAt": "2026-12-30T03:08:56.000Z",
+   "image": "https://media.zenfs.com/en/albany_times_union_471/64fffee31ac73c6b8e291c41329a1639.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Iman Shumpert makes social media move against Kevin Durant amid rant",
+   "summary": "Following Iman Shumpert’s rant against Kevin Durant on Monday, Dec. 28, the former NBA star is not yet done getting his point across with his latest social media move. Shumpert, who was a teammate of Durant’s on the…",
+   "url": "https://sports.yahoo.com/nba/articles/iman-shumpert-makes-social-media-030801565.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 29, 10:08 PM ET",
+   "publishedAt": "2026-12-30T03:08:01.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/d94308c5272d68942689ae691c7dcf94.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "After Boston Celtics beat Cavaliers, Paul George reflects on All-Star prospects",
+   "summary": "\"It being my 10th will have some significance to it,\" said George.",
+   "url": "https://sports.yahoo.com/nba/articles/boston-celtics-beat-cavaliers-paul-030611541.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 29, 10:06 PM ET",
+   "publishedAt": "2026-12-30T03:06:11.000Z",
+   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/b9f07b680e05047b3ee3ed0611c560ad.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Pop-Tarts Bowl viewers outraged by ESPN skipping ‘Snackrifice’ in favor of Alamo Bowl coverage",
+   "summary": "Since 2023, the Pop-Tarts Bowl has delighted fans by embracing the absurdity of college football bowl games. Sure, the matchups have been tasty. Kansas State beat NC State in 2023. Iowa State edged out Miami in a…",
+   "url": "https://sports.yahoo.com/college-football/articles/pop-tarts-bowl-viewers-outraged-030540559.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 29, 10:05 PM ET",
+   "publishedAt": "2026-12-30T03:05:40.000Z",
+   "image": "https://media.zenfs.com/en/awful_announcing_173/d6af02d357dba3cd824450f933a02179.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Tarasenko, Cuylle and McLeod 3-point games help Rangers past Red Wings 5-4",
+   "summary": "NEW YORK (AP) — Vladimir Tarasenko had two goals and an assist and linemates Will Cuylle and Ryan McLeod had three assists apiece, helping the New York Rangers extend their winning streak to three games with a 5-4…",
+   "url": "https://sports.yahoo.com/nhl/articles/tarasenko-cuylle-mcleod-3-point-030510126.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 29, 10:05 PM ET",
+   "publishedAt": "2026-12-30T03:05:10.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/54101c02cd3d876250315c83b80a479a6a810e0a8aba58f4641ed54a8bbdcb1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fb9c0898cf50aad758ca8f1261f81f034.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Penn State vs. Kentucky Music City Bowl picks: Odds, spread and opt-out news amid Kenny Minchey portal drama",
+   "summary": "Rocco Becht and a depleted Nittany Lions roster face a Wildcats squad navigating late quarterback uncertainty in Nashville on Wednesday",
+   "url": "https://www.cbssports.com/betting/news/penn-state-vs-kentucky-music-city-bowl-picks-odds-spread-and-opt-out-news-amid-kenny-minchey-portal-drama/",
+   "source": "CBS Sports",
+   "time": "Dec 29, 9:54 PM ET",
+   "publishedAt": "2026-12-30T02:54:56.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/826c3434-ad56-46c1-bd43-3818e2bf4c55/2026-11-21t210922z-423235186-mt1usatoday30419572-rtrmadp-3-ncaa-football-rutgers-at-penn-state-jpg.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Darian Mensah calls NFL Draft vs. Miami decision 'added stress' as Hurricanes push for QB's return",
+   "summary": "UM's Heisman Trophy finalist is struggling with the choice of where to play in 2027",
+   "url": "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/",
+   "source": "CBS Sports",
+   "time": "Dec 29, 9:26 PM ET",
+   "publishedAt": "2026-12-30T02:26:24.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/1d1cc254-5a3a-4ee7-bbfc-7e84bc9bc459/darian-mensah.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
    "summary": "The full schedule for the 2026-27 college football bowl season",
    "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
@@ -1250,50 +1316,6 @@
    "publishedAt": "2026-12-30T02:22:44.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Oklahoma State blows out Clemson in Pop-Tarts Bowl and enjoys the spoils of the annual toaster pastry sacrifice",
-   "summary": "For the fourth year in a row, the winners got to eat giant Pop-Tarts.",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/oklahoma-state-blows-out-clemson-in-pop-tarts-bowl-and-enjoys-the-spoils-of-the-annual-toaster-pastry-sacrifice-022132814.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 9:21 PM ET",
-   "publishedAt": "2026-12-30T02:21:32.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/4bd09d7bcd3efd085062fe34e4d7517673ee89f26ba7901738ad251bc7e2718f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F3b9b9d83-3155-4c1c-ace5-a58d5940b634",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kevin Harvick Ponders Toyota’s Future Without Denny Hamlin",
-   "summary": "Kevin Harvick pondered Toyota's future beyond Denny Hamlin.",
-   "url": "https://sports.yahoo.com/nascar/articles/kevin-harvick-ponders-toyota-future-021910081.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 9:19 PM ET",
-   "publishedAt": "2026-12-30T02:19:10.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0de2df360be2358dc2b2161655b0321e5591b689807d9917fd820caade6dda2b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2F86455646cf788ed52b711529323e6a0a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Women’s Basketball Takes 14 More Shots Than Indiana and Loses 69-53",
-   "summary": "Mia Pauldo scores 22 on 8-of-25 shooting as Rutgers goes 2-of-19 from three, loses Zachara Perkins and Tara Daye to fouls and falls to 13-3",
-   "url": "https://sports.yahoo.com/womens-college-basketball/articles/women-basketball-takes-14-more-021831485.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 9:18 PM ET",
-   "publishedAt": "2026-12-30T02:18:31.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/5bf92c7e9746e71bc96c489981c07470.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Australia is 323-7 at lunch on the 5th day, leading New Zealand by 177 runs in the 3rd cricket test",
-   "summary": "MELBOURNE, Australia (AP) — Steve Smith fell short of his first century in almost 12 months in a blow to Australia’s chances of saving the third cricket test against New Zealand on Wednesday.In what could be his final…",
-   "url": "https://sports.yahoo.com/cricket/articles/australia-323-7-lunch-5th-021818610.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 29, 9:18 PM ET",
-   "publishedAt": "2026-12-30T02:18:18.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d44093980338e3c60ee5fb34acd715fe87a3b37d155965d2b577e6ee229510f4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F428ed041fbe486c515344bdf01127355.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1331,28 +1353,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Utah vs. Miami odds, time: 2026 College Football Playoff picks, Fiesta Bowl prediction from top model",
-   "summary": "SportsLine's model has locked in its Fiesta Bowl best bets for the Miami Hurricanes vs. Utah Utes in Wednesday's CFP Quarterfinal matchup",
-   "url": "https://www.cbssports.com/betting/news/utah-miami-odds-game-time-2026-college-football-playoff-picks-fiesta-bowl-prediction/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 7:46 PM ET",
-   "publishedAt": "2026-12-30T00:46:57.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/07/612e44da-bc5b-489a-9965-73c4692cc455/devon-dampier-utah-utes-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 17 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-bets-week-17-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 7:43 PM ET",
-   "publishedAt": "2026-12-30T00:43:48.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/03/c1a7c12a-db40-4dd7-8422-f9c06a742717/imagn-tj-watt-steelers.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Matthew Stafford's Best Days Are Behind Him. Can Rams Justify Bringing Him Back?",
    "summary": "The Rams can only bring back Matthew Stafford under one condition, and we share why the Bengals must rest Joe Burrow in this week's QB notebook.",
    "url": "https://www.foxsports.com/stories/nfl/week-16-qb-noteboook-matthew-stafford-rams-cade-klubnik-jets-joe-burrow-bengals",
@@ -1360,17 +1360,6 @@
    "time": "Dec 29, 6:55 PM ET",
    "publishedAt": "2026-12-29T23:55:52.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-39.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Kentucky QB To Portal",
-   "summary": "The college football regular season has come to a close, and players have already found their way to the transfer portal.",
-   "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
-   "source": "FOX Sports",
-   "time": "Dec 29, 6:43 PM ET",
-   "publishedAt": "2026-12-29T23:43:13.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/minchey_16x9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
@@ -1398,38 +1387,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,273",
-   "change": "−1.06%",
+   "value": "$48,287",
+   "change": "−1.25%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,545",
-   "change": "−1.46%",
+   "value": "$1,548",
+   "change": "−1.86%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,560.50",
-   "change": "−0.10%",
-   "dir": "down",
+   "value": "$3,564.20",
+   "change": "+0.00%",
+   "dir": "up",
    "note": "Dec 29"
   }
  ],
  "ticker": [
-  "Baby pygmy hippo born at Virginia zoo just before Christmas makes public debut",
+  "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
+  "Orlando Magic struggle offensively in 102-79 loss to Charlotte Hornets",
+  "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
   "Cold weather shelters open as temperatures fall in Central Florida",
-  "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-  "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-  "Edgewater police seek driver in hit-and-run that injured bicyclist, officials say",
-  "Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings in furious rant: ‘It’s damaging’",
-  "New details emerge after woman killed by Oregon police officer",
-  "1 killed in head-on crash in Flagler County, State Road 11 shut down: FHP",
-  "Will shops open on New Year's Day and are trains running? Your festive guide",
-  "Opponents of Congo President released from 20 year prison sentence",
+  "Haley criticizes President Trump for military strikes against Cuba",
   "Trump says Rubio and Cuban government having \"extremely good talks\"",
-  "Google says cutting-edge AI code stolen in Christmas hack"
+  "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
+  "Collin Gosselin accuses mom Kate of lying about Christmas reunion with siblings in furious rant: ‘It’s damaging’",
+  "Google says cutting-edge AI code stolen in Christmas hack",
+  "New video games and industry trends to watch in 2027",
+  "New on Netflix: One last season for ‘Emily in Paris,’ the feud heats up in ‘Hasan vs. Ronny,’ Jamie Dornan plays twins",
+  "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters"
  ]
 }
