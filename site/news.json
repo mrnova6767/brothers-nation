@@ -1,6 +1,72 @@
 {
- "updated": "2026-12-30T05:21:16.928Z",
+ "updated": "2026-12-30T06:13:38.849Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Monster storms take aim at California with huge amounts of rain and snow possible",
+   "summary": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
+   "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
+   "source": "NPR",
+   "time": "Dec 30, 1:06 AM ET",
+   "publishedAt": "2026-12-30T06:06:05.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "'The space mission that's kept me awake at night'",
+   "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 1:05 AM ET",
+   "publishedAt": "2026-12-30T06:05:25.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "WATCH: AI hackers target governments in Maryland, Kansas",
+   "summary": "ABC News’ Andrew Dymburt spoke with a cybersecurity reporter as a string of cyberattacks raises new questions about whether state governments are prepared for the growing threat of AI-powered hacking",
+   "url": "https://abcnews.com/video/139244605/",
+   "source": "ABC News",
+   "time": "Dec 30, 1:00 AM ET",
+   "publishedAt": "2026-12-30T06:00:28.000Z",
+   "image": "https://s.abcnews.com/images/US/261229_abcnl_prime_cyber_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
+   "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "source": "ABC News",
+   "time": "Dec 30, 12:43 AM ET",
+   "publishedAt": "2026-12-30T05:43:07.000Z",
+   "image": "https://s.abcnews.com/images/Politics/Trump-shield-of-americas_1798597007168_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Officials say storm could force decision on whether to postpone Rose Parade",
+   "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
+   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+   "source": "CBS News",
+   "time": "Dec 30, 12:24 AM ET",
+   "publishedAt": "2026-12-30T05:24:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Singapore charges man with assaulting elderly stall owner who patted his daughter's head",
+   "summary": "A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.",
+   "url": "https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 12:02 AM ET",
+   "publishedAt": "2026-12-30T05:02:01.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
@@ -11,17 +77,6 @@
    "publishedAt": "2026-12-30T04:58:03.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-California-Extreme-Weather-vsb-2329-204384.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
-   "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
-   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
-   "source": "ABC News",
-   "time": "Dec 29, 11:52 PM ET",
-   "publishedAt": "2026-12-30T04:52:06.000Z",
-   "image": "https://s.abcnews.com/images/Politics/Trump-shield-of-americas_1798597007168_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -70,17 +125,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "WATCH: AI hackers target governments in Maryland, Kansas",
-   "summary": "ABC News’ Andrew Dymburt spoke with a cybersecurity reporter as a string of cyberattacks raises new questions about whether state governments are prepared for the growing threat of AI-powered hacking",
-   "url": "https://abcnews.com/video/139244605/",
-   "source": "ABC News",
-   "time": "Dec 29, 10:18 PM ET",
-   "publishedAt": "2026-12-30T03:18:08.000Z",
-   "image": "https://s.abcnews.com/images/US/261229_abcnl_prime_cyber_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "New video games and industry trends to watch in 2027",
    "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
    "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
@@ -88,50 +132,6 @@
    "time": "Dec 29, 9:56 PM ET",
    "publishedAt": "2026-12-30T02:56:15.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6304/live/e10c8500-fd6e-11f1-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Officials say storm could force decision on whether to postpone Rose Parade",
-   "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
-   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
-   "source": "CBS News",
-   "time": "Dec 29, 9:49 PM ET",
-   "publishedAt": "2026-12-30T02:49:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Will shops open on New Year's Day and are trains running? Your festive guide",
-   "summary": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:22 PM ET",
-   "publishedAt": "2026-12-30T02:22:06.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump says weapons in Cuba could have come from Iran",
-   "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other…",
-   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
-   "source": "NBC News",
-   "time": "Dec 29, 9:11 PM ET",
-   "publishedAt": "2026-12-30T02:11:45.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/1798596699752_f_mo_la_trump_cuba_weapons_iran_261229_S3_1920x1080-183ggc.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Newly released government files show concerns over George Best's funeral funding",
-   "summary": "BBC News NI takes a look at some of the information in newly released government files including information on concerns around George Best's funeral.",
-   "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 8:20 PM ET",
-   "publishedAt": "2026-12-30T01:20:21.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/8364/live/e9d30680-ff00-11f1-9fa6-cf13276c3d88.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -199,8 +199,7 @@
    "time": "Dec 29, 10:21 PM ET",
    "publishedAt": "2026-12-30T03:21:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/1c576e8b-035a-4a0d-9edc-24df5fef2260.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -271,6 +270,18 @@
   },
   {
    "cat": "politics",
+   "headline": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+   "summary": "Judge J. Paul Oetken ruled Truth API's paid early access to Donald Trump's Truth Social posts likely violates First Amendment rights of two press groups.",
+   "url": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
+   "source": "Fox News",
+   "time": "Dec 30, 12:42 AM ET",
+   "publishedAt": "2026-12-30T05:42:09.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/donald-trump-truth-social-api-ruling.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
    "headline": "Elizabeth Holmes's new legal team has past ties to Trump",
    "summary": "Disgraced Theranos founder Elizabeth Holmes recently replaced her longtime legal team with a new law firm that has ties to President Trump, according to court filings. “Given the Government’s misconduct, as alleged in…",
    "url": "https://thehill.com/policy/technology/6307233-elizabeth-holmes-trump-legal-ties/",
@@ -278,8 +289,7 @@
    "time": "Dec 29, 10:39 PM ET",
    "publishedAt": "2026-12-30T03:39:52.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP25055759712347-e1792359887265.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -291,17 +301,6 @@
    "publishedAt": "2026-12-30T03:07:41.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/2split-rubio-castro.png?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "time": "Dec 29, 9:58 PM ET",
-   "publishedAt": "2026-12-30T02:58:00.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -382,6 +381,17 @@
   },
   {
    "cat": "politics",
+   "headline": "12/29: CBS Evening News",
+   "summary": "U.S. and Cuban diplomats clash at a U.N. emergency meeting; the daughter of late Cuban leader Fidel Castro celebrates U.S. airstrikes.",
+   "url": "https://www.cbsnews.com/video/122926-cbs-evening-news/",
+   "source": "CBS News",
+   "time": "Dec 29, 6:30 PM ET",
+   "publishedAt": "2026-12-29T23:30:00.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/6128801d-ce8a-471f-b9f5-b79c34af12d7/thumbnail/1200x630/a3fa5b7987dab2aebd23f03ed4afce95/enthumb1229.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say",
    "summary": "Scholars say President Trump is unique among leaders of superpowers in undermining the sources of his nation's global strength.",
    "url": "https://www.npr.org/2026/12/29/nx-s1-6003563/trump-is-unique-in-undermining-the-sources-of-the-u-s-s-global-strength-scholars-say",
@@ -392,15 +402,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Cuba strike was likely months or years in the making, not a last-minute move, former SOCOM advisor says",
-   "summary": "Monday's Cuba strike was a calculated chess move, Christine Balling says, built on months of covert CIA outreach to insiders for change without war.",
-   "url": "https://www.foxnews.com/politics/cuba-strike-months-years-making-not-last-minute-move-former-socom-advisor-says",
-   "source": "Fox News",
-   "time": "Dec 29, 2:58 PM ET",
-   "publishedAt": "2026-12-29T19:58:55.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/931/523/rubio-trump-august-2026.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+   "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 12:46 AM ET",
+   "publishedAt": "2026-12-30T05:46:39.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-Sudan-war-ender-1798525010.jpg?resize=1200%2C630",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+   "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 12:31 AM ET",
+   "publishedAt": "2026-12-30T05:31:31.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T210338Z_1513180150_MT1USATODAY30636974_RTRMADP_3_NBA-WASHINGTON-WIZARDS-AT-BROOKLYN-NETS-1798607248_e3d2b6-1798607534.jpg?resize=1200%2C630&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+   "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 12:30 AM ET",
+   "publishedAt": "2026-12-30T05:30:00.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-30T022538Z_1179489493_RC2ZHPAJ1WA7_RTRMADP_3_CUBA-CRISIS-USA-PROTEST-1798610955.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -426,24 +459,13 @@
   },
   {
    "cat": "world",
-   "headline": "At least 41 killed in truck crash in central Nigeria",
-   "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+   "headline": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
+   "summary": "The record haul includes October’s Binance heist, as South Korea's spy agency warns of AI-driven attacks next year.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 29, 11:05 PM ET",
-   "publishedAt": "2026-12-30T04:05:12.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798603466.jpg?resize=1434%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-   "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 11:01 PM ET",
-   "publishedAt": "2026-12-30T04:01:48.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters-2026-12-29T233206Z_167663932_RC2WHPAC7R0P_RTRMADP_3_USA-CRASH-ARIZONA-landscape-crop-1798602571.jpeg?resize=1920%2C1440",
+   "time": "Dec 29, 11:59 PM ET",
+   "publishedAt": "2026-12-30T04:59:25.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34727d5b-1798599293.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -470,26 +492,15 @@
   },
   {
    "cat": "world",
-   "headline": "Trump says Rubio holding daily talks with Cuba after US strikes",
-   "summary": "Donald Trump said US Secretary of State Marco Rubio is holding hourly talks with Cuban officials to deliver US terms.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_rubio-holding-talks-with-cuba-after-us-strikes-291226?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 9:59 PM ET",
-   "publishedAt": "2026-12-30T02:59:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798599535.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "headline": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
+   "summary": "President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials…",
+   "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
+   "source": "France 24",
+   "time": "Dec 29, 10:20 PM ET",
+   "publishedAt": "2026-12-30T03:20:20.000Z",
+   "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-   "summary": "Saudi-led coalition says it has targeted Houthi ballistic missile and drone workshops inside Yemen.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 9:30 PM ET",
-   "publishedAt": "2026-12-30T02:30:36.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -525,58 +536,47 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Trump plans to ban money transfers from the US to Somalia",
-   "summary": "First, Somalia urges the US Trump administration to roll back plans to stop Somalis living in the United States from sending money back home to support their families. Then, the families of the victims of a stampede at…",
-   "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia",
-   "source": "France 24",
-   "time": "Dec 29, 4:44 PM ET",
-   "publishedAt": "2026-12-29T21:44:47.000Z",
-   "image": "https://s.france24.com/media/display/b9e507a0-03cb-11f2-acfa-59ec80bf33d0/w:1024/p:16x9/DL00006236-VOD-00023727-01.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC",
-   "time": "Dec 29, 11:51 PM ET",
-   "publishedAt": "2026-12-30T04:51:27.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "time": "Dec 29, 11:38 PM ET",
-   "publishedAt": "2026-12-30T04:38:07.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "source": "CNBC",
-   "time": "Dec 29, 11:37 PM ET",
-   "publishedAt": "2026-12-30T04:37:33.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
    "cat": "money",
    "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
    "source": "CNBC",
-   "time": "Dec 29, 11:09 PM ET",
-   "publishedAt": "2026-12-30T04:09:25.000Z",
+   "time": "Dec 30, 1:07 AM ET",
+   "publishedAt": "2026-12-30T06:07:04.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
+   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
+   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+   "source": "CNBC",
+   "time": "Dec 30, 1:06 AM ET",
+   "publishedAt": "2026-12-30T06:06:23.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "source": "CNBC",
+   "time": "Dec 30, 1:00 AM ET",
+   "publishedAt": "2026-12-30T06:00:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108571348-1797372257155-gettyimages-914514540-AFP_YU2BA.jpeg?v=1797372393&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC",
+   "time": "Dec 30, 12:42 AM ET",
+   "publishedAt": "2026-12-30T05:42:45.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
@@ -673,10 +673,43 @@
    "summary": "Be productive tomorrow and get some joy from this mini Atari console and these pet-safe hair dye markers while you can.View Entire Post ›",
    "url": "https://www.buzzfeed.com/emmalord9/hear-me-out-impractical-products",
    "source": "BuzzFeed",
-   "time": "Dec 30, 12:01 AM ET",
-   "publishedAt": "2026-12-30T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/VHwUIDgwB.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 1:08 AM ET",
+   "publishedAt": "2026-12-30T06:08:32.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/nEBcvsgqBA.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "36 Cheaper Swaps For Brands You're Obsessed With, But Don't Want To Blow All Your Money On",
+   "summary": "You are going to want to buy this $8 long-sleeved swap for Skims in at least one bajillion colors.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/cheaper-swaps-obsessed-an",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 1:01 AM ET",
+   "publishedAt": "2026-12-30T06:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/30/01/thumb/7__DDJwXJ.jpg?crop=1245:830;2,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "27 Walmart Products Under $300 That Your Home Is Secretly Yearning For",
+   "summary": "From clever storage to cozy accents, these finds will make your space feel brand-new without the big spend.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/samanthaleffler/walmart-products-under-300-that-your-home-is-secretly",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 12:31 AM ET",
+   "publishedAt": "2026-12-30T05:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/uyRSXXWEh.png?crop=1758%3A1172%3B118%2C144",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Moon phase today: What the Moon will look like on December 30, 2026",
+   "summary": "See the Moon phase expected for December 30, 2026 as well as when the next Full Moon is expected.",
+   "url": "https://mashable.com/science/moon-phase-today-dec-30-2026",
+   "source": "Mashable",
+   "time": "Dec 30, 12:00 AM ET",
+   "publishedAt": "2026-12-30T05:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00zCkjFMMrdz135I1WJntTd/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -686,29 +719,7 @@
    "source": "BuzzFeed",
    "time": "Dec 29, 11:31 PM ET",
    "publishedAt": "2026-12-30T04:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/21/thumb/Cpba_aTAX.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"Something Is Wrong\": Doctors Are Sharing The Warning Signs They Wish People Would Stop Brushing Off In 2027",
-   "summary": "\"A normal healthy person should never feel this.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/hannahloewentheil/doctor-signs-share-symptoms-not-to-ignore",
-   "source": "BuzzFeed",
-   "time": "Dec 29, 11:31 PM ET",
-   "publishedAt": "2026-12-30T04:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/FuWpohHUm.jpg?crop=2990%3A1993%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You Can Decipher 15 Pilates Exercises From Torture Techniques In Under One Minute, I'll Be Impressed (And Very Worried)",
-   "summary": "One belongs in a dungeon. The other costs $35 a class. You've got 60 seconds to figure out which is which. Choose wisely.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/mandyfinch/can-you-tell-a-torture-device-from-a-pilates-exercise-in-60-",
-   "source": "BuzzFeed",
-   "time": "Dec 29, 11:20 PM ET",
-   "publishedAt": "2026-12-30T04:20:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/16/thumb/O4SET9BFB.jpg?crop=1245%3A830%3B3%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/03/20/thumb/P-bvq0jGM.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -779,17 +790,6 @@
   },
   {
    "cat": "viral",
-   "headline": "20 good things that happened in 2026",
-   "summary": "There were huge wins in science, tech, and environmental stewardship this year.",
-   "url": "https://mashable.com/life/20-good-things-happened-in-2026",
-   "source": "Mashable",
-   "time": "Dec 29, 6:22 PM ET",
-   "publishedAt": "2026-12-29T23:22:57.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/06raG1poeNgPng2SHxmsezr/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Mother on TikTok Says She Thought Her Daughter Was Sneaking Boys Into Their Home, but Was Shocked to Discover Who They Were Visiting",
    "summary": "A TikTok video posted by @toni.adream tells the story of a concerned mother who suspected her 13-year-old daughter was sneaking young men into their apartment while she was at work. When she finally installed a Ring…",
    "url": "https://dailydot.com/mother-on-tiktok-says-she-thought-her-daughter-was-sneaking-boys-into-their-home-but-was-shocked-to-discover-who-they-were-visiting/",
@@ -831,6 +831,28 @@
    "publishedAt": "2026-12-28T21:08:44.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/GettyImages-2311752807.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Pose’ Star Angelica Ross Slams Gay ‘Harry Potter’ Fans Supporting J.K. Rowling: They ‘Proudly Stand on Necks and Shoulders of Trans People’",
+   "summary": "“Pose” star Angelica Ross took to social media Tuesday to denounce gay “Harry Potter” fans who are tuning in to HBO’s recently released series. “The gays watching ‘Harry Potter’ are the same gays whose advocacy ends at…",
+   "url": "https://variety.com/2026/tv/news/angelica-ross-slams-gay-harry-potter-fans-supporting-series-1236985911/",
+   "source": "Variety",
+   "time": "Dec 30, 12:45 AM ET",
+   "publishedAt": "2026-12-30T05:45:43.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-1921327340-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Law Roach Reveals He Hasn’t Invoiced Zendaya in a Decade: “A True Partnership”",
+   "summary": "\"When I first started working with Zendaya, her rate for me was $350 a look,\" the stylist and image architect shared.",
+   "url": "https://www.hollywoodreporter.com/lifestyle/style/law-roach-hasnt-invoiced-zendaya-decade-partnership-1236787281/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 30, 12:36 AM ET",
+   "publishedAt": "2026-12-30T05:36:55.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Zendaya-Law-Roach-getty-H-2026.png?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -885,8 +907,7 @@
    "time": "Dec 29, 7:15 PM ET",
    "publishedAt": "2026-12-30T00:15:18.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2261860190.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -942,28 +963,6 @@
    "publishedAt": "2026-12-29T23:15:00.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "The Ivy Reveals How Many $54 Lobster Salads It’s Really Selling After Nicky Hilton Uproar",
-   "summary": "It's more than you think, but perhaps less than you've heard.",
-   "url": "https://www.hollywoodreporter.com/news/local-news/nicky-hilton-lobster-salad-ivy-sales-1236786975/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 29, 5:53 PM ET",
-   "publishedAt": "2026-12-29T22:53:56.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/download.jpeg?crop=0px%2C26px%2C1200px%2C671px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "The Moguls Who Saw Their Wealth Soar or Collapse in 2026",
-   "summary": "Larry Ellison and fashion mogul Bernard Arnault saw their fortunes fall this year, while Barry Diller, Charlie Ergen and tech titans like Jeff Bezos and Mark Zuckerberg saw their wealth soar.",
-   "url": "https://www.hollywoodreporter.com/business/business-news/media-moguls-billionaire-list-2026-lost-money-gained-1236786953/",
-   "source": "The Hollywood Reporter",
-   "time": "Dec 29, 5:40 PM ET",
-   "publishedAt": "2026-12-29T22:40:31.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Larry-Ellison-Barry-Diller-Jeff-Bezos-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1062,7 +1061,8 @@
    "time": "Dec 29, 8:22 PM ET",
    "publishedAt": "2026-12-30T01:22:08.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/6eaad43e-d817-4c9b-813f-a33250357a79_1798592870.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
+   "top": true
   },
   {
    "cat": "celebs",
@@ -1077,25 +1077,25 @@
   },
   {
    "cat": "celebs",
-   "headline": "Law Roach Shares Shockingly Low Rate Zendaya Pays for Red Carpet Looks",
-   "summary": "When it comes to clients who pay dividends, Zendaya is Law Roach's style. However, the celebrity stylist has built a rewarding relationship with the Dune star that doesn't necessarily come with a...",
-   "url": "https://www.eonline.com/news/1439164/zendaya-paid-law-roach-s350-per-red-carpet-look-since-2011-now-pays-zero?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 29, 6:25 PM ET",
-   "publishedAt": "2026-12-29T23:25:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/bccda02c-6c77-49f6-81fa-ead9729c88a6_1798585814.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "headline": "Amazon's Post-Holiday Sale Has Deals on Birkenstocks — And They're Selling Out",
+   "summary": "Black Friday might be all the rage, but the mega markdowns come after the holidays. It’s true! Amazon is hosting a serious after-Christmas sale on our fashion favorites, including a massive selection of on-sale…",
+   "url": "https://www.usmagazine.com/shopping/news/birkenstock-sales-amazon-after-christmas-deals/",
+   "source": "Us Weekly",
+   "time": "Dec 29, 7:00 PM ET",
+   "publishedAt": "2026-12-30T00:00:27.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/birkenstock-leather-clogs-e1798570895953.jpg?crop=0px%2C29px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Kylie Kelce Shares Nicknames She Uses for Taylor Swift & Travis Kelce",
-   "summary": "Kylie Kelce’s bond with Taylor Swift and Travis Kelce is bigger than the whole sky. The Not Gonna Lie podcast host revealed a peek into her friendship with the newlyweds when she and the Kansas...",
-   "url": "https://www.eonline.com/news/1439163/kylie-kelce-reveals-nicknames-for-taylor-swift-travis-kelce-tay-and-trav?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 29, 6:21 PM ET",
-   "publishedAt": "2026-12-29T23:21:31.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/92692bff-f971-4e3d-804c-ddae34a78ef2_1798584783.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+   "headline": "Snooki's Diagnosis, Emilie Kiser Talks Couple's Therapy, More Top Us Stories",
+   "summary": "Get a rundown of Us‘ top stories making headlines in celebrity news, sports and entertainment on December 29, 2026. Here are the key takeaways: • Nicole “Snooki” Polizzi revealed her diverticulitis diagnosis after a…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/snookis-diagnosis-emilie-kiser-talks-therapy-top-us-stories/",
+   "source": "Us Weekly",
+   "time": "Dec 29, 6:53 PM ET",
+   "publishedAt": "2026-12-29T23:53:17.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/07/GettyImages-2272931442-snooki-hysterectomy.jpg?crop=145px%2C276px%2C1071px%2C606px&resize=1000%2C563&quality=70&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1231,47 +1231,70 @@
   },
   {
    "cat": "sports",
-   "headline": "Villanova Ends Non-Conference Play With Uneven Performance vs. FDU",
-   "summary": "The Wildcats will enter Big East play looking for an identity.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/villanova-ends-non-conference-play-051420123.html",
+   "headline": "Clock strikes midnight for LeBron James as fastest career triple-double lands on his birthday (eve)",
+   "summary": "LeBron James posted his 127th triple-double in just 22 minutes & 30 seconds, the fastest he's ever recorded a triple-double in his career.",
+   "url": "https://sports.yahoo.com/nba/breaking-news/article/clock-strikes-midnight-for-lebron-james-as-fastest-career-triple-double-lands-on-his-birthday-eve-060505795.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 12:14 AM ET",
-   "publishedAt": "2026-12-30T05:14:20.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a163e32e95bed85ed9c51ff3e0b5ddd1.jpg",
+   "time": "Dec 30, 1:05 AM ET",
+   "publishedAt": "2026-12-30T06:05:05.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/826eab0e18cca0804e4c8f7b93a3402e5a6ddd27b958b6704fb3acd32be671b2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fcdd0e63d-f846-4de1-9a24-bdbede12b7d6",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Daniel Hemric's 2027 NASCAR Truck Series season preview",
-   "summary": "Check out Daniel Hemric's 2027 NASCAR Truck Series season preview! Hemric enters the 2027 campaign with McAnally-Hilgemann Racing!",
-   "url": "https://sports.yahoo.com/nascar/articles/daniel-hemrics-2027-nascar-truck-051217998.html",
+   "headline": "Easton Cowan scores twice as Maple Leafs beat Ducks 5-2 in Gerard Gallant's debut as coach",
+   "summary": "(AP) — Easton Cowan scored a pair of first-period goals and the Toronto Maple Leafs got off to a flying start under new coach Gerard Gallant, ending their seven-game losing streak with a 5-2 victory over the Anaheim…",
+   "url": "https://sports.yahoo.com/nhl/articles/easton-cowan-scores-twice-maple-060339391.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 12:12 AM ET",
-   "publishedAt": "2026-12-30T05:12:17.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/18b572e1ffe590cb3eec8f3b7ee3090b96f4ed8bee667c3538165c49622faf6b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2Fa355c0204869254d1bfdfae21f581efc.jpg",
+   "time": "Dec 30, 1:03 AM ET",
+   "publishedAt": "2026-12-30T06:03:39.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/6db16fa5ec15e70e95276985aa1a3a80595f8d86e2305a570b9533e4304118e6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fdaf52b4db29bfbd0c3a639b9cd989bff.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Recap: Avs sing a victory song in 5-3 win over the visiting Blues",
-   "summary": "Josh Manson and Logan O’Connor return, and Cale Makar scores the game-winner!",
-   "url": "https://sports.yahoo.com/nhl/articles/recap-avs-sing-victory-song-051141497.html",
+   "headline": "“That’s what I’m afraid of” – YouTuber Flight Raises Major Red Flag Over Anthony Davis Teaming Up With Steph Curry on Warriors",
+   "summary": "On paper, a team-up of Anthony Davis and Steph Curry is an exciting combination. However, both are huge question marks when it comes to their long-term availability.",
+   "url": "https://sports.yahoo.com/nba/articles/m-afraid-youtuber-flight-raises-060250396.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 12:11 AM ET",
-   "publishedAt": "2026-12-30T05:11:41.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fd35887c85cea93aeac9a03292d0612d.jpg",
+   "time": "Dec 30, 1:02 AM ET",
+   "publishedAt": "2026-12-30T06:02:50.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/f1b408a984d5ba57fa8065f9e5a5b652.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bengals-Ravens NYE halftime show features Kardashian family-adjacent DJ",
-   "summary": "The Cincinnati Bengals are bringing one of the members of the extended Kardashian family to Paycor Stadium for a free concert.",
-   "url": "https://sports.yahoo.com/general/articles/bengals-ravens-nye-halftime-show-051022989.html",
+   "headline": "Daimian Lillard scores 24 points in return as Trail Blazers beat Nets 132-118",
+   "summary": "(AP) — Damian Lillard scored 24 points in 26 minutes to lead the Portland Trail Blazers to a 132-118 win over the Brooklyn Nets on Tuesday night after missing the last 14 games. Deni Avdija led the Blazers with 34…",
+   "url": "https://sports.yahoo.com/nba/articles/daimian-lillard-scores-24-points-060231402.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 12:10 AM ET",
-   "publishedAt": "2026-12-30T05:10:22.000Z",
-   "image": "https://media.zenfs.com/en/cincinnati-com-the-enquirer/df7070eca7f5b131e569665735db0510.jpg",
+   "time": "Dec 30, 1:02 AM ET",
+   "publishedAt": "2026-12-30T06:02:31.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f37cbb784f8559792787db94e8629c867b7e3f1ed2edcc059a5802c1395c5dad/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F888fa0d00e8413115552052fc3cdc65f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "'Add a bit of old school': England coach Stephen Fleming drops blunt truth on 'smart' Harry Brook’s temperament after South Africa defeat at Centurion",
+   "summary": "England coach Stephen Fleming admitted Harry Brook's batting can be 'uncomfortable to watch' after his Centurion slump extended his century drought to 13 Tests.",
+   "url": "https://sports.yahoo.com/cricket/articles/add-bit-old-school-england-060228391.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 1:02 AM ET",
+   "publishedAt": "2026-12-30T06:02:28.000Z",
+   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/ef0b73383b05f87a4a785b389a6666c8",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
+   "summary": "The Kentucky signal caller transferred in from Notre Dame ahead of the 2026 season",
+   "url": "https://www.cbssports.com/college-football/news/kenny-minchey-kentucky-transfer-rumors-will-stein-notre-dame/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 12:52 AM ET",
+   "publishedAt": "2026-12-30T05:52:03.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/ea6679c5-0d16-463d-b954-95aad8d9e263/minchey.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1279,10 +1302,21 @@
    "summary": "The five-star freshman initially had planned on joining the free agency market next month",
    "url": "https://www.cbssports.com/college-football/news/luke-wafles-portal-decision-lincoln-riley/",
    "source": "CBS Sports",
-   "time": "Dec 30, 12:08 AM ET",
-   "publishedAt": "2026-12-30T05:08:49.000Z",
+   "time": "Dec 30, 12:51 AM ET",
+   "publishedAt": "2026-12-30T05:51:26.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/777aea50-d924-4750-ab61-3422ee5b8698/lriley.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "theScore Bet Promo Code: Get $1,000 Bet Reset",
+   "summary": "theScore Bet Promo Code: Get $1,000 Bet Reset.",
+   "url": "https://www.foxsports.com/stories/betting/thescore-bet-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 30, 12:29 AM ET",
+   "publishedAt": "2026-12-30T05:29:06.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2025/12/untitled-1-2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1327,40 +1361,6 @@
    "publishedAt": "2026-12-30T02:26:24.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/1d1cc254-5a3a-4ee7-bbfc-7e84bc9bc459/darian-mensah.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 9:22 PM ET",
-   "publishedAt": "2026-12-30T02:22:44.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "College Football Coaching Carousel Tracker: Texas Tech To Hire Former QB As OC",
-   "summary": "We're tracking coaching fires, hires and the entire carousel as the CFB offseason gets underway.",
-   "url": "https://www.foxsports.com/stories/college-football/coaching-carousel-tracker-fired-list",
-   "source": "FOX Sports",
-   "time": "Dec 29, 8:50 PM ET",
-   "publishedAt": "2026-12-30T01:50:46.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/cfb-coaching-16x9-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-   "summary": "The Aztecs and Bruins face off on the hardwood in a key non-conference matchup on Tuesday",
-   "url": "https://www.cbssports.com/prediction/news/ucla-san-diego-state-picks-odds-prediction-time-use-kalshi-promo-code-cbssports55-for-55-bonus/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 8:45 PM ET",
-   "publishedAt": "2026-12-30T01:45:14.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/716b2ca5-7105-496f-adba-bffe4ce0f12c/trent-perry.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
   }
  ],
  "markets": [
@@ -1387,38 +1387,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,651",
-   "change": "−0.89%",
+   "value": "$48,725",
+   "change": "−0.53%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,567",
-   "change": "−0.83%",
-   "dir": "down",
+   "value": "$1,576",
+   "change": "+0.11%",
+   "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,572.00",
-   "change": "+0.22%",
+   "value": "$3,577.60",
+   "change": "+0.38%",
    "dir": "up",
    "note": "Dec 30"
   }
  ],
  "ticker": [
+  "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
+  "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+  "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
   "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
   "Lithium-ion battery fire breaks out at Titusville home",
-  "Elizabeth Holmes's new legal team has past ties to Trump",
-  "Judge rules Trump Media's $100K early access plan for president's posts is likely unconstitutional",
+  "Live: Trump says Washington is having 'extremely good talks' with Cuba",
   "Edgewater police seek driver in hit-and-run that injured bicyclist",
-  "Trump says Rubio holding daily talks with Cuba after US strikes",
-  "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-  "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
-  "Adoption rights campaigner Philomena Lee dies",
-  "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-  "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-  "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants"
+  "Collin Gosselin Slams Mom Kate’s Claim She Spent Christmas With Kids",
+  "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+  "The boldest bitcoin predictions for 2026 are in — from $25,000 to $150,000",
+  "Monster storms take aim at California with huge amounts of rain and snow possible",
+  "'The space mission that's kept me awake at night'"
  ]
 }
