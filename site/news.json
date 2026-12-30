@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-30T07:16:01.869Z",
+ "updated": "2026-12-30T08:25:05.409Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Yosemite to close as storm expected to drench California",
+   "summary": "The national park said it would close Wednesday morning and reopen on Friday.",
+   "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
+   "source": "ABC News",
+   "time": "Dec 30, 2:36 AM ET",
+   "publishedAt": "2026-12-30T07:36:16.000Z",
+   "image": "https://s.abcnews.com/images/US/AP24206720769967_1798614920389_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Massive storm moves into California with blizzard conditions and heavy rain likely",
@@ -36,17 +47,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "WATCH: AI hackers target governments in Maryland, Kansas",
-   "summary": "ABC News’ Andrew Dymburt spoke with a cybersecurity reporter as a string of cyberattacks raises new questions about whether state governments are prepared for the growing threat of AI-powered hacking",
-   "url": "https://abcnews.com/video/139244605/",
-   "source": "ABC News",
-   "time": "Dec 30, 1:00 AM ET",
-   "publishedAt": "2026-12-30T06:00:28.000Z",
-   "image": "https://s.abcnews.com/images/US/261229_abcnl_prime_cyber_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Officials say storm could force decision on whether to postpone Rose Parade",
    "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
    "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
@@ -55,6 +55,17 @@
    "publishedAt": "2026-12-30T05:24:00.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
+   "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
+   "url": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 12:15 AM ET",
+   "publishedAt": "2026-12-30T05:15:56.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -109,7 +120,7 @@
    "source": "BBC News",
    "time": "Dec 29, 9:56 PM ET",
    "publishedAt": "2026-12-30T02:56:15.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6304/live/e10c8500-fd6e-11f1-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae60/live/10c3a390-0423-11f2-b462-6bbda1ac84cb.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -122,17 +133,6 @@
    "publishedAt": "2026-12-30T02:22:06.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump says weapons in Cuba could have come from Iran",
-   "summary": "President Trump said that Cuba could have obtained \"very powerful\" weapons from Iran during remarks at the Shield of Americas leaders meeting. This comes after indicating yesterday that Cuba was being armed by other…",
-   "url": "https://www.nbcnews.com/video/trump-says-weapons-in-cuba-could-have-come-from-iran-276067909671",
-   "source": "NBC News",
-   "time": "Dec 29, 9:11 PM ET",
-   "publishedAt": "2026-12-30T02:11:45.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2026_12/US-POLITICS-DIPLOMACY-TRUMP-2311273526-Getty-r2w0ar.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -403,6 +403,85 @@
   },
   {
    "cat": "world",
+   "headline": "Hacker copied code for two Gemini AI models, Google says",
+   "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI…",
+   "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
+   "source": "France 24",
+   "time": "Dec 30, 3:16 AM ET",
+   "publishedAt": "2026-12-30T08:16:15.000Z",
+   "image": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "In 2026, everyone could block and no one could build",
+   "summary": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 3:09 AM ET",
+   "publishedAt": "2026-12-30T08:09:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T152637Z_962034473_RC23PNAJRU4R_RTRMADP_3_UKRAINE-CRISIS-UN-1798617347.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Dune to show in China after premiere cancelled over Dalai Lama row",
+   "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 3:07 AM ET",
+   "publishedAt": "2026-12-30T08:07:37.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b34a8a7-1798613159.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Turkiye says Russian-made S-400 missile systems leave the country",
+   "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 3:06 AM ET",
+   "publishedAt": "2026-12-30T08:06:36.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20349684759235-1798117411.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israel considers 427 new settlement homes in occupied West Bank",
+   "summary": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
+   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 2:59 AM ET",
+   "publishedAt": "2026-12-30T07:59:31.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-07T112628Z_1535192246_RC2XIOARIBZS_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1796166465.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Landmark EU anti-deforestation law takes effect",
+   "summary": "A landmark EU law banning the sale of several goods cultivated on deforested lands came into force Wednesday after several years of delay. Adopted in 2023, the legislation has been hailed by green groups as a…",
+   "url": "https://www.france24.com/en/europe/20261230-landmark-eu-anti-deforestation-law-takes-effect",
+   "source": "France 24",
+   "time": "Dec 30, 2:43 AM ET",
+   "publishedAt": "2026-12-30T07:43:40.000Z",
+   "image": "https://s.france24.com/media/display/c9bc647e-0421-11f2-a882-dda51d11c6f2/w:1024/p:16x9/AP26224710252412.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "The strikes have drawn fierce international criticism, with UN chief Guterres saying they were in \"violation of international law\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 2:34 AM ET",
+   "publishedAt": "2026-12-30T07:34:28.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
    "summary": "The journal says it pulled stories by Kailum Graves due to \"troubling\" claims they were AI-generated.",
    "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss",
@@ -425,28 +504,6 @@
   },
   {
    "cat": "world",
-   "headline": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
-   "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
-   "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 1:28 AM ET",
-   "publishedAt": "2026-12-30T06:28:42.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2287605115-1798610021.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
-   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 1:20 AM ET",
-   "publishedAt": "2026-12-30T06:20:15.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
    "summary": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
    "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
@@ -455,17 +512,6 @@
    "publishedAt": "2026-12-30T06:10:02.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
-   "summary": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 1:05 AM ET",
-   "publishedAt": "2026-12-30T06:05:55.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/4-women-of-Island-protest-with-black-dress-1798574892.jpg?resize=1200%2C630",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -480,29 +526,6 @@
   },
   {
    "cat": "world",
-   "headline": "Google says hackers stole code from Gemini AI models",
-   "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-   "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 1:03 AM ET",
-   "publishedAt": "2026-12-30T06:03:52.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-27T223201Z_583313235_RC2MKHAQO3HM_RTRMADP_3_GOOGLE-RESULTS-1-1798602007_a3c0d0-1798602370.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Sudan’s year of war in numbers: Drones, displacement and hunger",
-   "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 12:46 AM ET",
-   "publishedAt": "2026-12-30T05:46:39.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/INTERACTIVE-Sudan-war-ender-1798525010.jpg?resize=1200%2C630",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
    "summary": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials…",
    "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
@@ -510,30 +533,29 @@
    "time": "Dec 29, 10:20 PM ET",
    "publishedAt": "2026-12-30T03:20:20.000Z",
    "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Opponents of Congo president released from 20-year prison sentence",
-   "summary": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition…",
-   "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
-   "source": "France 24",
-   "time": "Dec 29, 9:12 PM ET",
-   "publishedAt": "2026-12-30T02:12:03.000Z",
-   "image": "https://s.france24.com/media/display/9607fae2-88eb-11eb-b057-005056bf87d6/w:1024/p:16x9/000_96D4CC.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-   "summary": "Russian missiles struck Kyiv early Wednesday, hours before a US-brokered 48-hour New Year ceasefire was due to begin, after Ukrainian President Volodymyr Zelensky warned Moscow was preparing a major assault. The…",
-   "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
-   "source": "France 24",
-   "time": "Dec 29, 7:59 PM ET",
-   "publishedAt": "2026-12-30T00:59:52.000Z",
-   "image": "https://s.france24.com/media/display/70c6bb2c-03e4-11f2-88d1-c96e65c7c051/w:1024/p:16x9/2026-12-28T090044Z-1544699869-RC2VGPARS426-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC",
+   "time": "Dec 30, 2:50 AM ET",
+   "publishedAt": "2026-12-30T07:50:23.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "time": "Dec 30, 2:49 AM ET",
+   "publishedAt": "2026-12-30T07:49:43.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -544,17 +566,6 @@
    "time": "Dec 30, 1:44 AM ET",
    "publishedAt": "2026-12-30T06:44:35.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "time": "Dec 30, 1:44 AM ET",
-   "publishedAt": "2026-12-30T06:44:16.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
@@ -578,17 +589,6 @@
    "publishedAt": "2026-12-30T06:20:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F5129cc85e67acf9267c99f604e89668cf96e455d-1290x860.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
-   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
-   "source": "CNBC",
-   "time": "Dec 30, 1:07 AM ET",
-   "publishedAt": "2026-12-30T06:07:04.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,13 +669,46 @@
   },
   {
    "cat": "viral",
-   "headline": "Just 27 Beauty Products That Reviewers Who “Never Write Reviews” Rave About",
-   "summary": "Before you have to start thinking about blowing your checks on holiday gifts, treat yourself to some brag-worthy goodies, cuz you always deserve a treat.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jordanagrigs/beauty-products-reviewers-who-never-write-reviews-an",
+   "headline": "If You Can Clear This Gridlocked Parking Lot In 40 Moves, You're A Logic Genius",
+   "summary": "Gridlock Shuffle #48 · Dec 30, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-30-2026",
    "source": "BuzzFeed",
-   "time": "Dec 30, 2:01 AM ET",
-   "publishedAt": "2026-12-30T07:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/09/17/thumb/H9BcB3Me8.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "time": "Dec 30, 3:00 AM ET",
+   "publishedAt": "2026-12-30T08:00:08.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/MQejXw39E.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Warm Up Your Brain For 2027 With Today's Easy, Hard, And Expert Jigsaw Sudoku",
+   "summary": "Jigsaw Sudoku #30 · Dec 30, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-30-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 3:00 AM ET",
+   "publishedAt": "2026-12-30T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/DaMeEqNEm.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Test Your Brain Before The Year Ends: Only A Few People Can Finish All 5 Of These Tricky Word Puzzles",
+   "summary": "Wordwich #72 · Dec 30, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/wordwich-december-30-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 3:00 AM ET",
+   "publishedAt": "2026-12-30T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/UCeIUTnPk.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Can You Outsmart This Unscramble Word Game? I Don't Know...You'll Have To Prove Yourself",
+   "summary": "How many words can you make from O, O, I, R, T, and Y?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-december-30-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 3:00 AM ET",
+   "publishedAt": "2026-12-30T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/16/thumb/fyXcvQRlv.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -688,39 +721,6 @@
    "publishedAt": "2026-12-30T06:47:04.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/033UE2SRR3jo17maRoG8ows/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "36 Cheaper Swaps For Brands You're Obsessed With, But Don't Want To Blow All Your Money On",
-   "summary": "You are going to want to buy this $8 long-sleeved swap for Skims in at least one bajillion colors.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cheaper-swaps-obsessed-an",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 1:01 AM ET",
-   "publishedAt": "2026-12-30T06:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/30/01/thumb/7__DDJwXJ.jpg?crop=1245:830;2,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "27 Walmart Products Under $300 That Your Home Is Secretly Yearning For",
-   "summary": "From clever storage to cozy accents, these finds will make your space feel brand-new without the big spend.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/samanthaleffler/walmart-products-under-300-that-your-home-is-secretly",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 12:31 AM ET",
-   "publishedAt": "2026-12-30T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/20/thumb/CFejREt_j.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Okay, Hear Me Out — These 35 Products Are By No Means Practical, But Will Improve Your Day",
-   "summary": "Be productive tomorrow and get some joy from this mini Atari console and these pet-safe hair dye markers while you can.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/hear-me-out-impractical-products",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 12:01 AM ET",
-   "publishedAt": "2026-12-30T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/nEBcvsgqBA.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -801,6 +801,17 @@
   },
   {
    "cat": "youtube",
+   "headline": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
+   "summary": "When a creator uploads a long-form video to YouTube, it lives there forever. New–or returning–viewers can rack up watch time for days, months, years, even decades after its original posting date. And if they’re in the…",
+   "url": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/",
+   "source": "Tubefilter",
+   "time": "Dec 30, 2:31 AM ET",
+   "publishedAt": "2026-12-30T07:31:49.000Z",
+   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "youtube",
    "headline": "Kickstarter’s new Discord tool could save creators days of data entry",
    "summary": "For Karin Tsai, it started as a “geeky little side project.” But little side projects can become big deals when the person running them is a VP of Engineering. Tsai joined Kickstarter at the end of 2025, after spending…",
    "url": "https://www.tubefilter.com/2026/12/28/kickstarter-discord-twitch-overlay-backer-rewards/",
@@ -831,6 +842,17 @@
    "publishedAt": "2026-12-28T21:08:44.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/GettyImages-2311752807.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
+   "summary": "Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” – have made the cut of the Göteborg’s Festival’s…",
+   "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
+   "source": "Variety",
+   "time": "Dec 30, 3:00 AM ET",
+   "publishedAt": "2026-12-30T08:00:03.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/10/Hazara-Town.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -933,17 +955,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Chevy Chase Drops Out of National Lampoon Live Event Due to Health Issues",
-   "summary": "Chevy Chase will no longer appear at an upcoming National Lampoon event, the actor confirmed Tuesday. A rep for Chase told TMZ that he’d dropped out of the appearance as he was still recovering from earlier health…",
-   "url": "https://variety.com/2026/film/news/chevy-chase-drops-out-national-lampoon-event-health-1236985828/",
-   "source": "Variety",
-   "time": "Dec 29, 6:52 PM ET",
-   "publishedAt": "2026-12-29T23:52:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/01/GettyImages-1462589247.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "The Next Level: Video Game Adaptations Heading To Film & TV In 2027 And Beyond",
    "summary": "After Mario, Luigi and Sonic became movie stars – and Street Fighter and Mortal Kombat and Resident Evil brought their video game worlds to the big screen – studios, producers and writers are advancing to the next…",
    "url": "https://deadline.com/2026/12/video-game-movies-tv-shows-2027-beyond-1237253275/",
@@ -963,6 +974,17 @@
    "publishedAt": "2026-12-29T23:15:00.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Chix On Netflix Guess Who! Selling Sunset",
+   "summary": "Chix On Netflix is popping off this week with a \"Selling Sunset\" bod that's totes on fleek! Can you guess who she is based on these clues? On the recent Season 10, she opened up to OG Christine Quinn about her fallout…",
+   "url": "https://www.tmz.com/2026/12/30/amanza-smith-hot-bikini-picture/",
+   "source": "TMZ",
+   "time": "Dec 30, 3:01 AM ET",
+   "publishedAt": "2026-12-30T08:01:54.000Z",
+   "image": "https://imagez.tmz.com/image/90/16by9/2026/12/28/907ee5206d0f47739ed0bc4ce2761631_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1063,17 +1085,6 @@
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/6eaad43e-d817-4c9b-813f-a33250357a79_1798592870.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "celebs",
-   "headline": "CEO of Company Behind Gucci, Saint Laurent & Balenciaga Likens Customers to 'Cows'",
-   "summary": "Luca de Meo -- the CEO of Kering, the company behind Gucci -- might soon find himself put out to pasture by the board ... because he just compared the company's best customers to cows. The Italian CEO made the comment…",
-   "url": "https://www.tmz.com/2026/12/29/kering-ceo-calls-customers-cows/",
-   "source": "TMZ",
-   "time": "Dec 29, 8:00 PM ET",
-   "publishedAt": "2026-12-30T01:00:32.000Z",
-   "image": "https://imagez.tmz.com/image/85/16by9/2026/12/29/85d1ac8e6d93451d8f4da99ec6fefdf1_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1231,58 +1242,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Kaulig Racing teases big plans for the 2027 Daytona 500",
-   "summary": "Kaulig Racing teases big plans for its third car for Dodge in the 2027 Daytona 500.",
-   "url": "https://sports.yahoo.com/nascar/articles/kaulig-racing-teases-big-plans-071241623.html",
+   "headline": "'Cricket koi bhi nahi chhodna chahta': Yuvraj Singh reveals what hurt him most at career's end",
+   "summary": "Yuvraj Singh, one of India's biggest match-winners, played a key role in the country's victories at the 2007 T20 World Cup and the 2011 ODI World Cup. He won the Player of the Series award in both tournaments. However…",
+   "url": "https://sports.yahoo.com/general/articles/cricket-koi-bhi-nahi-chhodna-081800719.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 2:12 AM ET",
-   "publishedAt": "2026-12-30T07:12:41.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2dbae34e128487b861bf1a73ebc325c8e146bfa8010dc670a450d01e6a32c4db/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2F111c7d5d189889632dcbc823322160e0.jpg",
+   "time": "Dec 30, 3:18 AM ET",
+   "publishedAt": "2026-12-30T08:18:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/896919a9fda681d3e5b1110c6341386f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Barcelona vice-president talks January transfer plans, Balde, Farinas, Gerard Martin, Champions League ambition",
-   "summary": "Barcelona vice-president Rafa Yuste has played down the prospect of significant transfer activity in January, while expressing confidence in Alejandro Balde amid uncertainty surrounding the defender��...",
-   "url": "https://sports.yahoo.com/soccer/articles/barcelona-vice-president-talks-january-071000264.html",
+   "headline": "Joel Embiid throws a diss at Kings as 76ers start to heat up",
+   "summary": "The Philadelphia 76ers secured a convincing win against the Sacramento Kings on Tuesday even without Jaylen Brown in the lineup . However, despite the 43-point win, Philly star Joel Embiid wasn’t particularly…",
+   "url": "https://sports.yahoo.com/nba/articles/joel-embiid-throws-diss-kings-081614138.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 2:10 AM ET",
-   "publishedAt": "2026-12-30T07:10:00.000Z",
-   "image": "https://media.zenfs.com/en/barca_universal_articles_732/f3bc8f46923c7ffc94dc3221e9999e75.jpg",
+   "time": "Dec 30, 3:16 AM ET",
+   "publishedAt": "2026-12-30T08:16:14.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/a6ec235c42254e9c6cae537e1603c757.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Kaulig Racing addresses Brad Keselowski possibly running the Clash",
-   "summary": "Kaulig Racing addresses Brad Keselowski possibly running the Clash at Daytona International Speedway.",
-   "url": "https://sports.yahoo.com/nascar/articles/kaulig-racing-addresses-brad-keselowski-070923052.html",
+   "headline": "Red Bull reveals NASCAR paint scheme for Shane van Gisbergen in 2027",
+   "summary": "Red Bull reveals its NASCAR paint scheme for Shane van Gisbergen in 2027.",
+   "url": "https://sports.yahoo.com/nascar/articles/red-bull-reveals-nascar-paint-081523520.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 2:09 AM ET",
-   "publishedAt": "2026-12-30T07:09:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9e5195b0f6a818cdc3252033fea86c2ff540f5c847674f67e5b6bed00c311f46/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2Ffd75ac2b8e15a49ea9f0606bf0eddaa7.jpg",
+   "time": "Dec 30, 3:15 AM ET",
+   "publishedAt": "2026-12-30T08:15:23.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/3cf0b2638e3c13eb5b61b6027737bbfc835ce2b940a70ad421a6fd57a55a0bf4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2F0951e51443d16906dcb65c88d7c73a09.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bundesliga January 2027 Transfer Primers | 1. FC Köln",
-   "summary": "The 15th installment of our 18-part “Bundesliga January 2027 Transfer Primer Series here on Get German Football News brings us to perhaps the top flight’s most divisive club. The author frequently...",
-   "url": "https://sports.yahoo.com/soccer/articles/bundesliga-january-2027-transfer-primers-070900623.html",
+   "headline": "Gossip: Blues open to selling Fofana",
+   "summary": "[BBC] Chelsea are open to permanent bids for out-of-favour French defender Wesley Fofana, 26 - but will not allow him to leave on loan. (Standard) Want more transfer stories.",
+   "url": "https://sports.yahoo.com/soccer/articles/gossip-blues-open-selling-fofana-081238052.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 2:09 AM ET",
-   "publishedAt": "2026-12-30T07:09:00.000Z",
-   "image": "https://media.zenfs.com/en/get_german_football_news_articles_128/7b33384efd5fd54e635c70568172bbd5.jpg",
+   "time": "Dec 30, 3:12 AM ET",
+   "publishedAt": "2026-12-30T08:12:38.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/8a4ebbe0b55c3fba9b041ae906694768.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Morgan gives everything!' - Xabi Alonso fires back at critics as Chelsea chase 2027 breakthrough",
-   "summary": "Xabi Alonso has thrown his full support behind Morgan Rogers after recent criticism from sections of the Chelsea fanbase. Ahead of the final match of 2026 at Ipswich Town, the Blues manager also outlined his ambitions…",
-   "url": "https://sports.yahoo.com/soccer/articles/morgan-gives-everything-xabi-alonso-070617074.html",
+   "headline": "Oregon overcomes adversity, soars past Houston to close 2026 season",
+   "summary": "Oregon defeats Houston 38-16 in the 2026 Alamo Bowl, overcoming key player absences to finish the season 9-4 with a convincing victory.",
+   "url": "https://sports.yahoo.com/college-football/articles/oregon-overcomes-adversity-soars-past-081226444.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 2:06 AM ET",
-   "publishedAt": "2026-12-30T07:06:17.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/77a02df8ed85273b950b6244678b7619.jpg",
+   "time": "Dec 30, 3:12 AM ET",
+   "publishedAt": "2026-12-30T08:12:26.000Z",
+   "image": "https://media.zenfs.com/en/the-register-guard/ace764ef1dae933bfb1167058140f93a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 2:49 AM ET",
+   "publishedAt": "2026-12-30T07:49:40.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1350,17 +1372,6 @@
    "publishedAt": "2026-12-30T02:54:56.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/826c3434-ad56-46c1-bd43-3818e2bf4c55/2026-11-21t210922z-423235186-mt1usatoday30419572-rtrmadp-3-ncaa-football-rutgers-at-penn-state-jpg.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Darian Mensah calls NFL Draft vs. Miami decision 'added stress' as Hurricanes push for QB's return",
-   "summary": "UM's Heisman Trophy finalist is struggling with the choice of where to play in 2027",
-   "url": "https://www.cbssports.com/college-football/news/darian-mensah-nfl-draft-decision-miami-utah-cfp-fiesta-bowl/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 9:26 PM ET",
-   "publishedAt": "2026-12-30T02:26:24.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/1d1cc254-5a3a-4ee7-bbfc-7e84bc9bc459/darian-mensah.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1373,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,455.94",
+   "value": "50,455.90",
    "change": "−0.05%",
    "dir": "down",
    "note": "Dec 29"
@@ -1387,38 +1398,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,599",
-   "change": "−0.46%",
-   "dir": "down",
+   "value": "$48,652",
+   "change": "+0.15%",
+   "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,569",
-   "change": "+0.04%",
+   "value": "$1,576",
+   "change": "+1.24%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,575.20",
-   "change": "+0.31%",
+   "value": "$3,569.80",
+   "change": "+0.16%",
    "dir": "up",
    "note": "Dec 30"
   }
  ],
  "ticker": [
-  "Google says hackers stole code from Gemini AI models",
+  "Hacker copied code for two Gemini AI models, Google says",
+  "Trump says US talking to Cuba 'on daily basis' after strikes",
   "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
   "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
   "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
   "Lithium-ion battery fire breaks out at Titusville home",
-  "Live: Trump says Washington is having 'extremely good talks' with Cuba",
   "Edgewater police seek driver in hit-and-run that injured bicyclist",
   "Collin Gosselin Slams Mom Kate’s Claim She Spent Christmas With Kids",
-  "AI allegations against award-winning Australian writer prompt magazine to remove stories",
-  "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
-  "Massive storm moves into California with blizzard conditions and heavy rain likely",
-  "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000"
+  "In 2026, everyone could block and no one could build",
+  "Dune to show in China after premiere cancelled over Dalai Lama row",
+  "Turkiye says Russian-made S-400 missile systems leave the country",
+  "Israel considers 427 new settlement homes in occupied West Bank"
  ]
 }
