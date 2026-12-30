@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-30T04:20:19.593Z",
+ "updated": "2026-12-30T05:21:16.928Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+   "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
+   "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
+   "source": "NBC News",
+   "time": "Dec 29, 11:58 PM ET",
+   "publishedAt": "2026-12-30T04:58:03.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-California-Extreme-Weather-vsb-2329-204384.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Cuba live updates: Trump says Rubio has delivered the US 'terms' to Cuba",
+   "summary": "President Donald Trump said early Monday morning that the U.S. launched \"a precision strike against Cuba to eliminate its offensive drone and missile program.\"",
+   "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514",
+   "source": "ABC News",
+   "time": "Dec 29, 11:52 PM ET",
+   "publishedAt": "2026-12-30T04:52:06.000Z",
+   "image": "https://s.abcnews.com/images/Politics/Trump-shield-of-americas_1798597007168_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
+   "summary": "Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.",
+   "url": "https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants",
+   "source": "Fox News",
+   "time": "Dec 29, 11:40 PM ET",
+   "publishedAt": "2026-12-30T04:40:04.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Isaac-Teslaa-Lions.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+   "summary": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
+   "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+   "source": "Fox News",
+   "time": "Dec 29, 11:26 PM ET",
+   "publishedAt": "2026-12-30T04:26:43.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
   {
    "cat": "breaking",
    "headline": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
@@ -36,29 +81,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "WATCH: Was the US military strike on Cuba constitutional?",
-   "summary": "Legal contributor James Sample explains what constitutional standing the U.S. had in launching an airstrike on Cuba. He also breaks down how Congress may act going forward.",
-   "url": "https://abcnews.com/video/139244454/",
-   "source": "ABC News",
-   "time": "Dec 29, 10:17 PM ET",
-   "publishedAt": "2026-12-30T03:17:24.000Z",
-   "image": "https://s.abcnews.com/images/US/261229_abcnl_prime_sample_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
-   "summary": "Chevy Chase says he's on the mend after a heart issue caused weight loss, as wife Jayni Chase revealed he's enjoying a new medical marijuana prescription.",
-   "url": "https://www.foxnews.com/entertainment/chevy-chase-apologizes-missing-national-lampoon-live-show-mend-still",
-   "source": "Fox News",
-   "time": "Dec 29, 10:02 PM ET",
-   "publishedAt": "2026-12-30T03:02:20.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/chevy-chase-fort-lauderdale-film-festival.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
    "headline": "New video games and industry trends to watch in 2027",
    "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
    "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
@@ -70,15 +92,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
-   "summary": "Former Atlanta Falcons linebacker Jonathan Massaquoi died Tuesday at 38, the team announced. A cause of death has not been made public as tributes pour in.",
-   "url": "https://www.foxnews.com/outkick-sports/former-nfl-defensive-end-jonathan-massaquoi-dead-38-atlanta-falcons-solemnly-announce",
-   "source": "Fox News",
-   "time": "Dec 29, 9:40 PM ET",
-   "publishedAt": "2026-12-30T02:40:06.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jonathan-massaquoi-falcons-preseason-2014_001.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
+   "headline": "Officials say storm could force decision on whether to postpone Rose Parade",
+   "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
+   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
+   "source": "CBS News",
+   "time": "Dec 29, 9:49 PM ET",
+   "publishedAt": "2026-12-30T02:49:00.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -114,26 +135,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "New details emerge after woman killed by Oregon police officer",
-   "summary": "Katie Timmerman, who was shot and killed by a police officer outside a grocery store in rural Oregon, was unarmed, according to state investigators.",
-   "url": "https://www.cbsnews.com/news/katie-timmernan-shot-killed-oregon-police-officer-unarmed-investigators-say/",
-   "source": "CBS News",
-   "time": "Dec 29, 7:46 PM ET",
-   "publishedAt": "2026-12-30T00:46:20.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/29/28c70322-6fac-4310-b1f5-128e3b5151a8/thumbnail/1200x630g2/6018a69af85fe60559df6901a4936edf/timmerman-111249247-1797550068813077-r.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "It's the Golden Age of streaming for animal lovers",
-   "summary": "On Zoo Atlanta's Panda Cam, new arrivals Ping Ping and Fu Shuang are a must-see stream for panda-holics. Mark Strassmann has the story.",
-   "url": "https://www.cbsnews.com/video/its-golden-age-of-streaming-animal-lovers/",
-   "source": "CBS News",
-   "time": "Dec 29, 7:41 PM ET",
-   "publishedAt": "2026-12-30T00:41:33.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/5f5fc0b8-0fbd-425b-9d26-01e6f7d35f70/thumbnail/1200x630/1f50bdc0174784b3562513095bf735dd/cbsn-fusion-its-golden-age-of-streaming-animal-lovers-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Lithium-ion battery fire breaks out at Titusville home",
+   "summary": "A lithium-ion battery fire broke out at a home in Titusville on Tuesday morning, prompting first responders to jump into action, according to the fire department.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/30/lithium-ion-battery-fire-breaks-out-at-titusville-home/",
+   "source": "WKMG News 6",
+   "time": "Dec 29, 11:24 PM ET",
+   "publishedAt": "2026-12-30T04:24:28.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/4fd5c588-650a-463f-b2fa-9d77b2538fb5/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -181,17 +192,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Driver strikes bicyclist in Edgewater, flees the scene, police announce",
-   "summary": "Edgewater police announced on Tuesday afternoon that they are searching for the driver behind a hit-and-run crash — and they’re now asking for the public’s help.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/30/driver-strikes-bicyclist-in-edgewater-flees-the-scene-police-announce/",
-   "source": "WKMG News 6",
-   "time": "Dec 29, 10:21 PM ET",
-   "publishedAt": "2026-12-30T03:21:34.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/005087ff-148a-447d-8c50-e28dc36036a1/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Judge rules Trump Media's $100K early access plan for president's posts is likely unconstitutional",
    "summary": "A federal judge said Tuesday that a $100,000-per-month subscription plan Trump Media offers users for early access to posts from President Trump is likely unconstitutional.",
    "url": "https://www.wesh.com/article/judge-trump-media-early-access-plan-president-posts-likely-unconstitutional/74813249",
@@ -234,8 +234,7 @@
    "time": "Dec 29, 9:52 PM ET",
    "publishedAt": "2026-12-30T02:52:21.000Z",
    "image": "https://www.wftv.com/resizer/v2/ILO2VA4BERC3RMQJRM4CIZXXHU.png?auth=0c16ee9629cf3368f71349a6fe89e5e12915852f6ae43b0bf7880d3c7de57331&smart=true&width=5988&height=5020",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -300,7 +299,7 @@
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
    "time": "Dec 29, 9:58 PM ET",
-   "publishedAt": "2026-12-30T02:58:23.000Z",
+   "publishedAt": "2026-12-30T02:58:00.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
@@ -405,6 +404,39 @@
   },
   {
    "cat": "world",
+   "headline": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+   "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 12:08 AM ET",
+   "publishedAt": "2026-12-30T05:08:30.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Adoption rights campaigner Philomena Lee dies",
+   "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+   "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 12:07 AM ET",
+   "publishedAt": "2026-12-30T05:07:00.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "At least 41 killed in truck crash in central Nigeria",
+   "summary": "At least 41 people have been killed after a truck carrying livestock, goods and more than 100 people crashed.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 29, 11:05 PM ET",
+   "publishedAt": "2026-12-30T04:05:12.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798603466.jpg?resize=1434%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
    "summary": "US Air Force says both pilots escaped with no apparent injuries after one F-16 rear-ended another on the ground.",
    "url": "https://www.aljazeera.com/news/2026/12/30/two-f-16-fighter-jets-collide-on-tarmac-at-us-airport-in-arizona?traffic_source=rss",
@@ -461,28 +493,6 @@
   },
   {
    "cat": "world",
-   "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
-   "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
-   "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:28 PM ET",
-   "publishedAt": "2026-12-30T02:28:36.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Nigerian presidential candidate pledges to restore fuel subsidies",
-   "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 29, 9:19 PM ET",
-   "publishedAt": "2026-12-30T02:19:40.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3457ef-1798592495.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Opponents of Congo President released from 20 year prison sentence",
    "summary": "Two leading opponents of Republic of Congo President Denis Sassou Nguesso were released from prison on Tuesday after serving years behind bars, their lawyer said. Former general Jean-Marie Michel Mokoko and opposition…",
    "url": "https://www.france24.com/en/africa/20261230-opponents-of-congo-president-released-from-20-year-prison-sentence",
@@ -491,17 +501,6 @@
    "publishedAt": "2026-12-30T02:12:03.000Z",
    "image": "https://s.france24.com/media/display/9607fae2-88eb-11eb-b057-005056bf87d6/w:1024/p:16x9/000_96D4CC.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-   "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:07 PM ET",
-   "publishedAt": "2026-12-30T02:07:07.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -538,6 +537,39 @@
   },
   {
    "cat": "money",
+   "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
+   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "source": "CNBC",
+   "time": "Dec 29, 11:51 PM ET",
+   "publishedAt": "2026-12-30T04:51:27.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
+   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "source": "CNBC",
+   "time": "Dec 29, 11:38 PM ET",
+   "publishedAt": "2026-12-30T04:38:07.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC",
+   "time": "Dec 29, 11:37 PM ET",
+   "publishedAt": "2026-12-30T04:37:33.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
    "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
    "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
@@ -560,17 +592,6 @@
   },
   {
    "cat": "money",
-   "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
-   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-   "source": "CNBC",
-   "time": "Dec 29, 10:26 PM ET",
-   "publishedAt": "2026-12-30T03:26:36.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
    "summary": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
    "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?.tsrc=rss",
@@ -579,17 +600,6 @@
    "publishedAt": "2026-12-30T03:11:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6d8480bac1241c31cd7b8f61f8e4f0f291a7c05c-2560x1707.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "time": "Dec 29, 8:46 PM ET",
-   "publishedAt": "2026-12-30T01:46:12.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -626,17 +636,6 @@
   },
   {
    "cat": "money",
-   "headline": "The Stock Market Is Sounding an Alarm for the First Time in Nearly 30 Years. Here's Where the S&P 500 Is Headed in 2027, According to History.",
-   "summary": "Valuations are approaching levels reminiscent of the dot-com bubble.",
-   "url": "https://www.fool.com/investing/2026/12/29/the-stock-market-is-sounding-an-alarm-for-the-first-time-in-nearly-30-years-here-s-where-the-s-and-p-500-is-headed-in-2027-according-to-history/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 29, 7:20 PM ET",
-   "publishedAt": "2026-12-30T00:20:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F9368a0ccc2c2da327c92eb191353f39d016bb9c3-1280x832.png&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
    "summary": "“He has given them until March 2027 to move out.”",
    "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
@@ -645,17 +644,6 @@
    "publishedAt": "2026-12-30T00:00:00.000Z",
    "image": "https://images.mktw.net/im-64126630",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
-   "summary": "Chinese stocks are headed for their worst year since 2022 despite the country's emergence as a powerhouse in AI which has lifted tech-heavy Asian indexes.",
-   "url": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-   "source": "CNBC",
-   "time": "Dec 29, 6:59 PM ET",
-   "publishedAt": "2026-12-29T23:59:49.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/107382956-1709690614417-gettyimages-1825446408-cfoto-chinasto231205_npoPQ.jpeg?v=1710317374&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,47 +657,58 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
+   "cat": "money",
+   "headline": "How Cuba got drones to deter a U.S. attack — guaranteeing one instead",
+   "summary": "Six days before the strike, President Donald Trump told Politico there was no immediate situation requiring military action against Cuba.",
+   "url": "https://fortune.com/article/cuba-drones-deter-us-attack-state-department-counterterrorism/",
+   "source": "Fortune",
+   "time": "Dec 29, 6:06 PM ET",
+   "publishedAt": "2026-12-29T23:06:09.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/havana-shipyard-strike-damage.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
    "cat": "viral",
-   "headline": "Men Are Answering Explicit Questions Directly From Women, And I Wasn't Expecting Some Of These Responses",
-   "summary": "\"Depends on the guy. Most guys are 100% for it. I am not — at all.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ravenishak/women-nsfw-questions-fs2",
+   "headline": "Okay, Hear Me Out — These 35 Products Are By No Means Practical, But Will Improve Your Day",
+   "summary": "Be productive tomorrow and get some joy from this mini Atari console and these pet-safe hair dye markers while you can.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/hear-me-out-impractical-products",
    "source": "BuzzFeed",
-   "time": "Dec 29, 11:16 PM ET",
-   "publishedAt": "2026-12-30T04:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2022-11/18/20/enhanced/10328ea3b769/original-3241-1668803074-9.jpg?crop=1243:829;0,0&resize=1250:830",
+   "time": "Dec 30, 12:01 AM ET",
+   "publishedAt": "2026-12-30T05:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/20/thumb/VHwUIDgwB.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "If You Love The Feeling Of Sitting In A Clean, Organized Home, Start Off 2027 With These 27 Things From Target",
-   "summary": "Let the robot (vacuum) take over.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sallydadisman/if-you-love-the-feeling-of-sitting-in-a-clean-organized",
+   "headline": "27 Cozy Finds To Pair With Your Favorite Book And A Hot Mug Of Tea",
+   "summary": "Consider this your starter pack for becoming a very well-read, exceptionally cozy little hermit.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/moumita_roy/cozy-finds-to-enjoy-with-your-book-and-tea",
    "source": "BuzzFeed",
-   "time": "Dec 29, 11:01 PM ET",
-   "publishedAt": "2026-12-30T04:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/16/thumb/TSKyBIXFa.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 29, 11:31 PM ET",
+   "publishedAt": "2026-12-30T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/21/thumb/Cpba_aTAX.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Can You Name The Sitcom By Just A Picture Of The Neighbor?",
-   "summary": "You see half a face behind a fence, you immediately know the show.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/audreyworboys/sitcom-neighbor-trivia-quiz",
+   "headline": "\"Something Is Wrong\": Doctors Are Sharing The Warning Signs They Wish People Would Stop Brushing Off In 2027",
+   "summary": "\"A normal healthy person should never feel this.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/hannahloewentheil/doctor-signs-share-symptoms-not-to-ignore",
    "source": "BuzzFeed",
-   "time": "Dec 29, 10:31 PM ET",
-   "publishedAt": "2026-12-30T03:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/04/20/thumb/nqcOBIqzQ.jpg?crop=2490%3A1660%3B5%2C0",
+   "time": "Dec 29, 11:31 PM ET",
+   "publishedAt": "2026-12-30T04:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/FuWpohHUm.jpg?crop=2990%3A1993%3B5%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "34 Hair Products From Amazon Our Readers Loved In 2026",
-   "summary": "For the sake of thousands of people, I hope they never stop making this collagen-coated hair mask.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/imansakrani/hair-products-from-amazon-our-readers-loved-2026",
+   "headline": "If You Can Decipher 15 Pilates Exercises From Torture Techniques In Under One Minute, I'll Be Impressed (And Very Worried)",
+   "summary": "One belongs in a dungeon. The other costs $35 a class. You've got 60 seconds to figure out which is which. Choose wisely.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mandyfinch/can-you-tell-a-torture-device-from-a-pilates-exercise-in-60-",
    "source": "BuzzFeed",
-   "time": "Dec 29, 10:31 PM ET",
-   "publishedAt": "2026-12-30T03:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/PB49brQ1Q.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 29, 11:20 PM ET",
+   "publishedAt": "2026-12-30T04:20:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/16/thumb/O4SET9BFB.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -886,7 +885,8 @@
    "time": "Dec 29, 7:15 PM ET",
    "publishedAt": "2026-12-30T00:15:18.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2261860190.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -1231,47 +1231,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Scuffle breaks in the Alamo Bowl after Houston player steals towel from Oregon TE following TD",
-   "summary": "Houston football's Jordan Allen was assessed an unsportsmanlike conduct penalty for stealing Oregon's Kendre Harrison's towel.",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/scuffle-breaks-in-the-alamo-bowl-after-houston-player-steals-towel-from-oregon-te-following-td-041830365.html",
+   "headline": "Villanova Ends Non-Conference Play With Uneven Performance vs. FDU",
+   "summary": "The Wildcats will enter Big East play looking for an identity.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/villanova-ends-non-conference-play-051420123.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 11:18 PM ET",
-   "publishedAt": "2026-12-30T04:18:30.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/e7f89bc60f7e630ea3dd18e179fa95286a3e8e30432f8b4962ca8c897277646f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fvideo-frame-1796961981556_9942.jpg",
+   "time": "Dec 30, 12:14 AM ET",
+   "publishedAt": "2026-12-30T05:14:20.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/a163e32e95bed85ed9c51ff3e0b5ddd1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Chiefs WR Xavier Worthy misses first practice before Chargers game with shoulder injury",
-   "summary": "The Kansas City Chiefs opened their Week 17 preparations for the Los Angeles Chargers without one of their top deep threats. Xavier Worthy did not practice on Tuesday due to a shoulder injury, according to the team’s…",
-   "url": "https://sports.yahoo.com/nfl/articles/chiefs-wr-xavier-worthy-misses-041542402.html",
+   "headline": "Daniel Hemric's 2027 NASCAR Truck Series season preview",
+   "summary": "Check out Daniel Hemric's 2027 NASCAR Truck Series season preview! Hemric enters the 2027 campaign with McAnally-Hilgemann Racing!",
+   "url": "https://sports.yahoo.com/nascar/articles/daniel-hemrics-2027-nascar-truck-051217998.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 11:15 PM ET",
-   "publishedAt": "2026-12-30T04:15:42.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/a9f5467a5127446a8bf9d1bfc9a34a72.jpg_up.jpg",
+   "time": "Dec 30, 12:12 AM ET",
+   "publishedAt": "2026-12-30T05:12:17.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/18b572e1ffe590cb3eec8f3b7ee3090b96f4ed8bee667c3538165c49622faf6b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2Fa355c0204869254d1bfdfae21f581efc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Why Rece Davis is still a believer in Miami football ahead of CFP matchup vs. Utah",
-   "summary": "The Miami Hurricanes needed double overtime to survive their College Football Playoff opener, but ESPN College GameDay host Rece Davis remains convinced they can win the national championship. No. 7 Miami (12-2) will…",
-   "url": "https://sports.yahoo.com/college-football/articles/why-rece-davis-still-believer-041532883.html",
+   "headline": "Recap: Avs sing a victory song in 5-3 win over the visiting Blues",
+   "summary": "Josh Manson and Logan O’Connor return, and Cale Makar scores the game-winner!",
+   "url": "https://sports.yahoo.com/nhl/articles/recap-avs-sing-victory-song-051141497.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 11:15 PM ET",
-   "publishedAt": "2026-12-30T04:15:32.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/4c23f0f1a08e33c3e00479616e6e266e.jpg_up.jpg",
+   "time": "Dec 30, 12:11 AM ET",
+   "publishedAt": "2026-12-30T05:11:41.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/fd35887c85cea93aeac9a03292d0612d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Week 17 fantasy football RB rankings (Top 35)",
-   "summary": "Josh Norris and Hayden Winks break down Hayden's Week 17 RB rankings.",
-   "url": "https://sports.yahoo.com/article/week-17-fantasy-football-rb-rankings-top-35-041252538.html",
+   "headline": "Bengals-Ravens NYE halftime show features Kardashian family-adjacent DJ",
+   "summary": "The Cincinnati Bengals are bringing one of the members of the extended Kardashian family to Paycor Stadium for a free concert.",
+   "url": "https://sports.yahoo.com/general/articles/bengals-ravens-nye-halftime-show-051022989.html",
    "source": "Yahoo Sports",
-   "time": "Dec 29, 11:12 PM ET",
-   "publishedAt": "2026-12-30T04:12:52.000Z",
-   "image": "https://d29szjachogqwa.cloudfront.net/images/user-uploaded/week-6-rb-rankings-vod_9321.png",
+   "time": "Dec 30, 12:10 AM ET",
+   "publishedAt": "2026-12-30T05:10:22.000Z",
+   "image": "https://media.zenfs.com/en/cincinnati-com-the-enquirer/df7070eca7f5b131e569665735db0510.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Luke Wafle returning to USC for 2027 season after pondering transfer portal entry",
+   "summary": "The five-star freshman initially had planned on joining the free agency market next month",
+   "url": "https://www.cbssports.com/college-football/news/luke-wafles-portal-decision-lincoln-riley/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 12:08 AM ET",
+   "publishedAt": "2026-12-30T05:08:49.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/777aea50-d924-4750-ab61-3422ee5b8698/lriley.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College Football Transfer Portal, Bowl Opt-Outs Tracker: Luke Wafle To Return To USC",
+   "summary": "The college football regular season has come to a close, and players have already found their way to the transfer portal.",
+   "url": "https://www.foxsports.com/stories/college-football/college-football-transfer-portal-tracker-bowl-skip-2026",
+   "source": "FOX Sports",
+   "time": "Dec 29, 11:45 PM ET",
+   "publishedAt": "2026-12-30T04:45:42.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/luke-wafle-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1339,28 +1361,6 @@
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/716b2ca5-7105-496f-adba-bffe4ce0f12c/trent-perry.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Auburn vs. Louisville odds, prediction, time: 2026 Gator Bowl picks by proven model",
-   "summary": "SportsLine's model has locked in best bets for the Gator Bowl 2026 on Wednesday between the Louisville Cardinals vs. Auburn Tigers",
-   "url": "https://www.cbssports.com/betting/news/auburn-louisville-odds-prediction-time-2026-gator-bowl-picks/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 7:54 PM ET",
-   "publishedAt": "2026-12-30T00:54:24.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/10/12/2396e9c8-4936-4d72-a974-2335d3ca1bad/2026-10-03t233534z-1641712413-mt1usatoday29990870-rtrmadp-3-ncaa-football-auburn-at-tennessee.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Matthew Stafford's Best Days Are Behind Him. Can Rams Justify Bringing Him Back?",
-   "summary": "The Rams can only bring back Matthew Stafford under one condition, and we share why the Bengals must rest Joe Burrow in this week's QB notebook.",
-   "url": "https://www.foxsports.com/stories/nfl/week-16-qb-noteboook-matthew-stafford-rams-cade-klubnik-jets-joe-burrow-bengals",
-   "source": "FOX Sports",
-   "time": "Dec 29, 6:55 PM ET",
-   "publishedAt": "2026-12-29T23:55:52.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-39.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1373,7 +1373,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,455.90",
+   "value": "50,455.94",
    "change": "−0.05%",
    "dir": "down",
    "note": "Dec 29"
@@ -1387,38 +1387,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,902",
-   "change": "−2.62%",
+   "value": "$48,651",
+   "change": "−0.89%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,539",
-   "change": "−2.67%",
+   "value": "$1,567",
+   "change": "−0.83%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,559.10",
-   "change": "−0.14%",
-   "dir": "down",
-   "note": "Dec 29"
+   "value": "$3,572.00",
+   "change": "+0.22%",
+   "dir": "up",
+   "note": "Dec 30"
   }
  ],
  "ticker": [
+  "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
+  "Lithium-ion battery fire breaks out at Titusville home",
   "Elizabeth Holmes's new legal team has past ties to Trump",
   "Judge rules Trump Media's $100K early access plan for president's posts is likely unconstitutional",
   "Edgewater police seek driver in hit-and-run that injured bicyclist",
-  "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
   "Trump says Rubio holding daily talks with Cuba after US strikes",
-  "Orlando Magic struggle offensively in 102-79 loss to Charlotte Hornets",
-  "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
   "UCLA vs. San Diego State picks, odds, prediction, time: Use Kalshi promo code CBSSPORTS55 for $55 bonus",
-  "Orlando Health cyberattack delays medical procedure for Zellwood woman",
-  "Orange County takes civil action against Tymber Skan",
-  "Two F-16 fighter jets collide on tarmac at US airport in Arizona",
-  "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside"
+  "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
+  "Adoption rights campaigner Philomena Lee dies",
+  "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
+  "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+  "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants"
  ]
 }
