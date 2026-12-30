@@ -1,138 +1,170 @@
 {
- "updated": "2026-12-30T09:55:41.923Z",
+ "updated": "2026-12-30T10:33:58.563Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Morning news brief",
-   "summary": "Experts cast doubt on President Trump's justification for attack on Cuba, U.N. Security Council members condemn U.S. strike on Cuba, a look at how the elimination of TPS has upended lives.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6090531/morning-news-brief",
-   "source": "NPR",
-   "time": "Dec 30, 4:43 AM ET",
-   "publishedAt": "2026-12-30T09:43:23.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Man charged with murder of woman in Dulwich",
-   "summary": "Joseph Carew, 43, is charged with the murder of Melanie Carew, 69, in a Dulwich home.",
+   "summary": "Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.",
    "url": "https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 30, 4:38 AM ET",
-   "publishedAt": "2026-12-30T09:38:49.000Z",
+   "time": "Dec 30, 5:28 AM ET",
+   "publishedAt": "2026-12-30T10:28:17.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/33ff/live/f691f330-0433-11f2-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Russia hits Ukrainian military and energy sites ahead of POW swap and brief ceasefire",
-   "summary": "Officials in Ukraine say that Russian overnight barrages knocked out the water and power supply in parts of the Ukrainian capital Kyiv and in large parts of the southern city of Odesa",
-   "url": "https://abcnews.com/International/wireStory/russia-hits-ukrainian-military-energy-sites-ahead-pow-139255185",
+   "headline": "Pope urges urgent talks between US and Cuba and affirms respect of Cuban sovereignty",
+   "summary": "Pope Leo XIV calls for urgent talks between the United States and Cuba following U.S. military strikes on the island",
+   "url": "https://abcnews.com/International/wireStory/pope-urges-urgent-talks-us-cuba-affirms-respect-139255588",
    "source": "ABC News",
-   "time": "Dec 30, 4:27 AM ET",
-   "publishedAt": "2026-12-30T09:27:19.000Z",
-   "image": "https://s.abcnews.com/images/International/wirestory_d0b8232d8d353420dae9849ba5166116_16x9_1600.jpg",
+   "time": "Dec 30, 5:26 AM ET",
+   "publishedAt": "2026-12-30T10:26:04.000Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_9bccb4dea0beeb827ea956235acda35c_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "'Giant of Northern Soul' Russ Winstanley dies",
-   "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
-   "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 3:32 AM ET",
-   "publishedAt": "2026-12-30T08:32:08.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "New UK-funded French task force to target small boat crossings from remote spots",
-   "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
-   "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 3:27 AM ET",
-   "publishedAt": "2026-12-30T08:27:38.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Yosemite to close as storm expected to drench California",
-   "summary": "The national park said it would close Wednesday morning and reopen on Friday.",
-   "url": "https://abcnews.com/US/yosemite-close-storm-expected-drench-california/story?id=139254888",
-   "source": "ABC News",
-   "time": "Dec 30, 2:36 AM ET",
-   "publishedAt": "2026-12-30T07:36:16.000Z",
-   "image": "https://s.abcnews.com/images/US/AP24206720769967_1798614920389_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "WATCH: Baby's hippo's debut at Virginia zoo draws big crowds",
-   "summary": "A rare, endangered baby Pygmy hippopotamus made his debut at the Metro Richmond Zoo. Born just before Christmas, the zoo is now calling on the public to help name him.",
-   "url": "https://abcnews.com/video/139246683/",
-   "source": "ABC News",
-   "time": "Dec 30, 1:20 AM ET",
-   "publishedAt": "2026-12-30T06:20:26.000Z",
-   "image": "https://s.abcnews.com/images/WNT/261229_wn_ender_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Monster storms take aim at California with huge amounts of rain and snow possible",
-   "summary": "A series of monster storms forecast to bring several days of soaking rains and extraordinary amounts of snow bore down on California while the East Coast continued to dig out from a nor'easter.",
-   "url": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california",
-   "source": "NPR",
-   "time": "Dec 30, 1:06 AM ET",
-   "publishedAt": "2026-12-30T06:06:05.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Officials say storm could force decision on whether to postpone Rose Parade",
-   "summary": "An incoming winter storm could potentially force the postponement of the New Year's Day Rose Parade in Pasadena for the first time in the event's 138-year history.",
-   "url": "https://www.cbsnews.com/news/rose-parade-date-change-potential-2027-pasadena-los-angeles-winter-storm/",
-   "source": "CBS News",
-   "time": "Dec 30, 12:24 AM ET",
-   "publishedAt": "2026-12-30T05:24:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/67efe85f-b7fc-453b-bfa2-a77fce6d9c66/thumbnail/1200x630/ef9eddf5369e4c5ddeedfd121ad44688/gettyimages-2311233448.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
-   "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
-   "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
+   "headline": "Russian strikes trap miners in Zelenskyy’s hometown hours before holiday ceasefire",
+   "summary": "Dozens of miners were trapped underground as Russia launched waves of attacks across Ukraine before the U.S.-brokered ceasefire and a major prisoner swap begins.",
+   "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-war-miners-trapped-us-christmas-ceasefire-prisoner-swap-rcna617019",
    "source": "NBC News",
-   "time": "Dec 29, 11:58 PM ET",
-   "publishedAt": "2026-12-30T04:58:03.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-California-Extreme-Weather-vsb-2329-204384.jpg",
+   "time": "Dec 30, 5:19 AM ET",
+   "publishedAt": "2026-12-30T10:19:31.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-ukr-rs-c73020.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
-   "summary": "Dan Campbell says Isaac TeSlaa broke team rules as the Detroit Lions beat the New York Giants, but he will return for an NFC North clash with Chicago.",
-   "url": "https://www.foxnews.com/outkick-sports/lions-coach-dan-campbell-reveals-isaac-teslaa-benched-team-rules-violation-ahead-win-giants",
+   "headline": "The year in Trump’s immigration crackdown: Record arrests, fatal shootings",
+   "summary": "From Operation Metro Surge in Minnesota to record-high arrests, the administration amped up on its pledge to arrest and detain immigrants, though actual deportations dipped.",
+   "url": "https://www.nbcnews.com/news/us-news/us-immigration-data-2026-ice-trump-border-patrol-rcna612654",
+   "source": "NBC News",
+   "time": "Dec 30, 5:15 AM ET",
+   "publishedAt": "2026-12-30T10:15:00.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-01/260126-ice-protest-minn-gk-304c29.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Man in his 30s stabbed to death in south London",
+   "summary": "Police say a murder investigation is under way after a man is stabbed in Battersea.",
+   "url": "https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 5:02 AM ET",
+   "publishedAt": "2026-12-30T10:02:41.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Joy Reid’s debate with AI chatbot shows the left’s anger when it can’t censor",
+   "summary": "Joy Reid pressed AI chatbot Emma to call the so-called Gaza genocide \"wrong,\" claiming 70,000 Palestinians were killed, but the bot refused to take a side.",
+   "url": "https://www.foxnews.com/opinion/joy-reid-debate-ai-chatbot-shows-left-anger-when-it-cant-censor",
    "source": "Fox News",
-   "time": "Dec 29, 11:40 PM ET",
-   "publishedAt": "2026-12-30T04:40:04.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Isaac-Teslaa-Lions.jpg?ve=1&tl=1",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:51.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/06/931/523/joy-reid.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-   "summary": "Pope Leo XIV's new Chow Chow puppy Max bounds through the Vatican Gardens in photos, but the Holy See insists he's not the pontiff's personal pet.",
-   "url": "https://www.foxnews.com/world/pope-leo-xiv-vatican-household-welcomes-6-month-old-chow-chow-puppy-named-max",
+   "headline": "Sen Slotkin’s dangerous Supreme Court proposal tries to hide its real agenda",
+   "summary": "Sen. Elissa Slotkin's bill to force Supreme Court justices off the bench at 75 or after 18 years undermines the Democratic Party's constitutional duty.",
+   "url": "https://www.foxnews.com/opinion/sen-slotkin-dangerous-supreme-court-proposal-tries-hide-real-agenda",
    "source": "Fox News",
-   "time": "Dec 29, 11:26 PM ET",
-   "publishedAt": "2026-12-30T04:26:43.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/vatican-chow-chow-max-gardens-pope-leo-xiv.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:07.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/01/1200/675/elissa-slotkin-senator-democrat-2025.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Smoke shops seem to be popping up everywhere, as cities try to fight back",
+   "summary": "Local officials are trying to rein in retail smoke shops in cities like Baltimore, which has about 15 per square mile. Residents say they're nuisances that promote underage smoking and other drug use.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6091343/smoke-shops-vaping-youth-smoking-nicotine-marijuana-kratom-baltimore",
+   "source": "NPR",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2698x2056+0+0/resize/2698x2056!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F46%2F1f%2Fdd57415b448692d830a7d0218e09%2Fimg-9699-cropped.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Fish, post offices and DIY fertilizer are part of the solution in 2026",
+   "summary": "Insightful humans are thinking hard about things that are going wrong — and trying to make them go right. The solutions involve fish, post offices and do-it-yourself fertilizer.",
+   "url": "https://www.npr.org/2026/12/30/g-s1-157064/solutions-fixes-problems-fertilizer-healthcare-glasses",
+   "source": "NPR",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x1350+0+0/resize/2400x1350!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F77%2F70%2Fefebae1a4a04b9ea92ccb0b143ca%2Fsolutions-quad2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+   "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+   "source": "NPR",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5261x3632+0+0/resize/5261x3632!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2Fc4%2F2ba859ac474eafda3b0e980f1d00%2Fgas-prices-flag.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured",
+   "summary": "Emma Raducanu says she feels confident in her body but expects \"hiccups down the road\" as she prepares to return to action after seven months out with injury.",
+   "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 4:34 AM ET",
+   "publishedAt": "2026-12-30T09:34:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7a68/live/a8b00310-0432-11f2-867a-3f6d23f2a099.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "South Asians to take elected offices across the US, a first in some states",
+   "summary": "Of the many Democratic candidates around the country buoyed by the midterm election blue wave, several of them are South Asians who are now barrier-breakers",
+   "url": "https://abcnews.com/Politics/wireStory/south-asians-elected-offices-us-new-year-states-139255168",
+   "source": "ABC News",
+   "time": "Dec 30, 4:06 AM ET",
+   "publishedAt": "2026-12-30T09:06:25.000Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_61266871b8534b621f007e5d71395521_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "WWE Hall of Famer gives update after brief hospitalization",
+   "summary": "WWE Hall of Famer Ricky Morton shared an update one day after being hospitalized.",
+   "url": "https://www.wesh.com/article/wrestler-ricky-morton-health-update-hospitalization/74816005",
+   "source": "WESH 2",
+   "time": "Dec 30, 5:29 AM ET",
+   "publishedAt": "2026-12-30T10:29:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/6b669a65-924d-4b5a-8fd1-3932e6b1f301.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "AdventHealth-UnitedHealthcare stalemate means Florida patients may lose care in January",
+   "summary": "Some AdventHealth patients could find themselves paying more money for care if the health care system does not come to an agreement with UnitedHealthcare by the end of the year. If it’s not resolved, come Jan. 1…",
+   "url": "https://www.clickorlando.com/news/local/2026/12/30/adventhealth-unitedhealthcare-stalemate-means-florida-patients-may-lose-care-in-january/",
+   "source": "WKMG News 6",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/4GGWVT6A2REYXAFVKKM7OQHEXQ.jpeg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "North Korean leader condemns US over Cuba, says nuclear weapons expansion protects his country",
+   "summary": "North Korean leader Kim Jong Un vowed to further expand his nuclear forces and “permanently cement” the country as a nuclear weapons state, citing what he described as an international order destabilized by the “rogue…",
+   "url": "https://www.wesh.com/article/kim-jong-un-condemns-us-strikes-cuba/74815870",
+   "source": "WESH 2",
+   "time": "Dec 30, 4:52 AM ET",
+   "publishedAt": "2026-12-30T09:52:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/kim-jong-un-1679197105.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -178,39 +210,6 @@
    "publishedAt": "2026-12-30T04:08:26.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/0d8ca483-678b-4458-9ca3-b46850aa79b3/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "‘I BLACKED OUT:’ Sarcastic comment spurs brutal attack in Brevard County, sheriff says",
-   "summary": "A Cocoa woman was jailed on Monday after she claimed to have blacked out while attacking her friend, according to the Brevard County Sheriff’s Office.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/30/i-blacked-out-sarcastic-comment-spurs-brutal-attack-in-brevard-county-sheriff-says/",
-   "source": "WKMG News 6",
-   "time": "Dec 29, 10:40 PM ET",
-   "publishedAt": "2026-12-30T03:40:51.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/BOVNGKNNPBAHLEJJY7G74ZNI3I.png?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "PandaCam is back at Zoo Atlanta. Here’s when and how you can tune in to see Ping Ping and Fu Shuang",
-   "summary": "Need a little panda time? Ping Ping and Fu Shuang are live on Zoo Atlanta’s PandaCam. Here's where you can watch",
-   "url": "https://www.wesh.com/article/watch-zoo-atlanta-pandacam/74814376",
-   "source": "WESH 2",
-   "time": "Dec 29, 10:39 PM ET",
-   "publishedAt": "2026-12-30T03:39:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/471f25f2-7768-41aa-87b1-d12916841b4f/f6d9a6bb-9066-472d-a27e-d18c3af1aa76.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Judge rules Trump Media's $100K early access plan for president's posts is likely unconstitutional",
-   "summary": "A federal judge said Tuesday that a $100,000-per-month subscription plan Trump Media offers users for early access to posts from President Trump is likely unconstitutional.",
-   "url": "https://www.wesh.com/article/judge-trump-media-early-access-plan-president-posts-likely-unconstitutional/74813249",
-   "source": "WESH 2",
-   "time": "Dec 29, 10:21 PM ET",
-   "publishedAt": "2026-12-30T03:21:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/1c576e8b-035a-4a0d-9edc-24df5fef2260.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -270,34 +269,45 @@
   },
   {
    "cat": "politics",
+   "headline": "Free speech, gun rights and healthcare praised by refugees who slammed leftists for oppressing those freedoms",
+   "summary": "Cuban exiles who fled on rafts slam leftists defending the regime's free healthcare and education, citing jailed dissidents and 70 years without elections.",
+   "url": "https://www.foxnews.com/politics/free-speech-gun-rights-healthcare-praised-refugees-slammed-leftists-oppressing-freedoms",
+   "source": "Fox News",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:13.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/1200/675/american-flag-made-in-usa.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "A Trump-friendly planning panel wants to greenlight his projects on New Year's Eve",
+   "summary": "The National Capital Planning Commission plans to consider Trump's golf course and other projects on New Year's Eve, just days before the commission's makeup changes to include more Democrats.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6088981/ncpc-new-years-meeting-lawsuit-trump-construction",
+   "source": "NPR",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F59%2F22285e2a4f2794212d9c27e4e6d8%2Fgettyimages-2298114613.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "How the social safety net has shrunk under Trump",
+   "summary": "Millions fewer people get federal food benefits or Medicaid compared to last year. But Democrats would need support from Republicans and Trump to reverse that.",
+   "url": "https://www.npr.org/2026/12/30/nx-s1-6065802/snap-medicaid-trump-safety-net",
+   "source": "NPR",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F30%2F43%2Fd45024e047d79c2651a544f9b4f4%2Fgettyimages-2302247997.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
    "summary": "More than 1,000 small businesses have signed a letter to Democrats who will lead the next Congress to ask for relief from Trump administration tariffs.",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6054015/over-1-000-small-businesses-ask-new-democrat-led-congress-for-tariff-relief",
    "source": "NPR",
    "time": "Dec 30, 4:43 AM ET",
    "publishedAt": "2026-12-30T09:43:15.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Judge denies group's motion to stop Trump administration's plan to approve new mines",
-   "summary": "The Trump administration is using an Obama-era transportation law to fast track new mines. A federal judge just denied an environmental group's motion to stop it.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6078862/judge-denies-groups-motion-to-stop-trump-administrations-plan-to-approve-new-mines",
-   "source": "NPR",
-   "time": "Dec 30, 4:43 AM ET",
-   "publishedAt": "2026-12-30T09:43:06.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Southern Democrats bring progressive views, conservative values to new Congress",
-   "summary": "The new Congress will have more Southern Democrats who will bring more conservative values.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6077476/southern-democrats-bring-progressive-views-conservative-values-to-new-congress",
-   "source": "NPR",
-   "time": "Dec 30, 4:42 AM ET",
-   "publishedAt": "2026-12-30T09:42:49.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
@@ -348,17 +358,6 @@
   },
   {
    "cat": "politics",
-   "headline": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
-   "summary": "Democratic voters argue leftist activists who join \"No Kings\" protests and call Donald Trump a dictator stay silent on Cuba's 68-year communist regime.",
-   "url": "https://www.foxnews.com/politics/hypocrisy-double-standard-no-kings-free-palestine-crowd-called-democrat-voters",
-   "source": "Fox News",
-   "time": "Dec 29, 9:42 PM ET",
-   "publishedAt": "2026-12-30T02:42:19.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/hasan-piker-pramila-jayapal.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Haley criticizes President Trump for military strikes against Cuba",
    "summary": "Former United Nations Ambassador Nikki Haley criticized President Trump for recent U.S. military strikes on a facility believed to belong to the Cuban armed forces in a social media post Tuesday. “Right now we need to…",
    "url": "https://thehill.com/homenews/administration/6307217-nikki-haley-criticizes-trump-cuba-strike/",
@@ -403,6 +402,17 @@
   },
   {
    "cat": "world",
+   "headline": "Amsterdam protesters condemn US military strikes on Cuba",
+   "summary": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 5:15 AM ET",
+   "publishedAt": "2026-12-30T10:15:46.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798625737.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Adoption rights campaigner Philomena Lee dies",
    "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
    "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
@@ -411,17 +421,6 @@
    "publishedAt": "2026-12-30T09:54:11.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "U.N. Security Council members condemn U.S. strikes on Cuba",
-   "summary": "International condemnation of the US strikes on Cuba is mounting, with the UN Security Council and world leaders calling for restraint and respect for international law.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6095401/u-n-security-council-members-condemn-u-s-strikes-on-cuba",
-   "source": "NPR",
-   "time": "Dec 30, 4:42 AM ET",
-   "publishedAt": "2026-12-30T09:42:33.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "world",
@@ -476,8 +475,7 @@
    "time": "Dec 30, 4:29 AM ET",
    "publishedAt": "2026-12-30T09:29:33.000Z",
    "image": "https://s.france24.com/media/display/656f097a-0432-11f2-9c19-dda51d11c6f2/w:1024/p:16x9/EN-20261230-090151-090338-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -515,17 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "From Saddam to Khamenei, the US has learned little about regime change",
-   "summary": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 4:00 AM ET",
-   "publishedAt": "2026-12-30T09:00:00.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b34c7ea-1798621162.jpg?resize=1920%2C1310",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
    "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
    "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
@@ -534,6 +521,106 @@
    "publishedAt": "2026-12-30T08:25:19.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "summary": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 2:34 AM ET",
+   "publishedAt": "2026-12-30T07:34:28.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "money",
+   "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+   "summary": "Anthropic's undisclosed Claude Desktop test collected device data, prompting some users to question what else the app could access.",
+   "url": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "source": "CNBC",
+   "time": "Dec 30, 5:31 AM ET",
+   "publishedAt": "2026-12-30T10:31:09.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108554705-17950397342026-11-18t220741z_2010736322_rc2mqoaq87bg_rtrmadp_0_anthropic-ipo.jpeg?v=1795040318&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
+   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+   "source": "CNBC",
+   "time": "Dec 30, 5:15 AM ET",
+   "publishedAt": "2026-12-30T10:15:02.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "‘I found him researching a trip to Japan’: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+   "summary": "“I don’t like the idea of him being retired while I’m still working.”",
+   "url": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 30, 5:15 AM ET",
+   "publishedAt": "2026-12-30T10:15:00.000Z",
+   "image": "https://images.mktw.net/im-35585606",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+   "summary": "A study finds most collectible price indexes lagged comparable portfolios. The researchers say the pleasure of ownership can help explain the gap.",
+   "url": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
+   "source": "CNBC",
+   "time": "Dec 30, 5:13 AM ET",
+   "publishedAt": "2026-12-30T10:13:40.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108571348-1797372257155-gettyimages-914514540-AFP_YU2BA.jpeg?v=1797372393&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
+   "summary": "Rob Gronkowski may be known for his larger-than-life personality, Super Bowl rings, and party-boy reputation, but the NFL legend has revealed that when it comes to money, he has been surprisingly conservative.",
+   "url": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Dec 30, 5:03 AM ET",
+   "publishedAt": "2026-12-30T10:03:00.000Z",
+   "image": "https://images.mktw.net/im-62827806",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+   "summary": "\"We want to see a free Cuba, and I think it's going to happen. Hopefully, quickly. If it's not quickly, doesn't matter. It's going to happen,\" Trump said.",
+   "url": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
+   "source": "CNBC",
+   "time": "Dec 30, 4:57 AM ET",
+   "publishedAt": "2026-12-30T09:57:05.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108578946-1798594362592-gettyimages-2311282196-AFP_E3M6382.jpeg?v=1798594391&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+   "summary": "Moore Threads is one of several Chinese chip designers trying to build a homegrown GPU industry.",
+   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect/",
+   "source": "Fortune",
+   "time": "Dec 30, 4:43 AM ET",
+   "publishedAt": "2026-12-30T09:43:49.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2312092062.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Chinese EVs could give Americans cheaper cars—and Detroit an ‘extinction-level event’",
+   "summary": "Keeping BYD and its rivals out may protect U.S. plants and UAW jobs for now. Researchers warn it could also widen the gap between Detroit and China's automakers.",
+   "url": "https://fortune.com/2026/12/30/chinese-ev-ban-congress-detroit-automakers-byd/",
+   "source": "Fortune",
+   "time": "Dec 30, 4:40 AM ET",
+   "publishedAt": "2026-12-30T09:40:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2307644995.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -548,102 +635,25 @@
   },
   {
    "cat": "money",
-   "headline": "DAL And RCL Crushed Travel Peers In 2026 – How Delta Airlines And Royal Caribbean Outran Energy Shock",
-   "summary": "Delta and Royal Caribbean outperformed travel rivals in 2026 despite soaring fuel costs, as premium customers and pricing power lifted the stocks.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/dal-rcl-crushed-travel-peers-2026-delta-airlines-royal-caribbean-outran-energy-shock/cNdyHJdRaQ4?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 30, 4:16 AM ET",
-   "publishedAt": "2026-12-30T09:16:58.000Z",
-   "image": "https://news.stocktwits-cdn.com/large_Getty_Images_2157750376_jpg_2621e10cf1.webp",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "You don’t need a degree to work at Dutch Bros, Chick-fil-A, or Costco. But getting a job can be tougher than Harvard",
-   "summary": "At Costco, average U.S. hourly pay has reached about $33 and turnover is a fraction of other retailers'. At Chick-fil-A, hiring is up to each restaurant.",
-   "url": "https://fortune.com/2026/12/30/dutch-bros-chick-fil-a-costco-jobs-harder-than-harvard/",
+   "headline": "Girls Who Code founder says motherhood is ‘broken by design.’ Trump’s plan covers about 20% of a paycheck",
+   "summary": "Reshma Saujani says the proposal adds no money to a $12.4 billion childcare fund. Single parents, 82% of the families it serves, couldn’t get the payments.",
+   "url": "https://fortune.com/2026/12/30/reshma-saujani-trump-pay-stay-at-home-parents-childcare/",
    "source": "Fortune",
-   "time": "Dec 30, 3:53 AM ET",
-   "publishedAt": "2026-12-30T08:53:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-628337084.jpg?w=2048",
+   "time": "Dec 30, 4:14 AM ET",
+   "publishedAt": "2026-12-30T09:14:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2265824440.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
-   "headline": "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027",
-   "summary": "Historically, the S&P 500 was higher a year after a death cross 71.1% of the time, gaining an average of 6.4%.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/sp500-first-death-cross-trump-liberation-day-strategist-threat-ai-boom-2027/cNdyM3nRaQE?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 30, 3:36 AM ET",
-   "publishedAt": "2026-12-30T08:36:29.000Z",
-   "image": "https://news.stocktwits-cdn.com/gettyimages_2298121318_594x594_4d821e878e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Singapore hits Megaspeed—the company at the center of Nvidia’s China scandal—with criminal charges",
-   "summary": "The charges come as the Southeast Asian nation tries to safeguard its reputation as a neutral business hub.",
-   "url": "https://fortune.com/2026/12/30/singapore-megaspeed-criminal-charges/",
+   "headline": "The enterprise value shift: How the rise of agentic commerce is reframing the role of CX, marketing, and brand as proven growth drivers",
+   "summary": "AI agents are increasingly recommending, negotiating, and transacting on behalf of customers, putting undifferentiated brands at risk of competing primarily on price.",
+   "url": "https://fortune.com/2026/12/30/enterprise-value-shift-rise-agentic-commerce-reframing-role-cx-marketing-brand-growth-drivers/",
    "source": "Fortune",
-   "time": "Dec 30, 3:13 AM ET",
-   "publishedAt": "2026-12-30T08:13:18.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=2048",
+   "time": "Dec 30, 4:08 AM ET",
+   "publishedAt": "2026-12-30T09:08:52.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1442995009-e1798621464280.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Just 22% of billionaires surveyed by UBS plan to buy more real estate, down from 43% two years ago—but stocks are a different story",
-   "summary": "A Columbia Business School professor explains what's behind the shift, why farmland is an exception, and how to judge a rental property.",
-   "url": "https://fortune.com/2026/12/30/billionaires-real-estate-stocks-ubs-survey-warren-buffett/",
-   "source": "Fortune",
-   "time": "Dec 30, 3:03 AM ET",
-   "publishedAt": "2026-12-30T08:03:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2280912029.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-   "summary": "Four attacks on Asian banks led to about $20 million in unauthorized transfers. Customers could face tighter limits and longer waits in 2027.",
-   "url": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
-   "source": "CNBC",
-   "time": "Dec 30, 2:50 AM ET",
-   "publishedAt": "2026-12-30T07:50:23.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/101620191-486200643.jpg?v=1532564498&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-   "summary": "Treasury yields moved higher Wednesday as investors awaited minutes from the Federal Reserve's December meeting.",
-   "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "source": "CNBC",
-   "time": "Dec 30, 2:49 AM ET",
-   "publishedAt": "2026-12-30T07:49:43.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108575470-1797865272963-gettyimages-2310363953-AFP_E36H9T6.jpeg?v=1797865326&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
-   "summary": "Many commentators saw bitcoin hitting new highs in 2026, but that did not materialize due to security concerns and macro factors weighing on the market.",
-   "url": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
-   "source": "CNBC",
-   "time": "Dec 30, 1:44 AM ET",
-   "publishedAt": "2026-12-30T06:44:35.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-   "summary": "Oracle could buy the chips and lease them to OpenAI, The Information reported. The custom processors could reduce OpenAI’s reliance on Nvidia for inference.",
-   "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-   "source": "CNBC",
-   "time": "Dec 30, 1:23 AM ET",
-   "publishedAt": "2026-12-30T06:23:11.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108203054-17586652402025-09-23t214856z_924257634_rc2vxgap561e_rtrmadp_0_tech-openai-texas.jpeg?v=1766510815&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -657,15 +667,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
-   "summary": "The ‘death cross’ is more often than not a lagging indicator. But it is still worth watching, analysts say.",
-   "url": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 29, 8:33 PM ET",
-   "publishedAt": "2026-12-30T01:33:00.000Z",
-   "image": "https://images.mktw.net/im-01060620",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+   "cat": "viral",
+   "headline": "GTA 6 has secretly made relationship system even harder in new update",
+   "summary": "Rockstar Games has reportedly made it harder to maintain Jason and Lucia’s relationship in GTA 6, according to a trusted dataminer.",
+   "url": "https://www.dexerto.com/gta/gta-6-has-secretly-made-relationship-system-even-harder-in-new-update-3440142/",
+   "source": "Dexerto",
+   "time": "Dec 30, 5:02 AM ET",
+   "publishedAt": "2026-12-30T10:02:24.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/10/07/jason-lucia-gta-6-police.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Man Says Woman Asked for Space After 4 Dates. Then She Sent Him an Unexpected Christmas Text Weeks After Ending Things",
+   "summary": "A 34-year-old man was left confused after a woman he had been seeing for two months suddenly asked for space after they kissed on their fourth date. Eventually, the woman ended things by telling him she didn’t see the…",
+   "url": "https://dailydot.com/man-says-woman-asked-for-space-after-4-dates-then-she-sent-him-an-unexpected-christmas-text-weeks-after-ending-things/",
+   "source": "The Daily Dot",
+   "time": "Dec 30, 5:02 AM ET",
+   "publishedAt": "2026-12-30T10:02:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Woman-Rejects-Man-After-4-Dates-Then-Her-Christmas-Message-Sparks-Confusion-And-Debate-On-Reddit.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "37 Products So Good At Their Jobs I Wouldn’t Blame You For Hoarding Them",
+   "summary": "It's nobody's business if you got to all the Laneige blurring powder or the Maldon sea salt flakes first.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/products-so-good-hoard",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 5:01 AM ET",
+   "publishedAt": "2026-12-30T10:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/15/thumb/dRvPYZQFS.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "How Mark Rober made Netflix think like YouTube",
+   "summary": "The YouTube star talks to Mashable about the science of storytelling, his new Netflix series \"Schooled!,\" and what Hollywood can learn from digital creators.",
+   "url": "https://mashable.com/life/mark-rober-schooled-made-netflix-think-like-youtube",
+   "source": "Mashable",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://cdn.ex.co/video-uploads/production/0010J00001l1J64QAE/6177bf09-e43a-4b9b-9866-c8c2d583c818-thumbnail.jpeg?cb=1798481953384",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Host unlimited websites for life with a single $129.97 payment",
+   "summary": "Manage multiple websites without recurring hosting fees with Hostdeal's $129.97 lifetime plan, featuring unlimited storage, bandwidth, and daily backups.",
+   "url": "https://mashable.com/tech/dec-30-hostdeal-unlimited-plan-lifetime-subscription",
+   "source": "Mashable",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/0675bMDKVsf04A5RX73UpJe/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Best horror movies of 2026, and where to stream them now",
+   "summary": "From \"Obsession\" and \"Backrooms\" to the scary under-seen gems you can't miss, here are the best horror movies of 2026 so far.",
+   "url": "https://mashable.com/entertainment/best-horror-movies-2026-list",
+   "source": "Mashable",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01wanK8e5dd4HQ5lOY6up8F/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -713,50 +778,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Warm Up Your Brain For 2027 With Today's Easy, Hard, And Expert Jigsaw Sudoku",
-   "summary": "Jigsaw Sudoku #30 · Dec 30, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-30-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 3:00 AM ET",
-   "publishedAt": "2026-12-30T08:00:07.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/DaMeEqNEm.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 30, 2026",
-   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
-   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-30-2026",
-   "source": "Mashable",
-   "time": "Dec 30, 1:47 AM ET",
-   "publishedAt": "2026-12-30T06:47:04.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/033UE2SRR3jo17maRoG8ows/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Moon phase today: What the Moon will look like on December 30, 2026",
-   "summary": "See the Moon phase expected for December 30, 2026 as well as when the next Full Moon is expected.",
-   "url": "https://mashable.com/science/moon-phase-today-dec-30-2026",
-   "source": "Mashable",
-   "time": "Dec 30, 12:00 AM ET",
-   "publishedAt": "2026-12-30T05:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/00zCkjFMMrdz135I1WJntTd/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Meanings for each word for Dec. 30, 2026",
-   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1298.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-30-2026",
-   "source": "Mashable",
-   "time": "Dec 29, 10:00 PM ET",
-   "publishedAt": "2026-12-30T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/02c6ReyzVvq8Mptt3i9bsDA/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "‘You Actually Never Really Know How Toxic You Are’: TikToker Explains What Being in a Healthy Relationship Can Reveal About You",
    "summary": "A TikTok video posted by @otiswesleymusic explores how being in a healthy relationship can bring to light toxic traits a person may still be struggling with. Otis says this realization often comes from greater…",
    "url": "https://dailydot.com/you-actually-never-really-know-how-toxic-you-are-tiktoker-explains-what-being-in-a-healthy-relationship-can-reveal-about-you/",
@@ -775,28 +796,6 @@
    "time": "Dec 29, 8:26 PM ET",
    "publishedAt": "2026-12-30T01:26:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD375-1.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Redditor Says a Friend Who Brought Her Boyfriend to a Six-Person Dinner Reservation Made a Request That Left Everyone Stunned",
-   "summary": "A Reddit user took to r/AmITheAsshole to ask whether they were in the wrong after an intense argument broke out between them and a friend at a restaurant. The group of friends had made a reservation at a trendy…",
-   "url": "https://dailydot.com/redditor-says-a-friend-who-brought-her-boyfriend-to-a-six-person-dinner-reservation-made-a-request-that-left-everyone-stunned/",
-   "source": "The Daily Dot",
-   "time": "Dec 29, 7:30 PM ET",
-   "publishedAt": "2026-12-30T00:30:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Reddit-1-5.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Mother on TikTok Says She Thought Her Daughter Was Sneaking Boys Into Their Home, but Was Shocked to Discover Who They Were Visiting",
-   "summary": "A TikTok video posted by @toni.adream tells the story of a concerned mother who suspected her 13-year-old daughter was sneaking young men into their apartment while she was at work. When she finally installed a Ring…",
-   "url": "https://dailydot.com/mother-on-tiktok-says-she-thought-her-daughter-was-sneaking-boys-into-their-home-but-was-shocked-to-discover-who-they-were-visiting/",
-   "source": "The Daily Dot",
-   "time": "Dec 29, 6:22 PM ET",
-   "publishedAt": "2026-12-29T23:22:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-29T161732.429.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -845,6 +844,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Timothée Chalamet Says ‘People Are Yearning for Great Movies Made Real,’ in Promotional Behind-the-Scenes Video for ‘Dune: Part Three’ (EXCLUSIVE)",
+   "summary": "“People are yearning for great movies made real,” says Timothée Chalamet in a promotional behind-the-scenes video for “Dune: Part Three,” a comment reminiscent of the actor’s recent rant against artificial intelligence…",
+   "url": "https://variety.com/2026/film/global/timothee-chalamet-dune-part-three-behind-the-scenes-video-1236985448/",
+   "source": "Variety",
+   "time": "Dec 30, 5:16 AM ET",
+   "publishedAt": "2026-12-30T10:16:36.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/DUNE-3-1000.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
    "summary": "“Dune: Part Three” will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film’s Beijing premiere were canceled amid…",
    "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
@@ -852,7 +862,8 @@
    "time": "Dec 30, 3:32 AM ET",
    "publishedAt": "2026-12-30T08:32:28.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB127.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -919,17 +930,6 @@
    "publishedAt": "2026-12-30T01:07:16.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2018/10/friday_the_13th_the_new_blood_still.jpg?w=1296&h=730&crop=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
-   "summary": "Before there was Robert Downey Jr., there was Joseph Culp — the original Victor Von Doom. Only his portrayal of the supervillain never officially made it to the big screen, since “The Fantastic Four,” the unreleased…",
-   "url": "https://variety.com/2026/film/news/doctor-doom-avengers-doomsday-release-fantastic-four-movie-1236985846/",
-   "source": "Variety",
-   "time": "Dec 29, 7:35 PM ET",
-   "publishedAt": "2026-12-30T00:35:17.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO-WD043-1000.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1242,59 +1242,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Rangers set to offer Raskin new deal - Gossip",
-   "summary": "Rangers to discuss new contract with Nicolas Raskin, while Gornik Zabrze aim to secure on-loan Celtic midfielder Paulo Bernardo on permanent deal.",
-   "url": "https://sports.yahoo.com/soccer/articles/rangers-set-offer-raskin-deal-095256604.html",
+   "headline": "Ireland's Casey says he has not yet hit potential",
+   "summary": "Speaking on the Ireland Rugby Social podcast, Munster scrum half Craig Casey says he has \"still hasn't fully cracked my potential with Ireland\".",
+   "url": "https://sports.yahoo.com/general/articles/irelands-casey-says-not-yet-102507513.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 4:52 AM ET",
-   "publishedAt": "2026-12-30T09:52:56.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/c1489ed4c7cfd0e4581faea3d31d2485.png",
+   "time": "Dec 30, 5:25 AM ET",
+   "publishedAt": "2026-12-30T10:25:07.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/91190ddfb9741aeb8f739ce4363490d8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bernardo wanted for permanent Polish stay - Gossip",
-   "summary": "[BBC] Polish club Gornik Zabrze are hopeful of signing on-loan Celtic midfielder Paulo Bernardo on a permanent deal for around £3m. (Daily Record) West Ham are willing to listen to offers for Arne Engels following the…",
-   "url": "https://sports.yahoo.com/general/articles/bernardo-wanted-permanent-polish-stay-095047880.html",
+   "headline": "Kilmarnock v Falkirk: Team news",
+   "summary": "Killie pair Joe Hugill (ankle) and George Stanger are fighting to recover from their respective injuries while Max Stryjek (knee) is a long-term absentee. Falkirk boss John McGlynn is likely to be selecting from an…",
+   "url": "https://sports.yahoo.com/soccer/articles/kilmarnock-v-falkirk-team-news-102459431.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 4:50 AM ET",
-   "publishedAt": "2026-12-30T09:50:47.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/bad64b5eff5c812d83d8a59497268636.png",
+   "time": "Dec 30, 5:24 AM ET",
+   "publishedAt": "2026-12-30T10:24:59.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Yaxel Lendeborg’s ‘heartbreak’ reaction to Anthony Davis-Draymond Green trade",
-   "summary": "With the Golden State Warriors trading for Anthony Davis, rookie Yaxel Lendeborg’s immediate reaction to the trade was a heartfelt one. The Golden State Warriors made a blockbuster trade, moving to acquire Anthony…",
-   "url": "https://sports.yahoo.com/nba/articles/yaxel-lendeborg-heartbreak-reaction-anthony-095000136.html",
+   "headline": "Former international umpire Shyam Kumar Bansal dies at 86",
+   "summary": "During his international career, Shyam Bansal officiated in six Test matches and 30 One-Day Internationals. He was among India's experienced umpires and worked alongside several well-known international officials…",
+   "url": "https://sports.yahoo.com/cricket/articles/former-international-umpire-shyam-kumar-102400676.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 4:50 AM ET",
-   "publishedAt": "2026-12-30T09:50:00.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/8b600a0d6b210414c2a1c30cf602eb91.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Ultra runners' festive fun ends in mountain rescue",
-   "summary": "One of the group is injured on the \"toughest, highest, most exposed\" point of the Southern Upland Way.",
-   "url": "https://sports.yahoo.com/general/articles/ultra-runners-festive-fun-ends-094929028.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 4:49 AM ET",
-   "publishedAt": "2026-12-30T09:49:29.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/dcea54ffef1dbc69d961682f548e20365b7603023f3bd05dca51c95f4d67f6b3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
+   "time": "Dec 30, 5:24 AM ET",
+   "publishedAt": "2026-12-30T10:24:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/a27653f344343b8902c14a2fe13b3398.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Real Madrid snub chance to sign surprise Liverpool star as Jose Mourinho rejects free transfer opportunity",
-   "summary": "Real Madrid have reportedly turned down the chance to secure Liverpool defender Joe Gomez on a free transfer next summer. Despite the England international’s wealth of experience and impending contract expiry, the…",
-   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-snub-chance-sign-094906147.html",
+   "headline": "Premier League GW18 Predictions, Including Arsenal, Man Utd, and Liverpool",
+   "summary": "2027 is upon us, and the festive fixture list is barely giving us an opportunity to breathe. Last Word on Football brings you our Premier League predictions for the remaining seven fixtures in Gameweek 18, including…",
+   "url": "https://sports.yahoo.com/soccer/articles/premier-league-gw18-predictions-including-102356201.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 4:49 AM ET",
-   "publishedAt": "2026-12-30T09:49:06.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/b7ea663325813395eef32edac106cc65.jpg",
+   "time": "Dec 30, 5:23 AM ET",
+   "publishedAt": "2026-12-30T10:23:56.000Z",
+   "image": "https://media.zenfs.com/en/last_word_on_sports_293/3043177656273e1ca229b7babebe6001.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Boston Unmasked: 5 Clues to Guess the Celtics Legend in Under 60 Seconds (December 30)",
+   "summary": "60 seconds. 5 clues. 1 player. Can you unmask today's mystery Boston athlete?",
+   "url": "https://sports.yahoo.com/general/articles/boston-unmasked-5-clues-guess-102001117.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 5:20 AM ET",
+   "publishedAt": "2026-12-30T10:20:01.000Z",
+   "image": "https://media.zenfs.com/en/nesn_articles_905/7bcc513c6aaad049be5bfa464ebcfde7",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX70: Deposit $10, Earn Up to $70",
+   "summary": "Use Polymarket promo code FOX70 to deposit $10 and earn up to $70: $10 per day for seven days when you meet the daily trading requirement. New users only. 18+.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code",
+   "source": "FOX Sports",
+   "time": "Dec 30, 5:00 AM ET",
+   "publishedAt": "2026-12-30T10:00:48.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1316,7 +1326,8 @@
    "time": "Dec 30, 12:52 AM ET",
    "publishedAt": "2026-12-30T05:52:03.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/ea6679c5-0d16-463d-b954-95aad8d9e263/minchey.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1361,17 +1372,6 @@
    "publishedAt": "2026-12-30T03:15:35.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311276916-e1798596666794.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Penn State vs. Kentucky Music City Bowl picks: Odds, spread and opt-out news amid Kenny Minchey portal drama",
-   "summary": "Rocco Becht and a depleted Nittany Lions roster face a Wildcats squad navigating late quarterback uncertainty in Nashville on Wednesday",
-   "url": "https://www.cbssports.com/betting/news/penn-state-vs-kentucky-music-city-bowl-picks-odds-spread-and-opt-out-news-amid-kenny-minchey-portal-drama/",
-   "source": "CBS Sports",
-   "time": "Dec 29, 9:54 PM ET",
-   "publishedAt": "2026-12-30T02:54:56.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/29/826c3434-ad56-46c1-bd43-3818e2bf4c55/2026-11-21t210922z-423235186-mt1usatoday30419572-rtrmadp-3-ncaa-football-rutgers-at-penn-state-jpg.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,38 +1398,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,618",
-   "change": "−0.05%",
-   "dir": "down",
+   "value": "$48,579",
+   "change": "+0.15%",
+   "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,574",
-   "change": "+1.02%",
+   "value": "$1,572",
+   "change": "+1.03%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,561.40",
-   "change": "−0.08%",
+   "value": "$3,558.80",
+   "change": "−0.15%",
    "dir": "down",
    "note": "Dec 30"
   }
  ],
  "ticker": [
-  "Yaxel Lendeborg’s ‘heartbreak’ reaction to Anthony Davis-Draymond Green trade",
   "Hacker stole Gemini 4 AI code in Christmas intrusion, Google says",
-  "Donald Trump defends Cuba strikes at Summit",
   "Mongolia names 11-year-old boy as its highest Buddhist leader",
+  "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
+  "Trump says US talking to Cuba 'on daily basis' after strikes",
+  "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
   "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
-  "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
   "Edgewater police seek driver in hit-and-run that injured bicyclist",
   "Collin Gosselin Slams Mom Kate’s Claim She Spent Christmas With Kids",
-  "Adoption rights campaigner Philomena Lee dies",
-  "Morning news brief",
-  "Over 1,000 small businesses ask new Democrat-led Congress for tariff relief",
-  "Judge denies group's motion to stop Trump administration's plan to approve new mines"
+  "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+  "WWE Hall of Famer gives update after brief hospitalization",
+  "Man charged with murder of woman in Dulwich",
+  "Russian strikes trap miners in Zelenskyy’s hometown hours before holiday ceasefire"
  ]
 }
