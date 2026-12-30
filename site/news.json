@@ -1,6 +1,39 @@
 {
- "updated": "2026-12-30T08:25:05.409Z",
+ "updated": "2026-12-30T09:12:48.994Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "'Giant of Northern Soul' Russ Winstanley dies",
+   "summary": "Russ Winstanley founded the legendary Wigan Casino all-nighters in 1973.",
+   "url": "https://www.bbc.co.uk/news/articles/cm1dd4z990keo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 3:32 AM ET",
+   "publishedAt": "2026-12-30T08:32:08.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1c2a/live/8b692a40-03d1-11f2-9789-d34d7df2383c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "New UK-funded French task force to target small boat crossings from remote spots",
+   "summary": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
+   "url": "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 3:27 AM ET",
+   "publishedAt": "2026-12-30T08:27:38.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7c4b/live/d0079ef0-0428-11f2-9be4-255d8ae9759a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Brazilian player Diogenes missing after fatal boat accident",
+   "summary": "Santos goalkeeper Diogenes Vinicius da Silva is missing after a boating accident east of Rio de Janeiro which has killed three people.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cvn004j7yxego?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 3:23 AM ET",
+   "publishedAt": "2026-12-30T08:23:09.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Yosemite to close as storm expected to drench California",
@@ -58,17 +91,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "How a horrific accident gave a Hollywood stuntwoman a new purpose",
-   "summary": "Olivia Jackson says she has come to terms with her life-changing injuries.",
-   "url": "https://www.bbc.co.uk/news/articles/cmge3p7j7x7go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 12:15 AM ET",
-   "publishedAt": "2026-12-30T05:15:56.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa39/live/de7a8b60-f7cf-11f1-9602-df1e2a6c7f07.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Tornado threat in L.A. area as days of heavy rain, snow loom for California from powerful storm",
    "summary": "California could be walloped by an extended rain event that’ll bring a threat of floods Wednesday through Friday, New Year’s Day, with more likely to come on the weekend, forecasters said.",
    "url": "https://www.nbcnews.com/weather/storms/tornado-threat-los-angeles-california-rain-snow-storm-rcna616992",
@@ -113,28 +135,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "New video games and industry trends to watch in 2027",
-   "summary": "Video games in 2027: Resident Evil Veronica, God of War Laufey and Fable among ones to watch.",
-   "url": "https://www.bbc.co.uk/news/articles/c920x27re746o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:56 PM ET",
-   "publishedAt": "2026-12-30T02:56:15.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ae60/live/10c3a390-0423-11f2-b462-6bbda1ac84cb.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Will shops open on New Year's Day and are trains running? Your festive guide",
-   "summary": "From trains and supermarkets to GPs and dentists, here's all you need to know about the New Year period.",
-   "url": "https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 29, 9:22 PM ET",
-   "publishedAt": "2026-12-30T02:22:06.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f82/live/c299fc80-fec5-11f1-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
    "cat": "orlando",
    "headline": "Lithium-ion battery fire breaks out at Titusville home",
    "summary": "A lithium-ion battery fire broke out at a home in Titusville on Tuesday morning, prompting first responders to jump into action, according to the fire department.",
@@ -143,8 +143,7 @@
    "time": "Dec 29, 11:24 PM ET",
    "publishedAt": "2026-12-30T04:24:28.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/4fd5c588-650a-463f-b2fa-9d77b2538fb5/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -403,6 +402,73 @@
   },
   {
    "cat": "world",
+   "headline": "France's National Assembly website down after cyberattack",
+   "summary": "The website of France's National Assembly was hit by an overnight cyberattack from Tuesday to Wednesday, leaving it inaccessible, with a notice on the homepage stating that it is \"under maintenance\". For several hours…",
+   "url": "https://www.france24.com/en/france/20261230-france-s-national-assembly-website-down-after-cyberattack",
+   "source": "France 24",
+   "time": "Dec 30, 4:08 AM ET",
+   "publishedAt": "2026-12-30T09:08:05.000Z",
+   "image": "https://s.france24.com/media/display/b0886086-041f-11f2-837f-59ec80bf33d0/w:1024/p:16x9/AFP-20250221-pinto-aweeklys250219-npPbe-v1-HighRes-QuestionsToTheFrenchGovernme.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+   "summary": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 4:00 AM ET",
+   "publishedAt": "2026-12-30T09:00:49.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798621209.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "From Saddam to Khamenei, the US has learned little about regime change",
+   "summary": "Twenty years after Saddam’s execution, Washington still fails to anticipate the consequences of removing leaders.",
+   "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 4:00 AM ET",
+   "publishedAt": "2026-12-30T09:00:00.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b34c7ea-1798621162.jpg?resize=1920%2C1310",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+   "summary": "Over 1.4 million displaced in Gaza endure freezing winter storms, as makeshift shelters fail and diseases threaten them.",
+   "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 3:56 AM ET",
+   "publishedAt": "2026-12-30T08:56:02.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261226__E3F46WJ__v2__HighRes__TopshotPalestinianIsraelConflictGaza-1798614525.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "summary": "Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.",
+   "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 3:25 AM ET",
+   "publishedAt": "2026-12-30T08:25:19.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+   "summary": "Top women's players talk to Al Jazeera about the pressures and rivalries that will shape the 2027 season",
+   "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 3:23 AM ET",
+   "publishedAt": "2026-12-30T08:23:15.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26361256188995-1798549486.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Hacker copied code for two Gemini AI models, Google says",
    "summary": "Tech giant Google on Tuesday said that an unidentified hacker accessed and copied the code from two of Google's AI models – Gemini 4 Hydrogen and Carbon – in a cloud-based \"testing environment\". Concerns about AI…",
    "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says",
@@ -412,50 +478,6 @@
    "image": "https://s.france24.com/media/display/ee6a32d8-0426-11f2-b1be-59ec80bf33d0/w:1024/p:16x9/AP26350633032865.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "In 2026, everyone could block and no one could build",
-   "summary": "The year’s wars and vetoes did not produce a multipolar order. They produced paralysis and stagnation.",
-   "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 3:09 AM ET",
-   "publishedAt": "2026-12-30T08:09:45.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T152637Z_962034473_RC23PNAJRU4R_RTRMADP_3_UKRAINE-CRISIS-UN-1798617347.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Dune to show in China after premiere cancelled over Dalai Lama row",
-   "summary": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 3:07 AM ET",
-   "publishedAt": "2026-12-30T08:07:37.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b34a8a7-1798613159.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Turkiye says Russian-made S-400 missile systems leave the country",
-   "summary": "Ankara is transferring ownership of Russian S-400 defence systems as it plans to purchase F-35 fighter jets from the US.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 3:06 AM ET",
-   "publishedAt": "2026-12-30T08:06:36.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20349684759235-1798117411.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Israel considers 427 new settlement homes in occupied West Bank",
-   "summary": "Peace Now says plans would legalise an outpost near Beit Sahour and add nearly 400 homes in Bruchin settlement.",
-   "url": "https://www.aljazeera.com/news/2026/12/30/israel-considers-427-new-settlement-homes-in-occupied-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 2:59 AM ET",
-   "publishedAt": "2026-12-30T07:59:31.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-11-07T112628Z_1535192246_RC2XIOARIBZS_RTRMADP_3_ISRAEL-PALESTINIANS-HEBRON-SETTLERS-1796166465.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -476,7 +498,7 @@
    "source": "BBC News",
    "time": "Dec 30, 2:34 AM ET",
    "publishedAt": "2026-12-30T07:34:28.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d445/live/d4d50450-040e-11f2-83aa-1be806eb3ef7.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d90b/live/986bc090-042b-11f2-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
@@ -494,7 +516,7 @@
   {
    "cat": "world",
    "headline": "PSG ready to make a move for Juventus' Turkish prodigy Kenan Yildiz",
-   "summary": "With the end of the year comes the start of the transfer window. As the January transfer window opens on Friday, PSG are ready to make their move. The French side have identified several targets to strengthen their…",
+   "summary": "With the end of the year comes the start of the transfer window. As the January transfer window opens on Friday, Paris Saint-Germain are ready to make their move. The French side have identified several targets to…",
    "url": "https://www.france24.com/en/tv-shows/sports/20261230-psg-ready-to-make-a-move-for-juventus-turkish-prodigy-kenan-yildiz",
    "source": "France 24",
    "time": "Dec 30, 1:59 AM ET",
@@ -514,26 +536,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "'The space mission that's kept me awake at night'",
-   "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-   "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 1:05 AM ET",
-   "publishedAt": "2026-12-30T06:05:25.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/b362/live/476e1410-fd30-11f1-bbf3-2f61110603a9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Live: Trump says Washington is having 'extremely good talks' with Cuba",
-   "summary": "US President Donald Trump on Tuesday hailed \"extremely good talks\" with Cuba following US airstrikes on the island, and said that Secretary of State Marco Rubio was speaking on an “hourly basis” with Cuban officials…",
-   "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba",
-   "source": "France 24",
-   "time": "Dec 29, 10:20 PM ET",
-   "publishedAt": "2026-12-30T03:20:20.000Z",
-   "image": "https://s.france24.com/media/display/deb1e082-03fb-11f2-b5eb-dda51d11c6f2/w:1024/p:16x9/2026-12-30T023044Z-551372140-RC21IPAUXTZT-RTRMADP-3-CUBA-CRISIS-TRUMP-SECURITY.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027",
+   "summary": "Historically, the S&P 500 was higher a year after a death cross 71.1% of the time, gaining an average of 6.4%.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/sp500-first-death-cross-trump-liberation-day-strategist-threat-ai-boom-2027/cNdyM3nRaQE?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 30, 3:36 AM ET",
+   "publishedAt": "2026-12-30T08:36:29.000Z",
+   "image": "https://news.stocktwits-cdn.com/gettyimages_2298121318_594x594_4d821e878e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -603,17 +614,6 @@
   },
   {
    "cat": "money",
-   "headline": "Prediction: The Semiconductor ETF Will Close Out 2027 Near This Price After 4 Straight Years of Beating the S&P 500",
-   "summary": "Another year of impressive earnings growth for chipmakers could translate to a surprisingly modest gain for the fund.",
-   "url": "https://www.fool.com/investing/2026/12/29/prediction-the-semiconductor-etf-will-close-out-2027-near-this-price-after-4-straight-years-of-beating-the-s-and-p-500/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 29, 10:11 PM ET",
-   "publishedAt": "2026-12-30T03:11:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F6d8480bac1241c31cd7b8f61f8e4f0f291a7c05c-2560x1707.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
    "summary": "“Both of my brothers have struggled with mental illness throughout their lives.”",
    "url": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
@@ -669,6 +669,28 @@
   },
   {
    "cat": "viral",
+   "headline": "28 Ultra-Handy Things From Chewy You'll Recommend To Every Other Dog Owner You Meet",
+   "summary": "These game-changing finds are about to make pet parenthood look entirely effortless.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/samantharumore/ultra-handy-things-from-chewy-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 4:01 AM ET",
+   "publishedAt": "2026-12-30T09:01:04.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/09/19/thumb/G5yPD8lAk.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If Your Clutter Piles Feel More Like Clutter Mountains, You Need These 24 Products ASAP",
+   "summary": "I love mountains, just not when they're made out of loose papers, spare cords, food storage lids, and my hair dryer.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/racheldunkel/clutter-piles-products-december-2026-an",
+   "source": "BuzzFeed",
+   "time": "Dec 30, 3:01 AM ET",
+   "publishedAt": "2026-12-30T08:01:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/04/17/thumb/ESNbukOQv.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "If You Can Clear This Gridlocked Parking Lot In 40 Moves, You're A Logic Genius",
    "summary": "Gridlock Shuffle #48 · Dec 30, 2026View Entire Post ›",
    "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-30-2026",
@@ -687,28 +709,6 @@
    "time": "Dec 30, 3:00 AM ET",
    "publishedAt": "2026-12-30T08:00:07.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/DaMeEqNEm.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Test Your Brain Before The Year Ends: Only A Few People Can Finish All 5 Of These Tricky Word Puzzles",
-   "summary": "Wordwich #72 · Dec 30, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/wordwich-december-30-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 3:00 AM ET",
-   "publishedAt": "2026-12-30T08:00:07.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/UCeIUTnPk.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Can You Outsmart This Unscramble Word Game? I Don't Know...You'll Have To Prove Yourself",
-   "summary": "How many words can you make from O, O, I, R, T, and Y?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-december-30-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 30, 3:00 AM ET",
-   "publishedAt": "2026-12-30T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/16/thumb/fyXcvQRlv.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -845,6 +845,18 @@
   },
   {
    "cat": "movies",
+   "headline": "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
+   "summary": "“Dune: Part Three” will open in mainland China on Dec. 31 as planned, an official notice has confirmed, ending nearly two weeks of uncertainty after advance screenings and the film’s Beijing premiere were canceled amid…",
+   "url": "https://variety.com/2026/film/news/dune-part-three-china-release-dalai-lama-1236985946/",
+   "source": "Variety",
+   "time": "Dec 30, 3:32 AM ET",
+   "publishedAt": "2026-12-30T08:32:28.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/MCDDUPA_WB127.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "movies",
    "headline": "Göteborg Festival Unveils First International Documentary Competition, Featuring ‘Hazara Town,’ ‘Father’s House,’ ‘Ashland’",
    "summary": "Three doc features that have sparked glowing reviews – Khadim Dai’s “Hazara Town,” Andreas Koefoed and Eva Mulvad’s “Father’s House” and American Wyatt Maw’s “Ashland” – have made the cut of the Göteborg’s Festival’s…",
    "url": "https://variety.com/2026/film/global/goteborg-festival-international-documentary-competition-1236985937/",
@@ -922,17 +934,6 @@
   },
   {
    "cat": "movies",
-   "headline": "Meta Chief AI Officer Apologizes For Using Slur During Private Retreat: ‘It Was Totally Dumb and Wrong’",
-   "summary": "Alexandr Wang, chief AI officer at Meta, issued an apology on X after the New York Times published a report that stated Wang called humans “retards” while speaking to startup founders at a private retreat. “Hey…",
-   "url": "https://variety.com/2026/biz/news/meta-chief-ai-officer-alexander-wang-apology-slur-1236985838/",
-   "source": "Variety",
-   "time": "Dec 29, 7:15 PM ET",
-   "publishedAt": "2026-12-30T00:15:18.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2261860190.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
    "headline": "With NFL Playoff Field Nearly Set, Final Weekend Of Regular Season May Not Be Must-See TV",
    "summary": "It may be a champagne problem, but a problem nonetheless for the NFL and its media partners. The league, for all its dominance in the ratings and popular culture, is heading toward a final regular-season weekend in…",
    "url": "https://deadline.com/2026/12/nfl-week-18-tv-schedule-playoffs-1237259822/",
@@ -974,6 +975,28 @@
    "publishedAt": "2026-12-29T23:15:00.000Z",
    "image": "https://deadline.com/wp-content/uploads/2026/12/Coyote-Vs-ACME.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Nick Cannon’s Tax Issues Compound After His Company Is Sued Over Alleged Unpaid Debt",
+   "summary": "Nick Cannon's tax problems keep on compounding ... because TMZ has learned his company's now being sued for unpaid business taxes. According to the lawsuit, obtained by TMZ, the city of Los Angeles claims Nick's…",
+   "url": "https://www.tmz.com/2026/12/30/nick-cannon-company-sued-for-unpaid-business-taxes/",
+   "source": "TMZ",
+   "time": "Dec 30, 4:00 AM ET",
+   "publishedAt": "2026-12-30T09:00:26.000Z",
+   "image": "https://imagez.tmz.com/image/23/16by9/2026/12/02/23f16de605354788bd0514829c79daef_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "2026 Hot Shots ... 365 Days Of Hollywood's Hottest Stars!",
+   "summary": "Talk about a year worth double-tapping! 2026 delivered the drama, the dazzle and plenty of skin from sexy celebs like Saweetie, Amelia Gray Hamlin and Bebe Rexha -- and we've got the Hot Shots to prove it! Buck up…",
+   "url": "https://www.tmz.com/2026/12/30/hottest-pictures-of-celebrities-and-influencers-in-2026/",
+   "source": "TMZ",
+   "time": "Dec 30, 3:45 AM ET",
+   "publishedAt": "2026-12-30T08:45:52.000Z",
+   "image": "https://imagez.tmz.com/image/82/16by9/2026/12/21/820d818e1d5e4ad88ddf31bbc6f6760d_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1039,28 +1062,6 @@
    "time": "Dec 29, 9:38 PM ET",
    "publishedAt": "2026-12-30T02:38:03.000Z",
    "image": "https://imagez.tmz.com/image/0c/16by9/2026/12/30/0cdffdc179944c078f43cb25ef2c48d9_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "President Trump Received Info From Israel That Cuba Could Use Drones to Attack Mar-a-Lago, Report",
-   "summary": "President Donald Trump learned from Israel that Cuba might use Iranian drones to attack the United States, with Mar-a-Lago serving as a potential target -- according to a new report. Several sources -- who spoke on…",
-   "url": "https://www.tmz.com/2026/12/29/trump-allegedly-briefed-by-israel-about-cuba/",
-   "source": "TMZ",
-   "time": "Dec 29, 9:20 PM ET",
-   "publishedAt": "2026-12-30T02:20:06.000Z",
-   "image": "https://imagez.tmz.com/image/10/16by9/2026/12/30/10bd0b4a262b458faa1a1f56cb46236e_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Kylie Jenner & Timothée Chalamet Hit the Slopes with Stormi in Aspen",
-   "summary": "Kylie Jenner and Timothée Chalamet aren't walking through a winter wonderland this holiday season ... they're shredding down one -- because they hit the slopes with Stormi in Aspen on Tuesday. The reality star and the…",
-   "url": "https://www.tmz.com/2026/12/29/kylie-jenner-stormi-and-timothee-chalamet-spotted-in-aspen/",
-   "source": "TMZ",
-   "time": "Dec 29, 9:10 PM ET",
-   "publishedAt": "2026-12-30T02:10:54.000Z",
-   "image": "https://imagez.tmz.com/image/86/16by9/2026/12/29/864a41fc74f14f63bd06747d754523e6_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
@@ -1242,57 +1243,57 @@
   },
   {
    "cat": "sports",
-   "headline": "'Cricket koi bhi nahi chhodna chahta': Yuvraj Singh reveals what hurt him most at career's end",
-   "summary": "Yuvraj Singh, one of India's biggest match-winners, played a key role in the country's victories at the 2007 T20 World Cup and the 2011 ODI World Cup. He won the Player of the Series award in both tournaments. However…",
-   "url": "https://sports.yahoo.com/general/articles/cricket-koi-bhi-nahi-chhodna-081800719.html",
+   "headline": "Commanders coach Dan Quinn states obvious ahead of showdown vs Jaguars",
+   "summary": "Dan Quinn is keeping the focus on what the Commanders can control.",
+   "url": "https://sports.yahoo.com/nfl/articles/commanders-coach-dan-quinn-states-090324586.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 3:18 AM ET",
-   "publishedAt": "2026-12-30T08:18:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/896919a9fda681d3e5b1110c6341386f.jpg",
+   "time": "Dec 30, 4:03 AM ET",
+   "publishedAt": "2026-12-30T09:03:24.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2fc02c6acbc1409cb6e5df7d1f81e7d1dd74081cdf9e77fc1e6371f4e4f873f8/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F844a299089121ad9f4f400dcfbb29735.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Joel Embiid throws a diss at Kings as 76ers start to heat up",
-   "summary": "The Philadelphia 76ers secured a convincing win against the Sacramento Kings on Tuesday even without Jaylen Brown in the lineup . However, despite the 43-point win, Philly star Joel Embiid wasn’t particularly…",
-   "url": "https://sports.yahoo.com/nba/articles/joel-embiid-throws-diss-kings-081614138.html",
+   "headline": "Opportunity to offset early season struggles awaits Purdue basketball",
+   "summary": "After digging itself into an early season hole, Purdue basketball is riding momentum into Big Ten play against USC on Wednesday.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/opportunity-offset-early-season-struggles-090317507.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 3:16 AM ET",
-   "publishedAt": "2026-12-30T08:16:14.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/a6ec235c42254e9c6cae537e1603c757.jpg",
+   "time": "Dec 30, 4:03 AM ET",
+   "publishedAt": "2026-12-30T09:03:17.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/2e688bfe364bd0dc8c6fb8ee223c6c918b8b6796310e9a3f95462f5ffb6f15b9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjournal-courier%2F630ccc0dea5b42f2ae495d8039b9a0b8.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Red Bull reveals NASCAR paint scheme for Shane van Gisbergen in 2027",
-   "summary": "Red Bull reveals its NASCAR paint scheme for Shane van Gisbergen in 2027.",
-   "url": "https://sports.yahoo.com/nascar/articles/red-bull-reveals-nascar-paint-081523520.html",
+   "headline": "Inside Dietrich Richardson's path from injury back to Bradley's lineup",
+   "summary": "Bradley point guard Dietrich Richardson missed 12 games with a foot injury. See how the Manual product did in his return to the court with the Braves.",
+   "url": "https://sports.yahoo.com/mens-college-basketball/articles/inside-dietrich-richardsons-path-injury-090303255.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 3:15 AM ET",
-   "publishedAt": "2026-12-30T08:15:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3cf0b2638e3c13eb5b61b6027737bbfc835ce2b940a70ad421a6fd57a55a0bf4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsports_wire_articles_990%2F0951e51443d16906dcb65c88d7c73a09.jpg",
+   "time": "Dec 30, 4:03 AM ET",
+   "publishedAt": "2026-12-30T09:03:03.000Z",
+   "image": "https://media.zenfs.com/en/journal-star/9b0cf79dcdcdca7490708e22dd118bf2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Gossip: Blues open to selling Fofana",
-   "summary": "[BBC] Chelsea are open to permanent bids for out-of-favour French defender Wesley Fofana, 26 - but will not allow him to leave on loan. (Standard) Want more transfer stories.",
-   "url": "https://sports.yahoo.com/soccer/articles/gossip-blues-open-selling-fofana-081238052.html",
+   "headline": "Make your vote for Lebanon County sports' memorable moments of 2026",
+   "summary": "The latest year brought headlines all across local sports teams. Make your voice heard!",
+   "url": "https://sports.yahoo.com/high-school-sports/articles/vote-lebanon-county-sports-memorable-090248502.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 3:12 AM ET",
-   "publishedAt": "2026-12-30T08:12:38.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/8a4ebbe0b55c3fba9b041ae906694768.png",
+   "time": "Dec 30, 4:02 AM ET",
+   "publishedAt": "2026-12-30T09:02:48.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f1825a42a5fe1e3a262912fbd4800be4d2315ade8ea2f3ea7941333c8d498b9f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flebanon-daily-news%2F733d8ea567e8ab1fb46fb630dea67f3d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Oregon overcomes adversity, soars past Houston to close 2026 season",
-   "summary": "Oregon defeats Houston 38-16 in the 2026 Alamo Bowl, overcoming key player absences to finish the season 9-4 with a convincing victory.",
-   "url": "https://sports.yahoo.com/college-football/articles/oregon-overcomes-adversity-soars-past-081226444.html",
+   "headline": "'I don't speak after games!' - Andoni Iraola reveals his strict Alexander Isak rule ahead of Aston Villa",
+   "summary": "Liverpool head coach Andoni Iraola revealed why he held off speaking directly to Alexander Isak straight after the 1-1 draw with Hull City. Instead of rushing post-match conversations, the Spaniard outlined how his…",
+   "url": "https://sports.yahoo.com/soccer/articles/dont-speak-games-andoni-iraola-090206247.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 3:12 AM ET",
-   "publishedAt": "2026-12-30T08:12:26.000Z",
-   "image": "https://media.zenfs.com/en/the-register-guard/ace764ef1dae933bfb1167058140f93a.jpg",
+   "time": "Dec 30, 4:02 AM ET",
+   "publishedAt": "2026-12-30T09:02:06.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/f44dc07167d1be3d8239e52168352003.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1315,8 +1316,7 @@
    "time": "Dec 30, 12:52 AM ET",
    "publishedAt": "2026-12-30T05:52:03.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/12/29/ea6679c5-0d16-463d-b954-95aad8d9e263/minchey.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "50,455.90",
+   "value": "50,455.94",
    "change": "−0.05%",
    "dir": "down",
    "note": "Dec 29"
@@ -1398,38 +1398,38 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$48,652",
-   "change": "+0.15%",
-   "dir": "up",
+   "value": "$48,733",
+   "change": "−0.07%",
+   "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,576",
-   "change": "+1.24%",
+   "value": "$1,575",
+   "change": "+0.85%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Gold",
-   "value": "$3,569.80",
-   "change": "+0.16%",
+   "value": "$3,566.80",
+   "change": "+0.07%",
    "dir": "up",
    "note": "Dec 30"
   }
  ],
  "ticker": [
+  "Mongolia names 11-year-old boy as its highest Buddhist leader",
+  "‘Dune: Part Three’ to Open in China on Schedule Despite Dalai Lama Row",
   "Hacker copied code for two Gemini AI models, Google says",
   "Trump says US talking to Cuba 'on daily basis' after strikes",
-  "Kentucky QB Kenny Minchey plans to enter transfer portal ahead of Wildcats' bowl matchup vs. Penn State",
   "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
   "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
-  "Lithium-ion battery fire breaks out at Titusville home",
   "Edgewater police seek driver in hit-and-run that injured bicyclist",
   "Collin Gosselin Slams Mom Kate’s Claim She Spent Christmas With Kids",
-  "In 2026, everyone could block and no one could build",
-  "Dune to show in China after premiere cancelled over Dalai Lama row",
-  "Turkiye says Russian-made S-400 missile systems leave the country",
-  "Israel considers 427 new settlement homes in occupied West Bank"
+  "France's National Assembly website down after cyberattack",
+  "From Saddam to Khamenei, the US has learned little about regime change",
+  "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+  "S&P 500 Flashes First ‘Death Cross’ Since Trump’s Liberation Day — Strategist Flags Bigger Threat To AI Boom In 2027"
  ]
 }
