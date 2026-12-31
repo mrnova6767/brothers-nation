@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-31T04:01:49.413Z",
+ "updated": "2026-12-31T04:59:22.557Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Trump signs legislation to ban Chinese cars from US market",
+   "summary": "The measure is one of the most significant motor industry actions by Washington in decades.",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 11:30 PM ET",
+   "publishedAt": "2026-12-31T04:30:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Trump signs order banning money transfers to Somalia from the U.S.",
+   "summary": "The executive order follows President Donald Trump’s barrage of criticisms against Somalia dating back to his first term.",
+   "url": "https://www.nbcnews.com/politics/white-house/trump-signs-order-banning-money-transfers-somalia-us-rcna617189",
+   "source": "NBC News",
+   "time": "Dec 30, 11:29 PM ET",
+   "publishedAt": "2026-12-31T04:29:23.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-Somalia-US-Trump-Remittances-vsb-2246-33205f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+   "summary": "Wayshawn Parker's 85-yard touchdown run flipped the Vrbo Fiesta Bowl, as Utah scored four straight second-half touchdowns to stay undefeated at 14-0.",
+   "url": "https://www.foxnews.com/outkick-sports/utah-keeps-undefeated-season-alive-routs-miami-fiesta-bowl-reach-cfp-semifinals",
+   "source": "Fox News",
+   "time": "Dec 30, 11:26 PM ET",
+   "publishedAt": "2026-12-31T04:26:19.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/devon-dampier-utah-utes-fiesta-bowl-scaled.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
+   "summary": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
+   "url": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 11:15 PM ET",
+   "publishedAt": "2026-12-31T04:15:32.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d979/live/91890100-044b-11f2-843a-090f7c71d401.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "The Papers: 'Risk of winter blackout' and 'Cracking news, Gromit'",
@@ -47,39 +92,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "What to line your stomach with if you're drinking tonight - from a hangover scientist",
-   "summary": "Dr Andrew Scholey a member of the Alcohol Hangover Research Group gives his advice on what you should be eating the morning after a heavy night.",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 9:10 PM ET",
-   "publishedAt": "2026-12-31T02:10:25.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/aa53/live/1ea5d200-045d-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
-   "summary": "Stephen A. Smith said he would vote for Michelle Obama but pushed back on her 2024 election remark that a vote for President Donald Trump was \"a vote against us.\"",
-   "url": "https://www.foxnews.com/media/stephen-smith-calls-out-michelle-obama-lecturing-black-men-who-they-should-vote",
-   "source": "Fox News",
-   "time": "Dec 30, 8:58 PM ET",
-   "publishedAt": "2026-12-31T01:58:18.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/08/931/523/stephen-a-smith-michelle-obama.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Claudia Winkleman on the 'total difference' between civilian and celebrity Traitors players",
-   "summary": "The show's host says the civilians' drive to win prize money on the TV show affects how they play the game.",
-   "url": "https://www.bbc.co.uk/news/articles/credqd1jz2lxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 8:57 PM ET",
-   "publishedAt": "2026-12-31T01:57:48.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6c54/live/ec246910-fe1a-11f1-8a12-ff4890b186c7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Historic rain, treacherous snow hammers the West",
    "summary": "Historic rain and snow hammered the West on Wednesday, along with hurricane-force wind gusts hitting the mountains. The Bay Area was swamped by almost an inch and a half of rain in under an hour, a new record. Carter…",
    "url": "https://www.cbsnews.com/video/historic-rain-treacherous-snow-hammers-west/",
@@ -98,17 +110,6 @@
    "time": "Dec 30, 8:20 PM ET",
    "publishedAt": "2026-12-31T01:20:37.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-pilates-rings-ar-sq-53f9fe.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Get 50% off The Farmer’s Dog",
-   "summary": "Save 50% on your first box of fresh dog food from The Farmer’s Dog. Here’s how to redeem the offer and shop personalized meal plans, treats and more.",
-   "url": "https://www.nbcnews.com/select/shopping/farmers-dog-new-year-deal-rcna617102",
-   "source": "NBC News",
-   "time": "Dec 30, 8:20 PM ET",
-   "publishedAt": "2026-12-31T01:20:06.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261229-farmers-dog-oo-sq-c64e0e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
@@ -135,6 +136,29 @@
   },
   {
    "cat": "orlando",
+   "headline": "Utah beats Miami to reach CFP semifinals",
+   "summary": "Devon Dampier had a big second half in his hometown to help the Utes win the Fiesta Bowl",
+   "url": "https://www.wesh.com/article/utah-miami-fiesta-bowl/74821426",
+   "source": "WESH 2",
+   "time": "Dec 30, 11:16 PM ET",
+   "publishedAt": "2026-12-31T04:16:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/d2290035-c547-4685-a21d-31576dc39671.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Wrongful death lawsuit filed against Orange County sheriff after fatal 2025 deputy-involved shooting",
+   "summary": "A wrongful death lawsuit was filed Wednesday in federal court by the mother of a man whom Orange County deputies fatally shot in 2025.",
+   "url": "https://www.wesh.com/article/orange-county-wrongful-death-lawsuit-deputy-shooting/74821059",
+   "source": "WESH 2",
+   "time": "Dec 30, 11:12 PM ET",
+   "publishedAt": "2026-12-31T04:12:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/cb292bfd-5688-4a2f-b05d-b87476294c21.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "Rose Parade postponed for the first time in history due to powerful California storm",
    "summary": "For the first time in history, the Rose Parade has been postponed because of a powerful storm forecast to hit Southern California",
    "url": "https://www.wesh.com/article/rose-parade-postponed-powerful-storm/74820626",
@@ -144,28 +168,6 @@
    "image": "https://kubrick.htvapps.com/htv-prod/images/2908d23c-ce60-4167-b222-7ce2febb0d8c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "1 killed in Pine Hills crash, firefighters say",
-   "summary": "A person died in a crash Wednesday evening in Pine Hills, according to Orange County Fire Rescue.",
-   "url": "https://www.wesh.com/article/orange-county-pine-hills-fatal-crash/74821208",
-   "source": "WESH 2",
-   "time": "Dec 30, 10:51 PM ET",
-   "publishedAt": "2026-12-31T03:51:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/12d0bc00-761e-445e-abc2-5973e598cd04/fbedc202-afcb-4c6e-9185-2ad1f1fd1835.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Friends, family remember victim of fatal shooting in Eatonville",
-   "summary": "Scores of friends and family turned out to remember 27-year-old Marcus LaRochelle, who was shot and killed three days after Christmas in Eatonville.",
-   "url": "https://www.wesh.com/article/eatonville-candlelight-vigil-marcus-larochelle/74821139",
-   "source": "WESH 2",
-   "time": "Dec 30, 10:41 PM ET",
-   "publishedAt": "2026-12-31T03:41:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/1c7cf5f0-dbcc-4553-bdcb-753b9b600837/07fcf5ee-b118-4047-bbd8-77985b9c6cd7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -272,10 +274,32 @@
    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
    "source": "Politico",
-   "time": "Dec 30, 11:01 PM ET",
-   "publishedAt": "2026-12-31T04:01:45.191Z",
+   "time": "Dec 30, 11:59 PM ET",
+   "publishedAt": "2026-12-31T04:59:18.720Z",
    "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+   "summary": "Raúl Guillermo Rodríguez Castro has been the Cuban envoy for the Trump administration's contact with the Castro family.",
+   "url": "https://www.cbsnews.com/news/rubio-raul-guillermo-rodriguez-castro-call/",
+   "source": "CBS News",
+   "time": "Dec 30, 11:44 PM ET",
+   "publishedAt": "2026-12-31T04:44:31.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/d06c9efa-abee-4143-8ba7-058f3f7831f2/thumbnail/1200x630/0aa8a9e4589dc3845d06e8985bd68259/screenshot-2026-12-30-at-11-18-35-am.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
+   "summary": "New York City Mayor Zohran Kwame Mamdani and Gov. Kathy Hochul unveiled a $1.9 million push funding habeas corpus petitions against ICE detentions.",
+   "url": "https://www.foxnews.com/politics/hochul-mamdani-announce-1-9m-push-challenge-ice-detentions-federal-court",
+   "source": "Fox News",
+   "time": "Dec 30, 11:24 PM ET",
+   "publishedAt": "2026-12-31T04:24:23.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/kathy-hochul-zohran-mamdani.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -283,11 +307,10 @@
    "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
    "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
    "source": "CBS News",
-   "time": "Dec 30, 10:54 PM ET",
-   "publishedAt": "2026-12-31T03:54:45.000Z",
+   "time": "Dec 30, 11:03 PM ET",
+   "publishedAt": "2026-12-31T04:03:39.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -346,17 +369,6 @@
   },
   {
    "cat": "politics",
-   "headline": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
-   "summary": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy.",
-   "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
-   "source": "CBS News",
-   "time": "Dec 30, 7:46 PM ET",
-   "publishedAt": "2026-12-31T00:46:59.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
    "summary": "President Donald Trump's crackdown targeted cartels as CBP seized nearly 1 million pounds of drugs in fiscal year 2026, up 63% from Biden-era levels, the administration said.",
    "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
@@ -389,15 +401,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
-   "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
-   "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
-   "source": "NPR",
-   "time": "Dec 30, 5:44 PM ET",
-   "publishedAt": "2026-12-30T22:44:09.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1687+0+0/resize/3000x1687!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F93%2F8783aebe4b69a11d496059e1ea0a%2Fgettyimages-2265020854.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "world",
+   "headline": "Antonio Guterres bids farewell as the UN Secretary-General",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/antonio-guterres-bids-farewell-as-the-un-secretary-general?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 11:54 PM ET",
+   "publishedAt": "2026-12-31T04:54:22.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Guterres-horizontal-thumb-1798692814.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Starting from nothing: How displaced Yemenis are rebuilding their lives",
+   "summary": "Displacement crisis worsens as host communities lack resources to support families fleeing Yemen's escalating conflict.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/starting-from-nothing-how-displaced-yemenis-are-rebuilding-their-lives?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 30, 11:28 PM ET",
+   "publishedAt": "2026-12-31T04:28:35.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/A-fruit-and-vegetable-market-in-Mukalla-where-some-internally-displaced-Yemenis-buy-produce-to-sell-at-their-own-stalls-across-the-city-as-they-seek-to-rebuild-their-livelihoods.-Saeed-Al-BatatiAl-Jazeera1-1798648770.jpeg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 30, 11:03 PM ET",
+   "publishedAt": "2026-12-31T04:03:45.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -419,28 +454,6 @@
    "time": "Dec 30, 10:03 PM ET",
    "publishedAt": "2026-12-31T03:03:33.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b3410f1-1798574321.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
-   "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 9:33 PM ET",
-   "publishedAt": "2026-12-31T02:33:12.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26335326427116-1798683446.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
-   "summary": "Justice Alexandre de Moraes denies request to reduce the sentence from 27 years to 22 under a new law.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 30, 9:27 PM ET",
-   "publishedAt": "2026-12-31T02:27:02.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b35adaf-1798679983.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -509,17 +522,6 @@
    "publishedAt": "2026-12-31T00:01:35.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/30/a9d49129-f2b0-49f0-9033-bc1763312421/thumbnail/1200x630/2eb920f9880fa315383fe14b98a834fd/gettyimages-2311406547.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "The 'quiet' Indian films that made a mark in 2026",
-   "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 6:17 PM ET",
-   "publishedAt": "2026-12-30T23:17:53.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fcde/live/24011a20-0430-11f2-867a-3f6d23f2a099.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -666,46 +668,46 @@
   },
   {
    "cat": "viral",
-   "headline": "Prepare To Become Obsessed With These 27 Beauty Products Under $30 From Sephora",
-   "summary": "Three words: Money. Well. Spent.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/lucyatkins/prepare-to-become-obsessed-with-these-27-beauty-products",
+   "headline": "29 Things You Need If Being Warm Is Of Utmost Importance To You",
+   "summary": "🚫 This is a shiver-free zone. 🚫View Entire Post ›",
+   "url": "https://www.buzzfeed.com/bekoconnell/things-you-need-if-being-warm-is-of-utmost-importance",
    "source": "BuzzFeed",
-   "time": "Dec 30, 11:01 PM ET",
-   "publishedAt": "2026-12-31T04:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/20/thumb/UdtyKYg_z.jpg?crop=1245:830;2,0&resize=1250:830",
+   "time": "Dec 30, 11:31 PM ET",
+   "publishedAt": "2026-12-31T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/28/17/thumb/4DVpbzcK4.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "These 32 Products Are The Absolute Gold Standard For Cleaning Your Space, Just FYI",
-   "summary": "If you don't know the words \"Pink Stuff\" and \"ChomChom,\" it's high time, my friend.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/gold-standard-cleaning-products",
+   "headline": "These 13 Spicy Moments From 2026 Genuinely Rewired The Chemistry In My Brain, But I'm Not Mad About It",
+   "summary": "RIP to my search history.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/remytepner/hottest-tv-and-movie-scenes-this-year",
    "source": "BuzzFeed",
-   "time": "Dec 30, 10:31 PM ET",
-   "publishedAt": "2026-12-31T03:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/27/01/thumb/t1P9Z3-ph.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 11:31 PM ET",
+   "publishedAt": "2026-12-31T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/05/thumb/AckxDut6g.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"Gas Is $7 A Gallon Babes\": 15 Celebrity Fails From 2026 That Were Sooooooo Wild, Unhinged, Or Both",
-   "summary": "These celebs really better give their PR teams a raise after these disasters.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/angelicaamartinez/biggest-celebrity-fails-2026",
+   "headline": "Ready To Find Out Which Vampire You Are?",
+   "summary": "Immortality still seems fun to me… is that wild?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sportyghost3965/what-vampire-are-you",
    "source": "BuzzFeed",
-   "time": "Dec 30, 10:31 PM ET",
-   "publishedAt": "2026-12-31T03:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/23/thumb/spuDjfbru.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 11:21 PM ET",
+   "publishedAt": "2026-12-31T04:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/16/thumb/wfkA83_SJ.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "In My Opinion, These Are Without A Doubt The 8 Best \"Cobra Kai\" Student Fighters, Ranked",
-   "summary": "Winning a tournament doesn't necessarily make someone the best fighter.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/supertraveler612/i-watched-all-six-seasons-of-cobra-kai-and-thes",
+   "headline": "Your Eyes Must Be Superhuman If You Can Recognize These Blurred '80s Cartoon Icons",
+   "summary": "My eyes hurt just thinking about this.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/kbball27/80s-cartoon-characters-guess-who-fs",
    "source": "BuzzFeed",
-   "time": "Dec 30, 10:21 PM ET",
-   "publishedAt": "2026-12-31T03:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/iUkkWDYUZ.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 11:16 PM ET",
+   "publishedAt": "2026-12-31T04:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-01/12/21/thumb/j-oaqcGpj.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -842,6 +844,17 @@
   },
   {
    "cat": "movies",
+   "headline": "Margaret Cho Says She Turned Down a $1 Million Offer From a ‘Very Famous’ Producer to ‘Have Sex With Them’",
+   "summary": "Comedian Margaret Cho says she once received a $1 million offer from a producer — but it wasn’t part of a typical business deal. “One time, a very famous producer guy offered me $1 million to have sex with them,” said…",
+   "url": "https://variety.com/2026/film/news/margaret-cho-turned-down-1-million-from-producer-for-sex-1236986738/",
+   "source": "Variety",
+   "time": "Dec 30, 11:06 PM ET",
+   "publishedAt": "2026-12-31T04:06:03.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2288080265.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "New Year’s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding & Maybe Tornadoes",
    "summary": "UPDATED: Amid ongoing rain, specifics pertaining to the peak of the coming wave of storms are coming into focus. “Severe weather, including tornados, 60+ mph winds, and lightning are possible,” a National Weather…",
    "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
@@ -963,17 +976,6 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-156420453.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "movies",
-   "headline": "Variety’s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees",
-   "summary": "Hollywood is a cyclical town. Genres, formats and distribution engines rage into fashion and disappear just as quickly. But, in 2026, the pendulum swung fiercely in favor of directors. Thanks to a trend of rabid…",
-   "url": "https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/",
-   "source": "Variety",
-   "time": "Dec 30, 6:37 PM ET",
-   "publishedAt": "2026-12-30T23:37:30.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/10-Directors-to-Watch.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1241,7 +1243,117 @@
   },
   {
    "cat": "sports",
-   "headline": "Roll The Tape: Why Does The 49ers' Offense Unravel Without WR Mike Evans?",
+   "headline": "How social media reacted to Utah’s Fiesta Bowl win in Arizona",
+   "summary": "Utah Utes fan Noah Harmer, from Boise, center, watches as family members Cannon Harmer, from Seattle, Greg Harmer, from Seattle, Matt Harmer, from Saratoga Springs, and Ron Harmer, from South Jordan, from left, paint…",
+   "url": "https://sports.yahoo.com/college-football/articles/social-media-reacted-utah-fiesta-044606281.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 11:46 PM ET",
+   "publishedAt": "2026-12-31T04:46:06.000Z",
+   "image": "https://media.zenfs.com/en/deseret_news_992/499f60d9cb0e4f6d73ec7da6a83eb1f3.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Dayton Flyer women’s basketball team gets tough road win at George Mason",
+   "summary": "The University of Dayton women’s basketball team got a tough road win to end 2026.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/dayton-flyer-women-basketball-team-044455762.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 11:44 PM ET",
+   "publishedAt": "2026-12-31T04:44:55.000Z",
+   "image": "https://media.zenfs.com/en/whio_cox_articles_828/baa5c99d8ef2bca14766e6b112923fed.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Full Nets injury report for Thursday's game vs. Kings",
+   "summary": "Here is the full injury report for the Brooklyn Nets heading into Thursday's game against Darius Acuff Jr. and the Sacramento Kings.",
+   "url": "https://sports.yahoo.com/nba/articles/full-nets-injury-report-thursdays-044432632.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 11:44 PM ET",
+   "publishedAt": "2026-12-31T04:44:32.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/06e271e7dd2fe379caedaf8a814b43b4d09465b181fe12efd28354bdf17f756a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnets_wire_usa_today_sports_articles_725%2Fe9c316b88c30fec7157b787dd9f4961e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Raiders injury report: Maxx Crosby a DNP with shoulder injury",
+   "summary": "The Raiders released their first injury report in preparation of playing the Cardinals in Week 17.",
+   "url": "https://sports.yahoo.com/nfl/articles/raiders-injury-report-maxx-crosby-044231998.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 11:42 PM ET",
+   "publishedAt": "2026-12-31T04:42:31.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/78dcbd5a2bf3f0ba28bb13270fe248c60052d959c3e0172594e988425bbd0a90/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Farizona_cardinals_wire_usa_today_sports_articles_662%2Fe0304dde4a79c5bcda1a41b66a6b95f4.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fiesta Fireworks: 3 Takeaways From Utah's Runaway Win vs. Miami In CFP Quarterfinal",
+   "summary": "Our takeaways from Utah's win over Miami the first College Football Playoff quarterfinal game.",
+   "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-takeaways-utah-miami-iowa-notre-dame-texas-wake-forest-georgia-byu",
+   "source": "FOX Sports",
+   "time": "Dec 30, 11:41 PM ET",
+   "publishedAt": "2026-12-31T04:41:45.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/utah-16x9-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "JJ Redick drops key demand for Cameron Carr amid recent injury",
+   "summary": "LOS ANGELES – With star guard Luka Doncic returning to the lineup for the Los Angeles Lakers’ win against the Houston Rockets on Tuesday, the lone player left on the team’s injury report was Cameron Carr. The rookie…",
+   "url": "https://sports.yahoo.com/nba/articles/jj-redick-drops-key-demand-044054471.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 11:40 PM ET",
+   "publishedAt": "2026-12-31T04:40:54.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/214d293cd441ff951f2f7e2809d78981.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College Football Playoff picks: Predictions against the spread, odds, betting lines for quarterfinal games",
+   "summary": "A closer look at every game from the College Football Playoff's quarterfinal round",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-quarterfinal-round-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 11:32 PM ET",
+   "publishedAt": "2026-12-31T04:32:53.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/2bc9b724-90b3-4495-84b4-8aa7a33b7915/texas-ole-miss-picks-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026 College Football Playoff bracket: Schedule for field with scores, dates, kickoff times in quarterfinals",
+   "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+   "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-quarterfinal-scores-2026-27/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 11:21 PM ET",
+   "publishedAt": "2026-12-31T04:21:07.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/03/da84a4fd-d327-4732-b8ba-e3c7bab030a7/cfp-pylon.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fantasy football Week 17 Start 'Em & Sit 'Em: Spencer Rattler rises as Patrick Mahomes seeks redemption",
+   "summary": "Jeremiyah Love and Pat Bryant offer championship upside, while Breece Hall and Justin Herbert are difficult to trust",
+   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-mahomes-eyes-revival/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 11:14 PM ET",
+   "publishedAt": "2026-12-31T04:14:20.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/3b4a39c7-1cf5-4aa4-be41-7eab0f7d78ca/patrick-mahomes-chiefs-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 11:13 PM ET",
+   "publishedAt": "2026-12-31T04:13:28.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Roll The Tape: Why The 49ers' Offense Unravels Without WR Mike Evans",
    "summary": "Bucky Brooks breaks down why the 49ers struggle without WR Mike Evans, why the Vikings are still slumping and why the Seahawks' defense might be better in 2026.",
    "url": "https://www.foxsports.com/stories/nfl/roll-tape-why-does-49ers-offense-unravel-without-wr-mike-evans",
    "source": "FOX Sports",
@@ -1249,50 +1361,6 @@
    "publishedAt": "2026-12-31T03:51:35.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/5c86193b-artboard-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Boston Celtics complete perfect December with 115-100 win over Chicago Bulls",
-   "summary": "The Boston Celtics stayed perfect in December after defeating the Chicago Bulls on Wednesday night at the United Center.",
-   "url": "https://sports.yahoo.com/nba/articles/boston-celtics-complete-perfect-december-035116040.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:51 PM ET",
-   "publishedAt": "2026-12-31T03:51:16.000Z",
-   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/73b4a188850ea7d6bdb5571b405738a2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Tim Banks expected to leave Auburn football for Maryland staff | Reports",
-   "summary": "Tim Banks is reportedly leaving Alex Golesh's Auburn football coaching staff after one year for a coordinator role at Maryland.",
-   "url": "https://sports.yahoo.com/college-football/articles/tim-banks-expected-leave-auburn-035111596.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:51 PM ET",
-   "publishedAt": "2026-12-31T03:51:11.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/42ce3e0ecc5dc7ba3662b44d99a551e97dad56f0c31b4624c64a56abb5f4a9d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-montgomery-advertiser%2Fa64467f29e8a30646f0df30a1363b598.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Pritchard, George and Tatum lead Celtics to 13th straight win, 115-100 over Bulls",
-   "summary": "CHICAGO (AP) — Payton Pritchard scored 27 points off the bench, Paul George added 25, and the Boston Celtics held off the Chicago Bulls 115-100 on Wednesday for their 13th straight regular-season win.Jayson Tatum…",
-   "url": "https://sports.yahoo.com/nba/articles/pritchard-george-tatum-lead-celtics-035059142.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:50 PM ET",
-   "publishedAt": "2026-12-31T03:50:59.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5e0e21154658e1cf4a01650099eaa93f3607df8fc21431d3bd4306c8558020d7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F5fef9076736003be63faf75900eb3360.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Todd Monken explains why he’s not switching from Shedeur Sanders to Dillon Gabriel to spark the offense",
-   "summary": "Sanders is coming off back-to-back poor outings against the Giants and Ravens.",
-   "url": "https://sports.yahoo.com/nfl/articles/todd-monken-explains-why-not-204524368.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:50 PM ET",
-   "publishedAt": "2026-12-31T03:50:46.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/9504e1bbb28f9ddcd5a22c6cfcecb9c1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1304,74 +1372,6 @@
    "publishedAt": "2026-12-31T03:07:18.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-21-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 NFL Pro Bowl Rosters: 49ers Dominate With 10 Honorees; Bengals Lead In AFC",
-   "summary": "The NFL announced its 2027 Pro Bowl selections on Wednesday, and San Francisco led the way with 10 players.",
-   "url": "https://www.foxsports.com/stories/nfl/2026-27-nfl-pro-bowl-rosters",
-   "source": "FOX Sports",
-   "time": "Dec 30, 10:07 PM ET",
-   "publishedAt": "2026-12-31T03:07:02.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9v2-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "Rose Bowl Weather: Forecast, Updates For Texas-Wake Forest CFP Game, Parade",
-   "summary": "Here's the latest updates on the weather forecast impacting the Rose Bowl Game and Rose Parade.",
-   "url": "https://www.foxsports.com/stories/college-football/rose-bowl-postponed-weather-forecast-texas-longhorns-wake-forest-demon-deacons",
-   "source": "FOX Sports",
-   "time": "Dec 30, 8:58 PM ET",
-   "publishedAt": "2026-12-31T01:58:13.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311233371.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Penn State Backup QB Fuels Music City Bowl Comeback Against Kentucky",
-   "summary": "Alex Manske replaced Rocco Becht after an injury to lead Penn State over Kentucky in the Music City Bowl.",
-   "url": "https://www.foxsports.com/stories/college-football/alex-manske-leads-penn-state-over-kentucky-rocco-becht-injury",
-   "source": "FOX Sports",
-   "time": "Dec 30, 8:44 PM ET",
-   "publishedAt": "2026-12-31T01:44:09.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311512218.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "sports",
-   "headline": "2027 Rose Bowl Game weather update: Parade postponed amid severe storm threat, CFP game still on",
-   "summary": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
-   "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
-   "source": "CBS Sports",
-   "time": "Dec 30, 8:01 PM ET",
-   "publishedAt": "2026-12-31T01:01:39.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/7bce888c-0567-4905-83a2-2e09e06a98dd/rosebwol.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 17 injuries: Ravens to be short-handed in secondary vs. Bengals, CeeDee Lamb misses practice",
-   "summary": "A rundown of every team's mid-week injury report, and the final injury report for Ravens at Bengals on Thursday night",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injuries-ravens-secondary-vs-bengals-ceedee-lamb/",
-   "source": "CBS Sports",
-   "time": "Dec 30, 7:20 PM ET",
-   "publishedAt": "2026-12-31T00:20:32.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/96d4bf25-5974-4563-8a25-447951dfeee3/kyle.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 30, 6:52 PM ET",
-   "publishedAt": "2026-12-30T23:52:09.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "49,962.51",
+   "value": "49,962.50",
    "change": "−0.98%",
    "dir": "down",
    "note": "Dec 30"
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$51,100",
-   "change": "+6.75%",
+   "value": "$51,311",
+   "change": "+7.13%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,644",
-   "change": "+6.90%",
+   "value": "$1,647",
+   "change": "+6.76%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
+  "Trump signs legislation to ban Chinese cars from US market",
+  "Utah beats Miami to reach CFP semifinals",
+  "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
   "Rose Parade postponed for the first time in history due to powerful California storm",
-  "Trump says U.S. is having \"extremely good talks\" with Cuba",
   "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
-  "2026-27 NFL Pro Bowl Rosters: 49ers Dominate With 10 Honorees; Bengals Lead In AFC",
   "Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal”",
-  "Penn State Backup QB Fuels Music City Bowl Comeback Against Kentucky",
   "Ukraine, Russia begin New Year ceasefire after deadly strikes",
   "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
   "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-  "1 killed in Pine Hills crash, firefighters say",
-  "Friends, family remember victim of fatal shooting in Eatonville",
-  "Trump weighing resumption of major military strikes on Iran: Report"
+  "Antonio Guterres bids farewell as the UN Secretary-General",
+  "Rubio spoke with Raúl Castro's grandson after U.S. strikes",
+  "Starting from nothing: How displaced Yemenis are rebuilding their lives"
  ]
 }
