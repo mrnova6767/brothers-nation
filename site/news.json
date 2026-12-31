@@ -1,16 +1,38 @@
 {
- "updated": "2026-12-31T10:14:48.949Z",
+ "updated": "2026-12-31T10:56:21.682Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Teen dies and eight in hospital after Dudley car and bus crash",
+   "summary": "Two bus passengers are taken to hospital with serious injuries after the Dudley crash, police say.",
+   "url": "https://www.bbc.co.uk/news/articles/cw4gg93z1dvmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:43 AM ET",
+   "publishedAt": "2026-12-31T10:43:36.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a9c7/live/74d343f0-0503-11f2-b979-8da7a3a83feb.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Dozens feared dead in 'massive avalanche' in Indian Kashmir after heavy snowfall",
    "summary": "More than 60 people were feared dead following a \"massive avalanche\" in Indian-administered Kashmir, authorities said on Thursday.",
    "url": "https://abcnews.com/International/dozens-feared-dead-massive-avalanche-indian-kashmir-after/story?id=139277869",
    "source": "ABC News",
-   "time": "Dec 31, 5:07 AM ET",
-   "publishedAt": "2026-12-31T10:07:39.000Z",
-   "image": "https://s.abcnews.com/images/International/Kashmir-snow-DB-261221_1798711017107_hpMain_3x2_1600.jpg",
+   "time": "Dec 31, 5:23 AM ET",
+   "publishedAt": "2026-12-31T10:23:29.000Z",
+   "image": "https://s.abcnews.com/images/International/kashmir-main_1798711073612_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Midterm surprises, AI backlash and games heard ‘round the world: The 2026-in-review news quiz",
+   "summary": "2026 was a year of upheaval everywhere — from global politics to the AI race to even the Hollywood box office.",
+   "url": "https://www.nbcnews.com/news/news-quiz/midterm-surprises-ai-backlash-games-heard-world-2026-review-news-quiz-rcna616826",
+   "source": "NBC News",
+   "time": "Dec 31, 5:15 AM ET",
+   "publishedAt": "2026-12-31T10:15:00.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261230-news-quiz-grid-sjr-1423-dde41f.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -25,6 +47,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "Maguire penalty award at Arsenal was incorrect - panel",
+   "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:02 AM ET",
+   "publishedAt": "2026-12-31T10:02:13.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c51c/live/6bc40eb0-0437-11f2-867a-3f6d23f2a099.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock",
    "summary": "SpaceX began depositing shares into Trump Accounts for 9 million American kids, with CEO Elon Musk matching each gift, totaling roughly $300 per child.",
    "url": "https://www.foxnews.com/opinion/elon-musks-greatest-gift-americas-children-didnt-come-spacex-stock",
@@ -33,6 +66,17 @@
    "publishedAt": "2026-12-31T10:00:55.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/02/931/523/3398031c-elon-musk.png?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "How a looming hard-right wave could threaten Europe’s post-war order",
+   "summary": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
+   "url": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
+   "source": "NBC News",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:41.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -69,17 +113,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "How a looming hard-right wave could threaten Europe’s post-war order",
-   "summary": "Europe is facing a looming hard-right wave as elections could dismantle climate policies, tighten borders, and fracture the E.U.’s united front against Russia.",
-   "url": "https://www.nbcnews.com/world/europe/europe-far-right-elections-post-war-order-france-italy-spain-russia-rcna615135",
-   "source": "NBC News",
-   "time": "Dec 31, 5:00 AM ET",
-   "publishedAt": "2026-12-31T10:00:00.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261222--le-pen-rs-c3953a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Mamdani picks a fight with Amazon. New Yorkers could get the legal bill",
    "summary": "Mamdani is set to sign a bill targeting Amazon's delivery network, but federal law and Supreme Court precedent suggest the city may not have the power to enforce it.",
    "url": "https://www.foxnews.com/opinion/mamdani-picks-fight-amazon-new-yorkers-could-get-legal-bill",
@@ -101,37 +134,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Morning news brief",
-   "summary": "Cuba detains several dissidents after U.S. attacks, Russia and Ukraine set to begin temporary ceasefire, California to ring in the new year with massive storm.",
-   "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief",
-   "source": "NPR",
-   "time": "Dec 31, 4:48 AM ET",
-   "publishedAt": "2026-12-31T09:48:34.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "orlando",
+   "headline": "Tour bus crash kills 23 people and injures 26 in eastern Turkey",
+   "summary": "Turkish state media reported 23 people were killed and 26 injured after a tour bus fell off the shoulder of the Tortum highway near the city of Erzurum in northeastern Turkey early Thursday morning.",
+   "url": "https://www.wesh.com/article/tour-bus-crash-kills-23-people-and-injures-26-in-eastern-turkey/74822456",
+   "source": "WESH 2",
+   "time": "Dec 31, 5:25 AM ET",
+   "publishedAt": "2026-12-31T10:25:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/44ac9365-24ff-476e-a74b-bc34849302f6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Household energy bills forecast to fall in spring - but by just 1%",
-   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 4:21 AM ET",
-   "publishedAt": "2026-12-31T09:21:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "orlando",
+   "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
+   "url": "https://www.wesh.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447",
+   "source": "WESH 2",
+   "time": "Dec 31, 5:20 AM ET",
+   "publishedAt": "2026-12-31T10:20:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/20876a14-5c6e-4364-a78d-3ae88ca1982a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
-   "cat": "breaking",
-   "headline": "At least 23 killed after tourist bus plunges off cliff in Turkey",
-   "summary": "At ​least 23 people were killed and another 25 injured when a tourist bus rolled off a cliff in icy conditions in eastern Turkey, officials in the country said.",
-   "url": "https://www.nbcnews.com/world/middle-east/turkey-bus-plunges-cliff-dead-injured-georgia-tbilisi-rcna617200",
-   "source": "NBC News",
-   "time": "Dec 31, 4:10 AM ET",
-   "publishedAt": "2026-12-31T09:10:06.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-turkey-2-rs-20ae2d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Ready to light up the New Year? What you need to know about fireworks safety",
+   "summary": "Fireworks stands are packed as people get ready to ring in the new year. But before lighting that fuse, experts say there are a few important safety reminders to keep in mind.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/31/ready-to-light-up-the-new-year-what-you-need-to-know-about-fireworks-safety/",
+   "source": "WKMG News 6",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/5f176f11-335f-4ab1-8ae6-d15e05e6680c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -157,17 +191,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Ready to light up the New Year? What you need to know about fireworks safety",
-   "summary": "Fireworks stands are packed as people get ready to ring in the new year. But before lighting that fuse, experts say there are a few important safety reminders to keep in mind.",
-   "url": "https://www.clickorlando.com/news/local/2026/12/31/ready-to-light-up-the-new-year-what-you-need-to-know-about-fireworks-safety/",
-   "source": "WKMG News 6",
-   "time": "Dec 31, 5:00 AM ET",
-   "publishedAt": "2026-12-31T10:00:01.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/5f176f11-335f-4ab1-8ae6-d15e05e6680c/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Actor, model and 'Marlboro Man' Peter Walker has died",
    "summary": "Peter Walker, best known as one of the iconic Marlboro men, has died at the age of 99.",
    "url": "https://www.wesh.com/article/marlboro-man-peter-walker-dies-99/74821800",
@@ -180,26 +203,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "Former NFL linebacker Jonathan Massaquoi dead at 38",
-   "summary": "The native of Liberia played three seasons for the Atlanta Falcons and appeared on the Kansas City Chiefs and Tennessee Titans practice squads",
-   "url": "https://www.wesh.com/article/nfl-jonathan-massaquoi-dead-at-38/74821760",
-   "source": "WESH 2",
-   "time": "Dec 31, 1:11 AM ET",
-   "publishedAt": "2026-12-31T06:11:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/0188364f-47d7-461b-ac11-9927537e4c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "A 'Wallace & Gromit' triumph: Nick Park knighted in UK New Year honors",
-   "summary": "The Oscar-winning creator of “Wallace & Gromit” is being knighted for his contributions to animation.",
-   "url": "https://www.wesh.com/article/wallace-gromit-nick-park-new-year-honors/74821734",
-   "source": "WESH 2",
-   "time": "Dec 31, 12:46 AM ET",
-   "publishedAt": "2026-12-31T05:46:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/919916f3-4576-4496-947d-0a690c0e9944.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
+   "headline": "Peter Walker, one of the original Marlboro Men, dies at 99: Report",
+   "summary": "Peter Walker, known for being one of the original Marlboro Men, has died.",
+   "url": "https://www.fox35orlando.com/news/peter-walker-one-original-marlboro-men-dies-99-report",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 30, 10:32 PM ET",
+   "publishedAt": "2026-12-31T03:32:22.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/marlboro-man.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -247,25 +258,13 @@
   },
   {
    "cat": "orlando",
-   "headline": "Rose Parade postponed as powerful storm batters Southern California",
-   "summary": "Officials have postponed the 2027 Rose Parade in Pasadena amid a prolonged storm bringing heavy rain and strong winds to Southern California.",
-   "url": "https://www.fox35orlando.com/news/rose-parade-2027-pasadena-update",
+   "headline": "Route 66 officially designated a National Historic Trail after years of efforts",
+   "summary": "Route 66 has officially been designated a National Historic Trail after nearly a decade of advocacy to preserve the iconic 2,400-mile highway connecting Chicago to California.",
+   "url": "https://www.fox35orlando.com/news/route-66-officially-designated-national-historic-trail-after-years-efforts",
    "source": "FOX 35 Orlando",
-   "time": "Dec 30, 6:40 PM ET",
-   "publishedAt": "2026-12-30T23:40:18.000Z",
-   "image": "https://static.foxla.com/www.foxla.com/content/uploads/2026/12/gettyimages-2253707121.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Court order requires care for hundreds of dogs after breeder accused of falsifying records",
-   "summary": "A U.S. district judge ordered an Iowa dog breeder who was accused of repeatedly providing false information to USDA officials to hire an attending veterinarian for hundreds of dogs in her care.",
-   "url": "https://www.fox35orlando.com/news/court-order-requires-care-hundreds-dogs-after-breeder-accused-falsifying-records",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 30, 6:22 PM ET",
-   "publishedAt": "2026-12-30T23:22:58.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1230_injured-dog.jpg",
+   "time": "Dec 30, 7:17 PM ET",
+   "publishedAt": "2026-12-31T00:17:31.000Z",
+   "image": "https://static.fox32chicago.com/www.fox32chicago.com/content/uploads/2026/12/gettyimages-2287635028-scaled-e1798674245588.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
@@ -274,15 +273,15 @@
    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
    "source": "Politico",
-   "time": "Dec 31, 5:14 AM ET",
-   "publishedAt": "2026-12-31T10:14:44.810Z",
+   "time": "Dec 31, 5:56 AM ET",
+   "publishedAt": "2026-12-31T10:56:17.483Z",
    "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
   },
   {
    "cat": "politics",
    "headline": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
-   "summary": "Massachusetts lawmakers advanced a bill carving the Legislature out of the public records law, preempting the ballot measure 86% of voters backed.",
+   "summary": "Massachusetts lawmakers advanced a bill carving the legislature out of the public records law, preempting the ballot measure 86% of voters backed.",
    "url": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
    "source": "Fox News",
    "time": "Dec 31, 2:54 AM ET",
@@ -402,36 +401,103 @@
   },
   {
    "cat": "world",
-   "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-   "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
-   "source": "NPR",
-   "time": "Dec 31, 4:56 AM ET",
-   "publishedAt": "2026-12-31T09:56:52.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:52 AM ET",
+   "publishedAt": "2026-12-31T10:52:37.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
   },
   {
    "cat": "world",
-   "headline": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
-   "summary": "After more than three years of Israel’s genocidal war on Gaza, Palestinians are hoping 2027 brings peace and security.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
+   "headline": "Ukraine, Russia swap prisoners as New Year's ceasefire takes hold",
+   "summary": "A second short truce between Russia and Ukraine has come into effect for New Year's, and the two sides have carried out another large-scale prisoner exchange.",
+   "url": "https://www.cbsnews.com/news/ukraine-russia-war-ceasefire-new-year-prisoner-exchange/",
+   "source": "CBS News",
+   "time": "Dec 31, 5:47 AM ET",
+   "publishedAt": "2026-12-31T10:47:31.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/823f278f-b483-4413-bc65-523d1925ac1f/thumbnail/1200x630/1dcc8907fb232a7570ebf20e34efcecb/ukraine-russia-prisoner-war-swap.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Photos: New Year 2027 celebrations around the world",
+   "summary": "Cities worldwide welcomed 2027 with spectacular fireworks, dazzling light shows and street celebrations.",
+   "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 31, 4:51 AM ET",
-   "publishedAt": "2026-12-31T09:51:41.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/cms-wide-thumb-gaza-3112-1798710610.png?resize=1920%2C1080&quality=80",
+   "time": "Dec 31, 5:38 AM ET",
+   "publishedAt": "2026-12-31T10:38:07.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T101133Z_1917667224_RC2YIPA6SGW9_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1798711943.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
-   "summary": "Number of people ​dying or going missing rose by 15 percent to 2,233 on Mediterranean ​routes, UN data shows.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+   "headline": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+   "summary": "Al Jazeera has lost 25 colleagues, killed in the line of duty since we started broadcasting in 1996.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Dec 31, 4:50 AM ET",
-   "publishedAt": "2026-12-31T09:50:37.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-11T210521Z_1661834573_RC2ULOA7P0UB_RTRMADP_3_MIGRATION-EUROPE-SPAIN-CANARY-ISLANDS-1795041763.jpg?resize=1920%2C1440",
+   "time": "Dec 31, 5:37 AM ET",
+   "publishedAt": "2026-12-31T10:37:01.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b36314feb-1798713679.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Dozens feared dead after avalanche buries Kashmir village",
+   "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:33 AM ET",
+   "publishedAt": "2026-12-31T10:33:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:26 AM ET",
+   "publishedAt": "2026-12-31T10:26:02.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+   "summary": "A new report into pedophile financier Jeffery Epstein's ranch in New Mexico has uncovered Andrew Mountbatten Windsor allegedly visited.",
+   "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 5:11 AM ET",
+   "publishedAt": "2026-12-31T10:11:44.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1a84/live/c75d7ee0-04e2-11f2-8a76-153b45d63ab9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+   "summary": "An 18-metre Handala balloon has been erected in Istanbul ahead of a New Year’s Day march for Palestine.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 31, 4:56 AM ET",
+   "publishedAt": "2026-12-31T09:56:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798710971.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "What’s next for the global economy in 2027?",
+   "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 31, 4:56 AM ET",
+   "publishedAt": "2026-12-31T09:56:11.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-1798710934.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -447,40 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "Dozens feared dead after avalanche buries Kashmir village",
-   "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-   "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 4:34 AM ET",
-   "publishedAt": "2026-12-31T09:34:08.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c89f/live/504ecea0-04f4-11f2-b114-f7f97bf34b2c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Guatemala receives final US deportees as 73,000 return in 2026",
-   "summary": "",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/guatemala-receives-final-us-deportees-as-73000-return-in-2026?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 31, 4:14 AM ET",
-   "publishedAt": "2026-12-31T09:14:17.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798708437.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "LIVE: About 60 feared dead as avalanche hits India-administered Kashmir",
-   "summary": "Around 60 people are feared killed as avalanche hits GG Sheikh village in Gurez area of the disputed Himalayan region.",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 31, 4:03 AM ET",
-   "publishedAt": "2026-12-31T09:03:59.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26363431899884-1798701267.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "What next after UNIFIL? UN peacekeepers begin withdrawing from southern Lebanon",
    "summary": "After 48 years of serving as the eyes and ears of the United Nations in southern Lebanon, the UNIFIL peacekeeping mission is preparing to pack up and leave. Fears are growing over a security vacuum in the country's…",
    "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon",
@@ -489,28 +521,6 @@
    "publishedAt": "2026-12-31T08:55:37.000Z",
    "image": "https://s.france24.com/media/display/d21c2b42-0442-11f2-9b66-c96e65c7c051/w:1024/p:16x9/capture-7fbf1a3a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 3:35 AM ET",
-   "publishedAt": "2026-12-31T08:35:33.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9d9f/live/ecc483a0-04ff-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
-   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 3:27 AM ET",
-   "publishedAt": "2026-12-31T08:27:19.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -524,15 +534,38 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-   "summary": "Survivors and bereaved loved ones of the deadly New Year fire in Switzerland's Crans-Montana, which left 41 people dead and 115 others injured, are bracing themselves for the first anniversary of the tragedy. The fire…",
-   "url": "https://www.france24.com/en/europe/20261231-crans-montana-survivors-loved-ones-brace-for-first-anniversary-of-fire-tragedy",
-   "source": "France 24",
-   "time": "Dec 31, 2:26 AM ET",
-   "publishedAt": "2026-12-31T07:26:37.000Z",
-   "image": "https://s.france24.com/media/display/55238e8c-04e7-11f2-8197-dda51d11c6f2/w:1024/p:16x9/AP26358562293173.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
+   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+   "source": "CNBC",
+   "time": "Dec 31, 5:34 AM ET",
+   "publishedAt": "2026-12-31T10:34:24.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "money",
+   "headline": "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027",
+   "summary": "The S&P 500 is only as good as what you're actually buying today, and some of its biggest holdings are giving one investor pause. Two smart beta alternatives keep the same stock universe but bet against the crowd.",
+   "url": "https://247wallst.com/investing/etf/2026/12/31/these-2-sp-500-etfs-could-be-better-buys-than-voo-heading-into-2027/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 31, 5:27 AM ET",
+   "publishedAt": "2026-12-31T10:27:35.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2025/12/shutterstock-2315995433-huge-licensed-1-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Sellers outnumber buyers across the U.S. In Orange County, the median earner can afford just 6% of listings",
+   "summary": "Sellers outnumber buyers by 43% in Orange County, but a household earning the median income could afford just six of every 100 homes listed in June.",
+   "url": "https://fortune.com/2026/12/31/anaheim-orange-county-buyers-market-home-affordability/",
+   "source": "Fortune",
+   "time": "Dec 31, 5:08 AM ET",
+   "publishedAt": "2026-12-31T10:08:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2294592598.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -547,6 +580,28 @@
   },
   {
    "cat": "money",
+   "headline": "From thousands of meetings to the idea of work-life balance, execs from Betterhelp, Knix, and Edward Jones reveal what they’re leaving behind in 2026",
+   "summary": "Not every New Year’s resolution involves doing more—execs are rethinking their calendars, letting go of perfectionism, and reclaiming their time.",
+   "url": "https://fortune.com/2026/12/31/from-thousands-meetings-idea-of-work-life-balance-execs-betterhelp-knix-edward-jones-reveal-leaving-behind-2026/",
+   "source": "Fortune",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2191972980-e1797873619196.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Musk’s Trump Accounts gift reaches 13 million children. An automatic deposit would reach all 70 million",
+   "summary": "Incentives will not get there. Policy design can",
+   "url": "https://fortune.com/article/trump-accounts-musk-spacex-stock-automatic-deposit-children/",
+   "source": "Fortune",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308858587_ccb4b8-e1798658506369.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Copper prices are surging. Here are the winners and losers from Trump’s latest tariff action.",
    "summary": "Copper miners rallied following the tariff announcement, while industries sensitive to the spike, including homebuilders, edged lower.",
    "url": "https://www.marketwatch.com/story/copper-prices-are-surging-here-are-the-winners-and-losers-from-trumps-latest-tariff-action-0bbc7af1?mod=mw_rss_topstories",
@@ -558,35 +613,13 @@
   },
   {
    "cat": "money",
-   "headline": "The U.S. is on track to be short 200,000 doctors—so the government is throwing out $700,000 sign-on bonuses to get some to join the Navy",
-   "summary": "The bonus is more than the average general surgeon makes in a year, but it comes with a four-year commitment.",
-   "url": "https://fortune.com/2026/12/31/navy-doctors-700000-sign-on-bonus-physician-shortage-surgeon-salary/",
+   "headline": "A Christmas wave of AI-enabled cyberattacks hits Asia’s banks, hospitals, and airports",
+   "summary": "From a $647M hit at Woolworths to 17 attacks a second in Hong Kong, cyberattacks are overwhelming regional defenses.",
+   "url": "https://fortune.com/2026/12/31/ai-cyberattacks-asia-banks-hospitals-airports-christmas/",
    "source": "Fortune",
-   "time": "Dec 31, 4:30 AM ET",
-   "publishedAt": "2026-12-31T09:30:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1752948910-e1798574928345.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "‘You need to join the race’: BYD executive Stella Li responds to Ford CEO Jim Farley’s China warning",
-   "summary": "BYD’s Americas chief made her case on 60 Minutes days after Congress sent President Trump a bill to bar Chinese cars for at least 15 years.",
-   "url": "https://fortune.com/2026/12/31/byd-stella-li-ford-jim-farley-tariffs-60-minutes/",
-   "source": "Fortune",
-   "time": "Dec 31, 4:20 AM ET",
-   "publishedAt": "2026-12-31T09:20:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2299304092.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Japan’s SMBC takes control of Yes Bank in a record $7.5 billion bet on India’s booming financial sector",
-   "summary": "The deal lifts SMBC’s stake from 24.9% to at least 62%—though, under Indian law, voting rights will stay capped at 26%.",
-   "url": "https://fortune.com/2026/12/31/smbc-yes-bank-takeover-india-record-deal/",
-   "source": "Fortune",
-   "time": "Dec 31, 4:13 AM ET",
-   "publishedAt": "2026-12-31T09:13:40.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2301593871-e1798708375334.jpg?w=2048",
+   "time": "Dec 31, 4:57 AM ET",
+   "publishedAt": "2026-12-31T09:57:38.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2311256907-e1798710916765.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
@@ -599,28 +632,6 @@
    "publishedAt": "2026-12-31T09:10:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fc7dd089bc6965bad61ce394f47a6bd8c9723c975-2048x1365.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC",
-   "time": "Dec 31, 3:40 AM ET",
-   "publishedAt": "2026-12-31T08:40:01.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "MacKenzie Scott revealed $7.2 billion in giving last December. This year she’s silent—so we did the math on her 2026 total",
-   "summary": "Scott hasn't published her usual year-end essay, so Fortune tracked down the gifts her recipients have made public.",
-   "url": "https://fortune.com/2026/12/31/how-much-did-mackenzie-scott-donate-in-2026-billionaire-philanthropist-yield-giving/",
-   "source": "Fortune",
-   "time": "Dec 31, 3:04 AM ET",
-   "publishedAt": "2026-12-31T08:04:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2100039841-12.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -656,15 +667,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-   "summary": "China rehearsed ways to keep U.S. forces out of a Taiwan conflict as it expanded options to strike, blockade or seize the island, according to the Pentagon.",
-   "url": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-   "source": "CNBC",
-   "time": "Dec 31, 12:39 AM ET",
-   "publishedAt": "2026-12-31T05:39:43.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108579424-1798686387804-gettyimages-2308257933-vcg111686904856.jpeg?v=1798686411&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "Stop What You're Doing IMMEDIATELY To Find Out Which Jane Austen Heroine You Are",
+   "summary": "I know you think you're Elizabeth Bennet, but is that who the quiz will ascribe to you?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/stylishsealion912/which-jane-austen-heroine-are-you",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 5:51 AM ET",
+   "publishedAt": "2026-12-31T10:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/18/thumb/7kk02ZhwI.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Woman Says Boyfriend Took to Reddit to Complain About Her Christmas Present",
+   "summary": "A Reddit user says she discovered a Reddit post her boyfriend wrote about her, criticizing her over her Christmas gift. u/Coralsea23 made a post on Dec. 30. The post, titled “I ruined his Christmas with coffee,” was…",
+   "url": "https://dailydot.com/woman-says-boyfriend-took-to-reddit-to-complain-about-her-christmas-present/",
+   "source": "The Daily Dot",
+   "time": "Dec 31, 5:35 AM ET",
+   "publishedAt": "2026-12-31T10:35:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-woman-discovers-her-boyfriends-Reddit-post-criticizing-her-Christmas-gift-and-their-relationship.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The Relief You’ll Feel After Buying These 34 Problem-Solving Cleaning Products Will Be Unmatched",
+   "summary": "Nothing compares to the full body \"phewwwph\" of watching these Keurig cleaning pods and this \"miracle\" cleaning paste go to work.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/relief-problem-solving-cleaning-products",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 5:31 AM ET",
+   "publishedAt": "2026-12-31T10:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/24/00/thumb/V9BQryF7z.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "I Bet You Can't Correctly Define Every One Of These Surprisingly Tricky Words That Begin With Z",
+   "summary": "Let's wait and Z...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/audreyworboys/z-vocabulary-quiz",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 5:31 AM ET",
+   "publishedAt": "2026-12-31T10:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/19/thumb/IIggPnIwK.png?crop=1194%3A796%3B0%2C84",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -690,6 +734,50 @@
   },
   {
    "cat": "viral",
+   "headline": "Checking in on the best CES 2026 products: What you can buy and what were still waiting for",
+   "summary": "Which CES 2026 products are available to buy, which live up to the hype, and which haven't made it into production? Let's check in.",
+   "url": "https://mashable.com/tech/best-products-ces-2026-one-year-later",
+   "source": "Mashable",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:38.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03ZB6QFliXFR9dvlrPDYju0/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Save $20 on the louder, longer-range Apple AirTag (2nd Generation) 4-pack",
+   "summary": "Save $20 on the Apple AirTag (2nd Generation) 4-pack at Amazon. Now $79 (20% off its $99 list price), it packs a 50% louder speaker and extended range.",
+   "url": "https://mashable.com/tech/dec-31-apple-airtag-four-pack-deal",
+   "source": "Mashable",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00KErWxnAvpIFo4rH0htAHv/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Bring your older car into the modern age for just $75",
+   "summary": "Stay safer on the road with this 9-inch Wireless Car Display with Apple CarPlay and Android Auto Compatibility and Phone Mirroring, on sale now for just $74.97.",
+   "url": "https://mashable.com/tech/dec-31-9inch-wireless-car-display-with-apple-carplay-android-auto-compatibility",
+   "source": "Mashable",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/07o8biuGnutikNqTMav5CdL/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Save $25 on this thoughtful gift for anyone with old film photos",
+   "summary": "Give your loved ones a walk down memory lane with this Kodak Slide N Scan Film and Slide Scanner.",
+   "url": "https://mashable.com/tech/dec-31-kodak-slide-n-scan-film-and-slide-scanner",
+   "source": "Mashable",
+   "time": "Dec 31, 5:00 AM ET",
+   "publishedAt": "2026-12-31T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/02UkYtV5vM7scGWDf6SxS3Y/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "Asmongold wants Twitch to ban 24/7 rerun streams calling them “harmful”",
    "summary": "Asmongold has urged Twitch to ban 24/7 rerun channels, as he believes they are “harmful” to the platform, even though they’re making good money for streamers.",
    "url": "https://www.dexerto.com/twitch/asmongold-wants-twitch-to-ban-24-7-rerun-streams-calling-them-harmful-3440430/",
@@ -701,83 +789,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Krillion answers today: One in a Krillion questions, answers for Dec. 31, 2026",
-   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
-   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-dec-31-2026",
-   "source": "Mashable",
-   "time": "Dec 31, 4:40 AM ET",
-   "publishedAt": "2026-12-31T09:40:52.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/03P9WOmqUZnGpereVBF9JCu/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Award-winning author denies his stories are AI-generated",
-   "summary": "Award-winning Australian author Kailum Graves has been accused of using AI to generate his work. He has denied the allegations.",
-   "url": "https://mashable.com/tech/ai-generated-author-kailum-graves-accused-award-winning-australian",
-   "source": "Mashable",
-   "time": "Dec 31, 4:34 AM ET",
-   "publishedAt": "2026-12-31T09:34:23.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/05EZ4TvYuLBug6I2Jdn5Vnb/hero-image.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Amazons Echo Dot Max is back at its record-low $49.99 — save 58%",
-   "summary": "Grab the Amazon Echo Dot Max for a record-low $49.99 at Amazon, saving $70 on room-filling sound, Alexa+ support, and a built-in eero WiFi extender.",
-   "url": "https://mashable.com/tech/dec-31-amazon-echo-dot-max-deal",
-   "source": "Mashable",
-   "time": "Dec 31, 4:30 AM ET",
-   "publishedAt": "2026-12-31T09:30:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/04SAuxrVQB4ufrTqBYlvgI0/hero-image.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "These 42 Cheap Versions Of Expensive Products Are So Good You Might Not Spot The Difference",
-   "summary": "Everyone's going to think you got a major raise when they see you in these smocked barrel jeans and perfect nude lippie and think you have major Anthropologie and Clinique money.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cheap-versions-money-products-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 4:01 AM ET",
-   "publishedAt": "2026-12-31T09:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/03/thumb/45XmBWkFr.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Upgrade your nightstand for 59% off: The Amazon Echo Spot is under $45 right now",
-   "summary": "Save $65 on the Amazon Echo Spot in Black at Amazon. Now $44.99, it packs a customizable display, Alexa+, and eero Built-in.",
-   "url": "https://mashable.com/tech/dec-31-echo-spot-deal",
-   "source": "Mashable",
-   "time": "Dec 31, 4:00 AM ET",
-   "publishedAt": "2026-12-31T09:00:42.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/04oysh80SMMNqnfqRDfCKvs/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "22 Things From Target That'll Easily Hide All Of The Eyesores In Your Home",
-   "summary": "Eyesores...we've got the prescription.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/felisharossi/target-products-hide-home-eyesores-december-2026-an",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 3:01 AM ET",
-   "publishedAt": "2026-12-31T08:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-09/01/19/thumb/oJs3P6mix.jpg?crop=3000:2000;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Close Out 2026 With One Last Jigsaw Sudoku Win (If You Can Beat Expert)",
-   "summary": "Jigsaw Sudoku #31 · Dec 31, 2026View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-31-2026",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 3:00 AM ET",
-   "publishedAt": "2026-12-31T08:00:07.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/X2oZfApG6.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Dad Wonders if He’s Wrong for Refusing to Join Daughter’s Hawaii Proposal Trip Because His Wife Wasn’t Invited: ‘I’m Also a Married Man’",
    "summary": "A man on the Reddit sub r/AITAH asked if he was wrong for refusing to go on a trip to Hawaii with his daughter after his wife wasn’t invited. After having dinner with his daughter’s boyfriend, he found out that the…",
    "url": "https://dailydot.com/dad-wonders-if-hes-wrong-for-refusing-to-join-daughters-hawaii-proposal-trip-because-his-wife-wasnt-invited-im-also-a-married-man/",
@@ -785,17 +796,6 @@
    "time": "Dec 30, 7:47 PM ET",
    "publishedAt": "2026-12-31T00:47:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/reddit-1-6.png?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "‘I Thought It Was Cool’: TikToker Recalls High School Junior Who Drove Her Home Every Day Before a Wawa Invitation",
-   "summary": "TikTok user @notmorgrif posted a video recounting the time a guy she knew offered to drive her home from school every day when she was a sophomore and he was a junior. At the time of publication, the video had 1.9…",
-   "url": "https://dailydot.com/i-thought-it-was-cool-tiktoker-recalls-high-school-junior-who-drove-her-home-every-day-before-a-wawa-invitation/",
-   "source": "The Daily Dot",
-   "time": "Dec 30, 6:31 PM ET",
-   "publishedAt": "2026-12-30T23:31:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD378.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
@@ -841,6 +841,17 @@
    "publishedAt": "2026-12-30T07:31:49.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘The Odyssey’ and ‘Buen Camino’ Power Italy’s 2026 Box Office to $696 Million, Best Since 2016",
+   "summary": "Italy’s box office bounced back to pre-pandemic levels in 2026 with moviegoing admissions totalling more than 85.5 million which generated roughly €658 million ($696 million) in grosses. The Italian moviegoing rise…",
+   "url": "https://variety.com/2026/film/box-office/the-odyssey-buen-camino-italy-2026-box-office-rise-1236986789/",
+   "source": "Variety",
+   "time": "Dec 31, 5:40 AM ET",
+   "publishedAt": "2026-12-31T10:40:56.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/01/ZaloneBuen-Camino.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -953,17 +964,6 @@
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Woody-Allen-Soon-Yi-Previn-getty-H-2026.png?w=1296&h=730&crop=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "movies",
-   "headline": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
-   "summary": "Scarlett Johansson’s Black Widow may be dead in the MCU, but as was evidenced in “Avengers: Doomsday,” her memory is still alive and well. In the recently released “Avengers: Doomsday,” Chris Evans’ Steve Rogers…",
-   "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
-   "source": "Variety",
-   "time": "Dec 30, 8:35 PM ET",
-   "publishedAt": "2026-12-31T01:35:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDCAAM_EC232.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1242,58 +1242,58 @@
   },
   {
    "cat": "sports",
-   "headline": "Former Washington coach has message for Commanders regarding Dan Quinn",
-   "summary": "Former Washington head coach sees good things in Dan Quinn and his staff.",
-   "url": "https://sports.yahoo.com/nfl/articles/former-washington-coach-message-commanders-100933350.html",
+   "headline": "Detroit Lions designate LB Malcolm Rodriguez to return from IR",
+   "summary": "The Detroit Lions designated LB Malcolm Rodriguez to return from IR on Wednesday.",
+   "url": "https://sports.yahoo.com/nfl/articles/detroit-lions-designate-lb-malcolm-104700419.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 5:09 AM ET",
-   "publishedAt": "2026-12-31T10:09:33.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/05a3bb3ec6d54cf3a251e95de04ce57250c44468a97cbe6dabc2fc6cd863bf2f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F432c03efa756b1863251f4efd5107b16.jpg",
+   "time": "Dec 31, 5:47 AM ET",
+   "publishedAt": "2026-12-31T10:47:00.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/cb5aea0d3b2c2f628cbd187928b20f22876e524c3d76d4bdbc4824f26bb5c818/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_lines_wire_usa_today_sports_articles_856%2F3ee9ee347d715ccf03467cba03f9db9c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Fans react to former Nebraska QB Dylan Raiola entering the portal",
-   "summary": "A former Husker is entering the transfer portal once more. Quarterback Dylan Raiola announced he is intending to enter the portal once again.",
-   "url": "https://sports.yahoo.com/college-football/articles/fans-react-former-nebraska-qb-100858916.html",
+   "headline": "Week 17 Start 'Em, Sit 'Em Fantasy Wide Receivers Championship Edition",
+   "summary": "Welcome back, readers!",
+   "url": "https://sports.yahoo.com/fantasy/articles/week-17-start-em-sit-104639167.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 5:08 AM ET",
-   "publishedAt": "2026-12-31T10:08:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0140469a7e224848b1b4da8d678ea53c90b2cd983d352eaf1ca322a92737c493/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcornhuskers_wire_usa_today_articles_194%2Facc48595db2e652998142f375b048a2f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Could Sam Leavitt be Tennessee's QB in 2027? Former Vols QB Erik Ainge would",
-   "summary": "Former Tennessee quarterback Erik Ainge would support the Vols making LSU's Sam Leavitt the starting QB next season, assuming the price is right.",
-   "url": "https://sports.yahoo.com/college-football/articles/could-sam-leavitt-tennessees-qb-100800036.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 5:08 AM ET",
-   "publishedAt": "2026-12-31T10:08:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/253bcc4906893233f62b1c5d10a64d88ea8c44ce531557b2bf08b0c0a06df0ff/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_tennessean_natl_articles_921%2F7d4e3933428ceb5aa7a783fd3b04dd30.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "The Top 10 Pensacola-area sports moments of 2026",
-   "summary": "From Super Bowls to NBA champions to state titles, here are the top 10 Pensacola-area sports moments from 2026.",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/top-10-pensacola-area-sports-100637725.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 5:06 AM ET",
-   "publishedAt": "2026-12-31T10:06:37.000Z",
-   "image": "https://media.zenfs.com/en/pensacola-news-journal/b5eff439b016bd3272c27c3fd0c242f7.jpg",
+   "time": "Dec 31, 5:46 AM ET",
+   "publishedAt": "2026-12-31T10:46:39.000Z",
+   "image": "https://media.zenfs.com/en/the_sporting_tribune_articles_423/740aa402197704b3574e0e602932f591.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
    "top": true
   },
   {
    "cat": "sports",
-   "headline": "Blood, sweat and a scholarship | UNC basketball's Christmas surprise for Evan Smith",
-   "summary": "Jaydon Young shares the story behind Evan Smith's relentless work ethic and why his teammates celebrated an unforgettable moment.",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/blood-sweat-scholarship-unc-basketballs-100528116.html",
+   "headline": "Oregon transfer QB could be an option for Texas A&M",
+   "summary": "Oregon transfer QB Dylan Raiola could be a solid option for Texas A&M after entering the transfer portal.",
+   "url": "https://sports.yahoo.com/college-football/articles/oregon-transfer-qb-could-option-104633024.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 5:05 AM ET",
-   "publishedAt": "2026-12-31T10:05:28.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9a02dd1bc00f64dfe01c78bc6422e0a32bb4a5a36785ae324c0233a1169c849f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-fayetteville-observer%2Fdeb348ae1418d0d63d741b3bf96ad4bc.jpg",
+   "time": "Dec 31, 5:46 AM ET",
+   "publishedAt": "2026-12-31T10:46:33.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/24b7975bb795cdcd9df4cc8fe4011aa8d0b3453fc4a819d49c74192e41065a90/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F1ca4fbde9dccef4593a5ac533f0e9985.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Can Ireland bridge 12-year gap in 2027?",
+   "summary": "After some unforgettable days in 2026, BBC Sport NI looks ahead to the next 12 months in Irish cricket.",
+   "url": "https://sports.yahoo.com/cricket/articles/ireland-bridge-12-gap-2027-104628593.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 5:46 AM ET",
+   "publishedAt": "2026-12-31T10:46:28.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/4ff0d670d35d044c1a4c0da80a4fd0b8.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Verstappen Signed to 2030 With No 2026 Win Yet—a Turning Point, Mekies Says",
+   "summary": "Laurent Mekies says Max Verstappen confirming his F1 contract extension was a turning point of Red Bull’s season. Red Bull’s Verstappen was close to retirement in his own admission after a difficult start to the 2026…",
+   "url": "https://sports.yahoo.com/f1/articles/verstappen-signed-2030-no-2026-104500389.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 5:45 AM ET",
+   "publishedAt": "2026-12-31T10:45:00.000Z",
+   "image": "https://media.zenfs.com/en/motorbiscuit_articles_333/f0fb5b6f6a04a7f2c653be9d460e6fba.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,876",
-   "change": "+4.59%",
+   "value": "$50,844",
+   "change": "+4.26%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,633",
-   "change": "+3.76%",
+   "value": "$1,632",
+   "change": "+3.36%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "The Top 10 Pensacola-area sports moments of 2026",
-  "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+  "Week 17 Start 'Em, Sit 'Em Fantasy Wide Receivers Championship Edition",
+  "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
   "Dozens feared dead after avalanche buries Kashmir village",
+  "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
   "Actor, model and 'Marlboro Man' Peter Walker has died",
-  "A 'Wallace & Gromit' triumph: Nick Park knighted in UK New Year honors",
   "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
   "Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal”",
-  "Rose Parade postponed as powerful storm batters Southern California",
   "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-  "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
-  "7 celebrities who celebrated their success by buying homes for their parents",
-  "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock"
+  "Teen dies and eight in hospital after Dudley car and bus crash",
+  "Photos: New Year 2027 celebrations around the world",
+  "These 2 S&P 500 ETFs Could Be Better Buys Than VOO Heading Into 2027"
  ]
 }
