@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T03:15:00.539Z",
+ "updated": "2026-12-31T04:01:49.413Z",
  "items": [
   {
    "cat": "breaking",
@@ -21,8 +21,7 @@
    "time": "Dec 30, 10:00 PM ET",
    "publishedAt": "2026-12-31T03:00:13.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Stetson-Bennett-IV-Sean-McVay.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -136,37 +135,48 @@
   },
   {
    "cat": "orlando",
-   "headline": "Meet a man on the crew that is behind the Times Square NYE ball",
-   "summary": "His dad built an attraction known as The World's Largest Chest of Drawers. Now this proud son is on the design team that helps run the New Year’s Eve ball drop in Times Square. And he's providing a look behind the scenes",
-   "url": "https://www.wesh.com/article/behind-the-scenes-times-square-ball-drop-team/74821114",
+   "headline": "Rose Parade postponed for the first time in history due to powerful California storm",
+   "summary": "For the first time in history, the Rose Parade has been postponed because of a powerful storm forecast to hit Southern California",
+   "url": "https://www.wesh.com/article/rose-parade-postponed-powerful-storm/74820626",
    "source": "WESH 2",
-   "time": "Dec 30, 10:08 PM ET",
-   "publishedAt": "2026-12-31T03:08:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/55b7d3a7-5b6f-494f-8a35-2f93bc5e6149/d0361386-bf02-412d-ba21-a807ffbd9649.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Wrongful death lawsuit filed against Orange County sheriff after fatal 2025 deputy-involved shooting",
-   "summary": "A wrongful death lawsuit was filed Wednesday in federal court by the mother of a man whom Orange County deputies fatally shot in 2025.",
-   "url": "https://www.wesh.com/article/orange-county-wrongful-death-lawsuit-deputy-shooting/74821059",
-   "source": "WESH 2",
-   "time": "Dec 30, 9:35 PM ET",
-   "publishedAt": "2026-12-31T02:35:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/cb292bfd-5688-4a2f-b05d-b87476294c21.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98",
-   "summary": "Fashion mogul and film producer Sidney Kimmel has died at 98.",
-   "url": "https://www.wesh.com/article/sidney-kimmel-fashion-mogul-hollywood-producer-and-philanthropist-dies-at-98/74821117",
-   "source": "WESH 2",
-   "time": "Dec 30, 9:34 PM ET",
-   "publishedAt": "2026-12-31T02:34:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/981a52eb-14d4-4ee8-b1da-eb7ab8a212d9.jpg",
+   "time": "Dec 30, 10:55 PM ET",
+   "publishedAt": "2026-12-31T03:55:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/2908d23c-ce60-4167-b222-7ce2febb0d8c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "1 killed in Pine Hills crash, firefighters say",
+   "summary": "A person died in a crash Wednesday evening in Pine Hills, according to Orange County Fire Rescue.",
+   "url": "https://www.wesh.com/article/orange-county-pine-hills-fatal-crash/74821208",
+   "source": "WESH 2",
+   "time": "Dec 30, 10:51 PM ET",
+   "publishedAt": "2026-12-31T03:51:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/12d0bc00-761e-445e-abc2-5973e598cd04/fbedc202-afcb-4c6e-9185-2ad1f1fd1835.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Friends, family remember victim of fatal shooting in Eatonville",
+   "summary": "Scores of friends and family turned out to remember 27-year-old Marcus LaRochelle, who was shot and killed three days after Christmas in Eatonville.",
+   "url": "https://www.wesh.com/article/eatonville-candlelight-vigil-marcus-larochelle/74821139",
+   "source": "WESH 2",
+   "time": "Dec 30, 10:41 PM ET",
+   "publishedAt": "2026-12-31T03:41:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/1c7cf5f0-dbcc-4553-bdcb-753b9b600837/07fcf5ee-b118-4047-bbd8-77985b9c6cd7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Teen accused of trying to murder Lakeland man, who recorded the incident",
+   "summary": "A 17-year-old has been arrested after Polk County deputies said he tried to shoot and kill a Lakeland man just three days after Christmas.",
+   "url": "https://www.clickorlando.com/news/local/2026/12/31/teen-accused-of-trying-to-murder-lakeland-man-who-recorded-the-incident/",
+   "source": "WKMG News 6",
+   "time": "Dec 30, 10:25 PM ET",
+   "publishedAt": "2026-12-31T03:25:52.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/667ba96f-7f3d-43d7-87cd-4d6729fd6ba3/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -257,26 +267,49 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Florida bear hunt is over, but opponents intend to keep fighting",
-   "summary": "A state-approved bear hunt ended last week, but opponents of the hunt vowed to keep trying to prevent the killing of the animals. The 23-day hunt on public lands ended Sunday with an initial report of 39 bears killed…",
-   "url": "https://www.clickorlando.com/news/florida/2026/12/30/florida-bear-hunt-is-over-but-opponents-intend-to-keep-fighting/",
-   "source": "WKMG News 6",
-   "time": "Dec 30, 6:10 PM ET",
-   "publishedAt": "2026-12-30T23:10:28.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3674622d-687c-48c5-86d3-81b9ee695c28/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
    "cat": "politics",
    "headline": "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
    "source": "Politico",
-   "time": "Dec 30, 10:14 PM ET",
-   "publishedAt": "2026-12-31T03:14:56.881Z",
+   "time": "Dec 30, 11:01 PM ET",
+   "publishedAt": "2026-12-31T04:01:45.191Z",
    "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
+   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
+   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
+   "source": "CBS News",
+   "time": "Dec 30, 10:54 PM ET",
+   "publishedAt": "2026-12-31T03:54:45.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump weighing resumption of major military strikes on Iran: Report",
+   "summary": "President Trump is weighing on a new round of military strikes against Iran and administration officials have convened in the past week to discuss options, the New York Times reported. On Wednesday, Trump…",
+   "url": "https://thehill.com/homenews/administration/6309246-trump-weighing-iran-strikes/",
+   "source": "The Hill",
+   "time": "Dec 30, 10:36 PM ET",
+   "publishedAt": "2026-12-31T03:36:32.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/08/trump_donald_04062026_AP26238535529297-2.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
+   "summary": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
+   "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
+   "source": "CBS News",
+   "time": "Dec 30, 10:35 PM ET",
+   "publishedAt": "2026-12-31T03:35:30.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -313,17 +346,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump says U.S. is having \"extremely good talks\" with Cuba",
-   "summary": "President Trump said Cuban weapons presented a \"new and deadly threat\" to the U.S., although he later said intelligence did not indicate an imminent attack.",
-   "url": "https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/",
-   "source": "CBS News",
-   "time": "Dec 30, 7:55 PM ET",
-   "publishedAt": "2026-12-31T00:55:08.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/29/c40882c3-1a63-4ead-adc8-de0dca5aaccf/thumbnail/1200x630/cff5fdb58007255e2c5304242ca34a47/ap26264624132137.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "How potential 2028 presidential candidates responded to Trump's Cuba strikes",
    "summary": "For politicians eyeing 2028 presidential runs, the strikes on Cuba presented an early test of where they stand on foreign policy.",
    "url": "https://www.cbsnews.com/news/cuba-strikes-2028-potential-presidential-candidates/",
@@ -331,17 +353,6 @@
    "time": "Dec 30, 7:46 PM ET",
    "publishedAt": "2026-12-31T00:46:59.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/30/4118435d-4784-4655-94f4-cf883dcc2633/thumbnail/1200x630/352eddbc736c6f268c4daad5b9bd8b6d/gettyimages-2304631342.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump meets with advisers on war with Iran's future, days after attacking Cuba",
-   "summary": "Just days after attacking Cuba, President Trump huddled with top advisers over the future of the conflict with Iran. Ed O'Keefe has more details on both situations.",
-   "url": "https://www.cbsnews.com/video/trump-meets-advisers-war-irans-future-days-after-attacking-cuba/",
-   "source": "CBS News",
-   "time": "Dec 30, 7:23 PM ET",
-   "publishedAt": "2026-12-31T00:23:53.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/2524bb49-2c36-4490-8048-8f8025c5d2e1/thumbnail/1200x630/cf932eec41721fd113b0ecebe1945ff5/cbsn-fusion-trump-meets-advisers-war-irans-future-days-after-attacking-cuba-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
@@ -379,17 +390,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump vetoes BAAJA tweaks, Boebert water bill",
-   "summary": "{beacon} Energy & Environment Energy & Environment The Big Story Trump vetoes Boebert water bill and permitting changes President Trump vetoed three bills Wednesday, including tweaks to a bipartisan permitting reform…",
-   "url": "https://thehill.com/newsletters/energy-environment/6309070-trump-vetoes-baaja-tweaks-boebert-water-bill/",
-   "source": "The Hill",
-   "time": "Dec 30, 6:28 PM ET",
-   "publishedAt": "2026-12-30T23:28:22.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/05/boebertlauren_042326gn01_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
    "summary": "A state commission said convicted sex offender Jeffrey Epstein's home in New Mexico did not originally face the same legal scrutiny as his residences in New York or Palm Beach. Its latest report works to understand why.",
    "url": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch",
@@ -423,7 +423,7 @@
   },
   {
    "cat": "world",
-   "headline": "Indonesia’s Papua ‘trapped in a spiral of violence’, decades after Dutch rule",
+   "headline": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
    "summary": "Papuan leaders call for peace talks after riots kill at least 62 in a conflict that dates to the end of colonial rule.",
    "url": "https://www.aljazeera.com/news/2026/12/31/indonesias-papua-trapped-in-a-spiral-of-violence-decades-after-dutch-rule?traffic_source=rss",
    "source": "Al Jazeera",
@@ -452,8 +452,7 @@
    "time": "Dec 30, 9:19 PM ET",
    "publishedAt": "2026-12-31T02:19:56.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -535,6 +534,28 @@
   },
   {
    "cat": "money",
+   "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
+   "summary": "Crypto hack losses than tripled to a record $9.1 billion in 2026. Binance accounted for most of the total, though losses also rose beyond the biggest hacks.",
+   "url": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
+   "source": "CNBC",
+   "time": "Dec 30, 10:26 PM ET",
+   "publishedAt": "2026-12-31T03:26:20.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/107099481-1659689318796-gettyimages-1234739536-porzycki-internet210817_nppzM.jpeg?v=1752678714&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight",
+   "summary": "Lee expects a softer Fed by mid-2027, while Detrick anticipates further rate hikes and cautions investors against hoping for cuts.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 30, 10:24 PM ET",
+   "publishedAt": "2026-12-31T03:24:17.000Z",
+   "image": "https://news.stocktwits-cdn.com/Getty_Images_2247743561_jpg_1ed1f76c50.webp",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
    "summary": "Based on recent high-yield savings account APYs and long-term stock market returns, the S&P 500 could help you get $100,000 of savings much faster.",
    "url": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/?.tsrc=rss",
@@ -601,17 +622,6 @@
   },
   {
    "cat": "money",
-   "headline": "Cipher Digital Is No Longer Just A Bitcoin Miner",
-   "summary": "You may still think of Cipher Digital as a bitcoin miner whose best days are behind it. The share price has treated it that way, falling about 55% over the past year while the S&P 500 gained about 8%. Yet Cipher has…",
-   "url": "https://www.trefis.com/stock/cifr/articles/639815/cipher-digital-is-no-longer-just-a-bitcoin-miner/2026-12-30?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 30, 8:04 PM ET",
-   "publishedAt": "2026-12-31T01:04:46.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/01/20230646/keyboard-laptop-computer-pc-typing-technology-dell-closeup-stockpack-pixabay.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
    "summary": "Bain Capital, Blackstone and Japanese financial behemoth MUFG invested in Indian shadow lenders earlier this year to get a slice of the growing demand for gold loans.",
    "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
@@ -645,17 +655,6 @@
   },
   {
    "cat": "money",
-   "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "summary": "Four months after Meta's landmark agreement with state attorneys general, Snap settled its case with a coalition of 38 AGs.",
-   "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "source": "CNBC",
-   "time": "Dec 30, 5:21 PM ET",
-   "publishedAt": "2026-12-30T22:21:39.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108302255-1777989618743-gettyimages-2235601629-AXIOS_MEDIA_TRENDS.jpeg?v=1778105147&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Meta’s AI chief Alexandr Wang says he’s about ‘empowering individuals.’ The leaked tape where he says ‘humans are so stupid’ says otherwise",
    "summary": "Who is aligning the executives with human values?",
    "url": "https://fortune.com/article/alexandr-wang-meta-executives-human-values-alignment/",
@@ -667,47 +666,80 @@
   },
   {
    "cat": "viral",
-   "headline": "If You Live In An Apartment, Here Are 26 Things That’ll Probably Help Problem-Solve All Sorts Of Annoying Things",
-   "summary": "Including something quite effective for wafting neighbor odors.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/apartment-problem-solving-products",
+   "headline": "Prepare To Become Obsessed With These 27 Beauty Products Under $30 From Sephora",
+   "summary": "Three words: Money. Well. Spent.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/lucyatkins/prepare-to-become-obsessed-with-these-27-beauty-products",
    "source": "BuzzFeed",
-   "time": "Dec 30, 10:01 PM ET",
-   "publishedAt": "2026-12-31T03:01:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/20/thumb/Op9YQn4Id.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 11:01 PM ET",
+   "publishedAt": "2026-12-31T04:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/20/thumb/UdtyKYg_z.jpg?crop=1245:830;2,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "33 Underrated Products That Will Make You Say, “How Did I Not Know About This Yet?”",
-   "summary": "Kitsch's new moisturizing heel socks and this delectable high heat cooking oil spray are about to make it on your list.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/underrated-products-how-know",
+   "headline": "These 32 Products Are The Absolute Gold Standard For Cleaning Your Space, Just FYI",
+   "summary": "If you don't know the words \"Pink Stuff\" and \"ChomChom,\" it's high time, my friend.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/gold-standard-cleaning-products",
    "source": "BuzzFeed",
-   "time": "Dec 30, 9:31 PM ET",
-   "publishedAt": "2026-12-31T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/25/19/thumb/ROuLKf5-P.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 10:31 PM ET",
+   "publishedAt": "2026-12-31T03:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/27/01/thumb/t1P9Z3-ph.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "I Hate To Ruin Your Favorite Movies, But These 42 Plot Holes Are So OBVIOUS, You'll Never Be Able To Ignore Them Again",
-   "summary": "\"That sequence is not in the books, and it has always bothered me.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/tanishtha_kotian/major-plot-holes-in-movies",
+   "headline": "\"Gas Is $7 A Gallon Babes\": 15 Celebrity Fails From 2026 That Were Sooooooo Wild, Unhinged, Or Both",
+   "summary": "These celebs really better give their PR teams a raise after these disasters.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/angelicaamartinez/biggest-celebrity-fails-2026",
    "source": "BuzzFeed",
-   "time": "Dec 30, 9:31 PM ET",
-   "publishedAt": "2026-12-31T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/13/thumb/11aZiOvd-.jpg?crop=1245%3A830%3B2%2C0",
+   "time": "Dec 30, 10:31 PM ET",
+   "publishedAt": "2026-12-31T03:31:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/23/thumb/spuDjfbru.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "48 Fun Home Decor Items That’ll Transform Your Space Into Everything Younger You Thought It Would Be",
-   "summary": "It's totally legal to turn your tissue box into a disco ball.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/fun-home-decor-items",
+   "headline": "In My Opinion, These Are Without A Doubt The 8 Best \"Cobra Kai\" Student Fighters, Ranked",
+   "summary": "Winning a tournament doesn't necessarily make someone the best fighter.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/supertraveler612/i-watched-all-six-seasons-of-cobra-kai-and-thes",
    "source": "BuzzFeed",
-   "time": "Dec 30, 9:01 PM ET",
-   "publishedAt": "2026-12-31T02:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/13/21/thumb/Wc2yN1kmS.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 30, 10:21 PM ET",
+   "publishedAt": "2026-12-31T03:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/14/23/thumb/iUkkWDYUZ.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "NYT Connections hints today: Meanings for each word for Dec. 31, 2026",
+   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1299.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-31-2026",
+   "source": "Mashable",
+   "time": "Dec 30, 10:00 PM ET",
+   "publishedAt": "2026-12-31T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/03TM6A3lHby53aGHOJWyUtQ/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "NYT Connections hints today: Clues, answers for December 31, 2026",
+   "summary": "Connections is a New York Times word game that's all about finding the \"common threads between words.\" How to solve the puzzle.",
+   "url": "https://mashable.com/entertainment/nyt-connections-hint-answer-today-december-31-2026",
+   "source": "Mashable",
+   "time": "Dec 30, 10:00 PM ET",
+   "publishedAt": "2026-12-31T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/05hU3WCxROPOgcLnSgIxuNU/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Wordle today: Answer, hints for December 31, 2026",
+   "summary": "Here's the answer for \"Wordle\" #2021 on December 31 as well as a few hints, tips, and clues to help you solve it yourself.",
+   "url": "https://mashable.com/entertainment/wordle-today-answer-december-31-2026",
+   "source": "Mashable",
+   "time": "Dec 30, 10:00 PM ET",
+   "publishedAt": "2026-12-31T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/07C7J59UvqXCIE1uqv6OTxn/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -744,17 +776,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Microsoft AI CEOs predictions for 2027 are straight out of science fiction (and that should frighten you)",
-   "summary": "Microsoft's Mustafa Suleyman has made bold AI predictions for 2027. To science fiction fans, some will sound a little familiar.",
-   "url": "https://mashable.com/tech/microsoft-ceo-mustafa-suleyman-ai-predictions-2027",
-   "source": "Mashable",
-   "time": "Dec 30, 5:33 PM ET",
-   "publishedAt": "2026-12-30T22:33:25.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/07zMJgFUACrKK38ZqL4DL7J/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "‘I’m Not White’: TikToker With Albinism Recalls Teacher’s Unexpected Reaction to Her School Project on Racism",
    "summary": "A TikToker named Sarah, who goes by the username @sarahmxx06, has albinism, a condition that affects the body’s production of melanin, the natural pigment that gives skin its color. Although she is Bangladeshi, her…",
    "url": "https://dailydot.com/im-not-white-tiktoker-with-albinism-recalls-teachers-unexpected-reaction-to-her-school-project-on-racism/",
@@ -774,28 +795,6 @@
    "publishedAt": "2026-12-30T21:40:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/DD377.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "What is a mog off? Looksmaxxing has officially become a spectator sport",
-   "summary": "What is a mog off? TikTok's viral looksmaxxing competitions are drawing hundreds of teenagers into the streets and prompting police intervention in the UK.",
-   "url": "https://mashable.com/life/what-is-mog-off-tiktok-looksmaxxing-trend",
-   "source": "Mashable",
-   "time": "Dec 30, 4:08 PM ET",
-   "publishedAt": "2026-12-30T21:08:08.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/05rP59GdnqZk4jVtF5mDQAj/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Bets on war, deaths, terrorism banned under new law",
-   "summary": "Trump signs DEATH BETS Act into law, banning specific types of trading that were previously regulated by the Commodity Futures Trading Commission.",
-   "url": "https://mashable.com/tech/trump-bans-death-betting-prediction-markets",
-   "source": "Mashable",
-   "time": "Dec 30, 3:58 PM ET",
-   "publishedAt": "2026-12-30T20:58:26.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/02I5b19EDjWjgwQHW9ExrTl/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -840,6 +839,17 @@
    "publishedAt": "2026-12-30T07:31:49.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "New Year’s In L.A.: Torrential Rain, 60 MPH Wind Gusts, Flash Flooding & Maybe Tornadoes",
+   "summary": "UPDATED: Amid ongoing rain, specifics pertaining to the peak of the coming wave of storms are coming into focus. “Severe weather, including tornados, 60+ mph winds, and lightning are possible,” a National Weather…",
+   "url": "https://deadline.com/2026/12/los-angeles-bomb-cyclone-rain-1237259916/",
+   "source": "Deadline",
+   "time": "Dec 30, 10:24 PM ET",
+   "publishedAt": "2026-12-31T03:24:32.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/GettyImages-2307203991.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -966,15 +976,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Law Roach Hasn’t Charged Zendaya in 10 Years, Thinks Studios Should Pay Him Because He Can ‘Convert Red Carpet Dress Into Ticket Sales’",
-   "summary": "Celebrity stylist Law Roach is opening up about his long-running relationship with Zendaya. During an interview on Complex’s “360 With Jillian,” Roach said that he gets paid $350 for each of her looks, but he hasn’t…",
-   "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-studios-should-pay-red-carpet-ticket-sales-1236986559/",
-   "source": "Variety",
-   "time": "Dec 30, 6:35 PM ET",
-   "publishedAt": "2026-12-30T23:35:51.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Special-Access-1000_d95888.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Margaret Cho renews shocking claim of a ‘very famous’ producer offering her $1M to have sex with him",
+   "summary": "The comedian quipped, \"That's a lot of money.\"",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/margaret-cho-claims-she-turned-down-1m-offer-from-very-famous-producer-to-have-sex-with-him/",
+   "source": "Page Six",
+   "time": "Dec 30, 10:15 PM ET",
+   "publishedAt": "2026-12-31T03:15:52.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Ficon-award-winner-margaret-cho-153356793.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1063,18 +1073,6 @@
    "publishedAt": "2026-12-31T01:00:53.000Z",
    "image": "https://imagez.tmz.com/image/33/16by9/2026/12/30/339b516ffab349d895bd1714654026f2_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "‘Marlboro Man’ legend Peter Walker dead at 99",
-   "summary": "The actor also appeared in \"Father Knows Best.\"",
-   "url": "https://pagesix.com/2026/12/30/celebrity-news/marlboro-man-peter-walker-dead-at-99/",
-   "source": "Page Six",
-   "time": "Dec 30, 7:42 PM ET",
-   "publishedAt": "2026-12-31T00:42:44.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fbillboard-marlboro-cigarettes-iconic-marlboro-153351950.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64",
-   "top": true
   },
   {
    "cat": "celebs",
@@ -1243,24 +1241,57 @@
   },
   {
    "cat": "sports",
-   "headline": "3 Rams named 2027 Pro Bowlers, including 2 first-timers",
-   "summary": "The Rams had three players selected to the 2027 Pro Bowl, including Myles Garrett, who has played just eight games.",
-   "url": "https://sports.yahoo.com/nfl/articles/3-rams-named-2027-pro-030745565.html",
+   "headline": "Roll The Tape: Why Does The 49ers' Offense Unravel Without WR Mike Evans?",
+   "summary": "Bucky Brooks breaks down why the 49ers struggle without WR Mike Evans, why the Vikings are still slumping and why the Seahawks' defense might be better in 2026.",
+   "url": "https://www.foxsports.com/stories/nfl/roll-tape-why-does-49ers-offense-unravel-without-wr-mike-evans",
+   "source": "FOX Sports",
+   "time": "Dec 30, 10:51 PM ET",
+   "publishedAt": "2026-12-31T03:51:35.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/5c86193b-artboard-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Boston Celtics complete perfect December with 115-100 win over Chicago Bulls",
+   "summary": "The Boston Celtics stayed perfect in December after defeating the Chicago Bulls on Wednesday night at the United Center.",
+   "url": "https://sports.yahoo.com/nba/articles/boston-celtics-complete-perfect-december-035116040.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 10:07 PM ET",
-   "publishedAt": "2026-12-31T03:07:45.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/eef66278291b64e3e5ed0e78e11b334bf7e5ade0979c06449ffc464ece83868e/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flos_angeles_rams_wire_usa_today_sports_articles_716%2Fb685c5ed8ad33110b2d54977b3368274.jpg",
+   "time": "Dec 30, 10:51 PM ET",
+   "publishedAt": "2026-12-31T03:51:16.000Z",
+   "image": "https://media.zenfs.com/en/celtics_wire_usa_today_sports_articles_699/73b4a188850ea7d6bdb5571b405738a2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "49ers have league-high 10 Pro Bowlers, while Caleb Williams' 1st selection earns him a raise",
-   "summary": "(AP) — The San Francisco 49ers had a league-high 10 players picked for the Pro Bowl and Chicago quarterback Caleb Williams got a lucrative reward with his first selection as one of four Bears honored on Wednesday.The…",
-   "url": "https://sports.yahoo.com/nfl/articles/49ers-league-high-10-pro-030737440.html",
+   "headline": "Tim Banks expected to leave Auburn football for Maryland staff | Reports",
+   "summary": "Tim Banks is reportedly leaving Alex Golesh's Auburn football coaching staff after one year for a coordinator role at Maryland.",
+   "url": "https://sports.yahoo.com/college-football/articles/tim-banks-expected-leave-auburn-035111596.html",
    "source": "Yahoo Sports",
-   "time": "Dec 30, 10:07 PM ET",
-   "publishedAt": "2026-12-31T03:07:37.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/39e425999c08489402f813ced5cc980b0ee7f6d92b3fd1e2b74043a84968d6e2/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2Fe339c99dae89d8d59f5d87e08d6b8e0a.jpg",
+   "time": "Dec 30, 10:51 PM ET",
+   "publishedAt": "2026-12-31T03:51:11.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/42ce3e0ecc5dc7ba3662b44d99a551e97dad56f0c31b4624c64a56abb5f4a9d5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe-montgomery-advertiser%2Fa64467f29e8a30646f0df30a1363b598.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Pritchard, George and Tatum lead Celtics to 13th straight win, 115-100 over Bulls",
+   "summary": "CHICAGO (AP) — Payton Pritchard scored 27 points off the bench, Paul George added 25, and the Boston Celtics held off the Chicago Bulls 115-100 on Wednesday for their 13th straight regular-season win.Jayson Tatum…",
+   "url": "https://sports.yahoo.com/nba/articles/pritchard-george-tatum-lead-celtics-035059142.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 10:50 PM ET",
+   "publishedAt": "2026-12-31T03:50:59.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/5e0e21154658e1cf4a01650099eaa93f3607df8fc21431d3bd4306c8558020d7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F5fef9076736003be63faf75900eb3360.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Todd Monken explains why he’s not switching from Shedeur Sanders to Dillon Gabriel to spark the offense",
+   "summary": "Sanders is coming off back-to-back poor outings against the Giants and Ravens.",
+   "url": "https://sports.yahoo.com/nfl/articles/todd-monken-explains-why-not-204524368.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 30, 10:50 PM ET",
+   "publishedAt": "2026-12-31T03:50:46.000Z",
+   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/9504e1bbb28f9ddcd5a22c6cfcecb9c1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1283,40 +1314,8 @@
    "time": "Dec 30, 10:07 PM ET",
    "publishedAt": "2026-12-31T03:07:02.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9v2-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Matthew Tkachuk gets winner, Panthers rally and top Sabres 4-3 in shootout",
-   "summary": "(AP) — Matthew Tkachuk scored the decisive goal in the sixth round of the shootout, and the Florida Panthers beat the Buffalo Sabres 4-3 on Wednesday night.Tkachuk also scored in regulation for Florida, as did Uvis…",
-   "url": "https://sports.yahoo.com/nhl/articles/matthew-tkachuk-gets-winner-panthers-030538074.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:05 PM ET",
-   "publishedAt": "2026-12-31T03:05:38.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/767f1d5548f26cb9097edf98ffd10b30f08212d7de7c5f90ef6e211065f34ec0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F95a779db6121a9003c4cfc87a43b2a99.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "High school hoops scores on New Year's Eve eve",
-   "summary": "School's out, but holiday hoops is on. Here's the scores and stories from Wednesday's games across RI",
-   "url": "https://sports.yahoo.com/high-school-sports/articles/high-school-hoops-scores-years-030522446.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:05 PM ET",
-   "publishedAt": "2026-12-31T03:05:22.000Z",
-   "image": "https://media.zenfs.com/en/the-providence-journal/f14d18e3c81825263be820fcf619b051.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Why Steve Kerr can’t comment on Warriors’ blockbuster Draymond Green-Anthony Davis trade just yet",
-   "summary": "SAN FRANCISCO — The biggest NBA story of the moment – the Golden State Warriors trading Draymond Green, Kristaps Porziņģis, Moses Moody, and an unprotected 2032 first-round pick to the Washington Wizards for Anthony…",
-   "url": "https://sports.yahoo.com/nba/articles/why-steve-kerr-t-warriors-030506672.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 30, 10:05 PM ET",
-   "publishedAt": "2026-12-31T03:05:06.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/40eda346eeac0d4493829c29ac9481d2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1338,7 +1337,8 @@
    "time": "Dec 30, 8:44 PM ET",
    "publishedAt": "2026-12-31T01:44:09.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/gettyimages-2311512218.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1364,14 +1364,14 @@
   },
   {
    "cat": "sports",
-   "headline": "Reflecting On The Year: Colin Cowherd Apologized To NFL Personnel Who Proved Him Wrong",
-   "summary": "With 2027 right around the corner, Colin Cowherd is clearing his conscience and putting pen to paper to own up to his biggest NFL misses of the year.",
-   "url": "https://www.foxsports.com/stories/nfl/clearing-slate-colin-cowherd-writes-apology-letters-his-biggest-doubters",
-   "source": "FOX Sports",
-   "time": "Dec 30, 7:03 PM ET",
-   "publishedAt": "2026-12-31T00:03:45.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/cowherd.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 30, 6:52 PM ET",
+   "publishedAt": "2026-12-30T23:52:09.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$50,802",
-   "change": "+5.22%",
+   "value": "$51,100",
+   "change": "+6.75%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,642",
-   "change": "+6.06%",
+   "value": "$1,644",
+   "change": "+6.90%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
+  "Rose Parade postponed for the first time in history due to powerful California storm",
+  "Trump says U.S. is having \"extremely good talks\" with Cuba",
   "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
-  "Rams QB Stetson Bennett IV suspended for violating NFL's substances policy, Sean McVay cites 'honest mistake'",
-  "Sidney Kimmel, fashion mogul, Hollywood producer and philanthropist, dies at 98",
-  "California's Rose Parade postponed for first time ever over relentless storm",
+  "2026-27 NFL Pro Bowl Rosters: 49ers Dominate With 10 Honorees; Bengals Lead In AFC",
   "Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal”",
+  "Penn State Backup QB Fuels Music City Bowl Comeback Against Kentucky",
   "Ukraine, Russia begin New Year ceasefire after deadly strikes",
-  "‘Marlboro Man’ legend Peter Walker dead at 99",
   "‘Wallace & Gromit’ Creator Nick Park Knighted in U.K.’s New Year Honors List",
   "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-  "Meet a man on the crew that is behind the Times Square NYE ball",
-  "Israeli president condemns racist attacks against Arab minority",
-  "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts"
+  "1 killed in Pine Hills crash, firefighters say",
+  "Friends, family remember victim of fatal shooting in Eatonville",
+  "Trump weighing resumption of major military strikes on Iran: Report"
  ]
 }
