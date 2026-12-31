@@ -1,15 +1,37 @@
 {
- "updated": "2026-12-31T07:53:30.350Z",
+ "updated": "2026-12-31T08:40:46.007Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Former Liberia vice-president ordered back to prison over drug charges",
-   "summary": "Liberia has intensified its crackdown on cocaine trafficking following major drug seizures in 2026",
-   "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+   "headline": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
+   "summary": "Russia and Ukraine traded deadly strikes before a two-day ceasefire came into effect over the new year.",
+   "url": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Dec 31, 1:48 AM ET",
-   "publishedAt": "2026-12-31T06:48:52.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4c91/live/811c7d20-04e0-11f2-8a76-153b45d63ab9.png",
+   "time": "Dec 31, 3:16 AM ET",
+   "publishedAt": "2026-12-31T08:16:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c41f/live/62ff1740-047b-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Household energy bills forecast to fall in spring - but by just 1%",
+   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 3:11 AM ET",
+   "publishedAt": "2026-12-31T08:11:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e568/live/f3333160-04ef-11f2-b114-f7f97bf34b2c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Bet365 boss gets £276m payout but profits fall",
+   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 3:11 AM ET",
+   "publishedAt": "2026-12-31T08:11:04.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/82f4/live/80bd9dd0-04ec-11f2-9514-49a7f04c362c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -34,28 +56,6 @@
    "publishedAt": "2026-12-31T06:25:10.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/bessent-phuket-airport-irgc-travelers-stranded.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Tribe could have lost some sight in right eye without Christmas operation",
-   "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-   "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 1:23 AM ET",
-   "publishedAt": "2026-12-31T06:23:35.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
-   "summary": "The bus plunged from a height of 50m in a mountainous region in eastern Turkey, the government says.",
-   "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 1:09 AM ET",
-   "publishedAt": "2026-12-31T06:09:41.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9f39/live/eabe39e0-04df-11f2-8a76-153b45d63ab9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -274,10 +274,21 @@
    "summary": "New POLITICO Poll results reveal a challenge for Democratic presidential candidates seeking to stand out in a crowded primary without alienating large swaths of the primary electorate.",
    "url": "https://www.politico.com/news/2026/12/30/poll-democratic-voters-have-a-long-list-of-dealbreakers-republicans-dont-01231176",
    "source": "Politico",
-   "time": "Dec 31, 2:53 AM ET",
-   "publishedAt": "2026-12-31T07:53:26.714Z",
+   "time": "Dec 31, 3:40 AM ET",
+   "publishedAt": "2026-12-31T08:40:42.445Z",
    "image": "https://static.politico.com/e7/a3/881323df4084ab8e62b9906217d4/tpp-issues-dealbreakers.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
+   "summary": "Massachusetts lawmakers advanced a bill carving the Legislature out of the public records law, preempting the ballot measure 86% of voters backed.",
+   "url": "https://www.foxnews.com/politics/massachusetts-lawmakers-advance-bill-shield-records-days-transparency-mandate-takes-effect",
+   "source": "Fox News",
+   "time": "Dec 31, 2:54 AM ET",
+   "publishedAt": "2026-12-31T07:54:49.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/massachusetts-state-house-public-records-bill.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -369,17 +380,6 @@
   },
   {
    "cat": "politics",
-   "headline": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-   "summary": "President Donald Trump's crackdown targeted cartels as CBP seized nearly 1 million pounds of drugs in fiscal year 2026, up 63% from Biden-era levels, the administration said.",
-   "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-goes-beyond-border-legal-victories-could-cement-policy-legacy",
-   "source": "Fox News",
-   "time": "Dec 30, 7:11 PM ET",
-   "publishedAt": "2026-12-31T00:11:42.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/trump-immigration_.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
    "summary": "SpaceX and Tesla CEO Elon Musk slammed a report claiming his AI researchers used Anthropic’s models to train SpaceX’s Grok chatbot, saying he resolved the dispute and that the two companies maintain a “very positive”…",
    "url": "https://thehill.com/business/6309133-musk-says-spacex-anthropic-dispute-resolved-after-cut-off/",
@@ -402,7 +402,52 @@
   },
   {
    "cat": "world",
-   "headline": "Guterres hails UN peacekeepers in Lebanon before mandate expires",
+   "headline": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+   "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+   "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 3:35 AM ET",
+   "publishedAt": "2026-12-31T08:35:33.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d5da/live/3dc6fd60-04f0-11f2-b114-f7f97bf34b2c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+   "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+   "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 3:27 AM ET",
+   "publishedAt": "2026-12-31T08:27:19.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/7572/live/28a70310-0452-11f2-b858-7d969661e661.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+   "summary": "",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 31, 3:06 AM ET",
+   "publishedAt": "2026-12-31T08:06:57.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1798704409.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Upheaval in literary world as online sleuths hunt for AI-generated works",
+   "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
+   "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 31, 2:55 AM ET",
+   "publishedAt": "2026-12-31T07:55:36.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/BREACHING-BOUNDARIES-1798703190.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
    "summary": "UN chief Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying it had \"saved countless lives\" ahead of its mandate's end on Thursday. He paid tribute to the tens of thousands who have…",
    "url": "https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires",
    "source": "France 24",
@@ -411,6 +456,17 @@
    "image": "https://s.france24.com/media/display/c0584db0-04eb-11f2-bf3a-b345180e84f4/w:1024/p:16x9/AP26362553539534.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
    "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
+   "summary": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
+   "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Dec 31, 2:46 AM ET",
+   "publishedAt": "2026-12-31T07:46:48.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-27T122012Z_437352787_RC25GPAHPDX9_RTRMADP_3_INDIA-KASHMIR-SNOWFALL-1798706057.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -447,39 +503,6 @@
   },
   {
    "cat": "world",
-   "headline": "Bus crash in eastern Turkiye kills at least 23 people, injures 25",
-   "summary": "Bus plunged off a highway in the Tortum district of Erzurum province and overturned.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 31, 2:17 AM ET",
-   "publishedAt": "2026-12-31T07:17:31.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AA-20261231-43496846-43496837-23_KILLED_25_INJURED_AS_TOUR_BUS_PLUNGES_OFF_CLIFF_IN_EASTERN_TURKIYE-1798697631.jpg?resize=1200%2C630",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "On the streets of Sudan, hopes of unity fade as war barrels into 2027",
-   "summary": "Sudanese families want to return home, reopen businesses and get their children back to school.",
-   "url": "https://www.aljazeera.com/news/2026/12/31/on-the-streets-of-sudan-hopes-of-unity-fade-as-war-barrels-into-2027?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 31, 2:14 AM ET",
-   "publishedAt": "2026-12-31T07:14:10.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/4U0A3218-1798564492.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Man United end year on a high as confidence returns with back-to-back wins",
-   "summary": "Wins over Sunderland and Nottingham Forest have helped Manchester United climb to 15th after struggling at the bottom.",
-   "url": "https://www.aljazeera.com/sports/2026/12/31/manchester-united-sunderland-rashford-fernandes-pochettino-new-year-confidence?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Dec 31, 2:10 AM ET",
-   "publishedAt": "2026-12-31T07:10:20.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2312309989-1798699518_c42c63-1798699831.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "New year ceasefire between Russia and Ukraine appears to be holding",
    "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
    "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
@@ -489,17 +512,6 @@
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-   "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 1:32 AM ET",
-   "publishedAt": "2026-12-31T06:32:41.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fa00/live/deace920-04cc-11f2-9537-e3c511590280.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -524,15 +536,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 30, 9:19 PM ET",
-   "publishedAt": "2026-12-31T02:19:56.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "cat": "money",
+   "headline": "MacKenzie Scott revealed $7.2 billion in giving last December. This year she’s silent—so we did the math on her 2026 total",
+   "summary": "Scott hasn't published her usual year-end essay, so Fortune tracked down the gifts her recipients have made public.",
+   "url": "https://fortune.com/2026/12/31/how-much-did-mackenzie-scott-donate-in-2026-billionaire-philanthropist-yield-giving/",
+   "source": "Fortune",
+   "time": "Dec 31, 3:04 AM ET",
+   "publishedAt": "2026-12-31T08:04:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2100039841-12.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades",
+   "summary": "Analysts favored AI-driven growth at SpaceX, Shopify, and Anthropic.",
+   "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-back-spcx-shop-and-ant-gev-panw-pep-draw-downgrades/cN3G6h1RaXr?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Dec 31, 3:02 AM ET",
+   "publishedAt": "2026-12-31T08:02:08.000Z",
+   "image": "https://news.stocktwits-cdn.com/large_spacex_fcb3f215d4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
   },
   {
    "cat": "money",
@@ -602,28 +625,6 @@
   },
   {
    "cat": "money",
-   "headline": "Tom Lee Bets On Tech To Power S&P 500 To 8,500 By May 2027 — Ryan Detrick Sees 3 Sectors Stealing The Spotlight",
-   "summary": "Lee expects a softer Fed by mid-2027, while Detrick anticipates further rate hikes and cautions investors against hoping for cuts.",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tech-sp500-8500-may-2027-ryan-detrick-3-sectors-stealing-spotlight/cN3GsC8RaXa?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 30, 10:24 PM ET",
-   "publishedAt": "2026-12-31T03:24:17.000Z",
-   "image": "https://news.stocktwits-cdn.com/Getty_Images_2247743561_jpg_1ed1f76c50.webp",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=stocktwits.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Here's How Fast You Could Get $100,000 With the S&P 500 vs. Cash Savings Accounts",
-   "summary": "Based on recent high-yield savings account APYs and long-term stock market returns, the S&P 500 could help you get $100,000 of savings much faster.",
-   "url": "https://www.fool.com/investing/2026/12/30/here-s-how-fast-you-could-get-usd100-000-with-the-s-and-p-500-vs-cash-savings-accounts/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Dec 30, 10:05 PM ET",
-   "publishedAt": "2026-12-31T03:05:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fb13ad4cb557bd990aec502acafa0e40a2e078d19-2000x1333.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "China's factory activity contracts for a third straight month",
    "summary": "The non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction.",
    "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
@@ -668,13 +669,46 @@
   },
   {
    "cat": "viral",
-   "headline": "27 Beauty Products We Know Are Good, Because Reviewers Have Used And Loved Them For “Years”",
-   "summary": "Tried and true, you'll never go back.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmagkershaw/beauty-products-good-reviewers-years-an",
+   "headline": "22 Things From Target That'll Easily Hide All Of The Eyesores In Your Home",
+   "summary": "Eyesores...we've got the prescription.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/felisharossi/target-products-hide-home-eyesores-december-2026-an",
    "source": "BuzzFeed",
-   "time": "Dec 31, 2:00 AM ET",
-   "publishedAt": "2026-12-31T07:00:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/29/19/thumb/vH4u-79Gd.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "time": "Dec 31, 3:01 AM ET",
+   "publishedAt": "2026-12-31T08:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-09/01/19/thumb/oJs3P6mix.jpg?crop=3000:2000;0,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Close Out 2026 With One Last Jigsaw Sudoku Win (If You Can Beat Expert)",
+   "summary": "Jigsaw Sudoku #31 · Dec 31, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-december-31-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 3:00 AM ET",
+   "publishedAt": "2026-12-31T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/X2oZfApG6.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "End 2026 With The Toughest Gridlock Shuffle Yet: Can You Do It In 47 Moves?",
+   "summary": "Gridlock Shuffle #49 · Dec 31, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-december-31-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 3:00 AM ET",
+   "publishedAt": "2026-12-31T08:00:07.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/qnCP45aAi.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "End The Year With A Brain Workout: If You Can Solve All 5 Of These Word Puzzles, You’re Starting 2027 Strong",
+   "summary": "Wordwich #73 · Dec 31, 2026View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/wordwich-december-31-2026",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 3:00 AM ET",
+   "publishedAt": "2026-12-31T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/11/thumb/RxnhunSxm.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -686,41 +720,7 @@
    "time": "Dec 31, 2:00 AM ET",
    "publishedAt": "2026-12-31T07:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/00UY6j5ToytC4zPI8TebHER/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "viral",
-   "headline": "25 Things From Anthropologie For Anyone Whose Happy Place Is Their Bedroom",
-   "summary": "Cocoon mode activated.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/colingorenstein/anthropologie-bedroom-happy-place-an",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 1:00 AM ET",
-   "publishedAt": "2026-12-31T06:00:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/16/thumb/v9PY4w5CBT.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "These 31 Problem-Solving Walmart Products Are About To Be Your Parenting BFFs",
-   "summary": "Clean clothes, cleaner floors, and the cleanest butts aren't too much to ask for. Here's the answer to all of those parenting problems (and more).View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jmihaly/these-problem-solving-walmart-products-are-about-to-be",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 12:31 AM ET",
-   "publishedAt": "2026-12-31T05:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/15/18/thumb/0iKlC9rsf.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "31 Home Products That'll Have Your Friends Believing You Come From The Year 3000",
-   "summary": "Time traveling would be an excellent flex. Or at the least, an excellent ongoing gag with friends.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/home-product-like-from-future",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 12:01 AM ET",
-   "publishedAt": "2026-12-31T05:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/11/13/thumb/FSvWFNeka.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -842,6 +842,17 @@
    "publishedAt": "2026-12-30T07:31:49.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Robert Eggers’ ‘Werwulf’ Denied Certification in India, Censor Board Chief Confirms",
+   "summary": "Robert Eggers’ medieval horror film “Werwulf” has been refused a certificate by India’s Central Board of Film Certification (CBFC), blocking its planned Jan. 1 theatrical release in the country. “An examination…",
+   "url": "https://variety.com/2026/film/news/robert-eggers-werwulf-denied-certification-india-1236986785/",
+   "source": "Variety",
+   "time": "Dec 31, 3:37 AM ET",
+   "publishedAt": "2026-12-31T08:37:07.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/09-Werwulf-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -967,15 +978,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Rose Parade Postponed For First Time Due To Torrential Rain Pounding L.A.",
-   "summary": "UPDATED with Tournament of Roses statement: The Rose Parade has been rained out. With a mega-storm hitting Los Angeles County in the final days of 2026 and the first day of 2027, the 138th annual January 1 parade is…",
-   "url": "https://deadline.com/2026/12/rose-parade-postponed-rain-los-angeles-1237260415/",
-   "source": "Deadline",
-   "time": "Dec 30, 6:49 PM ET",
-   "publishedAt": "2026-12-30T23:49:13.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/LA-rain-dec-30.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Kiss 2026 Goodbye With These Smoochin' Stars",
+   "summary": "Sealing 2026 with a kiss is the least we can do for you -- the celebs couldn't keep their hands to themselves this year, so pack on the PDA with Hollywood for one last steamy sendoff before the ball drops ... Swipe…",
+   "url": "https://www.tmz.com/2026/12/31/cute-pictures-of-celebrities-and-influencers-kissing/",
+   "source": "TMZ",
+   "time": "Dec 31, 3:01 AM ET",
+   "publishedAt": "2026-12-31T08:01:46.000Z",
+   "image": "https://imagez.tmz.com/image/9c/16by9/2026/12/18/9c20a15be3dd49a6b35a56ee78f76986_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1064,17 +1075,6 @@
    "publishedAt": "2026-12-31T01:05:58.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261230/f4bd2429-d6e7-446b-b053-bcb2fbf701e2_1798679077.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "'90 Day Fiancé' Star Anfisa Nava Files to Drop Ex-Husband Jorge's Last Name",
-   "summary": "\"90 Day Fiancé\" star Anfisa Nava is ready to ditch her ex-husband's last name once and for all ... but she's not going back to her maiden name, either ... TMZ has learned. According to court docs, obtained by TMZ, the…",
-   "url": "https://www.tmz.com/2026/12/30/anfisa-nava-name-change/",
-   "source": "TMZ",
-   "time": "Dec 30, 8:00 PM ET",
-   "publishedAt": "2026-12-31T01:00:53.000Z",
-   "image": "https://imagez.tmz.com/image/33/16by9/2026/12/30/339b516ffab349d895bd1714654026f2_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1243,35 +1243,46 @@
   },
   {
    "cat": "sports",
-   "headline": "Tom Brady is convinced everyone in the NFL is thinking the same thing about Joe Burrow",
-   "summary": "The Cincinnati Bengals have gained a reputation for being an inconsistent team this season, but Tom Brady thinks everyone is thinking the same thing about Joe Burrow. After a hot start to the season, which bordered on…",
-   "url": "https://sports.yahoo.com/nfl/articles/tom-brady-convinced-everyone-nfl-074552555.html",
+   "headline": "Memphis vs Louisiana Tech Prediction: SERVPRO First Responder Bowl",
+   "summary": "Oh, this will be interesting, as Memphis and Louisiana Tech try to piece together teams to play in the SERVPRO First Responder Bowl. Here's the CFN prediction and game preview.",
+   "url": "https://sports.yahoo.com/college-football/articles/memphis-vs-louisiana-tech-prediction-083447942.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 2:45 AM ET",
-   "publishedAt": "2026-12-31T07:45:52.000Z",
-   "image": "https://media.zenfs.com/en/hitc_articles_832/9b715bd1f34d6f85384f62c1e396adb3.jpg",
+   "time": "Dec 31, 3:34 AM ET",
+   "publishedAt": "2026-12-31T08:34:47.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/f0a31ede31816a6fafc70b4be85591808f5a4b153f84ff47c34d77ed84f130c1/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_news_725%2Fa79cabbd21bec93ecc47c329d87746a3.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Xabi Alonso explains reason for Estevao absence during Ipswich win",
-   "summary": "Alonso reasoned that his omission was due to a ‘technical decision’",
-   "url": "https://sports.yahoo.com/soccer/articles/xabi-alonso-explains-reason-estevao-074535413.html",
+   "headline": "“Unbelievable, Have A Little More Pride” – Fans Criticize Spanish Journalist For Branding Novak Djokovic A ‘Terrible Sport’",
+   "summary": "A Spanish tennis journalist has come under fire from fans for criticizing Novak Djokovic. During a discussion about Djokovic, the journalist opined that the Serb has never been as loved by fans as some of his rivals…",
+   "url": "https://sports.yahoo.com/tennis/articles/unbelievable-little-more-pride-fans-083420208.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 2:45 AM ET",
-   "publishedAt": "2026-12-31T07:45:35.000Z",
-   "image": "https://media.zenfs.com/en/the_independent_us_sports_articles_270/d07e72b4fdd33ea7a451fa6a1537d522.jpg",
+   "time": "Dec 31, 3:34 AM ET",
+   "publishedAt": "2026-12-31T08:34:20.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/ab3afcc147c5c29e17c16d15923813b6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Houston Rockets not happy with calls in loss to Golden State Warriors: 'Refs had an ego trip.'",
-   "summary": "Amen Thompson said referee John Goble 'tries to ruin the game,' and Ime Udoka said the refs missed foul on Alperen Şengün on final shot.",
-   "url": "https://sports.yahoo.com/nba/articles/houston-rockets-not-happy-calls-074132899.html",
+   "headline": "Hornets Defense Must Hold Up Against Wembanyama",
+   "summary": "Charlotte's winning streak faces a real test Thursday as the Spurs' Victor Wembanyama and a six-game hot streak roll into the Spectrum Center.",
+   "url": "https://sports.yahoo.com/nba/articles/hornets-defense-must-hold-against-083245474.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 2:41 AM ET",
-   "publishedAt": "2026-12-31T07:41:32.000Z",
-   "image": "https://media.zenfs.com/en/houston_chronicle_hearst_715/a95e18c8b8f6007506d04437ac6352c8.jpg",
+   "time": "Dec 31, 3:32 AM ET",
+   "publishedAt": "2026-12-31T08:32:45.000Z",
+   "image": "https://media.zenfs.com/en/gameday_carolina_174/f8c812c73edc214d0a265c4f1c3cf3d9.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jane Slater Retracts George Pickens Report After Dallas Cowboys Blunder",
+   "summary": "NFL Network's Jane Slater admitted a key error about George Pickens, correcting claims of hotel misconduct while maintaining the Cowboys' culture is broken.",
+   "url": "https://sports.yahoo.com/nfl/articles/jane-slater-retracts-george-pickens-083137454.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 3:31 AM ET",
+   "publishedAt": "2026-12-31T08:31:37.000Z",
+   "image": "https://media.zenfs.com/en/gameday_dallas_663/6768192b118c1673e27065061cf61257.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1280,21 +1291,21 @@
    "summary": "Sanders is coming off back-to-back poor outings against the Giants and Ravens.",
    "url": "https://sports.yahoo.com/nfl/articles/todd-monken-explains-why-not-204524368.html",
    "source": "Yahoo Sports",
-   "time": "Dec 31, 2:40 AM ET",
-   "publishedAt": "2026-12-31T07:40:33.000Z",
+   "time": "Dec 31, 3:30 AM ET",
+   "publishedAt": "2026-12-31T08:30:59.000Z",
    "image": "https://media.zenfs.com/en/cleveland_com_articles_529/9504e1bbb28f9ddcd5a22c6cfcecb9c1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Beloved pro athlete dies at 31 after boating accident",
-   "summary": "AFL star Jarman Impey was found dead at 31 following a boating accident near Torrumbarry, Victoria.",
-   "url": "https://sports.yahoo.com/general/articles/beloved-pro-athlete-dies-31-163854430.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 2:40 AM ET",
-   "publishedAt": "2026-12-31T07:40:31.000Z",
-   "image": "https://media.zenfs.com/en/cleveland_com_articles_529/a976ef69f46561b28c422f3fa05796f6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "Spider-Man, meet Black Panther: Utah's dynamic duo powers unbeaten Utes into CFP semifinals",
+   "summary": "Devon Dampier and Wayshawn Parker were superheroes in Utah's Fiesta Bowl win over Miami",
+   "url": "https://www.cbssports.com/college-football/news/utah-dynamic-duo-devon-dampier-wayshawn-parker-cfp-semifinals/",
+   "source": "CBS Sports",
+   "time": "Dec 31, 2:14 AM ET",
+   "publishedAt": "2026-12-31T07:14:12.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/82268e86-3a74-40a7-bfb4-81b458c8101a/utah.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1342,17 +1353,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Fantasy football Week 17 Start 'Em & Sit 'Em: Spencer Rattler rises as Patrick Mahomes seeks redemption",
-   "summary": "Jeremiyah Love and Pat Bryant offer championship upside, while Breece Hall and Justin Herbert are difficult to trust",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-mahomes-eyes-revival/",
-   "source": "CBS Sports",
-   "time": "Dec 30, 11:14 PM ET",
-   "publishedAt": "2026-12-31T04:14:20.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/22/3b4a39c7-1cf5-4aa4-be41-7eab0f7d78ca/patrick-mahomes-chiefs-imagn-images.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Roll The Tape: Why The 49ers' Offense Unravels Without WR Mike Evans",
    "summary": "Bucky Brooks breaks down why the 49ers struggle without WR Mike Evans, why the Vikings are still slumping and why the Seahawks' defense might be better in 2026.",
    "url": "https://www.foxsports.com/stories/nfl/roll-tape-why-does-49ers-offense-unravel-without-wr-mike-evans",
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "49,962.51",
+   "value": "49,962.50",
    "change": "−0.98%",
    "dir": "down",
    "note": "Dec 30"
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$51,261",
-   "change": "+5.52%",
+   "value": "$51,080",
+   "change": "+4.85%",
    "dir": "up",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,648",
-   "change": "+4.76%",
+   "value": "$1,638",
+   "change": "+3.91%",
    "dir": "up",
    "note": "24h"
   },
@@ -1419,8 +1419,8 @@
   }
  ],
  "ticker": [
-  "Guterres hails UN peacekeepers in Lebanon before mandate expires",
-  "How to watch USC vs. Ole Miss in the Las Vegas Bowl online for free",
+  "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+  "Guterres hails UN peacekeepers in Lebanon before mandate's expiration",
   "Actor, model and 'Marlboro Man' Peter Walker has died",
   "New year ceasefire between Russia and Ukraine appears to be holding",
   "Rose Parade postponed amid storm, new date to be confirmed",
@@ -1428,8 +1428,8 @@
   "Margaret Cho Claims “Very Famous” Producer Offered Her $1 Million to Have Sex",
   "Woody Allen Shuts Down Idea He Married His Daughter: “It’s Foolish. It’s Illegal”",
   "Poll: Democratic voters have a long list of deal-breakers. Republicans don’t.",
-  "Crans-Montana survivors, loved ones brace for first anniversary of fire tragedy",
-  "Who can hold the US accountable for the Havana strike?",
-  "Trump signs legislation to ban Chinese cars from US market"
+  "Exhausted Cubans want lives to improve but question whether US strikes will help",
+  "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
+  "Household energy bills forecast to fall in spring - but by just 1%"
  ]
 }
