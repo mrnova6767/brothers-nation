@@ -1,16 +1,49 @@
 {
- "updated": "2027-01-01T11:07:31.804Z",
+ "updated": "2027-01-01T11:46:18.994Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Cheltenham's New Year's Day meet abandoned after rain and snow",
-   "summary": "Cheltenham's 46,000 sold-out meeting on New Year's Day has been abandoned because of waterlogging.",
-   "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c6e3391nzdp2o?at_medium=RSS&at_campaign=rss",
+   "headline": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+   "summary": "Janez Janša, who says he lived under communist rule firsthand, refuses to condemn Donald Trump's military strikes against Cuba as the EU urges restraint.",
+   "url": "https://www.foxnews.com/world/slovenian-pm-who-endured-communist-rule-takes-macron-european-critics-trumps-cuba-strikes",
+   "source": "Fox News",
+   "time": "Jan 1, 6:30 AM ET",
+   "publishedAt": "2027-01-01T11:30:10.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/janez-jansa-slovenia-pm.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Lana Del Rey reveals release date for two new albums",
+   "summary": "The US star has also shared the tracklists on what will be her first studio albums since 2023.",
+   "url": "https://www.bbc.co.uk/news/articles/c86229g1n7deo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 1, 6:01 AM ET",
-   "publishedAt": "2027-01-01T11:01:11.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e498/live/0cabaa60-05d0-11f2-8bbd-7fc3ccdec2af.jpg",
+   "time": "Jan 1, 6:19 AM ET",
+   "publishedAt": "2027-01-01T11:19:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/d1c9/live/4c599300-05cd-11f2-8bbd-7fc3ccdec2af.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Fox News Digital's News Quiz: January 1, 2027",
+   "summary": "From the Trump administration's military action in the Caribbean to a high-stakes Massachusetts murder retrial, see how closely you followed the news this week.",
+   "url": "https://www.foxnews.com/lifestyle/fox-news-digitals-news-quiz-january-1-2027",
+   "source": "Fox News",
+   "time": "Jan 1, 6:19 AM ET",
+   "publishedAt": "2027-01-01T11:19:01.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/fox-news-quiz-split-photo-1-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
+   "summary": "A petition urging Gina Hinojosa to pardon convicted killer Karmelo Anthony tops 35,000 signatures, and Rep. Brian Harrison calls the demand \"outrageous.\"",
+   "url": "https://www.foxnews.com/us/karmelo-anthony-pardon-petition-fuels-texas-republican-warning-incoming-governor-crime-policies",
+   "source": "Fox News",
+   "time": "Jan 1, 6:00 AM ET",
+   "publishedAt": "2027-01-01T11:00:44.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/karmelo-anthony-and-austin-metcalf.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -36,17 +69,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Pope in New Year's message urges peace for world dominated by 'worship of power'",
-   "summary": "Pope Leo XIV ushered in the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power.”",
-   "url": "https://abcnews.com/International/wireStory/pope-new-years-message-urges-peace-salvation-world-139296418",
-   "source": "ABC News",
-   "time": "Jan 1, 5:44 AM ET",
-   "publishedAt": "2027-01-01T10:44:07.000Z",
-   "image": "https://s.abcnews.com/images/International/wirestory_9bdcf30fff210d6ae6b4afd7a1949c61_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Energy bills rise for millions as price cap jumps by 26%",
    "summary": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
@@ -59,7 +81,7 @@
   {
    "cat": "breaking",
    "headline": "Storm Eric brings snow and strong wind warnings for parts of UK",
-   "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+   "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
    "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "time": "Jan 1, 5:15 AM ET",
@@ -80,28 +102,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "When did getting free money become politically incorrect?",
-   "summary": "You'd eagerly accept a free Four Seasons stay or Pebble Beach round, yet Trump Accounts offering kids $1,000 sit unclaimed as some parents balk over politics.",
-   "url": "https://www.foxnews.com/opinion/when-did-getting-free-money-become-politically-incorrect",
-   "source": "Fox News",
-   "time": "Jan 1, 5:00 AM ET",
-   "publishedAt": "2027-01-01T10:00:36.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/trump-accounts.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
-   "summary": "One writer made \"Do Hard Things\" his 2026 motto, tackling a one-week fast, cold plunges, AI and a four-month calorie deficit that transformed his health.",
-   "url": "https://www.foxnews.com/opinion/decided-make-2026-difficult-possible-heres-what-learned-hard-way",
-   "source": "Fox News",
-   "time": "Jan 1, 5:00 AM ET",
-   "publishedAt": "2027-01-01T10:00:36.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/weight-lifting-istock.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "What's open and closed on New Year's Day 2027?",
    "summary": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
    "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
@@ -110,17 +110,6 @@
    "publishedAt": "2027-01-01T10:00:19.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/ec33975b-2550-4d50-9f81-8b6cbaaf2e09/thumbnail/1200x630/655cfa657cf288bf1b6426cbf964dfe9/gettyimages-2301658165.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-   "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
-   "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
-   "source": "Fox News",
-   "time": "Jan 1, 5:00 AM ET",
-   "publishedAt": "2027-01-01T10:00:05.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/trump-xi-china-fox-news.jpeg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -134,15 +123,60 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
+   "cat": "breaking",
+   "headline": "Planning commission advances Trump projects in a marathon New Year's Eve meeting",
+   "summary": "The National Capital Planning Commission advanced Trump's construction agenda, despite hours of public pushback, just days before Democrats gain seats on the panel and a majority in Congress.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6097410/federal-planning-panel-approves-trumps-d-c-golf-course-plans",
+   "source": "NPR",
+   "time": "Jan 1, 4:17 AM ET",
+   "publishedAt": "2027-01-01T09:17:40.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
    "cat": "orlando",
-   "headline": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
-   "summary": "President Donald Trump on Thursday directed his administration to identify people or organizations whose support for the Cuban government could be prosecuted under a rarely used 1950s law.",
-   "url": "https://www.wesh.com/article/trump-probe-supporters-cuban-governmen-anti-communist-law/74826231",
+   "headline": "Illegal dumping concerns spread across Lake County as residents push for action",
+   "summary": "Karen Yanik has lived in Paisley for the last 26 years. She said one problem keeps getting worse: illegal dumping.",
+   "url": "https://www.wesh.com/article/lake-county-illegal-dumping-paisley/74824798",
    "source": "WESH 2",
-   "time": "Jan 1, 5:45 AM ET",
-   "publishedAt": "2027-01-01T10:45:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/b2be0196-e402-4e68-bd6d-c1bd059adea5.jpg",
+   "time": "Jan 1, 6:43 AM ET",
+   "publishedAt": "2027-01-01T11:43:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/d4a9f7ce-0723-4f09-a1a8-dc26beb7ee49/09ed556b-06b1-4140-a0f1-ff2025c75193.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+   "summary": "President Donald Trump said Thursday night that he had no “imminent” plans to launch renewed military action against Iran, but warned repeatedly that he believed that the regime was “misbehaving.”",
+   "url": "https://www.wesh.com/article/trump-iran-stikes-plan-warns-misbehaviour/74826355",
+   "source": "WESH 2",
+   "time": "Jan 1, 6:43 AM ET",
+   "publishedAt": "2027-01-01T11:43:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/c0383682-4797-4f16-acf6-727fab0ee836.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "New Florida laws going into effect Jan. 1",
+   "summary": "A short but significant slate of new Florida laws will go into effect Jan. 1, including Amendment 3.",
+   "url": "https://www.wesh.com/article/florida-new-laws-jan-1-2027/74826372",
+   "source": "WESH 2",
+   "time": "Jan 1, 6:34 AM ET",
+   "publishedAt": "2027-01-01T11:34:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/be764a00-930b-4978-8dad-30e2ac0147af/f7ec978c-5236-4d00-a603-3eb40378c5c1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Sunshine and warmer weather will continue in Central Florida",
+   "summary": "Friday brought another cold start with temperatures in the 40s for most of the area, but afternoon highs are expected to reach the 60s and low 70s.",
+   "url": "https://www.wftv.com/news/local/sunshine-warmer-weather-will-continue-central-florida/HKNBON5NGFFYJGO2XV6DTOPDOU/",
+   "source": "WFTV 9",
+   "time": "Jan 1, 6:30 AM ET",
+   "publishedAt": "2027-01-01T11:30:15.000Z",
+   "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F01-01-2027%2Ft_9e0995395a6e46bdbe83e1a888029a9b_name_Kassie_3_929058630.png?auth=f5404c1579fcd05671a1bc7ab1d060b934742fc94a8eca3dd8aa56be343d9c43&smart=true&width=1280&height=720",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -168,17 +202,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "HEALTH VIOLATIONS: Six Florida restaurants close ahead of Christmas Day",
-   "summary": "Ahead of Christmas Day, another six restaurants in the Sunshine State were forced to shut down over health violations, according to state records.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/health-violations-six-florida-restaurants-close-ahead-of-christmas-day/",
-   "source": "WKMG News 6",
-   "time": "Jan 1, 5:00 AM ET",
-   "publishedAt": "2027-01-01T10:00:01.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b42e6104-67ce-4f4b-9576-ad50329fa2f3/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "New charges coming to EV owners if Florida lawmaker gets her way",
    "summary": "A new Florida bill would add annual charges to registration costs for electric vehicles and plug-in hybrid vehicles.",
    "url": "https://www.clickorlando.com/news/florida/2027/01/01/new-charges-coming-to-ev-owners-if-florida-lawmaker-gets-her-way/",
@@ -190,27 +213,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
-   "url": "https://www.wesh.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
-   "source": "WESH 2",
-   "time": "Jan 1, 2:57 AM ET",
-   "publishedAt": "2027-01-01T07:57:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/e309adb1-540b-4103-95e1-d7bc8399fd93.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
-   "url": "https://www.wesh.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447",
-   "source": "WESH 2",
-   "time": "Jan 1, 2:50 AM ET",
-   "publishedAt": "2027-01-01T07:50:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/20876a14-5c6e-4364-a78d-3ae88ca1982a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
+   "headline": "HEALTH VIOLATIONS: Six Florida restaurants close ahead of Christmas Day",
+   "summary": "Ahead of Christmas Day, another six restaurants in the Sunshine State were forced to shut down over health violations, according to state records.",
+   "url": "https://www.clickorlando.com/news/local/2027/01/01/health-violations-six-florida-restaurants-close-ahead-of-christmas-day/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b42e6104-67ce-4f4b-9576-ad50329fa2f3/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -244,17 +254,6 @@
    "time": "Dec 31, 9:35 PM ET",
    "publishedAt": "2027-01-01T02:35:18.000Z",
    "image": "https://www.wftv.com/resizer/v2/https%3A%2F%2Fd1hfln2sfez66z.cloudfront.net%2F01-01-2027%2Ft_88062b616d6e482baf76f7302915faad_name_ORCO_OLD_DOMINION_RD_911_EMERGENCY.jpeg?auth=02675848c017bf6527f1a5a91ec9459925296458b33d62baf4a2ab645b206c5a&smart=true&width=1280&height=720",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Orlando man faces vehicular homicide charge after fatal Powers Drive crash",
-   "summary": "Florida Highway Patrol reports a deadly crash on Powers Drive involving a 2008 Ford F-150 and a 2016 Nissan Sentra.",
-   "url": "https://www.wftv.com/news/local/orlando-man-faces-vehicular-homicide-charge-after-fatal-powers-drive-crash/XIE6K37GKVHOLL5XY4ZXUHXEVQ/",
-   "source": "WFTV 9",
-   "time": "Dec 31, 8:10 PM ET",
-   "publishedAt": "2027-01-01T01:10:03.000Z",
-   "image": "https://www.wftv.com/resizer/v2/2N2KWX4NLFHARAM42SNOAJ5SCI.webp?auth=fa62161920ae235177f6df76eea14ca8962b7b13a953dcbfd315019153fbea9e&smart=true&width=584&height=329",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
@@ -404,6 +403,51 @@
   },
   {
    "cat": "world",
+   "headline": "Journalist shot dead while eating outside his home with family",
+   "summary": "Joel Vega, a 37-year-old lawyer by training, died in a hospital after being attacked at his residence, police said.",
+   "url": "https://www.cbsnews.com/news/journalist-killed-outside-home-with-family-honduras/",
+   "source": "CBS News",
+   "time": "Jan 1, 6:39 AM ET",
+   "publishedAt": "2027-01-01T11:39:40.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/faa31663-67b3-449e-8de2-04e7f8fe260a/thumbnail/1200x630g6/c0b9b5d9e1c2c4f325f2b188292120ae/vega-981871895-1627112716106057-2210537287070731909-n.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Stolen cars, lost livelihoods: Sudanese pledge to recover losses from war",
+   "summary": "War-displaced owners face fraud and extortion while trying to recover stolen vehicles in Sudan.",
+   "url": "https://www.aljazeera.com/features/2027/1/1/stolen-cars-lost-livelihoods-sudanese-pledge-to-recover-losses-from-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 6:15 AM ET",
+   "publishedAt": "2027-01-01T11:15:34.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2-1-1798796426.jpeg?resize=1536%2C1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 6:03 AM ET",
+   "publishedAt": "2027-01-01T11:03:29.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Ukraine reports six civilians killed during new year truce with Russia",
+   "summary": "Fighting continued on parts of the front line, but the truce largely held for civilians in Ukrainian and Russian cities.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 5:43 AM ET",
+   "publishedAt": "2027-01-01T10:43:59.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b376c4f7484-1798794319.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
    "summary": "President Trump says he expects Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
    "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
@@ -446,28 +490,6 @@
    "publishedAt": "2027-01-01T10:06:43.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "New Year protests erupt in Berlin over house evictions",
-   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 4:57 AM ET",
-   "publishedAt": "2027-01-01T09:57:56.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-BERLIN-0101-1798797426.png?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-   "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 4:41 AM ET",
-   "publishedAt": "2027-01-01T09:41:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -514,27 +536,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "summary": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "source": "CBS News",
-   "time": "Jan 1, 3:22 AM ET",
-   "publishedAt": "2027-01-01T08:22:17.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk.",
+   "summary": "Want to build a $100,000 stock portfolio with one popular low-cost ETF? Here’s how much you’d need to invest -- down to the dollar.",
+   "url": "https://www.fool.com/investing/2027/01/01/investing-usd357-per-month-in-this-1-etf-could-give-you-a-usd100-000-portfolio-in-10-years-but-there-s-1-big-risk/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 6:35 AM ET",
+   "publishedAt": "2027-01-01T11:35:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fa7d31153885373cdda75b60e9b4c56a4c934c486-8256x5504.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 1:13 AM ET",
-   "publishedAt": "2027-01-01T06:13:43.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "cat": "money",
+   "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Jan 1, 6:30 AM ET",
+   "publishedAt": "2027-01-01T11:30:00.000Z",
+   "image": "https://images.mktw.net/im-88436405",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The U.S. and UAE are taking different approaches to AI rules. That could shape where companies invest",
+   "summary": "As Washington debates who should oversee AI, Dubai is certifying the companies that sell it to government and letting others test products under regulators' eyes.",
+   "url": "https://fortune.com/2027/01/01/dubai-ai-seal-government-contracts-us-ai-regulation/",
+   "source": "Fortune",
+   "time": "Jan 1, 5:38 AM ET",
+   "publishedAt": "2027-01-01T10:38:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1252536097.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -600,18 +632,8 @@
    "time": "Jan 1, 3:00 AM ET",
    "publishedAt": "2027-01-01T08:00:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-83052246-e1798472581634.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Hong Kong’s private jet hub is already back to pre-COVID levels. Its CEO says the city’s IPO comeback is fueling the surge",
-   "summary": "HKBAC CEO Vivien Lau says IPO hopefuls and mainland dealmakers pass through her terminal, where passengers can board a jet in three minutes.",
-   "url": "https://fortune.com/2027/01/01/hong-kong-private-jet-hub-ipo-comeback-hkbac-vivien-lau/",
-   "source": "Fortune",
-   "time": "Jan 1, 12:30 AM ET",
-   "publishedAt": "2027-01-01T05:30:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2234668277-e1798618274858.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -623,17 +645,6 @@
    "publishedAt": "2027-01-01T05:01:01.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108575390-1797855913251-gettyimages-2310259827-AFP_E34A3CQ.jpeg?v=1797959810&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 31, 6:45 PM ET",
-   "publishedAt": "2026-12-31T23:45:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
    "cat": "money",
@@ -659,28 +670,6 @@
    "top": true
   },
   {
-   "cat": "money",
-   "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Dec 31, 6:15 PM ET",
-   "publishedAt": "2026-12-31T23:15:00.000Z",
-   "image": "https://images.mktw.net/im-17085806",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If Your Bathroom Could Use A Good Cleaning, Here Are 26 Products To Make It Happen",
-   "summary": "A device that ensures I never have to touch the toilet? Sign me up!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/bykitstone/if-your-bathroom-could-use-a-good-cleaning-here-are-26",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 6:01 AM ET",
-   "publishedAt": "2027-01-01T11:01:05.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/14/03/thumb/mfr-vrRNn.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
    "cat": "viral",
    "headline": "Krillion answers today: One in a Krillion questions, answers for Jan. 1, 2027",
    "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
@@ -690,39 +679,6 @@
    "publishedAt": "2027-01-01T10:51:49.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/02Xk3R1yE3R0cbApeKw4CxB/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Answer These 10 Questions About Your Love Life, And I'll Reveal Which Era Of Rom-Com Matches Your Personality",
-   "summary": "Love's been in the air for decades!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/fluffylamp39/what-era-of-rom-com-are-you",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:51 AM ET",
-   "publishedAt": "2027-01-01T10:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/00/thumb/sELDfwHI3.jpg?crop=1245%3A830%3B2%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Challenge You To Match These 25 Inventions To The Year It Was Released (Although, I Highly Doubt It…)",
-   "summary": "I bet you'll be shocked at how old these inventions are.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/tanishtha_kotian/inventions-year-history-trivia-quiz-1",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:31 AM ET",
-   "publishedAt": "2027-01-01T10:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-06/04/10/thumb/6JoP7NuAU.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "31 Tools That’ll Make You More Confident In The Kitchen",
-   "summary": "If you're someone who can burn water... consider investing in some of these easy-to-use products.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/chelseastuart/tools-thatll-make-you-more-confident-in-the-kitchen",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:31 AM ET",
-   "publishedAt": "2027-01-01T10:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/21/thumb/5i8oR_EF9.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -800,6 +756,50 @@
    "publishedAt": "2026-12-31T23:42:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/mother-in-law-final.png?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘Why Can’t You Read My Mind?’: TikToker Gets Upset After Man Follows Her Request to Stop Texting Before Their First Date",
+   "summary": "A TikTok video posted by @natashawakefield1 describes how a woman sabotaged her first date before it even had a chance to happen. She asked the man to stop texting her every day and said he should send her the details…",
+   "url": "https://dailydot.com/why-cant-you-read-my-mind-tiktoker-gets-upset-after-man-follows-her-request-to-stop-texting-before-their-first-date/",
+   "source": "The Daily Dot",
+   "time": "Dec 31, 5:47 PM ET",
+   "publishedAt": "2026-12-31T22:47:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Untitled-Design-2026-12-31T152453.246.png?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Pink Power Ranger hacker fills hidden-camera site with videos of herself on the toilet",
+   "summary": "Martha Root said she overwrote 4.6TB of secretly filmed videos, then handed police evidence on the site’s operators.",
+   "url": "https://www.dexerto.com/entertainment/pink-power-ranger-hacker-fills-hidden-camera-site-with-videos-of-herself-on-the-toilet-3440538/",
+   "source": "Dexerto",
+   "time": "Dec 31, 1:36 PM ET",
+   "publishedAt": "2026-12-31T18:36:08.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Pink-Power-Ranger-congresss.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "World of Warcraft Uber mod shuts down after pay-to-win claims",
+   "summary": "The creator of WoW Forever’s Uber-style mod shut it down days after claims that donors got priority.",
+   "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
+   "source": "Dexerto",
+   "time": "Dec 31, 11:33 AM ET",
+   "publishedAt": "2026-12-31T16:33:46.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/22/Dwarf-w-gold-world-of-warcraft.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Asmongold dares devs to make a better game than Concord in 28 days for $100,000",
+   "summary": "Asmongold’s AI game jam has $100,000 in prizes, but voters will judge entries by their trailers, not the games.",
+   "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
+   "source": "Dexerto",
+   "time": "Dec 31, 10:14 AM ET",
+   "publishedAt": "2026-12-31T15:14:56.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Asmongold-game-jam.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "youtube",
@@ -1045,6 +1045,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Anderson Cooper Helped Save a Drowning Woman’s Life During Brazil Vacation",
+   "summary": "Anderson Cooper is recalling a terrifying experience he was involved in over his holiday break. During CNN’s New Year’s Eve Live 2026 special on Thursday, December 31, Cooper, 59, explained that he helped save a…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/anderson-cooper-helped-save-a-drowning-woman-in-brazil/",
+   "source": "Us Weekly",
+   "time": "Dec 31, 11:59 PM ET",
+   "publishedAt": "2027-01-01T04:59:04.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2215077755Anderson-Cooper-Helped-Save-a-Drowning-Womans-Life-During-Brazil-Vacation.jpg?crop=215px%2C82px%2C931px%2C527px&resize=1000%2C563&quality=62&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Vittoria Ceretti Gives Subtle Shout-Out to Boyfriend Leonardo DiCaprio",
    "summary": "Leonardo DiCaprio’s girlfriend, Vittoria Ceretti, gave a subtle shout-out to her man as she reflected on 2026 and prepared to welcome the new year. Posting a carousel of snaps via her Instagram on Thursday, December…",
    "url": "https://www.usmagazine.com/celebrity-news/news/vittoria-ceretti-subtly-honors-boyfriend-leonardo-dicaprio/",
@@ -1086,17 +1097,6 @@
    "publishedAt": "2027-01-01T01:56:45.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fandy-cohen-anderson-cooper-attend-153415608_153588.jpg?w%3D1024",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Andy Cohen Gushes About Engagement During CNN New Year's Eve Special",
-   "summary": "Andy Cohen dished on his proposal to new fiancé Kevin Sobieski during CNN’s New Year’s Eve Live 2026. Sharing sweet details with his cohost Anderson Cooper during the Thursday, December 31 broadcast, Cohen, 58, said he…",
-   "url": "https://www.usmagazine.com/celebrity-news/news/andy-cohen-gushes-about-engagement-during-cnn-new-years-eve/",
-   "source": "Us Weekly",
-   "time": "Dec 31, 8:21 PM ET",
-   "publishedAt": "2027-01-01T01:21:15.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2292226302-andy-cohen-kevin-sobieskijpg.jpg?crop=377px%2C105px%2C1260px%2C713px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1232,57 +1232,68 @@
   },
   {
    "cat": "sports",
-   "headline": "Antonio Pierce explains the origin of 'The Patrick Mahomes Rules'",
-   "summary": "During his interview with @EdEastonJr, Super Bowl champion Antonio Pierce explained the origin of the Patrick Mahomes Rules vs. the Kansas City Chiefs",
-   "url": "https://sports.yahoo.com/nfl/articles/antonio-pierce-explains-origin-patrick-110119243.html",
+   "headline": "Steve Smith puts retirement rumours to rest, keen to help Australia retain Border-Gavaskar Trophy in India",
+   "summary": "Steve Smith has indicated he wants to continue playing Tests and join Australia on its tour to India. Retirement speculation grew before Sydney, but Smith said he had not discussed ending his career and enjoyed…",
+   "url": "https://sports.yahoo.com/cricket/articles/steve-smith-puts-retirement-rumours-113900903.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 6:01 AM ET",
-   "publishedAt": "2027-01-01T11:01:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/048e626785ce7ae42d15ae1a8d878fdc0849549d308b620aee29d600980c5f1a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fkansas_city_chiefs_wire_usa_today_sports_articles_178%2F373fc95b19d850ad531781dcd45e5eb6.jpg",
+   "time": "Jan 1, 6:39 AM ET",
+   "publishedAt": "2027-01-01T11:39:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/af850abf246c67bcde1125b700e62dfa.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Three players to watch for potential free Serie A transfers in 2027",
-   "summary": "The new year has begun, and it’s the perfect time to look at players whose contracts expire at the end of the season and pick out three who could realistically move to Serie A.During the quick Chris...",
-   "url": "https://sports.yahoo.com/soccer/articles/three-players-watch-potential-free-110000348.html",
+   "headline": "NFL DFS, Jaguars-Commanders, Chiefs-Chargers: Daily Fantasy picks, lineups, advice for Week 17 Saturday",
+   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for Jaguars vs. Commanders and Chiefs vs. Chargers on Saturday",
+   "url": "https://www.cbssports.com/betting/news/nfl-dfs-jaguars-commanders-chiefs-chargers-daily-fantasy-picks-lineups-draftkings-fanduel-week-17-saturday/",
+   "source": "CBS Sports",
+   "time": "Jan 1, 6:37 AM ET",
+   "publishedAt": "2027-01-01T11:37:19.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/1732407d-25f7-4296-a025-ef7e6f7ae450/kenneth-walker-kansas-city-chiefs-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "All done deals from January 2027",
+   "summary": "Check out the significant signings and departures in the Premier League, Scottish Premiership, EFL and Women's Super League.",
+   "url": "https://sports.yahoo.com/soccer/articles/done-deals-january-2027-103311364.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 6:00 AM ET",
-   "publishedAt": "2027-01-01T11:00:00.000Z",
-   "image": "https://media.zenfs.com/en/football_italia_articles_132/1e34f7bc9b8df52ba0f2a7e5f133849d.jpg_up.jpg",
+   "time": "Jan 1, 6:36 AM ET",
+   "publishedAt": "2027-01-01T11:36:56.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/26e3bd6ce6013bc608dc0266d0118888.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Jaguars host Commanders with playoff implications and a franchise first at stake",
-   "summary": "Jacksonville hopes one more home win could lead to two home playoff games. The Commanders, meanwhile, need a victory to avoid the possibility of getting eliminated from the NFC East race.",
-   "url": "https://sports.yahoo.com/nfl/articles/jaguars-host-commanders-playoff-implications-105443135.html",
+   "headline": "Are Australian wickets losing pace? Mitchell Starc opens up on changing character of pitches as Australia trail against NZ in Test series",
+   "summary": "Mitchell Starc urges Australian curators to retain each venue's distinct pace and bounce after calling Perth a 'slow, boring' draw ahead of the SCG Test vs NZ.",
+   "url": "https://sports.yahoo.com/cricket/articles/australian-wickets-losing-pace-mitchell-113522228.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:54 AM ET",
-   "publishedAt": "2027-01-01T10:54:43.000Z",
-   "image": "https://media.zenfs.com/en/wjax_cox_articles_158/0436568e2d79f2075599aa771c9ccdb3.jpg",
+   "time": "Jan 1, 6:35 AM ET",
+   "publishedAt": "2027-01-01T11:35:22.000Z",
+   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/6924b9c0f6a93b04139fd5398a1c75af",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Trinidad Chambliss has powerful message for Rebels after statement win over USC",
-   "summary": "Ole Miss quarterback Trinidad Chambliss gave Rebels fans another reason to celebrate after leading the team to a memorable victory over USC in the Las Vegas Bowl. The quarterback’s performance helped secure a winning…",
-   "url": "https://sports.yahoo.com/college-football/articles/trinidad-chambliss-powerful-message-rebels-105405178.html",
+   "headline": "Stats: Bryan Zaragoza has made Barcelona his favourite victim ahead of Espanyol derby",
+   "summary": "Barcelona have already discovered how dangerous Bryan Zaragoza can be when he gets space to run at their defence.The Espanyol winger has scored three goals and provided one assist in his three La Liga...",
+   "url": "https://sports.yahoo.com/soccer/articles/stats-bryan-zaragoza-made-barcelona-113200816.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:54 AM ET",
-   "publishedAt": "2027-01-01T10:54:05.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/033c0590de0eaa6b79958d61338e09ea.jpg_up.jpg",
+   "time": "Jan 1, 6:32 AM ET",
+   "publishedAt": "2027-01-01T11:32:00.000Z",
+   "image": "https://media.zenfs.com/en/barca_universal_articles_732/edc5dad835503bf9b230e4b80c31b00e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "CFB DFS picks for Friday, Jan. 1: Gio Lopez, Arch Manning lead CFP quarterfinal slate",
-   "summary": "Rain in the Rose Bowl forecast adds value to Texas running back Derrek Cooper's low DFS price.",
-   "url": "https://sports.yahoo.com/fantasy/articles/cfb-dfs-picks-friday-jan-105359298.html",
+   "headline": "Myles Lewis-Skelly: Man United on alert as long-term target becomes hugely frustrated after Arteta decision",
+   "summary": "Manchester United are no longer desperate to sign a left-back in January as Patrick Dorgu has impressed Mauricio Pochettino.However, given Luke Shaw’s fitness record and Dorgu’s inexperience in th...",
+   "url": "https://sports.yahoo.com/soccer/articles/myles-lewis-skelly-man-united-113200490.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:53 AM ET",
-   "publishedAt": "2027-01-01T10:53:59.000Z",
-   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/9bca42f469a4c6dcc0d205a88998e60b.jpg",
+   "time": "Jan 1, 6:32 AM ET",
+   "publishedAt": "2027-01-01T11:32:00.000Z",
+   "image": "https://media.zenfs.com/en/the_peoples_person_articles_356/84952f80f2bcdba6c5e5bac19f759ea3.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1350,17 +1361,6 @@
    "publishedAt": "2027-01-01T04:45:40.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/playoff-picture-16x9-nfl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 31, 11:06 PM ET",
-   "publishedAt": "2027-01-01T04:06:39.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1387,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,584",
-   "change": "−2.55%",
+   "value": "$49,482",
+   "change": "−3.05%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,617",
-   "change": "−0.91%",
+   "value": "$1,614",
+   "change": "−1.55%",
    "dir": "down",
    "note": "24h"
   },
@@ -1408,17 +1408,17 @@
   }
  ],
  "ticker": [
+  "Trump says no ‘imminent’ plans to strike Iran but warns regime is ‘misbehaving’",
+  "Ukraine reports six civilians killed during new year truce with Russia",
   "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
   "EPA head to serve as acting U.S. ambassador to the U.N.",
-  "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-  "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-  "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+  "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of",
   "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
   "California high court rejects Newsom's request on death row commutations",
   "Trump hikes Canada auto tariffs to 35%",
-  "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
-  "Notable works that entered the public domain in 2027",
-  "You're Doing the Gym Wrong (with Dr. Shannon Ritchey) | Straight Up with Vlad and Kelly",
-  "Trump faces lame-duck reality while eyeing bipartisan opportunities"
+  "Illegal dumping concerns spread across Lake County as residents push for action",
+  "Journalist shot dead while eating outside his home with family",
+  "Investing $357 Per Month in This 1 ETF Could Give You a $100,000 Portfolio in 10 Years. But There's 1 Big Risk.",
+  "New Florida laws going into effect Jan. 1"
  ]
 }
