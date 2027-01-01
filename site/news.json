@@ -1,50 +1,105 @@
 {
- "updated": "2027-01-01T18:29:55.519Z",
+ "updated": "2027-01-01T19:18:49.635Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Idaho man who peed on trap to free mountain lion makes chilling discovery on his trail cameras",
-   "summary": "Jeff Hershey freed a mountain lion from a frozen trap near Coeur d'Alene, Idaho, then trail camera footage revealed a second cougar followed them out.",
-   "url": "https://www.foxnews.com/outkick-sports/idaho-man-peed-trap-free-mountain-lion-makes-chilling-discovery-trail-cameras",
-   "source": "Fox News",
-   "time": "Jan 1, 1:15 PM ET",
-   "publishedAt": "2027-01-01T18:15:37.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/jeff-hershey-mountain-lion.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "headline": "Rose Bowl game postponed amid safety concerns due to severe storm hitting West Coast",
+   "summary": "The Rose Bowl parade has been suspended due to safety concerns amid the severe storm hitting the West Coast, according to officials.",
+   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+   "source": "ABC News",
+   "time": "Jan 1, 2:17 PM ET",
+   "publishedAt": "2027-01-01T19:17:56.000Z",
+   "image": "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
-   "headline": "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
-   "summary": "Andy Cohen proclaimed \"the beef is squashed\" with Bill de Blasio in Times Square on New Year's Eve, then quickly pivoted to politics on CNN's broadcast.",
-   "url": "https://www.foxnews.com/media/andy-cohen-declares-maga-dead-squashes-5-year-de-blasio-grudge",
-   "source": "Fox News",
-   "time": "Jan 1, 1:13 PM ET",
-   "publishedAt": "2027-01-01T18:13:58.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/anderson-cooper-andy-cohen-cnn-new-years-eve.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show",
-   "summary": "YouTuber Jessie Gender admitted to posting a negative review of HBO's \"Harry Potter\" on Rotten Tomatoes without watching it, later pulling it after backlash.",
-   "url": "https://www.foxnews.com/media/harry-potter-critic-removes-negative-rotten-tomatoes-review-after-admitting-not-watching-show",
-   "source": "Fox News",
-   "time": "Jan 1, 1:09 PM ET",
-   "publishedAt": "2027-01-01T18:09:39.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/Harry_Potter_Reactions.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Truck explosion in New York City injures at least three",
-   "summary": "The blast happened in the East Village nighbourhood at midday and could be heard blocks away.",
-   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+   "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
+   "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 1, 12:52 PM ET",
-   "publishedAt": "2027-01-01T17:52:19.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "time": "Jan 1, 2:10 PM ET",
+   "publishedAt": "2027-01-01T19:10:11.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6029/live/cb731990-0613-11f2-9442-7bcd45367936.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena",
+   "summary": "The Rose Bowl Game is postponed for the first time ever as storms and flooding drench Pasadena, pushing Wake Forest vs. Texas to Saturday at 4 p.m. ET.",
+   "url": "https://www.foxnews.com/outkick-sports/rose-bowl-game-postponed-first-time-history-storms-flooding-hit-pasadena",
+   "source": "Fox News",
+   "time": "Jan 1, 2:08 PM ET",
+   "publishedAt": "2027-01-01T19:08:32.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/rose-bowl-rain-1127.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Brazilian footballer dies after suffering head injury in training",
+   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:08 PM ET",
+   "publishedAt": "2027-01-01T19:08:26.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
    "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+   "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+   "source": "CBS News",
+   "time": "Jan 1, 2:07 PM ET",
+   "publishedAt": "2027-01-01T19:07:06.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/2cb3c669-fb7c-45aa-8198-8b4d6c69dd57/thumbnail/1200x630/7eac92c0ec0d66a9610cd9506ffc6bc0/gettyimages-2311800746.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Massive storm ramps up in Southern California",
+   "summary": "Los Angeles, Santa Barbara and Ventura County were under a Tornado Watch until noon Friday, according to the National Weather Service.",
+   "url": "https://www.cbsnews.com/news/massive-storm-ramps-up-in-southern-california-jan-1/",
+   "source": "CBS News",
+   "time": "Jan 1, 2:06 PM ET",
+   "publishedAt": "2027-01-01T19:06:37.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/0e33071f-aa75-4122-a662-419e02fb6a86/thumbnail/1200x630/bf72b09c73b8624633cfbefe562784b0/gettyimages-2311816909.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
+   "summary": "Jemele Hill pointed out that Caitlin Clark is about to play for her third coach in four seasons, a pace the Fever managed to keep up just fine without her.",
+   "url": "https://www.foxnews.com/outkick-sports/jemele-hill-fox-news-17-minute-video-asking-caitlin-clark-coach-killer",
+   "source": "Fox News",
+   "time": "Jan 1, 2:03 PM ET",
+   "publishedAt": "2027-01-01T19:03:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/caitlin-clark-jemele-hill.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
+   "summary": "Dina Ruiz shared the first photo she ever took with Clint Eastwood and the last at their daughter Morgan's wedding in a moving Instagram tribute.",
+   "url": "https://www.foxnews.com/entertainment/clint-eastwood-ex-wife-post-first-last-photos-actor-moving-instagram-tribute-after-death",
+   "source": "Fox News",
+   "time": "Jan 1, 1:54 PM ET",
+   "publishedAt": "2027-01-01T18:54:18.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/clint-eastwood-dina-ruiz.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "8 injured in NYC truck explosion; sources say blast appears accidental",
+   "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
+   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
+   "source": "CBS News",
+   "time": "Jan 1, 1:50 PM ET",
+   "publishedAt": "2027-01-01T18:50:04.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -55,18 +110,8 @@
    "time": "Jan 1, 12:48 PM ET",
    "publishedAt": "2027-01-01T17:48:25.000Z",
    "image": "https://s.abcnews.com/images/US/newsom-ap-jef-27010_1798819240424_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
-   "summary": "Los Angeles Mayor Nithya Raman said on Friday that the NWS has placed the city in its highest risk category as a major storm hits the West Coast.",
-   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
-   "source": "ABC News",
-   "time": "Jan 1, 12:41 PM ET",
-   "publishedAt": "2027-01-01T17:41:01.000Z",
-   "image": "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -81,8 +126,8 @@
   },
   {
    "cat": "breaking",
-   "headline": "Three hospitalized after truck explodes in New York City, sources say",
-   "summary": "Three people were rushed to a New York City hospital after a box truck exploded in downtown Manhattan on Friday, fire department sources told NBC New York.",
+   "headline": "Eight injured after truck explodes in New York City, fire official says",
+   "summary": "Eight people were injured after a box truck exploded in downtown Manhattan on Friday, officials said, shattering the windows of nearby apartment buildings and scattering debris.",
    "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
    "source": "NBC News",
    "time": "Jan 1, 12:32 PM ET",
@@ -91,49 +136,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Brazilian footballer dies after suffering head injury in training",
-   "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 12:25 PM ET",
-   "publishedAt": "2027-01-01T17:25:08.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
-   "summary": "Cybersecurity experts say AI has \"democratized\" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.",
-   "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
-   "source": "CBS News",
-   "time": "Jan 1, 12:24 PM ET",
-   "publishedAt": "2027-01-01T17:24:37.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/10a8e871-20f4-4d0a-94b3-2f79f16ec822/thumbnail/1200x630/7ba64e2ed6fdf9a71cb6ffb483ab7940/gettyimages-1400563623.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-   "summary": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
-   "source": "NPR",
-   "time": "Jan 1, 12:24 PM ET",
-   "publishedAt": "2027-01-01T17:24:12.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8000x5333+0+0/resize/8000x5333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc8%2Fe6%2F93d71aa148e0918350903b5d3819%2Fap26365779066793.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
+   "cat": "orlando",
+   "headline": "Louie Pérez, co-founder of 'La Bamba' band Los Lobos, dies at 73",
+   "summary": "Louie Pérez, co-founder of Los Lobos, the Grammy-winning band behind the 1980s hit “La Bamba,” has died at 73.",
+   "url": "https://www.fox35orlando.com/news/louie-perez-co-founder-la-bamba-band-los-lobos-dies-73",
+   "source": "FOX 35 Orlando",
+   "time": "Jan 1, 1:50 PM ET",
+   "publishedAt": "2027-01-01T18:50:25.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2027/01/gettyimages-2266223327-scaled.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Trump officials say China and possibly Russia are helping Cuba with drones",
-   "summary": "In a declassified letter, Trump officials say Cuba has been building up a drone program since at least 2019 while relying on components and support from China and possibly Russia. NBC News' Gabe Gutierrez has details…",
-   "url": "https://www.nbcnews.com/now/video/trump-officials-say-china-and-possibly-russia-are-helping-cuba-with-drones-276172357886",
-   "source": "NBC News",
-   "time": "Jan 1, 12:14 PM ET",
-   "publishedAt": "2027-01-01T17:14:04.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798823638587_now_daily_a_gutierrez_trump_cuba_help_270101_S3_1920x1080-m39ddx.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -226,7 +238,7 @@
   },
   {
    "cat": "orlando",
-   "headline": "UnitedHealthcare says agreement reached with AdventHealth over in-network care",
+   "headline": "UnitedHealthcare, AdventHealth reach agreement over in-network care",
    "summary": "AdventHealth patients on UnitedHealthcare can continue seeing their doctors after the two companies reached an agreement that will allow the healthcare provider to stay in network.",
    "url": "https://www.clickorlando.com/news/local/2027/01/01/unitedhealthcare-says-agreement-reached-with-adventhealth-over-in-network-care/",
    "source": "WKMG News 6",
@@ -258,15 +270,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "New Year's babies: First babies born at Central Florida hospitals in 2027",
-   "summary": "Orlando Health and AdventHealth announced the first births at their Central Florida hospitals for the new year.",
-   "url": "https://www.fox35orlando.com/news/new-years-babies-first-babies-born-central-florida-hospitals-2027",
-   "source": "FOX 35 Orlando",
-   "time": "Jan 1, 8:32 AM ET",
-   "publishedAt": "2027-01-01T13:32:52.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2027/01/wofl-central-florida-babies-2027.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Multiple people hurt after vehicle explodes in New York City: FDNY",
+   "summary": "At least eight people are injured after a vehicle exploded in the East Village on New Year's Day.",
+   "url": "https://thehill.com/homenews/state-watch/6311905-multiple-people-hurt-after-vehicle-explodes-in-new-york-city-fdny/",
+   "source": "The Hill",
+   "time": "Jan 1, 1:59 PM ET",
+   "publishedAt": "2027-01-01T18:59:03.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/box-truck.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "El-Sayed hails new Michigan governor in appearance at inauguration",
+   "summary": "Sen.-elect Abdul El-Sayed (D-Mich.) touted new Michigan Gov. Jocelyn Benson (D) at her inauguration Friday, praising her eight-year tenure as the Wolverine State's secretary of state. \"She was called to serve in a…",
+   "url": "https://thehill.com/homenews/state-watch/6311855-el-sayed-benson-michigan-governor-inauguration/",
+   "source": "The Hill",
+   "time": "Jan 1, 1:36 PM ET",
+   "publishedAt": "2027-01-01T18:36:45.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6add6dda0fe1a1.98637207.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -288,18 +311,6 @@
    "time": "Jan 1, 12:58 PM ET",
    "publishedAt": "2027-01-01T17:58:55.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Drones_122826_Timotija_AP_Alex-Brandon.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "politics",
-   "headline": "Woman filmed harassing California train passenger fired by employer",
-   "summary": "\"Nobody should be treated like that,\" the man who was targeted said. \"No matter your age, your occupation, where you are from, or what language you speak.\"",
-   "url": "https://thehill.com/homenews/state-watch/6311778-woman-fired-caltrain-racist-harassment/",
-   "source": "The Hill",
-   "time": "Jan 1, 12:52 PM ET",
-   "publishedAt": "2027-01-01T17:52:26.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP23161027616518-e1798825929994.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -312,18 +323,6 @@
    "publishedAt": "2027-01-01T17:47:27.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/28/a3245d26-adf6-48a4-ab96-2c06890143bf/thumbnail/1200x630/f61adb4c57caaab7891f7e7f98051cc3/38049d71b832866e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
-   "summary": "Outgoing California Gov. Gavin Newsom (D) on Thursday announced he will commute the sentences of all 167 prison inmates facing execution after the state's Supreme Court rejected his request to commute the inmates'…",
-   "url": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/",
-   "source": "The Hill",
-   "time": "Jan 1, 12:41 PM ET",
-   "publishedAt": "2027-01-01T17:41:50.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26306089627312-e1797370585989.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
   },
   {
    "cat": "politics",
@@ -405,6 +404,52 @@
   },
   {
    "cat": "world",
+   "headline": "Truck explosion in New York City injures eight people",
+   "summary": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+   "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:12 PM ET",
+   "publishedAt": "2027-01-01T19:12:43.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "What might happen if the global cost of living crisis continues?",
+   "summary": "Governments grapple with domestic impact of international crises.",
+   "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 1:37 PM ET",
+   "publishedAt": "2027-01-01T18:37:02.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798826714.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+   "summary": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 1:19 PM ET",
+   "publishedAt": "2027-01-01T18:19:04.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b37d09f-1798819999.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Cuba says drones targeted in US strikes were for 'defensive' use",
+   "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+   "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 1:18 PM ET",
+   "publishedAt": "2027-01-01T18:18:02.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a8be/live/24093e70-0607-11f2-9482-1fe8b740ebf2.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "Cuba says drones at military site bombed by U.S. were defensive",
    "summary": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S.",
    "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
@@ -423,8 +468,7 @@
    "time": "Jan 1, 1:02 PM ET",
    "publishedAt": "2027-01-01T18:02:14.000Z",
    "image": "https://s.france24.com/media/display/75dc1912-0601-11f2-9326-dda51d11c6f2/w:1024/p:16x9/a2fca05e48b68d1100fc0da39db821a5e1b0e6d4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -472,25 +516,14 @@
   },
   {
    "cat": "world",
-   "headline": "New Year floods and landslides hit Indonesia",
-   "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 12:11 PM ET",
-   "publishedAt": "2027-01-01T17:11:11.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798823464.jpg?resize=1901%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Two Palestinian children injured during Israeli settler attack in West Bank",
-   "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 12:06 PM ET",
-   "publishedAt": "2027-01-01T17:06:40.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37c82fef17-1798817839.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "headline": "Inside Havana shipyard targeted by US strikes",
+   "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+   "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 12:12 PM ET",
+   "publishedAt": "2027-01-01T17:12:38.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6f30/live/4a883720-0609-11f2-83aa-1be806eb3ef7.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
@@ -504,37 +537,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Uk enforces \"smoke-free generation\" law",
-   "summary": "The UK has become the first country in Europe to introduce a generational ban on tobacco sales, as a new law comes into force. Anyone born on or after January 1, 2009 will never be legally allowed to buy cigarettes…",
-   "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law",
-   "source": "France 24",
-   "time": "Jan 1, 11:48 AM ET",
-   "publishedAt": "2027-01-01T16:48:56.000Z",
-   "image": "https://s.france24.com/media/display/eef6c2c8-05fe-11f2-9a4e-dda51d11c6f2/w:1024/p:16x9/EN-20270101-160626-161124-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
-   "summary": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
-   "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
-   "source": "CBS News",
-   "time": "Jan 1, 11:45 AM ET",
-   "publishedAt": "2027-01-01T16:45:03.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/1c9a92eb-7c6a-41f8-a631-32de240edde9/thumbnail/1200x630/d877b2af2eee5d221837e3a03d1dc429/india-kashmir-avalanche-2026.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Macron delivers his final New Year's address ahead of departure this spring",
-   "summary": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key moments and messages…",
-   "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring",
-   "source": "France 24",
-   "time": "Jan 1, 11:41 AM ET",
-   "publishedAt": "2027-01-01T16:41:20.000Z",
-   "image": "https://s.france24.com/media/display/714f2b3a-05f4-11f2-a028-595a5dbdf734/w:1024/p:16x9/EN-20270101-151140-151334-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "cat": "money",
+   "headline": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+   "summary": "Key TakeawaysBryn Talkington says Broadcom, Micron and Nvidia should do very well in 2027 because that’s where the market’s earnings growth is. Analysts expect Micron’s EPS to more than double in fiscal 2027, and…",
+   "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 1:36 PM ET",
+   "publishedAt": "2027-01-01T18:36:24.000Z",
+   "image": "https://res.cloudinary.com/tikr/images/f_webp,q_auto/v1798590247/images/integrated-circuit-board-canva-47/integrated-circuit-board-canva-47.png?_i=AA",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
   },
   {
    "cat": "money",
@@ -658,19 +669,30 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "From Mark Zuckerberg’s Kauai shelter to the family go-bag: 27% of Americans identify as preppers—spanning income, education, and race",
-   "summary": "A University of Miami study finds self-identified preppers across income, education, and race. The Red Cross advises keeping two weeks of supplies at home.",
-   "url": "https://fortune.com/2027/01/01/disaster-prepping-mainstream-americans-preppers/",
-   "source": "Fortune",
-   "time": "Jan 1, 9:06 AM ET",
-   "publishedAt": "2027-01-01T14:06:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2284934270.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "If Your Whole Bed Situation Could Use A Refresh, You'll Want To Check Out These 16 Target Products",
+   "summary": "A better bed = better sleep = a better you. It's basic math.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/samantharumore/target-products-for-a-bedroom-refresh-jan-2027-an",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 2:01 PM ET",
+   "publishedAt": "2027-01-01T19:01:01.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/07/01/thumb/NnWV7X_l1.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Please, Please, Please Don't Show This To Your MAGA-Supporting Family Unless You Want To Start A Fight At The Dinner Table",
+   "headline": "If You Show Me What Your Perfect Snowy Day Looks Like, I'll Reveal Which Winter Cocktail You Are",
+   "summary": "My winter cocktail isn't a pour decision!View Entire Post ›",
+   "url": "https://www.buzzfeed.com/ellie4me/which-cold-weather-cocktail-are-you",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 1:51 PM ET",
+   "publishedAt": "2027-01-01T18:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/16/thumb/tPDWt4Yi5j.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "\"He Could Stick Their Children On Spits... Serve Them Up For Xmas Dinner At Mar-A-Lago, And 32% Would Still Support Him\": People Are Losing Their Minds Over This Report On How…",
    "summary": "I’m keeping track of Trump’s economy right here. Every month. Enjoy!View Entire Post ›",
    "url": "https://www.buzzfeed.com/alexalisitza/tracking-trump-economy-november-2026-1",
    "source": "BuzzFeed",
@@ -711,28 +733,6 @@
    "publishedAt": "2027-01-01T17:08:47.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/pepito-cat-cam-header-1600x900-1.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Think You Remember Everything You Learned In School? Prove It With This General Knowledge Quiz",
-   "summary": "How many sides does a hexagon have?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/audreyworboys/is-your-memory-good-enough-to-ace-this-general-knowledge",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 12:01 PM ET",
-   "publishedAt": "2027-01-01T17:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/01/23/thumb/J4NiCdWFp.jpg?crop=2490%3A1660%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You’re A Boring Person, You Will Have Zero Interest In This Post Of 32 Ridiculously Fun Products",
-   "summary": "Only not-boring people are allowed to buy this Miffy lip balm and this \"Sad Daddy\" sponge, anyway.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/boring-person-no-interest-products-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 12:01 PM ET",
-   "publishedAt": "2027-01-01T17:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/13/05/thumb/7EHfxj1Jp.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -835,6 +835,50 @@
   },
   {
    "cat": "movies",
+   "headline": "Rose Bowl Game Postponed Till Saturday Due To Heavy California Rain",
+   "summary": "This year’s Rose Bowl Game, originally set for tonight, has been delayed until Saturday, January 2, due to the heavy rains soaking Los Angeles. The postponement was just announced in a joint statement by College…",
+   "url": "https://deadline.com/2027/01/rose-bowl-game-postponed-1237261235/",
+   "source": "Deadline",
+   "time": "Jan 1, 2:13 PM ET",
+   "publishedAt": "2027-01-01T19:13:20.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/LA-rain-dec-30.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+   "summary": "The 2026 Rose Bowl Game has officially been delayed due to the heavy rain that is pelting Southern California. The game will now take place on Saturday, Jan. 2, per an official statement posted online, with kickoff…",
+   "url": "https://variety.com/2027/tv/news/rose-bowl-game-delayed-jan-2-heavy-rain-1236987547/",
+   "source": "Variety",
+   "time": "Jan 1, 1:53 PM ET",
+   "publishedAt": "2027-01-01T18:53:21.000Z",
+   "image": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2312510941.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Small Town Trouble: Texas’ Mysteriously Pulled From Bravo and Removed From Peacock",
+   "summary": "In an unusual move, the freshman Bravo show “Small Town Trouble: Texas” has mysteriously been pulled from both the streaming service Peacock and from Bravo on Demand, not even appearing in search. Generally, Peacock…",
+   "url": "https://variety.com/2027/tv/news/small-town-trouble-texas-pulled-from-bravo-removed-from-peacock-1236987515/",
+   "source": "Variety",
+   "time": "Jan 1, 1:46 PM ET",
+   "publishedAt": "2027-01-01T18:46:00.000Z",
+   "image": "https://variety.com/wp-content/uploads/2027/01/NUP_211100_00710.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Marvel Cinematic Universe Racks Up $4.4B In 2026, More Than Some Studios; Reps 12% Of $35B+ Global B.O.",
+   "summary": "Behold, and do not deny the power, of the Marvel Cinematic Universe at the global box office which racked up close to $4.4 billion at the 2026 global box office. Going off the Gower Street estimate for year-end B.O. of…",
+   "url": "https://deadline.com/2027/01/box-office-2026-mcu-doomsday-spider-man-1237261227/",
+   "source": "Deadline",
+   "time": "Jan 1, 1:46 PM ET",
+   "publishedAt": "2027-01-01T18:46:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/Spider-man-and-Doomsday.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
    "headline": "Andrew Lloyd Webber Reveals Mona Lisa Musical Title, Teases “Surprise” Star",
    "summary": "Andrew Lloyd Webber, who has long teased a new musical based on the 1911 theft from France’s Louvre of the Mona Lisa, has revealed its title and hints at casting “a wonderful star” who just might come as a surprise. In…",
    "url": "https://deadline.com/2027/01/andrew-lloyd-webber-find-the-mona-lisa-musical-1237261224/",
@@ -876,17 +920,6 @@
    "publishedAt": "2027-01-01T18:00:00.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2308454588.jpg?w=1440&h=810&crop=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Terri White Dies: Broadway Star Of ‘Ain’t Misbehavin’’ & ‘Chicago’ Was 73",
-   "summary": "Terri White, the musical theater actor who launched her Broadway career as an understudy for Nell Carter in 1978’s Ain’t Misbehavin’ and ten years later starred in a major Broadway revival of the Fats Waller musical…",
-   "url": "https://deadline.com/2027/01/terri-white-dead-1237261212/",
-   "source": "Deadline",
-   "time": "Jan 1, 12:31 PM ET",
-   "publishedAt": "2027-01-01T17:31:35.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2027/01/GettyImages-124788072.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -933,49 +966,82 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "The Most Anticipated Films of 2027",
-   "summary": "After the domestic box office rebounded and hit $10 billion for the first time since the pandemic, the bar is set high for 2027. Luckily, there are some major movies on the horizon that should please just about…",
-   "url": "https://variety.com/lists/biggest-movies-2027-most-anticipated/",
-   "source": "Variety",
-   "time": "Jan 1, 11:15 AM ET",
-   "publishedAt": "2027-01-01T16:15:00.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/photos.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "movies",
-   "headline": "The Great Authors We’ve Lost to Social Media",
-   "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
-   "url": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/",
-   "source": "The Hollywood Reporter",
-   "time": "Jan 1, 10:00 AM ET",
-   "publishedAt": "2027-01-01T15:00:00.000Z",
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Stephen-King-JK-Rowling-Joyce-Carol-Oates-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
-   "summary": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as…",
-   "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/",
-   "source": "Deadline",
-   "time": "Jan 1, 9:30 AM ET",
-   "publishedAt": "2027-01-01T14:30:00.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/11/INK-02.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "‘Love & Hip Hop’ star Brooke Valentine, 42, suffers near-fatal heart attack after giving birth to twins",
+   "summary": "Valentine's heart attack was caused by a life-threatening condition called postpartum spontaneous coronary artery dissection (P-SCAD).",
+   "url": "https://pagesix.com/2027/01/01/parents/love-hip-hop-star-brooke-valentine-42-suffers-near-fatal-heart-attack-after-giving-birth-to-twins/",
+   "source": "Page Six",
+   "time": "Jan 1, 2:16 PM ET",
+   "publishedAt": "2027-01-01T19:16:24.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Flove-hip-hop-star-brooke-153459508.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
-   "headline": "Chase Chrisley makes shocking Sean ‘Diddy’ Combs admission after ‘wild’ night out together in Vegas",
-   "summary": "The \"Chrisley Knows Best\" alum, who is now sober, got candid about partying with Combs in Las Vegas shortly after turning 21.",
-   "url": "https://pagesix.com/2027/01/01/celebrity-news/chase-chrisley-makes-shocking-sean-diddy-combs-admission-after-wild-night-out-together-in-vegas/",
+   "headline": "Broadway star Terri White of ‘Chicago’ fame dies at 73",
+   "summary": "The performer died following a decades-long health battle at the age of 73.",
+   "url": "https://pagesix.com/2027/01/01/celebrity-news/broadway-star-terri-white-of-chicago-fame-dies-at-73/",
    "source": "Page Six",
-   "time": "Jan 1, 1:22 PM ET",
-   "publishedAt": "2027-01-01T18:22:37.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fchase-chrisley-makes-shocking-sean-153454811.jpg",
+   "time": "Jan 1, 2:05 PM ET",
+   "publishedAt": "2027-01-01T19:05:24.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fterri-white-performs-2013-153458660.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Rose Bowl Game Postponed After Flooding",
+   "summary": "The Rose Bowl game -- which will feature Texas and Wake Forest -- has officially been postponed to Saturday as Los Angeles has been battered with storms and amid widespread flooding. The announcement was made by the…",
+   "url": "https://www.tmz.com/2027/01/01/rose-bowl-game-postponed/",
+   "source": "TMZ",
+   "time": "Jan 1, 2:03 PM ET",
+   "publishedAt": "2027-01-01T19:03:45.000Z",
+   "image": "https://imagez.tmz.com/image/df/16by9/2027/01/01/df33903ab0914e9d93b591209a014fbb_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "celebs",
+   "headline": "‘Lost’ star Evangeline Lilly reveals divorce from partner of 16 years after secret marriage following shock Hollywood exit",
+   "summary": "Lilly and Norman Kali met on the set of \"Lost\" in 2010 and share two children.",
+   "url": "https://pagesix.com/2027/01/01/celebrity-news/lost-star-evangeline-lilly-reveals-divorce-from-partner-of-16-years/",
+   "source": "Page Six",
+   "time": "Jan 1, 1:56 PM ET",
+   "publishedAt": "2027-01-01T18:56:07.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fwww-instagram-com-p-cm98h0osqsm-153456792.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "JoJo Engaged to Musician Emmet Cohen After 2 Years of Dating",
+   "summary": "Joanna \"JoJo\" Levesque is saying get out, leave right now to life as a girlfriend. Because she’s now a fiancée. The “Leave (Get Out)\" singer revealed on Dec. 31 that she and jazz musician Emmet...",
+   "url": "https://www.eonline.com/news/1439205/jojo-engaged-to-emmet-cohen-jazz-musician-after-dating-2-years?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Jan 1, 1:44 PM ET",
+   "publishedAt": "2027-01-01T18:44:49.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/26addd59-cd10-4af0-b193-78f37cf0f478_1798826819.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "The best New Year’s deals on stars’ favorite brands, from Madewell to Ugg",
+   "summary": "The Times Square ball dropped — and so did these prices.",
+   "url": "https://pagesix.com/2027/01/01/style/the-best-new-years-sales-from-reformation-to-madewell/",
+   "source": "Page Six",
+   "time": "Jan 1, 1:40 PM ET",
+   "publishedAt": "2027-01-01T18:40:06.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F153407050.jpg?quality%3D90%26strip%3Dall",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "DWTS' Val Chmerkovskiy Chased Masked Intruders With a Gun While Naked",
+   "summary": "Val Chmerkovskiy had his family's back. The Dancing With the Stars pro revealed that he had to fend off masked intruders at his home over Christmas, sharing surveillance footage of two people in...",
+   "url": "https://www.eonline.com/news/1439204/val-chmerkovskiy-shares-naked-video-chasing-masked-intruders-with-gun?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Jan 1, 1:38 PM ET",
+   "publishedAt": "2027-01-01T18:38:40.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/54c0dc2b-978d-4fc8-830a-581bab3bcec5_1798823757.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -987,17 +1053,6 @@
    "publishedAt": "2027-01-01T18:08:50.000Z",
    "image": "https://imagez.tmz.com/image/09/16by9/2027/01/01/09c226944a8140298c24cfd667057e35_xl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Elon Musk continues to spark reconciliation rumors with ex Shivon Zilis as they attend Trump’s New Year’s Eve 2027 party",
-   "summary": "Zilis, who shares four kids with Musk, claimed in October that the Tesla founder abruptly dumped her.",
-   "url": "https://pagesix.com/2027/01/01/celebrity-news/elon-musk-ex-shivon-zilis-continue-to-spark-reconciliation-rumors-at-trumps-new-years-eve-2027-party/",
-   "source": "Page Six",
-   "time": "Jan 1, 1:02 PM ET",
-   "publishedAt": "2027-01-01T18:02:27.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Felon-musk-center-arrives-shivon-153417956.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1023,28 +1078,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Andy Cohen & Anderson Cooper’s top New Year’s Eve 2027 moments: engagement update, trash talking, more",
-   "summary": "Anderson Cooper and Andy Cohen hosted their 10th annual “New Year’s Eve Live” broadcast on CNN from Times Square. The pair always light up the holiday and this year was no different. From Andy revealing new details…",
-   "url": "https://pagesix.com/video/andy-cohen-anderson-coopers-top-new-years-eve-2027-moments/",
-   "source": "Page Six",
-   "time": "Jan 1, 12:31 PM ET",
-   "publishedAt": "2027-01-01T17:31:42.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fandy-anderson-top-moments_wp-8.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Truth behind Prince Harry and Meghan Markle’s UK return revealed after California Christmas raised doubts about future",
-   "summary": "The Duke and Duchess of Sussex relocated from California to England -- six years after stepping back from royal duties.",
-   "url": "https://pagesix.com/2027/01/01/royal-family/truth-behind-prince-harry-and-meghan-markles-uk-return-revealed-after-california-christmas/",
-   "source": "Page Six",
-   "time": "Jan 1, 12:16 PM ET",
-   "publishedAt": "2027-01-01T17:16:12.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fchris-allerton-duke-sussex-picture-152282112.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Taylor Swift Has Message for Swifties in Surprise NYE Appearance",
    "summary": "Taylor Swift can still make the whole place shimmer—even from her couch. The Grammy winner made a surprise appearance on Dick Clark's New Year's Rockin' Eve hosted by Ryan Seacrest during its...",
    "url": "https://www.eonline.com/news/1439203/taylor-swift-reveals-new-years-plans-in-surprise-rockin-eve-appearance?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1053,17 +1086,6 @@
    "publishedAt": "2027-01-01T17:12:17.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/532dc7ee-0fbf-4799-9391-de51c465c3ce_1798823001.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Hailey Bieber Shows Off Snowy Bikini Pics in New Year's Eve Post",
-   "summary": "Hailey Bieber said goodbye to 2026 and hello to bikini photos ... posting several snaps of herself in the swimwear on New Year's Eve. In the snowy pics, Hailey poses in a bikini as she tells her followers in the…",
-   "url": "https://www.tmz.com/2027/01/01/hailey-bieber-bikini-pictures-for-new-year/",
-   "source": "TMZ",
-   "time": "Jan 1, 11:54 AM ET",
-   "publishedAt": "2027-01-01T16:54:44.000Z",
-   "image": "https://imagez.tmz.com/image/b1/16by9/2027/01/01/b1bd44bab3f441c99a52d480919c2039_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1077,26 +1099,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "celebs",
-   "headline": "$15 & Up Slippers So Cozy, You’ll Never Want to Take Them Off",
-   "summary": "As the temps are dropping, we’re thinking about all things that keep us nice and toasty, and slippers are very high on the list! If you’re on the same page, it’s definitely time to treat yourself...",
-   "url": "https://www.eonline.com/news/1424305/best-cozy-slippers-to-keep-your-feet-warm-all-winter-long?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Jan 1, 10:00 AM ET",
-   "publishedAt": "2027-01-01T15:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261230/cfef94d6-3b8b-4921-92f0-dcad6c26825c_1798651635.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "What Are the Biggest 'High Potential' Changes? Cast Exit to Showrunner Swap",
-   "summary": "The third season of High Potential will introduce major changes — including a character death leading to a cast exit. ABC’s hit series, which premiered in September 2024, follows Morgan (Kaitlin Olson), a…",
-   "url": "https://www.usmagazine.com/entertainment/news/high-potential-season-3-changes-cast-exit-showrunner-swap/",
-   "source": "Us Weekly",
-   "time": "Jan 1, 6:16 AM ET",
-   "publishedAt": "2027-01-01T11:16:23.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2025/10/178472_1666.jpg?crop=0px%2C264px%2C3000px%2C1696px&resize=1000%2C563&quality=70&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+   "cat": "tech",
+   "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "source": "Ars Technica",
+   "time": "Jan 1, 2:01 PM ET",
+   "publishedAt": "2027-01-01T19:01:50.000Z",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1199,17 +1210,6 @@
   },
   {
    "cat": "tech",
-   "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
-   "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
-   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
-   "source": "Ars Technica",
-   "time": "Jan 1, 7:00 AM ET",
-   "publishedAt": "2027-01-01T12:00:59.000Z",
-   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=arstechnica.com&sz=64"
-  },
-  {
-   "cat": "tech",
    "headline": "The government squeezes in one more startup stake before 2027",
    "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
@@ -1232,134 +1232,134 @@
   },
   {
    "cat": "sports",
-   "headline": "Falcons' updated 53-man roster after releasing James Pearce",
-   "summary": "Falcons 53-man roster and practice squad: Latest changes ahead of Week 17 game vs. Saints",
-   "url": "https://sports.yahoo.com/nfl/articles/falcons-updated-53-man-roster-182548296.html",
+   "headline": "LSU EDGE Gabe Reliford plans to enter NCAA transfer portal",
+   "summary": "LSU EDGE rusher Gabe Reliford plans to enter the NCAA transfer portal, On3’s Hayes Fawcett reported. He spent three years with the Tigers, including this last one under Lane Kiffin, but will explore his options moving…",
+   "url": "https://sports.yahoo.com/college-football/articles/lsu-edge-gabe-reliford-plans-191353480.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 1:25 PM ET",
-   "publishedAt": "2027-01-01T18:25:48.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/5b0ea4a836b58272be8b230bbb2933aae5cf1a151f40dcecc9d3cc34ae69f1a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fatlanta_falcon_wire_usa_today_sports_articles_463%2Fb706ea37bb593f18f9b69d641fc4b305.jpg",
+   "time": "Jan 1, 2:13 PM ET",
+   "publishedAt": "2027-01-01T19:13:53.000Z",
+   "image": "https://media.zenfs.com/en/on3_football_473/996e5d7a15765806d694f464b7154f1f.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Commanders reportedly ready to elevate Jauan Jennings to play Jaguars",
-   "summary": "Veteran Commanders receiver Jauan Jennings will be elevated to play Jacksonville Jaguars",
-   "url": "https://sports.yahoo.com/nfl/articles/commanders-reportedly-ready-elevate-jauan-182336669.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:23 PM ET",
-   "publishedAt": "2027-01-01T18:23:36.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/55713de8418084ca68d17a8e468f25be.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "“The NFL Should Be Embarrassed”: Rob Parker Blasts Pro Bowl After Myles Garrett Makes the Team Despite Just Five Sacks",
-   "summary": "The players participating in this year’s Pro Bowl have been announced, and there were plenty of snubs, along with several names many feel shouldn’t be there. One player many believe shouldn’t be included is Rams…",
-   "url": "https://sports.yahoo.com/nfl/articles/nfl-embarrassed-rob-parker-blasts-182101196.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:21 PM ET",
-   "publishedAt": "2027-01-01T18:21:01.000Z",
-   "image": "https://media.zenfs.com/en/college_football_network_979/2a669fef5652d8e723144d0b75cb5b7b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Liverpool take massive step towards big January signing",
-   "summary": "Lamine Camara to Liverpool: Reds Consider January Move as Broad Agreement EmergesLiverpool are giving serious thought to a January move for Lamine Camara, with the Monaco midfielder understood to be k...",
-   "url": "https://sports.yahoo.com/soccer/articles/liverpool-massive-step-towards-big-182000647.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:20 PM ET",
-   "publishedAt": "2027-01-01T18:20:00.000Z",
-   "image": "https://media.zenfs.com/en/epl_index_articles_253/985eca13b5aba68b415107add37b6d50.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Ex-TCU coach and USC defensive coordinator Gary Patterson to retire",
-   "summary": "The former Horned Frogs coach spent one season as the Trojans' defensive coordinator.",
-   "url": "https://sports.yahoo.com/college-football/breaking-news/article/ex-tcu-coach-and-usc-defensive-coordinator-gary-patterson-to-retire-181957699.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:19 PM ET",
-   "publishedAt": "2027-01-01T18:19:57.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/aabdf231da9d55b94c41fcef8e716ba9f9a7e1fd3b01842ed85fd6483b47b277/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2Ffa29ab55-26d8-4b47-991b-80b89f82153a",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Iowa baffled Notre Dame with intentional delay of game before an awesome fake punt",
-   "summary": "We got some absolutely peak Kirk Ferentz shenanigans.",
-   "url": "https://sports.yahoo.com/college-football/articles/iowa-baffled-notre-dame-intentional-181936475.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:19 PM ET",
-   "publishedAt": "2027-01-01T18:19:36.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/77dcdbd5d74f5064a8ff5b4d754f7cddb56d7c4b258906af1d6c6106ea2a142b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2Ffc2df2bf3afebf6aa75c4622fac07e1c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Former Duke WR makes pitch to bring Nate Sheppard to Miami",
-   "summary": "Former Duke WR Cooper Barkate is recruiting star RB Nate Sheppard to Miami despite the running back agreeing to return to Duke next season.",
-   "url": "https://sports.yahoo.com/college-football/articles/former-duke-wr-makes-pitch-181928625.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 1:19 PM ET",
-   "publishedAt": "2027-01-01T18:19:28.000Z",
-   "image": "https://media.zenfs.com/en/duke_wire_articles_169/ec1968eba143dc81a387c1bce6b5a84f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Fantasy football rankings Week 17: Dave Richard's start/sit calls prepare you for your Championship game",
-   "summary": "Plus, shifting workloads create a tricky decision between Derrick Henry and Justice Hill, along with every crucial lineup call you need to win",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-17-dave-richards-startsit-calls-prepare-you-for-your-championship-game/",
+   "headline": "Rose Bowl postponed: Texas vs. Wake Forest CFP quarterfinal game moved to Jan. 2 as heavy rainfall floods area",
+   "summary": "Texas and Wake Forest will have to wait until Saturday to play their College Football Playoff quarterfinal",
+   "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-postponed-rainfall-texas-wake-forest-college-football-playoff/",
    "source": "CBS Sports",
-   "time": "Jan 1, 12:48 PM ET",
-   "publishedAt": "2027-01-01T17:48:31.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/01/22/fd909cfc-29e1-4869-a117-b6c606791869/rhamondre.jpg",
+   "time": "Jan 1, 2:13 PM ET",
+   "publishedAt": "2027-01-01T19:13:37.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/2109fb4e-bf54-4ab0-873b-0bb9ffdb17c4/rose-bowl.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Week 17 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-   "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 17 NFL schedule",
-   "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-best-expert-picks-today-week-17-2026/",
+   "headline": "Pat Freiermuth off the Week 17 injury report",
+   "summary": "Pat Freiermuth is all set to play in Week 17 for the Steelers.",
+   "url": "https://sports.yahoo.com/nfl/articles/pat-freiermuth-off-week-17-191111846.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:11 PM ET",
+   "publishedAt": "2027-01-01T19:11:11.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/4d2f19ca45f32ef2586ddc839e745b6c327b17e8a8d7faed6508be4dcc370398/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F774065e66b6445788367f7ce855e900d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Michigan women overcome injuries, ride big 2nd quarter to win over Purdue",
+   "summary": "The No. 2 Michigan women’s basketball team came into Friday’s game against Purdue with an undefeated record and a program-leading 13-game winning streak.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/michigan-women-overcome-injuries-ride-191104193.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:11 PM ET",
+   "publishedAt": "2027-01-01T19:11:04.000Z",
+   "image": "https://media.zenfs.com/en/detroit-free-press/79ebbc94e26070ac6af9695ad789e863.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Rose Bowl Postponed as Severe Weather Forces Major College Football Schedule Change",
+   "summary": "College football fans will have to wait another day for one of the sport’s biggest postseason matchups after officials announced that the 2027 Rose Bowl has been postponed because of dangerous weather conditions in…",
+   "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-postponed-severe-weather-191035554.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:10 PM ET",
+   "publishedAt": "2027-01-01T19:10:35.000Z",
+   "image": "https://media.zenfs.com/en/sec_country_157/f6aaee19b53283d22e8f179de1f80b67.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Rory McIlroy’s Off-Course Money Beats Scheffler And Rahm",
+   "summary": "Rory McIlroy earns more off the course than Scottie Scheffler or Jon Rahm. Here is why his business moves matter more than his latest win.",
+   "url": "https://sports.yahoo.com/golf/articles/rory-mcilroy-off-course-money-191013014.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:10 PM ET",
+   "publishedAt": "2027-01-01T19:10:13.000Z",
+   "image": "https://media.zenfs.com/en/gameday_times_324/3b5a94ac68c35ed4dff47510ee304b18.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Iowa football rules out starting DB Jaylen Watson",
+   "summary": "The Hawkeyes will be without a starting defensive back for the rest of the Cotton Bowl.",
+   "url": "https://sports.yahoo.com/college-football/articles/iowa-football-rules-starting-db-191012354.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:10 PM ET",
+   "publishedAt": "2027-01-01T19:10:12.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/0abd07266f1954d1f076ca7ded9e56f4eb43846037dc15f28e6f931df0447c1f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawkeyes_wire_usa_today_articles_405%2F9370d3a30ec8935bca16bb9dc4dee02d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Why Mark Daigneault has '[high] respect' for Erik Spoelstra's NBA coaching style",
+   "summary": "Why Mark Daigneault has '[high] respect' for Erik Spoelstra's NBA coaching style.",
+   "url": "https://sports.yahoo.com/nba/articles/why-mark-daigneault-high-respect-191008427.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:10 PM ET",
+   "publishedAt": "2027-01-01T19:10:08.000Z",
+   "image": "https://media.zenfs.com/en/thunder_wire_usa_today_sports_articles_686/d5e4347f7079fb0853039cea08c86bc4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Wake Forest vs. Texas odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
+   "summary": "SportsLine's model has locked in its Rose Bowl best bets for the Texas Longhorns vs. Wake Forest Demon Deacons matchup, which has been moved to Saturday at 4 p.m. ET",
+   "url": "https://www.cbssports.com/betting/news/wake-forest-texas-odds-time-date-weather-2027-college-football-playoff-picks-rose-bowl-prediction-saturday-january-2/",
    "source": "CBS Sports",
-   "time": "Jan 1, 12:46 PM ET",
-   "publishedAt": "2027-01-01T17:46:45.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/40bfbee1-3ba8-4ee8-b3c5-3828f81f03bf/harold-fannin-cleveland-browns-imagn-images.jpg",
+   "time": "Jan 1, 2:07 PM ET",
+   "publishedAt": "2027-01-01T19:07:52.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/1188680e-c930-4188-8305-e545de9ddc1d/gio-lopez-wake-forest-demon-deacons-imagn-images.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "BYU vs. Georgia prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model",
-   "summary": "SportsLine's model has locked in its 2027 Peach Bowl best bets for BYU vs. Georgia in a CFP Quarterfinal matchup on New Year's Day",
-   "url": "https://www.cbssports.com/betting/news/byu-georgia-prediction-odds-game-time-2027-college-football-playoff-quarterfinal-picks-best-bets/",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "source": "CBS Sports",
-   "time": "Jan 1, 12:45 PM ET",
-   "publishedAt": "2027-01-01T17:45:06.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/6e552b5c-f891-4e53-8451-2ef0dceacaf2/bear-bachmeier-byu-cougars-imagn-images.jpg",
+   "time": "Jan 1, 2:07 PM ET",
+   "publishedAt": "2027-01-01T19:07:35.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Who is Jake Haener? A look at the Giants backup quarterback behind Jameis Winston",
-   "summary": "The Giants are in a tight NFC East race as their quarterback room continues to take hits.",
-   "url": "https://www.cbssports.com/nfl/news/who-is-jake-haener-giants-backup-quarterback-jameis-winston/",
+   "headline": "Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl",
+   "summary": "Texas returns to the Grandaddy of Them All for a showdown with high-flying Wake Forest, with a spot in the College Football Playoff semifinals on the line",
+   "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/",
    "source": "CBS Sports",
-   "time": "Jan 1, 12:40 PM ET",
-   "publishedAt": "2027-01-01T17:40:07.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/7fcdb6ff-527e-4bb0-a0dd-e1f84bb9793b/jake-haener.jpg",
+   "time": "Jan 1, 2:03 PM ET",
+   "publishedAt": "2027-01-01T19:03:49.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/5f5cd7b4-a077-40c6-a9fd-7acb3c410070/arch-scores-1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 17 from proven model",
-   "summary": "SportsLine's model reveals its Week 17 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
-   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-lineups-picks-playoffs-advice-start-sit-week-17-2026/",
+   "headline": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
+   "summary": "The Longhorns and Demon Deacons will meet Saturday afternoon in the last CFP quarterfinal",
+   "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
    "source": "CBS Sports",
-   "time": "Jan 1, 12:32 PM ET",
-   "publishedAt": "2027-01-01T17:32:23.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/84094221-f2da-4d32-8d60-d0372feb2cce/garrett-wilson-new-york-jets-imagn-images.jpg",
+   "time": "Jan 1, 1:57 PM ET",
+   "publishedAt": "2027-01-01T18:57:57.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/033f01cc-7d73-49e5-9934-afd3a033f5a8/wake.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1387,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,044",
-   "change": "−0.08%",
+   "value": "$48,993",
+   "change": "−0.25%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,614",
-   "change": "+2.16%",
+   "value": "$1,610",
+   "change": "+1.94%",
    "dir": "up",
    "note": "24h"
   },
@@ -1408,17 +1408,17 @@
   }
  ],
  "ticker": [
-  "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
-  "Cuba started drone development as early as 2022, intel officials tell lawmakers",
-  "Truck explosion in New York City injures at least three",
-  "Newsom to commute 167 death sentences after California Supreme Court rejects clemency request",
+  "Truck explosion in New York City injures eight people",
+  "Brazilian footballer dies after suffering head injury in training",
+  "Rose Bowl Game Postponed After Flooding",
+  "Louie Pérez, co-founder of 'La Bamba' band Los Lobos, dies at 73",
+  "Cuba says drones targeted in US strikes were for 'defensive' use",
+  "California Supreme Court votes against Newsom request to commute all death sentences",
   "Patients keep in-network access as AdventHealth, UnitedHealthcare reach agreement",
-  "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-  "The Most Anticipated Films of 2027",
   "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-  "Idaho man who peed on trap to free mountain lion makes chilling discovery on his trail cameras",
-  "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
-  "Cuba says drones at military site bombed by U.S. were defensive",
-  "Mamdani introduces new cats, Lovey and Dovey"
+  "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+  "Massive storm ramps up in Southern California",
+  "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
+  "Exotic quantum vortexes can be modeled with soap bubbles"
  ]
 }
