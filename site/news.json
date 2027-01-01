@@ -1,15 +1,92 @@
 {
- "updated": "2027-01-01T09:29:49.417Z",
+ "updated": "2027-01-01T10:17:02.699Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Warning people will struggle to pay as energy bills rise",
-   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "headline": "Millions of kids in these states won't receive Trump's school choice tax credit",
+   "summary": "Several have concerns about the plan siphoning money from public education.",
+   "url": "https://abcnews.com/Politics/millions-kids-left-trumps-school-choice-tax-credit/story?id=139269979",
+   "source": "ABC News",
+   "time": "Jan 1, 5:06 AM ET",
+   "publishedAt": "2027-01-01T10:06:46.000Z",
+   "image": "https://s.abcnews.com/images/Politics/kindergarten-classroom-gty-jt-200605_hpMain_3_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
+   "summary": "One writer made \"Do Hard Things\" his 2026 motto, tackling a one-week fast, cold plunges, AI and a four-month calorie deficit that transformed his health.",
+   "url": "https://www.foxnews.com/opinion/decided-make-2026-difficult-possible-heres-what-learned-hard-way",
+   "source": "Fox News",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:36.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/weight-lifting-istock.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "When did getting free money become politically incorrect?",
+   "summary": "You'd eagerly accept a free Four Seasons stay or Pebble Beach round, yet Trump Accounts offering kids $1,000 sit unclaimed as some parents balk over politics.",
+   "url": "https://www.foxnews.com/opinion/when-did-getting-free-money-become-politically-incorrect",
+   "source": "Fox News",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:36.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/02/1200/675/trump-accounts.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "What's open and closed on New Year's Day 2027?",
+   "summary": "Most retailers will keep their doors open, but banks and post offices are closed. Here's what to know.",
+   "url": "https://www.cbsnews.com/news/whats-open-closed-new-years-day-2027/",
+   "source": "CBS News",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:19.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/ec33975b-2550-4d50-9f81-8b6cbaaf2e09/thumbnail/1200x630/655cfa657cf288bf1b6426cbf964dfe9/gettyimages-2301658165.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
+   "summary": "Chinese President Xi Jinping renewed his call for Taiwan reunification as experts say his decision may hinge on Congress as much as the PLA's readiness.",
+   "url": "https://www.foxnews.com/world/xi-renews-taiwan-reunification-push-questions-mount-washingtons-resolve-confront-china",
+   "source": "Fox News",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:05.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/05/1200/675/trump-xi-china-fox-news.jpeg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "WATCH: New York rings in the New Year with ball drop and fireworks",
+   "summary": "Crowds gathered in New York City's Times Square to celebrate the New Year with a ball drop and fireworks.",
+   "url": "https://abcnews.com/video/139295728/",
+   "source": "ABC News",
+   "time": "Jan 1, 4:58 AM ET",
+   "publishedAt": "2027-01-01T09:58:16.000Z",
+   "image": "https://s.abcnews.com/images/US/270101_abcnl_nye_new_york_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "The Who to return with first album in nearly eight years in 2027",
+   "summary": "Guitarist Pete Townshend said the rock band had signed a deal to release an album in the spring.",
+   "url": "https://www.bbc.co.uk/news/articles/cmqll2v049xvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 4:40 AM ET",
+   "publishedAt": "2027-01-01T09:40:46.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a71d/live/88e2b5a0-05c2-11f2-a0fd-d55129ceb920.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Energy bills rise for millions as price cap jumps by 26%",
+   "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
    "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "time": "Jan 1, 4:24 AM ET",
    "publishedAt": "2027-01-01T09:24:42.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/26a8/live/2dec95f0-0449-11f2-b2f2-99ab563de293.jpg",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4cd7/live/e81d33e0-05c9-11f2-8bbd-7fc3ccdec2af.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -25,14 +102,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Energy bills are soaring - four things you can do that could help",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 4:15 AM ET",
-   "publishedAt": "2027-01-01T09:15:44.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3807/live/b1d7ca50-05b7-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "New year, new beginnings",
+   "summary": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-beginnings",
+   "source": "NPR",
+   "time": "Jan 1, 4:17 AM ET",
+   "publishedAt": "2027-01-01T09:17:05.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "breaking",
@@ -47,17 +124,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
-   "summary": "Eighteen passenger planes and 19 cargo jets cross time zones to arrive a day earlier, allowing travelers and crews to ring in the New Year twice.",
-   "url": "https://www.foxnews.com/world/new-years-twice-37-flights-cross-clock-2027-2026",
-   "source": "Fox News",
-   "time": "Jan 1, 1:11 AM ET",
-   "publishedAt": "2027-01-01T06:11:47.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/931/523/planes-sunset-sky.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "The biggest pop culture and viral moments of 2026",
    "summary": "From Taylor Swift and Travis Kelce's wedding to Bad Bunny's halftime show, SiriusXM radio host Lamar Dawson joins CBS News to break down the biggest pop culture moments of the year.",
    "url": "https://www.cbsnews.com/video/biggest-pop-culture-viral-moments-of-2026/",
@@ -68,71 +134,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
-   "summary": "Ja'Marr Chase caught two touchdowns from Joe Burrow on New Year's Eve as the Bengals and Ravens battled with the AFC North title on the line.",
-   "url": "https://www.foxnews.com/outkick-sports/bengals-clinch-afc-north-title-dramatic-overtime-win-ravens-new-years-eve",
-   "source": "Fox News",
-   "time": "Dec 31, 11:55 PM ET",
-   "publishedAt": "2027-01-01T04:55:14.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Cincinnati-Bengals-defense.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Six new Florida laws officially take effect. Here’s the full list",
+   "summary": "Well over 200 new state laws were approved in 2026, with most already taking effect across July and October. However, a handful of these new laws just kicked off the new year.",
+   "url": "https://www.clickorlando.com/news/florida/2027/01/01/six-new-florida-laws-officially-take-effect-heres-the-full-list/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/565a8d97-3426-4d52-b1e8-dd7db9de5c5a/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
-   "summary": "The Trump administration will impose a 15% tariff on refined copper imports starting Jan. 1, the White House said late Wednesday, a decision that sent copper prices soaring and could boost costs for U.S. consumers",
-   "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
-   "source": "ABC News",
-   "time": "Dec 31, 10:54 PM ET",
-   "publishedAt": "2027-01-01T03:54:21.000Z",
-   "image": "https://s.abcnews.com/images/US/wirestory_88066bd6a635b91e5f14e7f0351b4995_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "HEALTH VIOLATIONS: Six Florida restaurants close ahead of Christmas Day",
+   "summary": "Ahead of Christmas Day, another six restaurants in the Sunshine State were forced to shut down over health violations, according to state records.",
+   "url": "https://www.clickorlando.com/news/local/2027/01/01/health-violations-six-florida-restaurants-close-ahead-of-christmas-day/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b42e6104-67ce-4f4b-9576-ad50329fa2f3/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Times Square Alliance president on the New Year's organization and festivities",
-   "summary": "Tom Harris, president of the Times Square Alliance, joins CBS News from 1515 Broadway to discuss the New Year's festivities and organization.",
-   "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/",
-   "source": "CBS News",
-   "time": "Dec 31, 10:51 PM ET",
-   "publishedAt": "2027-01-01T03:51:51.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/81461e98-bccc-40f3-9193-81a4a52a8d95/thumbnail/1200x630/e0cbc0a3a00c7705f3536759c6267bc7/cbsn-fusion-times-square-alliance-president-new-years-organization-festivities-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
-   "summary": "Global traditions took center stage as crowds rang in 2027, marking the start of a year featuring the Women's World Cup and the 50th anniversary of \"Star Wars.\"",
-   "url": "https://www.foxnews.com/world/world-rings-2027-celebrations-span-globe-pacific-times-square",
-   "source": "Fox News",
-   "time": "Dec 31, 10:21 PM ET",
-   "publishedAt": "2027-01-01T03:21:01.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/new-years-sydney-3.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "California Supreme Court rejects Newsom’s request to commute all death sentences",
-   "summary": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him.",
-   "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
-   "source": "NBC News",
-   "time": "Dec 31, 10:06 PM ET",
-   "publishedAt": "2027-01-01T03:06:15.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/261231-gavin-newsom-vsb-2150-df0dab.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Iran live updates: Trump says 'nothing imminent' on Iran",
-   "summary": "\"Nothing imminent. But Iran is misbehaving,\" Trump said on New Year's Eve.",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "source": "ABC News",
-   "time": "Dec 31, 9:49 PM ET",
-   "publishedAt": "2027-01-01T02:49:48.000Z",
-   "image": "https://s.abcnews.com/images/Politics/2311808998_1798770885943_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "New charges coming to EV owners if Florida lawmaker gets her way",
+   "summary": "A new Florida bill would add annual charges to registration costs for electric vehicles and plug-in hybrid vehicles.",
+   "url": "https://www.clickorlando.com/news/florida/2027/01/01/new-charges-coming-to-ev-owners-if-florida-lawmaker-gets-her-way/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/dc81c6b6-5511-4275-9f8e-d6b1309bcc5b/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -194,28 +226,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Driver fleeing traffic stop ends up in deadly Pine Hills crash, troopers say",
-   "summary": "A driver is in custody after he fled from a trooper and ended up in a fatal crash in Pine Hills, according to the Florida Highway Patrol.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/driver-fleeing-traffic-stop-ends-up-in-deadly-pine-hills-crash-troopers-say/",
-   "source": "WKMG News 6",
-   "time": "Dec 31, 10:16 PM ET",
-   "publishedAt": "2027-01-01T03:16:53.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/1195aff5-3643-4bfd-9c26-a72dcfea6e71/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Police: Woman drove off with 5 kids as man clung to SUV roof in Orange City",
-   "summary": "A woman from New Jersey was arrested in Volusia County after police said she drove off with five children in an SUV while a man clung to the roof following an argument in a restaurant parking lot.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/police-woman-drove-off-with-5-kids-as-man-clung-to-suv-roof-in-orange-city/",
-   "source": "WKMG News 6",
-   "time": "Dec 31, 10:16 PM ET",
-   "publishedAt": "2027-01-01T03:16:33.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/e111ea95-dd3d-4388-a508-2b2f423676fe/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Orange County family murdered four days ago with no police update",
    "summary": "Critics say the Orange County Sheriff's Office needs to communicate better following the death of a local family.",
    "url": "https://www.wftv.com/news/local/orange-county-family-murdered-four-days-ago-with-no-police-update/N5XI32242FAORJRJL34YDJCEYI/",
@@ -238,17 +248,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "‘We just need to survive:’ Orlando’s SAK Comedy Lab reports 20-25% drop in box office amid Church Street construction",
-   "summary": "SAK Comedy Lab says Church Street construction has driven a 20% to 25% drop in box office sales since July, threatening the downtown theater’s survival as it seeks more city support and braces for further disruption.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/we-just-need-to-survive-orlandos-sak-comedy-lab-reports-20-25-drop-in-box-office-amid-church-street-construction/",
-   "source": "WKMG News 6",
-   "time": "Dec 31, 7:36 PM ET",
-   "publishedAt": "2027-01-01T00:36:54.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/0f6ee0c9-a46f-4b75-863f-1958554d1556/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "80-year-old driver crashes through Hobby Lobby, 3 hospitalized in Colorado",
    "summary": "An 80-year-old driver crashed through a Hobby Lobby, sending three people to hospitals.",
    "url": "https://www.wftv.com/news/local/80-year-old-driver-crashes-through-hobby-lobby-3-hospitalized-colorado/APQ46A5CWFGI5DO7PHQBGHMWNU/",
@@ -268,6 +267,17 @@
    "publishedAt": "2026-12-30T16:58:07.000Z",
    "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/03/shutterstock_2597191423.jpg?fit=1024%2C685&ssl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Firebrands, newcomers, and dark horses: Political rising stars in both parties to watch heading into 2027",
+   "summary": "Brandon Gill, Rob Sand, Katie Britt and other rising stars in both parties enter 2027 with momentum, national profiles and growing 2028 speculation.",
+   "url": "https://www.foxnews.com/politics/firebrands-newcomers-dark-horses-political-rising-stars-both-parties-watch-heading-2027",
+   "source": "Fox News",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:44.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Voters-Capitol-1.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -323,7 +333,8 @@
    "time": "Dec 31, 10:50 PM ET",
    "publishedAt": "2027-01-01T03:50:41.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/c4bfc7c4-3145-4038-a0e7-f565b0400dae/thumbnail/1200x630/a03ddd670ed4ff9fa818caf1df7604b6/ap26357262862724.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -334,8 +345,7 @@
    "time": "Dec 31, 10:48 PM ET",
    "publishedAt": "2027-01-01T03:48:24.000Z",
    "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP27001078249518-e1798771200995.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -393,59 +403,93 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Trump directs officials to use anti-communist law against those 'involved' with Cuban regime",
-   "summary": "President Trump is directing officials to use the Communist Control Act of 1954, an anti-communist law, against those believed to be “involved” with the current regime in Cuba following his administration’s strike this…",
-   "url": "https://thehill.com/homenews/administration/6311182-trump-invokes-communist-control-act-cuba/",
-   "source": "The Hill",
-   "time": "Dec 31, 7:33 PM ET",
-   "publishedAt": "2027-01-01T00:33:32.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34681f694c32.98784213-e1798753579346.jpeg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+   "cat": "world",
+   "headline": "US working to get stranded Americans out of Cuba, Trump says",
+   "summary": "Meanwhile, former president Raúl Castro has said Cuba can overcome all obstacles, in his first statement since the US strikes.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 5:08 AM ET",
+   "publishedAt": "2027-01-01T10:08:20.000Z",
+   "image": "https://static.files.bbci.co.uk/core/website/assets/static/news/images/metadata/poster-1024x576.5f404a8b8b.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Author discusses what's next for Taiwan",
-   "summary": "President Trump has suggested Taiwan is a part of China. Does this signal a shift in U.S. policy? NPR's A Martinez asks Syaru Shirley Lin, author of \"Taiwan's China Dilemma.\"",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097392/author-discusses-whats-next-for-taiwan",
-   "source": "NPR",
-   "time": "Jan 1, 4:15 AM ET",
-   "publishedAt": "2027-01-01T09:15:16.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "headline": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 5:06 AM ET",
+   "publishedAt": "2027-01-01T10:06:43.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6a4f/live/93db24b0-05c7-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Taiwan pushes back against Trump's comments",
-   "summary": "Taiwan pushes back against President Trump's recent suggestions that the self-governed island democracy is a part of China.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6096466/taiwan-pushes-back-against-trumps-comments",
-   "source": "NPR",
-   "time": "Jan 1, 4:14 AM ET",
-   "publishedAt": "2027-01-01T09:14:39.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "headline": "New Year protests erupt in Berlin over house evictions",
+   "summary": "Protests erupted in Berlin, Germany on New Year's Eve over the eviction of people from a long-running squatter site.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 4:57 AM ET",
+   "publishedAt": "2027-01-01T09:57:56.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/WIDE-THUMB-BERLIN-0101-1798797426.png?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Analyst discusses the way forward on Iran",
-   "summary": "NPR's A Martinez speaks with Ali Vaez, director of the Iran Project at the International Crisis Group, about the potential implications if President Trump decides to resume airstrikes on Iran.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097382/analyst-discusses-the-way-forward-on-iran",
-   "source": "NPR",
-   "time": "Jan 1, 4:05 AM ET",
-   "publishedAt": "2027-01-01T09:05:40.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "headline": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
+   "summary": "It is now illegal to sell tobacco products in the UK to anyone born on or after 1 January 2009.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 4:41 AM ET",
+   "publishedAt": "2027-01-01T09:41:06.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b377414ae8cd-1798796308.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
   },
   {
    "cat": "world",
-   "headline": "Trump's Iran plans",
-   "summary": "President Trump continues to contemplate big moves on the world stage after a tumultuous year.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6097361/trumps-iran-plans",
-   "source": "NPR",
-   "time": "Jan 1, 4:04 AM ET",
-   "publishedAt": "2027-01-01T09:04:59.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "headline": "Crans Montana: Swiss bar fire remembered one year on",
+   "summary": "One year after a devastating fire killed 41 people at a ski bar in Switzerland, victims' families are gathering today for a ceremony to remember their loved ones. Most of those who died were teenagers and young adults…",
+   "url": "https://www.france24.com/en/crans-montana-swiss-bar-fire-remembered-one-year-on",
+   "source": "France 24",
+   "time": "Jan 1, 4:30 AM ET",
+   "publishedAt": "2027-01-01T09:30:32.000Z",
+   "image": "https://s.france24.com/media/display/7182a562-05c4-11f2-b4c6-dda51d11c6f2/w:1024/p:16x9/EN-20270101-100134-100322-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "A geopolitical outlook for 2027",
+   "summary": "To look ahead at what 2027 might bring for Cuba and some of the world's other major conflicts, we're joined by our international affairs commentator Douglas Herbert. From escalating tensions between Washington and…",
+   "url": "https://www.france24.com/en/video/20270101-a-geopolitical-outlook-for-2027",
+   "source": "France 24",
+   "time": "Jan 1, 4:29 AM ET",
+   "publishedAt": "2027-01-01T09:29:27.000Z",
+   "image": "https://s.france24.com/media/display/cabf5b4e-05c3-11f2-9068-59ec80bf33d0/w:1024/p:16x9/EN-20270101-090639-091458-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Unifil begins final year in Lebanon",
+   "summary": "December 31 marked the end of the nearly 50-year mandate of the UN peacekeeping force in southern Lebanon, known as UNIFIL. The force, made up of around 7,500 peacekeepers from 45 countries, now has 12 months to…",
+   "url": "https://www.france24.com/en/unifil-begins-final-year-in-lebanon",
+   "source": "France 24",
+   "time": "Jan 1, 4:28 AM ET",
+   "publishedAt": "2027-01-01T09:28:48.000Z",
+   "image": "https://s.france24.com/media/display/ad4b4ef0-05c4-11f2-b77b-b345180e84f4/w:1024/p:16x9/EN-20270101-100402-100548-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Avalache in Indian Kashmir buries Himalaya village",
+   "summary": "Rescue teams in the Himalayas are searching for survivors and recovering bodies after an avalanche buried a remote village in Indian-administered Kashmir. Officials say at least 65 people have died, with dozens more…",
+   "url": "https://www.france24.com/en/avalache-in-indian-kashmir-buries-himalaya-village",
+   "source": "France 24",
+   "time": "Jan 1, 4:28 AM ET",
+   "publishedAt": "2027-01-01T09:28:10.000Z",
+   "image": "https://s.france24.com/media/display/f944067c-05c3-11f2-a438-b345180e84f4/w:1024/p:16x9/EN-20270101-091554-091717-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -482,58 +526,15 @@
   },
   {
    "cat": "world",
-   "headline": "From Havana: Cuba on edge amid fears of another US attack",
-   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 3:12 AM ET",
-   "publishedAt": "2027-01-01T08:12:45.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798790741.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Iran to host foreign ministers of five nations for regional security talks",
-   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 3:07 AM ET",
-   "publishedAt": "2027-01-01T08:07:19.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "headline": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+   "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+   "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 1, 2:50 AM ET",
-   "publishedAt": "2027-01-01T07:50:49.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Trump says US working to get stranded Americans out of Cuba",
-   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 2:43 AM ET",
-   "publishedAt": "2027-01-01T07:43:07.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "France’s 2027 presidential election has the country and Europe on edge",
-   "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be…",
-   "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-   "source": "France 24",
-   "time": "Jan 1, 1:29 AM ET",
-   "publishedAt": "2027-01-01T06:29:22.000Z",
-   "image": "https://s.france24.com/media/display/c3c205e0-fd61-11f1-a293-dda51d11c6f2/w:1024/p:16x9/mxxj9bxk.jfif",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+   "time": "Jan 1, 1:13 AM ET",
+   "publishedAt": "2027-01-01T06:13:43.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0872/live/4b096190-05a7-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -670,6 +671,61 @@
   },
   {
    "cat": "viral",
+   "headline": "25 Products From Amazon's \"Internet Famous\" Section That *Whoops* Are About To Sneak Their Way Right Into Your Cart",
+   "summary": "Including a way to make sure your sheets DON'T end up in a giant ball in the dryer.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/chelseastuart/noteworthy-products-from-amazons-internet-famous-section",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 5:01 AM ET",
+   "publishedAt": "2027-01-01T10:01:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/22/thumb/A1IeJB76b.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Give your work laptop the Windows 11 Pro treatment for just $9.97",
+   "summary": "Get a lifetime Microsoft Windows 11 Pro license for one compatible PC for $9.97 through Jan. 3.",
+   "url": "https://mashable.com/tech/jan-1-microsoft-windows-11-pro",
+   "source": "Mashable",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/062B3fPdPglTo0dJf09j8Eq/hero-image.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Only 2 days left to ditch monthly cloud storage fees for good",
+   "summary": "Keep your files safe for life with this 20TB Scramble Cloud Storage Lifetime Subscription.",
+   "url": "https://mashable.com/tech/jan-1-scramble-cloud-cloud-storage-lifetime-subscription-20tb",
+   "source": "Mashable",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/05RNst6424xyWs4HRXOPour/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "The 7 creators well be watching in 2027",
+   "summary": "Meet seven creators to watch in 2027, from horror TikToker Allie Tran and BookTok author Katie Wu to YouTube filmmaker Wesley Wang.",
+   "url": "https://mashable.com/life/creators-to-watch-2027",
+   "source": "Mashable",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/04ARRs9ZysSnNhkHbehB4YA/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "2027 movie preview: Every film youll want to know about now",
+   "summary": "Narnia: The Magician's Assistant, Avengers: Secret Wars, Spider-Man: Beyond the Spider-Verse, The Lord of the Rings: The Hunt for Gollum, and more are coming to theaters in 2027.",
+   "url": "https://mashable.com/entertainment/2027-movie-preview",
+   "source": "Mashable",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/019rSkHwrO4GqbHrvmMWeZX/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "28 Home Products That Will Give Your Cozy Gremlin Self A Little ~Thrill~ When You See Them",
    "summary": "Time to hide away from the humans with this new marshmallow-inspired comforter and this deeeelish jar of pistachio butter you're sharing with precisely nobody.View Entire Post ›",
    "url": "https://www.buzzfeed.com/emmalord9/home-products-gremlin-self-january-2027-an",
@@ -681,24 +737,13 @@
   },
   {
    "cat": "viral",
-   "headline": "Get 6 Apple Find My-compatible trackers for less than $11 each",
-   "summary": "Stop losing things for good with this 6-pack of KeySmart SmartCards.",
-   "url": "https://mashable.com/tech/jan-1-keysmart-smartcard-works-with-apple-find-my-wireless-charging-6-pack",
-   "source": "Mashable",
-   "time": "Jan 1, 4:00 AM ET",
-   "publishedAt": "2027-01-01T09:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/03LzT8NoURffPGNDlRshi5s/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Want To See If You Can Match These Pop Culture Characters In The Right Categories",
+   "headline": "People Who Are Always \"Glued To The TV\" Will Do The Best On This Character Linking Game",
    "summary": "New year, fresh puzzle, and another chance to put your wonderfully random pop culture knowledge to good use.View Entire Post ›",
    "url": "https://www.buzzfeed.com/syd_mills/fandom-4x4-daily-vol-127",
    "source": "BuzzFeed",
    "time": "Jan 1, 3:01 AM ET",
    "publishedAt": "2027-01-01T08:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/00/thumb/SUOz7ud1b.jpg?crop=2490%3A1660%3B5%2C0",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/00/thumb/7hyz4T229.jpg?crop=2490%3A1660%3B5%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -711,50 +756,6 @@
    "publishedAt": "2027-01-01T08:01:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/19/thumb/KqEA26jJd.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "New Year, New Grid: Can You Beat The First Jigsaw Sudoku Of 2027?",
-   "summary": "Jigsaw Sudoku #32 · Jan 1, 2027View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-january-1-2027",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 3:00 AM ET",
-   "publishedAt": "2027-01-01T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/d_RA8RS9J.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Hurdle hints and answers for January 1, 2027",
-   "summary": "Hints and answers to today's Hurdle all in one place.",
-   "url": "https://mashable.com/entertainment/hurdle-hints-answers-january-1-2027",
-   "source": "Mashable",
-   "time": "Jan 1, 12:00 AM ET",
-   "publishedAt": "2027-01-01T05:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/04atm7Ul8ERdUpM9Xhu8t8w/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Moon phase today: What the Moon will look like on January 1, 2027",
-   "summary": "See the Moon phase expected for January 1, 2027 as well as when the next Full Moon is expected.",
-   "url": "https://mashable.com/science/moon-phase-today-jan-1-2027",
-   "source": "Mashable",
-   "time": "Jan 1, 12:00 AM ET",
-   "publishedAt": "2027-01-01T05:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/06RajVMS8IYeCfFAFHE2rCP/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Connections hints today: Meanings for each word for Jan. 1, 2027",
-   "summary": "Why is NYT Connections trending today? Explaining the meanings behind the clues for NYT Connections #1300.",
-   "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-january-1-2027",
-   "source": "Mashable",
-   "time": "Dec 31, 10:00 PM ET",
-   "publishedAt": "2027-01-01T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/008juVWgj2EbeBJ1PvWUrJ4/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -875,8 +876,7 @@
    "time": "Jan 1, 12:20 AM ET",
    "publishedAt": "2027-01-01T05:20:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1034,6 +1034,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Vittoria Ceretti Gives Subtle Shout-Out to Boyfriend Leonardo DiCaprio",
+   "summary": "Leonardo DiCaprio’s girlfriend, Vittoria Ceretti, gave a subtle shout-out to her man as she reflected on 2026 and prepared to welcome the new year. Posting a carousel of snaps via her Instagram on Thursday, December…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/vittoria-ceretti-subtly-honors-boyfriend-leonardo-dicaprio/",
+   "source": "Us Weekly",
+   "time": "Dec 31, 10:23 PM ET",
+   "publishedAt": "2027-01-01T03:23:37.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Vittoria-Ceretti-Gives-Subtle-Shout-Out-to-Boyfriend-Leonardo-DiCaprio.jpg?crop=0px%2C33px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Russell Brand reportedly busted for illicit prison stash as guards raid rapist’s cell",
    "summary": "Brand launched an appeal earlier this month in hopes of overturning his conviction.",
    "url": "https://pagesix.com/2026/12/31/celebrity-news/russell-brand-reportedly-busted-for-illicit-prison-stash/",
@@ -1086,17 +1097,6 @@
    "publishedAt": "2027-01-01T01:00:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261231/c431304e-a96a-466c-b7cf-6069f7d49470_1798764217.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Nick Cannon and Bre Tiesi Enjoy Bahamas Getaway With Son to Celebrate NYE",
-   "summary": "Nick Cannon jetted off to the Bahamas with Bre Tiesi and their son, Legendary, just in time to ring in the new year. Tiesi, 35, documented the trio’s excursions at the Baha Mar Resorts in Nassau, Bahamas, via her…",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/nick-cannon-bre-tiesi-enjoy-bahamas-getaway-with-son-legendary/",
-   "source": "Us Weekly",
-   "time": "Dec 31, 7:29 PM ET",
-   "publishedAt": "2027-01-01T00:29:37.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Nick-Cannon-and-Selling-Sunset-Bre-Tiesi-Take-Son-Legendary-to-Bahamas-for-New-Years-Eve-Raising_The_Cannons_n_S1_E5_00_00_04_11R.jpg?crop=625px%2C80px%2C1311px%2C740px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1232,36 +1232,69 @@
   },
   {
    "cat": "sports",
-   "headline": "Mourinho sends message of confidence to Real Madrid goalkeeper after Courtois injury: ‘Your time has come’",
-   "summary": "Real Madrid suffered a massive blow on the final day of 2026 as Thibaut Courtois sustained a right ankle sprain during the club’s open training session.The Belgian is now set to be sidelined for thr...",
-   "url": "https://sports.yahoo.com/soccer/articles/mourinho-sends-message-confidence-real-092000194.html",
+   "headline": "FPL Gameweek 19 Scout Picks – Best Players, Formation & Tips",
+   "summary": "The FPL Gameweek 19 Scout Picks will focus on the slate of matches scheduled the very difficult period between Christmas and the New Year as the Premier League hits a period of congestion that leaves no time for…",
+   "url": "https://sports.yahoo.com/fantasy/articles/fpl-gameweek-19-scout-picks-100747753.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 4:20 AM ET",
-   "publishedAt": "2027-01-01T09:20:00.000Z",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/06439872a5c318292138ab2de5fca771.jpg",
+   "time": "Jan 1, 5:07 AM ET",
+   "publishedAt": "2027-01-01T10:07:47.000Z",
+   "image": "https://media.zenfs.com/en/last_word_on_sports_293/e1a727f2b81b49a5785d5dfa66725e9d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "2027 WJC Road to Gold: Exclusive With Jets Prospect on Sweden’s Gold-Medal Chances",
-   "summary": "Viktor Klingsell knows replacing some of the biggest contributors to Sweden’s 2026 World Juniors gold medal won’t be easy. The",
-   "url": "https://sports.yahoo.com/college-sports/articles/2027-wjc-road-gold-exclusive-091500636.html",
+   "headline": "Former NFL standout's one word to describe Commanders TE Ben Sinnott",
+   "summary": "Commanders TE Ben Sinnott received some massive praise on the \"Pat McAfee Show.\"",
+   "url": "https://sports.yahoo.com/nfl/articles/former-nfl-standouts-one-word-100738760.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 4:15 AM ET",
-   "publishedAt": "2027-01-01T09:15:00.000Z",
-   "image": "https://media.zenfs.com/en/sportsnaut_articles_397/fd6c26b5ff724311b49c8ac4e169d3a9.jpg",
+   "time": "Jan 1, 5:07 AM ET",
+   "publishedAt": "2027-01-01T10:07:38.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/41835295b798c8fee2f7483f7514070890fb1b1d74b4b556dded8f9b9aeaac6b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F8a44a7976991f6de381426b21bcd1991.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bengals beat Ravens in overtime to make play-offs",
-   "summary": "A Joe Burrow-inspired Cincinnati Bengals clinch an NFL play-off spot with victory in overtime against the Baltimore Ravens.",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-beat-ravens-overtime-play-091457029.html",
+   "headline": "Texas A&M QB pens send off after entering the transfer portal",
+   "summary": "Senior Texas A&M QB Marcel Reed penned his official so long to College Station after entering the transfer portal.",
+   "url": "https://sports.yahoo.com/college-football/articles/texas-m-qb-pens-send-100732872.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 4:14 AM ET",
-   "publishedAt": "2027-01-01T09:14:57.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/0065b4a3ac2de394bc2e17e3cb69f0f2.jpg",
+   "time": "Jan 1, 5:07 AM ET",
+   "publishedAt": "2027-01-01T10:07:32.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/e18437cfa909d5487ee481d78212001a69fed36208cdadf36c9c28179730747b/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Faggies_wire_usa_today_articles_632%2F23441662aa584311caef08f1a91267fa.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "How to watch Iowa women's basketball vs Michigan State on Friday",
+   "summary": "The Iowa women's basketball team heads back on the road to take on Michigan State. Here is what you need to know to watch the game.",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/watch-iowa-womens-basketball-vs-100705695.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 5:07 AM ET",
+   "publishedAt": "2027-01-01T10:07:05.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/5a60d2fe23d9da4400a293669a786c0ea53e54ec0919cf619c9026d9ce3a3c06/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawk_central_articles_538%2F8d5b8ddee50e8c47d4f47b4e4e9909c1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Ex-NFL GM calls on Steelers to re-sign Aaron Rodgers for huge comeback",
+   "summary": "Former NFL general manager Mike Tannenbaum believes the Pittsburgh Steelers should reunite with Aaron Rodgers to save their 2026 season.",
+   "url": "https://sports.yahoo.com/nfl/articles/ex-nfl-gm-calls-steelers-100615621.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 5:06 AM ET",
+   "publishedAt": "2027-01-01T10:06:15.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/b8d3668e3b36e614fb2b4930a8bef452ee4de902ac96ccd1d89df8b0527a1a32/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpittsburgh_steelers_wire_usa_today_sports_articles_164%2F997a46ec407cc86afae942ce65b0daea.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Polymarket Promo Code FOX: $25 Trading Bonus With $10 Deposit",
+   "summary": "Use Polymarket promo code FOX to get a $25 trading bonus when you deposit $10. New users only. 18+.",
+   "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code",
+   "source": "FOX Sports",
+   "time": "Jan 1, 5:00 AM ET",
+   "publishedAt": "2027-01-01T10:00:48.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/05/da21eeda-artboard-1-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1328,39 +1361,6 @@
    "publishedAt": "2027-01-01T04:06:39.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026 NFL, CFP Odds: Best Bets For CFP Quarterfinals, Broncos-Patriots",
-   "summary": "Sammy P has his eyes on two CFP quarterfinal games and he's picking two NFL Week 17 upsets.",
-   "url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfp-odds-best-bets-cfp-quarterfinals-broncos-patriots",
-   "source": "FOX Sports",
-   "time": "Dec 31, 10:26 PM ET",
-   "publishedAt": "2027-01-01T03:26:45.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/freeman-1223.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
-   "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
-   "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
-   "source": "CBS Sports",
-   "time": "Dec 31, 9:25 PM ET",
-   "publishedAt": "2027-01-01T02:25:52.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/469dde54-068b-405e-85b2-904d23743f29/dray-imagn.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Draymond Green landing spots: Ranking best fits for four-time NBA champion after Anthony Davis trade",
-   "summary": "Whether the Wizards go the buyout or trade route, it looks like they won't be keeping Green",
-   "url": "https://www.cbssports.com/nba/news/draymond-green-landing-spots-trade-buyout-celtics-76ers-lakers/",
-   "source": "CBS Sports",
-   "time": "Dec 31, 7:54 PM ET",
-   "publishedAt": "2027-01-01T00:54:56.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/d80e24cb-abd5-43ad-a4e0-346366040300/draymond-landing-spots-getty.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1387,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,458",
-   "change": "−2.46%",
+   "value": "$49,499",
+   "change": "−2.83%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,605",
-   "change": "−1.45%",
+   "value": "$1,614",
+   "change": "−1.31%",
    "dir": "down",
    "note": "24h"
   },
@@ -1408,17 +1408,17 @@
   }
  ],
  "ticker": [
+  "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
   "EPA head to serve as acting U.S. ambassador to the U.N.",
   "At least 65 people killed by avalanche in Himalayan village in Kashmir",
   "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+  "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
   "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
-  "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
-  "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
-  "California Supreme Court rejects Newsom’s request to commute all death sentences",
+  "California high court rejects Newsom's request on death row commutations",
   "Trump hikes Canada auto tariffs to 35%",
-  "Warning people will struggle to pay as energy bills rise",
-  "Who was Ian Charleson, the actor who inspired acclaimed film Elsinore?",
-  "Author discusses what's next for Taiwan",
-  "Taiwan pushes back against Trump's comments"
+  "US working to get stranded Americans out of Cuba, Trump says",
+  "Millions of kids in these states won't receive Trump's school choice tax credit",
+  "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
+  "When did getting free money become politically incorrect?"
  ]
 }
