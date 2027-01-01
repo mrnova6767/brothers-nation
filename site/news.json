@@ -1,6 +1,39 @@
 {
- "updated": "2027-01-01T06:31:02.259Z",
+ "updated": "2027-01-01T07:51:19.410Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
+   "summary": "Leanne Kennedy was on an all-inclusive holiday in Sharm el Sheikh when she developed symptoms.",
+   "url": "https://www.bbc.co.uk/news/articles/cmzxv22ky815o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:05 AM ET",
+   "publishedAt": "2027-01-01T07:05:31.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/971a/live/c7f2c160-f3c8-11f1-b69c-7967aa6eaa8e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "The Papers: 'Eric the Dread' and '£1,100 rise in living costs'",
+   "summary": "A cold snap and rising household bills are among the stories on the New Year's Day front pages.",
+   "url": "https://www.bbc.co.uk/news/articles/cqj6683k0g8do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:01 AM ET",
+   "publishedAt": "2027-01-01T07:01:52.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3199/live/46f41eb0-056b-11f2-86bc-5f84e64d2081.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 1:56 AM ET",
+   "publishedAt": "2027-01-01T06:56:01.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
@@ -14,17 +47,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Two arrested after man dies in Slough triple stabbing",
-   "summary": "Another man is in hospital in a serious condition while a woman suffered injuries to an arm, police say.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 1:07 AM ET",
-   "publishedAt": "2027-01-01T06:07:09.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1a2d/live/537ff930-6139-11ee-b101-6f93d6dfbcc2.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "The biggest pop culture and viral moments of 2026",
    "summary": "From Taylor Swift and Travis Kelce's wedding to Bad Bunny's halftime show, SiriusXM radio host Lamar Dawson joins CBS News to break down the biggest pop culture moments of the year.",
    "url": "https://www.cbsnews.com/video/biggest-pop-culture-viral-moments-of-2026/",
@@ -32,7 +54,8 @@
    "time": "Jan 1, 12:03 AM ET",
    "publishedAt": "2027-01-01T05:03:16.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/b6bac1f5-7a99-4939-8305-de4f623b59c8/thumbnail/1200x630/2aa9d38c689286ada143e9cb99e3c9b8/cbsn-fusion-biggest-pop-culture-viral-moments-of-2026-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -44,17 +67,6 @@
    "publishedAt": "2027-01-01T04:55:14.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Cincinnati-Bengals-defense.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
-   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 11:01 PM ET",
-   "publishedAt": "2027-01-01T04:01:24.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
    "cat": "breaking",
@@ -103,17 +115,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-   "summary": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-   "url": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 9:07 PM ET",
-   "publishedAt": "2027-01-01T02:07:11.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/9509/live/bf008420-053e-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Breaking down the new laws in 2027 that will impact daily life",
    "summary": "In 2027, new state laws ranging from minimum wage hikes to social media regulation for minors will take effect. CBS News 24/7 anchor Errol Barnett breaks it down.",
    "url": "https://www.cbsnews.com/video/breaking-down-new-2027-laws-that-will-impact-daily-life/",
@@ -132,7 +133,20 @@
    "time": "Dec 31, 8:20 PM ET",
    "publishedAt": "2027-01-01T01:20:39.000Z",
    "image": "https://s.abcnews.com/images/Politics/john-roberts-ap-gmh-230705_1688579501500_hpMain_2_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Louie Pérez, co-founder of Los Lobos, dies at 73",
+   "summary": "\"There are no words to express the depth of our loss,\" Los Lobos wrote in a statement Dec. 31.",
+   "url": "https://www.wesh.com/article/louie-perez-los-lobos-dies-at-73/74826095",
+   "source": "WESH 2",
+   "time": "Jan 1, 2:28 AM ET",
+   "publishedAt": "2027-01-01T07:28:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/bb4adcaf-a2de-4e18-9a43-c9e00b8938fb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -140,8 +154,8 @@
    "summary": "Entertainment icon Alicia Keys kicked off 2027 by announcing she will host the 69th annual Grammy Awards in February",
    "url": "https://www.wesh.com/article/alicia-keys-grammys-2027/74826046",
    "source": "WESH 2",
-   "time": "Jan 1, 1:12 AM ET",
-   "publishedAt": "2027-01-01T06:12:00.000Z",
+   "time": "Jan 1, 1:36 AM ET",
+   "publishedAt": "2027-01-01T06:36:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/0ae1565c-45d2-4f23-877d-101225a0291c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
@@ -152,8 +166,8 @@
    "summary": "Auckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
    "url": "https://www.wesh.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
    "source": "WESH 2",
-   "time": "Jan 1, 12:41 AM ET",
-   "publishedAt": "2027-01-01T05:41:00.000Z",
+   "time": "Jan 1, 1:31 AM ET",
+   "publishedAt": "2027-01-01T06:31:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/a7536689-f43e-4e53-a5f9-0e1185cfd4c1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
@@ -168,17 +182,6 @@
    "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/newyearsnow_2027-epg.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "The world of sports in 2026",
-   "summary": "The 2026 year in sports saw many exciting plays, nail-biting moments and historic championships.",
-   "url": "https://www.wesh.com/article/the-world-of-sports-in-2026/74825943",
-   "source": "WESH 2",
-   "time": "Jan 1, 12:19 AM ET",
-   "publishedAt": "2027-01-01T05:19:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/643d15d2-401e-4dc7-b731-d72651550dc1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -267,6 +270,17 @@
    "publishedAt": "2026-12-30T16:58:07.000Z",
    "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/03/shutterstock_2597191423.jpg?fit=1024%2C685&ssl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+   "summary": "The Second Amendment Foundation seeks summary judgment against New York's public transit gun ban, arguing the law leaves law-abiding riders defenseless.",
+   "url": "https://www.foxnews.com/politics/gun-rights-group-asks-court-overturn-nys-unconstitutional-subway-gun-ban",
+   "source": "Fox News",
+   "time": "Jan 1, 2:00 AM ET",
+   "publishedAt": "2027-01-01T07:00:15.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/kathy-hochul-12-15.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -391,15 +405,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
-   "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
-   "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
-   "source": "Fox News",
-   "time": "Dec 31, 7:28 PM ET",
-   "publishedAt": "2027-01-01T00:28:50.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-cuba-presser.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "cat": "world",
+   "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+   "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:50 AM ET",
+   "publishedAt": "2027-01-01T07:50:49.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump says US working to get stranded Americans out of Cuba",
+   "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 2:43 AM ET",
+   "publishedAt": "2027-01-01T07:43:07.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+   "summary": "Two-time NBA All-Star Wembanyama was devastating at the rim against the Hornets, throwing down half a dozen dunks.",
+   "url": "https://www.aljazeera.com/sports/2027/1/1/victor-wembanyama-san-antonio-spurs-charlotte-hornets-nba-basketball?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 2:19 AM ET",
+   "publishedAt": "2027-01-01T07:19:03.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261231__2311751838__v1__HighRes__SanAntonioSpursVCharlotteHornets-1798784242.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Eisenkot is carrying on Netanyahu’s settlement project",
+   "summary": "Israel’s allies are rewarding a change in leadership without demanding a change in policy towards Palestinians.",
+   "url": "https://www.aljazeera.com/opinions/2027/1/1/eisenkot-is-carrying-on-netanyahus-settlement-project?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 2:10 AM ET",
+   "publishedAt": "2027-01-01T07:10:41.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b375153ee98-1798787411.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
+   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 2:10 AM ET",
+   "publishedAt": "2027-01-01T07:10:27.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Nigerian capital welcomes 2027 with first New Year fireworks",
+   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 2:08 AM ET",
+   "publishedAt": "2027-01-01T07:08:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3750c2-1798787266.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -422,51 +491,6 @@
    "publishedAt": "2027-01-01T06:10:28.000Z",
    "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-   "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-   "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 1:02 AM ET",
-   "publishedAt": "2027-01-01T06:02:08.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2272526328-1798782074_9b4f29-1798782200.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
-   "headline": "Putin hails war effort as Russians wish for peace",
-   "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 1:01 AM ET",
-   "publishedAt": "2027-01-01T06:01:15.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798783202.jpg?resize=1615%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Photos: World welcomes 2027 with fireworks, music and tradition",
-   "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, people are welcoming 2027 with fireworks.",
-   "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 12:59 AM ET",
-   "publishedAt": "2027-01-01T05:59:38.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AP27001159349257-1798782093.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-   "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 12:54 AM ET",
-   "publishedAt": "2027-01-01T05:54:42.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798782865.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -504,36 +528,14 @@
   },
   {
    "cat": "world",
-   "headline": "Tornado hits LA as powerful storm upends California New Year celebrations",
-   "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-   "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 9:52 PM ET",
-   "publishedAt": "2027-01-01T02:52:11.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "California's Rose Parade postponed for first time ever over relentless storm",
-   "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-   "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 9:43 PM ET",
-   "publishedAt": "2027-01-01T02:43:08.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "At least 60 dead after avalanche buries Kashmir village",
-   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-   "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 8:43 PM ET",
-   "publishedAt": "2027-01-01T01:43:18.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "headline": "Survivors, bereaved mark anniversary of deadly Crans-Montana bar fire",
+   "summary": "Mourners gathered at the Swiss ski resort of Crans-Montana on Friday to mark the one year anniversary of a deadly fire that broke out in a bar killing 41 people gathered to celebrate the New Year. A criminal…",
+   "url": "https://www.france24.com/en/europe/20270101-survivors-bereaved-mark-anniversary-of-deadly-crans-montana-bar-fire",
+   "source": "France 24",
+   "time": "Dec 31, 10:16 PM ET",
+   "publishedAt": "2027-01-01T03:16:07.000Z",
+   "image": "https://s.france24.com/media/display/aed3daae-0591-11f2-a67f-dda51d11c6f2/w:1024/p:16x9/2775cb2c1435672c92ac5599ee0771f995f9a4f0.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,39 +671,6 @@
   },
   {
    "cat": "viral",
-   "headline": "If You Love The Feeling Of Sitting In An Organized Home, Try These 36 Things From Ikea",
-   "summary": "Beats scouring the Backrooms for your missing sock.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/colingorenstein/ikea-products-love-an-organized-home-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 1:01 AM ET",
-   "publishedAt": "2027-01-01T06:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/31/14/thumb/4pXSg6elL.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "I Could Never Gatekeep These 27 Walmart Beauty Products From You",
-   "summary": "Major must-haves that should be in your cart.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/estaakutekha/i-could-never-gatekeep-these-walmart-beauty-products",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 12:31 AM ET",
-   "publishedAt": "2027-01-01T05:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/23/thumb/tfYn3ZVRs.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "27 Clothing Pieces That Reviewers Say They Wore Multiple Times On Vacation",
-   "summary": "Multi-wear products = more room in your suitcase for souvenirs.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmagkershaw/clothing-pieces-that-reviewers-say-they-wore-multiple",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 12:01 AM ET",
-   "publishedAt": "2027-01-01T05:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/06/18/thumb/WVDDEMRGH.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "Hurdle hints and answers for January 1, 2027",
    "summary": "Hints and answers to today's Hurdle all in one place.",
    "url": "https://mashable.com/entertainment/hurdle-hints-answers-january-1-2027",
@@ -721,17 +690,6 @@
    "publishedAt": "2027-01-01T05:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/06RajVMS8IYeCfFAFHE2rCP/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "36 Fun Activity Products To Help Un-Rot Your Brain After Wayyyy Too Much Netflix",
-   "summary": "Time to cleanse those synapses with a monochrome coloring book and a five-pound bucket of air dry clay.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/fun-activity-products",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 11:31 PM ET",
-   "publishedAt": "2027-01-01T04:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/31/01/thumb/WwkicZb0l.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -800,6 +758,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
+   "cat": "viral",
+   "headline": "Pink Power Ranger hacker fills hidden-camera site with videos of herself on the toilet",
+   "summary": "Martha Root said she overwrote 4.6TB of secretly filmed videos, then handed police evidence on the site’s operators.",
+   "url": "https://www.dexerto.com/entertainment/pink-power-ranger-hacker-fills-hidden-camera-site-with-videos-of-herself-on-the-toilet-3440538/",
+   "source": "Dexerto",
+   "time": "Dec 31, 1:36 PM ET",
+   "publishedAt": "2026-12-31T18:36:08.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Pink-Power-Ranger-congresss.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "World of Warcraft Uber mod shuts down after pay-to-win claims",
+   "summary": "The creator of WoW Forever’s Uber-style mod shut it down days after claims that donors got priority.",
+   "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
+   "source": "Dexerto",
+   "time": "Dec 31, 11:33 AM ET",
+   "publishedAt": "2026-12-31T16:33:46.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/22/Dwarf-w-gold-world-of-warcraft.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Asmongold dares devs to make a better game than Concord in 28 days for $100,000",
+   "summary": "Asmongold’s AI game jam has $100,000 in prizes, but voters will judge entries by their trailers, not the games.",
+   "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
+   "source": "Dexerto",
+   "time": "Dec 31, 10:14 AM ET",
+   "publishedAt": "2026-12-31T15:14:56.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Asmongold-game-jam.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Erling Haaland admits he’s surprised by YouTube success & explains why he started it",
+   "summary": "Football superstar Erling Haaland admitted he is a little surprised by his YouTube success, even though he expected it to “go well.”",
+   "url": "https://www.dexerto.com/youtube/erling-haaland-admits-hes-surprised-by-youtube-success-explains-why-he-started-it-3440473/",
+   "source": "Dexerto",
+   "time": "Dec 31, 9:34 AM ET",
+   "publishedAt": "2026-12-31T14:34:51.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/07/15/erling-haaland-texas-shopping-spree.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
    "cat": "youtube",
    "headline": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026",
    "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected…",
@@ -830,17 +832,6 @@
    "time": "Dec 30, 2:39 PM ET",
    "publishedAt": "2026-12-30T19:39:13.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/Tubefilter_Uscreen_Featurejpg.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
-  },
-  {
-   "cat": "youtube",
-   "headline": "Some Twitch streamers are running 24/7 broadcasts of archive content. But should they?",
-   "summary": "When a creator uploads a long-form video to YouTube, it lives there forever. New–or returning–viewers can rack up watch time for days, months, years, even decades after its original posting date. And if they’re in the…",
-   "url": "https://www.tubefilter.com/2026/12/30/twitch-rerun-channels-gladd-admiralbahroo-monetization-discoverability/",
-   "source": "Tubefilter",
-   "time": "Dec 30, 2:31 AM ET",
-   "publishedAt": "2026-12-30T07:31:49.000Z",
-   "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
   },
   {
@@ -977,6 +968,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Dave Chappelle makes awkward ‘wife’ remark about Andy Cohen’s engagement on NYE live broadcast",
+   "summary": "Dave Chappelle ended 2026 with a dud.",
+   "url": "https://pagesix.com/2027/01/01/celebrity-news/dave-chappelle-makes-awkward-wife-remark-about-andy-cohens-engagement-on-new-years-eve-live-broadcast/",
+   "source": "Page Six",
+   "time": "Jan 1, 2:44 AM ET",
+   "publishedAt": "2027-01-01T07:44:33.000Z",
+   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fdave-chappelle-ripped-awkward-wife-153428943.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Megadeth frontman Dave Mustaine discovered throat cancer after dentist visit for mouth pain",
    "summary": "The fiery-haired, snarling vocalist of thrash metal band Megadeth learned he had throat cancer in 2019.",
    "url": "https://pagesix.com/2027/01/01/celebrity-news/megadeth-frontman-dave-mustaine-discovered-throat-cancer-after-dentist-visit/",
@@ -1021,14 +1023,14 @@
   },
   {
    "cat": "celebs",
-   "headline": "Andy Cohen admits he ‘completely messed up’ his proposal to Kevin Sobieski during New Year’s Eve 2027 show with Anderson Cooper",
-   "summary": "Cohen announced his engagement to Sobieski hours before his beloved New Year's Eve countdown show.",
-   "url": "https://pagesix.com/2026/12/31/entertainment/andy-cohen-admits-he-completely-messed-up-his-proposal-to-kevin-sobieski-during-new-years-eve-2027-show-with-anderson-cooper/",
-   "source": "Page Six",
-   "time": "Dec 31, 8:31 PM ET",
-   "publishedAt": "2027-01-01T01:31:17.000Z",
-   "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2Fandy-cohen-left-anderson-cooper-153416381.jpg?w%3D1024",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+   "headline": "Andy Cohen Gushes About Engagement During CNN New Year's Eve Special",
+   "summary": "Andy Cohen dished on his proposal to new fiancé Kevin Sobieski during CNN’s New Year’s Eve Live 2026. Sharing sweet details with his cohost Anderson Cooper during the Thursday, December 31 broadcast, Cohen, 58, said he…",
+   "url": "https://www.usmagazine.com/celebrity-news/news/andy-cohen-gushes-about-engagement-during-cnn-new-years-eve/",
+   "source": "Us Weekly",
+   "time": "Dec 31, 8:21 PM ET",
+   "publishedAt": "2027-01-01T01:21:15.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2292226302-andy-cohen-kevin-sobieskijpg.jpg?crop=377px%2C105px%2C1260px%2C713px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1076,6 +1078,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Nick Cannon and Bre Tiesi Enjoy Bahamas Getaway With Son to Celebrate NYE",
+   "summary": "Nick Cannon jetted off to the Bahamas with Bre Tiesi and their son, Legendary, just in time to ring in the new year. Tiesi, 35, documented the trio’s excursions at the Baha Mar Resorts in Nassau, Bahamas, via her…",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/nick-cannon-bre-tiesi-enjoy-bahamas-getaway-with-son-legendary/",
+   "source": "Us Weekly",
+   "time": "Dec 31, 7:29 PM ET",
+   "publishedAt": "2027-01-01T00:29:37.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Nick-Cannon-and-Selling-Sunset-Bre-Tiesi-Take-Son-Legendary-to-Bahamas-for-New-Years-Eve-Raising_The_Cannons_n_S1_E5_00_00_04_11R.jpg?crop=625px%2C80px%2C1311px%2C740px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "2026 Was the Foundation Glow-Up Year: We're Taking These Into 2027",
    "summary": "From beauty editors to makeup enthusiasts, everyone knows 2026 is the year that the serum foundation went mainstream. No longer are our complexion products heavy, cakey, or drying; they're...",
    "url": "https://www.eonline.com/news/1439191/the-best-serum-foundations-of-2026-to-shop-in-2027?cmpid=rss-syndicate-genericrss-us-top_stories",
@@ -1084,29 +1097,6 @@
    "publishedAt": "2027-01-01T00:00:00.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261231/902ea1b9-8ba5-4054-b9db-2d1fac946342_1798745702.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Andy Cohen's Engagement, Christie Brinkley's Fitness Regimen, More Top Stories",
-   "summary": "Get a rundown of Us‘ top stories making headlines in celebrity news, sports and entertainment on December 31, 2026. Here are the key takeaways: • Andy Cohen announced his engagement to boyfriend Kevin Sobieski via…",
-   "url": "https://www.usmagazine.com/celebrity-news/news/andy-cohen-announces-engagement-and-more-top-us-stories/",
-   "source": "Us Weekly",
-   "time": "Dec 31, 6:58 PM ET",
-   "publishedAt": "2026-12-31T23:58:27.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Andy-Cohen-Engagement-Supermodel-Christie-Brinkley-Fitness-Regimen.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Who Is Kevin Sobieski? Meet Andy Cohen's Fiancé",
-   "summary": "Why, yes, we are watching what happens live in Andy Cohen's love life. Because when the Bravo exec turned up to New York City's Via Carota to celebrate his 58th birthday in June 2026, he had an...",
-   "url": "https://www.eonline.com/news/1432643/who-is-kevin-sobieski-andy-cohens-new-boyfriend?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 31, 6:38 PM ET",
-   "publishedAt": "2026-12-31T23:38:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260604/0e7217e3-1715-45dc-95c5-3625da191115_1780581015.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64",
-   "top": true
   },
   {
    "cat": "tech",
@@ -1242,48 +1232,58 @@
   },
   {
    "cat": "sports",
-   "headline": "‘We’re not the new team anymore’: Mammoth fans enjoy Winter Classic win at home",
-   "summary": "Coyotes loyalists and brand-new Mammoth fans shared a “once-in-a-lifetime” night as the Mammoth won their first NHL Winter Classic.",
-   "url": "https://sports.yahoo.com/nhl/articles/not-team-anymore-mammoth-fans-061256831.html",
+   "headline": "Bengals’ Ja’Marr Chase ties Chad Johnson’s all-time record with monster TNF game",
+   "summary": "The Cincinnati Bengals avoided complete humiliation inside Paycor Stadium on Thursday, surviving a serious scare from the Baltimore Ravens, and it only took a historic performance from Ja’Marr Chase to make it happen…",
+   "url": "https://sports.yahoo.com/nfl/articles/bengals-ja-marr-chase-ties-074051350.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 1:12 AM ET",
-   "publishedAt": "2027-01-01T06:12:56.000Z",
-   "image": "https://media.zenfs.com/en/deseret_news_992/a5cd8a4b8481c535446863dc4150fd68.jpg_up.jpg",
+   "time": "Jan 1, 2:40 AM ET",
+   "publishedAt": "2027-01-01T07:40:51.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/4419adf49e7da237b38facf1091dd476.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bad news for Commanders ahead of Week 17 showdown vs Jaguars",
-   "summary": "The Commanders will be without Treylon Burks, among others, again in Week 17.",
-   "url": "https://sports.yahoo.com/nfl/articles/bad-news-commanders-ahead-week-060934224.html",
+   "headline": "The adventure of an unlikely GB team before the padel boom",
+   "summary": "How two Spaniards and a nearly 80-year-old Briton took Great Britain to the padel World Championships when hardly anyone knew what the sport was.",
+   "url": "https://sports.yahoo.com/college-sports/articles/adventure-unlikely-gb-team-padel-073844249.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 1:09 AM ET",
-   "publishedAt": "2027-01-01T06:09:34.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fddb7de46035e099317a79d2dda2711f1971c485d820fd15ef54edc1577a5a9d/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwashington_football_wire_usa_today_sports_articles_166%2F342b3950e7453a374e9913f18fedbfb9.jpg",
+   "time": "Jan 1, 2:38 AM ET",
+   "publishedAt": "2027-01-01T07:38:44.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Floyd Mayweather Just Held An Open Workout Despite A Lawsuit Trying To Stop His Fight",
-   "summary": "Floyd Mayweather vs. Matty Floyd is still set for Jan. 2 in Bangkok. Get the latest on the CSI Sports lawsuit, the $24.99 PPV and what it means for Mayweather in 2027.",
-   "url": "https://sports.yahoo.com/boxing/articles/floyd-mayweather-just-held-open-060742041.html",
+   "headline": "Memorable 2026 sporting moments in the West",
+   "summary": "We've put together a list of some of the most memorable sporting moments of 2026 in the West.",
+   "url": "https://sports.yahoo.com/olympics/articles/memorable-2026-sporting-moments-west-073832466.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 1:07 AM ET",
-   "publishedAt": "2027-01-01T06:07:42.000Z",
-   "image": "https://media.zenfs.com/en/forbes_contributor_845/49b8a262ce1f3ca96e89e125f548d73b.jpg_up.jpg",
+   "time": "Jan 1, 2:38 AM ET",
+   "publishedAt": "2027-01-01T07:38:32.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/d6b882342a12fe258676ea15d4423465.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "How to watch Iowa vs Notre Dame in the CFP, TV, time, betting odds",
-   "summary": "The 11-seeded Hawkeyes take on 3-seed Notre Dame in the College Football Playoff quarterfinals. Here's how to keep tabs on Friday's Cotton Bowl.",
-   "url": "https://sports.yahoo.com/college-football/articles/watch-iowa-vs-notre-dame-060125844.html",
+   "headline": "Tee Higgins tops the century mark yet again in thrilling Week 17 win",
+   "summary": "Tee Higgins finished with seven catches for 106 yards against the Ravens in Week 17, helping the Bengals clinch the AFC North title.",
+   "url": "https://sports.yahoo.com/nfl/articles/tee-higgins-tops-century-mark-073719786.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 1:01 AM ET",
-   "publishedAt": "2027-01-01T06:01:25.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/38f826ea6ea3b0c73918857d7698b6e5f6561ccc3a764f7605d78387978722dd/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhawk_central_articles_538%2Fadbff91ad74d6ab65e08714ecf65282e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
+   "time": "Jan 1, 2:37 AM ET",
+   "publishedAt": "2027-01-01T07:37:19.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/fbc366a1aa8df01019e4145c51983caf9f458e2760cf02730308e207ec10d086/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fc2d5f6d72526c2eb81b6edf5c6641c9d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Leeds United predicted XI vs Everton: Daniel Farke faces late selection calls after 5-0 win",
+   "summary": "Leeds United welcome Everton to Elland Road on New Year’s Day, looking to continue their impressive run of form with another Premier League victory.The Whites thrashed Hull City 5-0 in their previou...",
+   "url": "https://sports.yahoo.com/soccer/articles/leeds-united-predicted-xi-vs-073700381.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 2:37 AM ET",
+   "publishedAt": "2027-01-01T07:37:00.000Z",
+   "image": "https://media.zenfs.com/en/sportsview_articles_932/2d434404ff2975026a1ffd2719dcb024.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1361,17 +1361,6 @@
    "publishedAt": "2027-01-01T03:26:45.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/freeman-1223.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
-   "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
-   "url": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
-   "source": "CBS Sports",
-   "time": "Dec 31, 9:25 PM ET",
-   "publishedAt": "2027-01-01T02:25:52.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/469dde54-068b-405e-85b2-904d23743f29/dray-imagn.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1398,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,251",
-   "change": "−3.69%",
+   "value": "$49,320",
+   "change": "−3.79%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
    "value": "$1,599",
-   "change": "−2.96%",
+   "change": "−2.98%",
    "dir": "down",
    "note": "24h"
   },
@@ -1419,17 +1408,17 @@
   }
  ],
  "ticker": [
+  "Louie Pérez, co-founder of Los Lobos, dies at 73",
   "Alicia Keys to host 2027 Grammys",
-  "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-  "How to watch Iowa vs Notre Dame in the CFP, TV, time, betting odds",
   "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
+  "The biggest pop culture and viral moments of 2026",
   "Trump raises US auto tariffs on Canada in trade war escalation",
   "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
   "California Supreme Court rejects Newsom’s request to commute all death sentences",
-  "Who Is Kevin Sobieski? Meet Andy Cohen's Fiancé",
-  "France’s 2027 presidential election has the country and Europe on edge",
-  "Two arrested after man dies in Slough triple stabbing",
-  "Putin hails war effort as Russians wish for peace",
-  "Ukraine’s Zelenskyy urges country to stand strong against Russia"
+  "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
+  "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+  "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
+  "Eisenkot is carrying on Netanyahu’s settlement project",
+  "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
  ]
 }
