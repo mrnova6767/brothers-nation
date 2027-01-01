@@ -1,6 +1,28 @@
 {
- "updated": "2027-01-01T03:31:16.795Z",
+ "updated": "2027-01-01T04:37:00.871Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 11:01 PM ET",
+   "publishedAt": "2027-01-01T04:01:24.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Times Square Alliance president on the New Year's organization and festivities",
+   "summary": "Tom Harris, president of the Times Square Alliance, joins CBS News from 1515 Broadway to discuss the New Year's festivities and organization.",
+   "url": "https://www.cbsnews.com/video/times-square-alliance-president-new-years-organization-festivities/",
+   "source": "CBS News",
+   "time": "Dec 31, 10:51 PM ET",
+   "publishedAt": "2027-01-01T03:51:51.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/81461e98-bccc-40f3-9193-81a4a52a8d95/thumbnail/1200x630/e0cbc0a3a00c7705f3536759c6267bc7/cbsn-fusion-times-square-alliance-president-new-years-organization-festivities-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
@@ -14,7 +36,7 @@
   },
   {
    "cat": "breaking",
-   "headline": "Newsom’s bid to commute all death sentences fails at California Supreme Court",
+   "headline": "California Supreme Court rejects Newsom’s request to commute all death sentences",
    "summary": "Gov. Gavin Newsom’s blanket proposal to grant clemency to all 548 convicted murderers on California’s death row failed Thursday after a key majority of justices in the state’s highest court did not back him.",
    "url": "https://www.nbcnews.com/news/us-news/newsoms-bid-commute-death-sentences-fails-california-supreme-court-rcna617317",
    "source": "NBC News",
@@ -80,17 +102,6 @@
   },
   {
    "cat": "breaking",
-   "headline": "Why your hangover might feel especially bad - and food swaps to try today",
-   "summary": "Dr Andrew Scholey of the Alcohol Hangover Research Group advises what to eat after a heavy night.",
-   "url": "https://www.bbc.co.uk/news/articles/cq23jm3lde5vo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 8:43 PM ET",
-   "publishedAt": "2027-01-01T01:43:13.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6047/live/4a9a2dd0-051f-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
    "headline": "Postponed Rose Parade will take place Saturday, officials say",
    "summary": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
    "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
@@ -123,15 +134,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Kids count down to a New Year's noon celebration with the same excitement, just early",
-   "summary": "For some families with little ones, the clock has already struck midnight. Mark Strassmann explains.",
-   "url": "https://www.cbsnews.com/video/kids-count-down-new-years-noon-celebration-same-excitement-just-early/",
-   "source": "CBS News",
-   "time": "Dec 31, 7:55 PM ET",
-   "publishedAt": "2027-01-01T00:55:35.000Z",
-   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/354ec357-05f3-4bd8-9262-39d661e36573/thumbnail/1200x630/fbd57ff7741d35f899dfa2b0f9002eb3/cbsn-fusion-kids-count-down-new-years-noon-celebration-same-excitement-just-early-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
+   "summary": "2027 is nearly here! Around the world, people are counting down the hours and minutes until the clock strikes midnight. In the U.S., that means a day filled with fireworks as the new year’s celebrations move closer and…",
+   "url": "https://www.fox35orlando.com/live-blog/news/watch-live-new-years-eve-fireworks-ring-2027-around-world",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 31, 11:16 PM ET",
+   "publishedAt": "2027-01-01T04:16:58.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/newyearsnow_2027-epg.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
+   "top": true
   },
   {
    "cat": "orlando",
@@ -139,10 +151,21 @@
    "summary": "Auckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
    "url": "https://www.wesh.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
    "source": "WESH 2",
-   "time": "Dec 31, 10:26 PM ET",
-   "publishedAt": "2027-01-01T03:26:00.000Z",
+   "time": "Dec 31, 10:42 PM ET",
+   "publishedAt": "2027-01-01T03:42:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/4bd14a6b-f5fa-4170-bf84-a14ae2b27f1e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "One man dead from crash caused by driver attempting to flee from a traffic stop",
+   "summary": "An Orlando man is in custody after troopers say he tried to evade a Wednesday traffic stop, sparking a crash that killed another driver and injured a passenger.",
+   "url": "https://www.fox35orlando.com/news/one-man-dead-from-crash-caused-driver-attempting-flee-from-traffic-stop",
+   "source": "FOX 35 Orlando",
+   "time": "Dec 31, 10:22 PM ET",
+   "publishedAt": "2027-01-01T03:22:11.000Z",
+   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/gregory-smith.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -190,18 +213,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
-   "summary": "2027 is nearly here! Around the world, people are counting down the hours and minutes until the clock strikes midnight. In the U.S., that means a day filled with fireworks as the new year’s celebrations move closer and…",
-   "url": "https://www.fox35orlando.com/live-blog/news/watch-live-new-years-eve-fireworks-ring-2027-around-world",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 31, 9:45 PM ET",
-   "publishedAt": "2027-01-01T02:45:15.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/newyearsnow_2027-epg.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
    "headline": "Orange County family murdered four days ago with no police update",
    "summary": "Critics say the Orange County Sheriff's Office needs to communicate better following the death of a local family.",
    "url": "https://www.wftv.com/news/local/orange-county-family-murdered-four-days-ago-with-no-police-update/N5XI32242FAORJRJL34YDJCEYI/",
@@ -235,28 +246,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Lost puppy saved from highway after escaping crash with a thermal drone",
-   "summary": "After surviving a car crash, a 10-month-old Shar-Pei puppy named Mochi nearly lost his life dodging traffic along a busy Central Florida highway interchange. Thanks to teamwork, thermal drone technology and a familiar…",
-   "url": "https://www.fox35orlando.com/news/lost-puppy-saved-from-highway-after-escaping-crash-thermal-drone",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 31, 7:30 PM ET",
-   "publishedAt": "2027-01-01T00:30:04.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/lost-puppy-saved-from-highway-with-a-thermal-drone.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Patients worry about 2027 coverage as AdventHealth and UnitedHealthcare awaits deal",
-   "summary": "As thousands of Floridians count down to 2027, the clock is also ticking on a high-stakes healthcare stalemate that could disrupt care for patients across the state.",
-   "url": "https://www.fox35orlando.com/news/patients-worry-about-2027-coverage-adventhealth-unitedhealthcare-awaits-deal",
-   "source": "FOX 35 Orlando",
-   "time": "Dec 31, 7:03 PM ET",
-   "publishedAt": "2027-01-01T00:03:50.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/41975638426-9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "80-year-old driver crashes through Hobby Lobby, 3 hospitalized in Colorado",
    "summary": "An 80-year-old driver crashed through a Hobby Lobby, sending three people to hospitals.",
    "url": "https://www.wftv.com/news/local/80-year-old-driver-crashes-through-hobby-lobby-3-hospitalized-colorado/APQ46A5CWFGI5DO7PHQBGHMWNU/",
@@ -267,15 +256,49 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
+   "cat": "orlando",
+   "headline": "Florida education headlines that defined 2026",
+   "summary": "From a policy perspective, Florida’s education decisionmakers responded to the shooting at Florida State University with a campus safety package, formulated an approach to artificial intelligence in the classroom…",
+   "url": "https://www.orlandoweekly.com/news/florida-news/florida-education-headlines-that-defined-2026/",
+   "source": "Orlando Weekly",
+   "time": "Dec 30, 11:58 AM ET",
+   "publishedAt": "2026-12-30T16:58:07.000Z",
+   "image": "https://i0.wp.com/www.orlandoweekly.com/wp-content/uploads/2026/03/shutterstock_2597191423.jpg?fit=1024%2C685&ssl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=orlandoweekly.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "California Supreme Court blocks Newsom's death row clemency push",
+   "summary": "The California Supreme Court declined to recommend commutations for roughly 380 death row inmates, blocking Gov. Gavin Newsom from clearing out the state's death row.",
+   "url": "https://www.foxnews.com/politics/california-supreme-court-blocks-newsoms-death-row-clemency-push",
+   "source": "Fox News",
+   "time": "Dec 31, 10:54 PM ET",
+   "publishedAt": "2027-01-01T03:54:38.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2022/11/931/523/Newsom-3.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
+   "top": true
+  },
+  {
    "cat": "politics",
    "headline": "California high court rejects Newsom's request on death row commutations",
    "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
    "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
    "source": "CBS News",
-   "time": "Dec 31, 10:29 PM ET",
-   "publishedAt": "2027-01-01T03:29:00.000Z",
+   "time": "Dec 31, 10:50 PM ET",
+   "publishedAt": "2027-01-01T03:50:41.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/c4bfc7c4-3145-4038-a0e7-f565b0400dae/thumbnail/1200x630/a03ddd670ed4ff9fa818caf1df7604b6/ap26357262862724.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
+   "summary": "President Trump said Thursday that there was “nothing imminent” planned regarding renewing strikes and military action against Iran but warned that the country was \"misbehaving.\" “They’re misbehaving. They’re really…",
+   "url": "https://thehill.com/homenews/administration/6311298-trump-iran-misbehaving-nothing-imminent/",
+   "source": "The Hill",
+   "time": "Dec 31, 10:48 PM ET",
+   "publishedAt": "2027-01-01T03:48:24.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP27001078249518-e1798771200995.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
    "top": true
   },
   {
@@ -357,17 +380,6 @@
   },
   {
    "cat": "politics",
-   "headline": "DC planning commission approves Trump's East Potomac Park golf course renovations",
-   "summary": "The National Capital Planning Commission (NCPC) approved President Trump’s plans to remake the East Potomac Park’s golf courses Thursday after five hours of public testimony decrying the move. The commission voted to…",
-   "url": "https://thehill.com/homenews/administration/6311193-ncpc-approves-trump-golf-course-plans/",
-   "source": "The Hill",
-   "time": "Dec 31, 7:31 PM ET",
-   "publishedAt": "2027-01-01T00:31:16.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/11/east_potomac_golf_102326upi01_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
    "summary": "President Donald Trump directed the Justice Department to investigate suspected allies of Havana under the Cold War-era Communist Control Act of 1954.",
    "url": "https://www.foxnews.com/politics/trump-turns-sights-cuba-communist-allies-america-invoking-decades-old-cold-war-law",
@@ -389,26 +401,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
-   "summary": "President Donald Trump signed the ROTOR Act, mandating new collision-prevention tech nearly two years after the deadly midair collision killed 67 people.",
-   "url": "https://www.foxnews.com/politics/trump-signs-sweeping-aviation-safety-reforms-dc-midair-crash-killed-67-exposed-failures",
-   "source": "Fox News",
-   "time": "Dec 31, 6:20 PM ET",
-   "publishedAt": "2026-12-31T23:20:55.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/dc-plane-crash-potomac-river-us-capitol.png?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
    "cat": "world",
    "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
    "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
    "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
    "source": "CBS News",
-   "time": "Dec 31, 10:15 PM ET",
-   "publishedAt": "2027-01-01T03:15:00.000Z",
+   "time": "Dec 31, 11:25 PM ET",
+   "publishedAt": "2027-01-01T04:25:08.000Z",
    "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Dec 31, 11:10 PM ET",
+   "publishedAt": "2027-01-01T04:10:27.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "world",
@@ -490,18 +503,6 @@
   },
   {
    "cat": "world",
-   "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-   "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-   "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Dec 31, 8:08 PM ET",
-   "publishedAt": "2027-01-01T01:08:55.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
    "summary": "Russia and Ukraine swapped 350 prisoners of war each on Thursday, completing the latest stage of the largest exchange since the start of the war, even as they accused each other of violating a 48-hour New Year…",
    "url": "https://www.france24.com/en/europe/20261231-russia-and-ukraine-swap-hundreds-more-prisoners-on-first-day-of-new-year-ceasefire",
@@ -576,8 +577,7 @@
    "time": "Dec 31, 6:22 PM ET",
    "publishedAt": "2026-12-31T23:22:08.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108577710-1798468092024-gettyimages-2310719563-AFP_E3DR3RT.jpeg?v=1798468294&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -669,24 +669,46 @@
   },
   {
    "cat": "viral",
-   "headline": "\"I Should Have Married Him\": 17 Surprisingly Strange Celebrity Couples Who Will Make You Question Everything",
-   "summary": "Martha Stewart dumped Sir Anthony Hopkins because she couldn't look at him without seeing Hannibal Lecter from The Silence of the Lambs.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/graceholtzclaw/weird-past-celebrity-couples",
+   "headline": "36 Fun Activity Products To Help Un-Rot Your Brain After Wayyyy Too Much Netflix",
+   "summary": "Time to cleanse those synapses with a monochrome coloring book and a five-pound bucket of air dry clay.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/fun-activity-products",
    "source": "BuzzFeed",
-   "time": "Dec 31, 10:16 PM ET",
-   "publishedAt": "2027-01-01T03:16:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/20/19/thumb/cOMgeFHnI.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Dec 31, 11:31 PM ET",
+   "publishedAt": "2027-01-01T04:31:03.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/31/01/thumb/WwkicZb0l.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Reviewers Over Fifty Are Obsessed With These 35 Beauty Products Under $30",
-   "summary": "\"It removed 60 years' worth of stains,\" said an avid smoker and red wine-drinker about the VieBeauti teeth-whitening pens.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/amandadavis3/beauty-under-30-reviewers-over-50-love",
+   "headline": "Graveyard Shift Employees Are Sharing Their \"Nobody Believes Me\" Stories, And I Officially Have Chills All Over My Body",
+   "summary": "\"I gave the dog some of my lunch, and then picked him up...\" (It wasn't a dog.)View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jeremyhayes/unreal-graveyard-shift-stories",
    "source": "BuzzFeed",
-   "time": "Dec 31, 10:01 PM ET",
-   "publishedAt": "2027-01-01T03:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/21/thumb/XO2fvMf6N.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Dec 31, 11:31 PM ET",
+   "publishedAt": "2027-01-01T04:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/15/thumb/vMtIEjDHd.jpg?crop=2988%3A1992%3B6%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "What Role Would You Play In This Dystopian World? Survive And Find Out",
+   "summary": "Let's see how you navigate this dystopian...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mandyfinch/if-an-ai-powered-cyberattack-shut-down-the-country-who-would",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 11:21 PM ET",
+   "publishedAt": "2027-01-01T04:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/01/thumb/h0pqf4Jiq.jpg?crop=2987%3A1991%3B7%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "12 Celebs Whose Wild Text Messages Were Exposed",
+   "summary": "I didn't expect Kylie Jenner's tweet.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/chelseastewart/celebrity-messages-exposed-fs2",
+   "source": "BuzzFeed",
+   "time": "Dec 31, 11:16 PM ET",
+   "publishedAt": "2027-01-01T04:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2023-11/3/18/enhanced/78d1b72c2910/original-2154-1699034602-4.jpg?crop=1244:829;0,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -732,28 +754,6 @@
    "publishedAt": "2027-01-01T03:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/06qDUrjD1sAmFbofedbxPTT/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "25 Home Items To Turn Your Place Into The Coziest Lil’ Cuddle Nest",
-   "summary": "“I’d rather just stay in” is about to become your fave phrase after discovering this LoveSac sectional.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/dayshavedewi/items-to-turn-place-into-cuddle-nest",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 9:31 PM ET",
-   "publishedAt": "2027-01-01T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/01/01/thumb/BJ8stOnqc.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You Can Answer 12/15 Of These Pop Culture Words Correctly, Your English Teacher Would Be Proud",
-   "summary": "So, so confusing.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/audreyworboys/pop-culture-spelling-quiz",
-   "source": "BuzzFeed",
-   "time": "Dec 31, 9:30 PM ET",
-   "publishedAt": "2027-01-01T02:30:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/08/18/thumb/qdVlwa2F-v.jpg?crop=2490%3A1660%3B5%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -842,6 +842,28 @@
    "publishedAt": "2026-12-30T07:31:49.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/kelly-sikkema-XSWi1oJA8ik-unsplash.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
+   "summary": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s…",
+   "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
+   "source": "Deadline",
+   "time": "Dec 31, 11:34 PM ET",
+   "publishedAt": "2027-01-01T04:34:51.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "Anderson Cooper Loses It When Andy Cohen Suggests Sparring With AI on NYE: “Not Our Friend”",
+   "summary": "The Bravo mainstay had the journalist laughing again on CNN's holiday special, 'New Year’s Eve Live.'",
+   "url": "https://www.hollywoodreporter.com/tv/tv-news/anderson-cooper-laughs-andy-cohen-suggests-sparring-ai-nye-1236788424/",
+   "source": "The Hollywood Reporter",
+   "time": "Dec 31, 11:05 PM ET",
+   "publishedAt": "2027-01-01T04:05:55.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Anderson-Cooper-Andy-Cohen-getty-H-2026.png?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -952,28 +974,6 @@
    "publishedAt": "2027-01-01T00:06:04.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-3.40.37-PM.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "Critic Removes Negative ‘Harry Potter’ Review From Rotten Tomatoes After Being Slammed for Not Watching the Show",
-   "summary": "YouTuber and critic Jessie Earl, known as Jessie Gender on X and YouTube, has removed her negative review of HBO’s new “Harry Potter” series from Rotten Tomatoes after social media users complained that she admitted…",
-   "url": "https://variety.com/2026/tv/news/critic-removes-negative-harry-potter-review-rotten-tomatoes-1236987272/",
-   "source": "Variety",
-   "time": "Dec 31, 6:49 PM ET",
-   "publishedAt": "2026-12-31T23:49:45.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/HarryPotter-DominicMcLaughin-wand.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
-  },
-  {
-   "cat": "movies",
-   "headline": "How To Watch Saturday’s Delayed Rose Parade On TV & Streaming",
-   "summary": "In a literal case of raining on the parade, the 2027 Tournament of Roses procession has been postponed until Saturday, January 2, as Mother Nature is foiling the New Year’s Day festivities for the first time in 20…",
-   "url": "https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/",
-   "source": "Deadline",
-   "time": "Dec 31, 6:21 PM ET",
-   "publishedAt": "2026-12-31T23:21:22.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/Alta-Dena-storm.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1242,6 +1242,61 @@
   },
   {
    "cat": "sports",
+   "headline": "Missouri-Baylor Texas Bowl erupts into brawl at end of game after onside kick hit",
+   "summary": "Baylor's Gavin Freeman incited a brawl at the end of the Texas Bowl with a late hit on Missouri after the Tigers recovered an onside kick.",
+   "url": "https://sports.yahoo.com/college-football/articles/missouri-baylor-texas-bowl-erupts-042310052.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 11:23 PM ET",
+   "publishedAt": "2027-01-01T04:23:10.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/8834030b0211b0227388169a9559307e323946c8a00571e1c1972a0a58da1389/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F5c47fcaffb9d3d6ac77b27871c1a70af.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "'Holy cow!' Kirk Herbstreit stunned by Bengals' late fumble recovery",
+   "summary": "Amazon Prime video analyst Kirk Herbstreit was stunned when the Cincinnati Bengals' recovered a fumble during the fourth quarter against the Ravens.",
+   "url": "https://sports.yahoo.com/nfl/articles/holy-cow-kirk-herbstreit-stunned-041915502.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 11:19 PM ET",
+   "publishedAt": "2027-01-01T04:19:15.000Z",
+   "image": "https://media.zenfs.com/en/cincinnati-com-the-enquirer/60adafab1b5c530fac7d83ab536e1c21.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "No. 21 Ole Miss women beat No. 22 Oklahoma 85-77, its first home win against the Sooners since 1998",
+   "summary": "Jada Richard scored 21 point and had seven assists for No. 21 Mississippi, and the Rebels rallied from an 11-point deficit to beat No. 22 Oklahoma 85-77 on Thursday night in the Southeastern Conference opener for both…",
+   "url": "https://sports.yahoo.com/womens-college-basketball/articles/no-21-ole-miss-women-041822133.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 11:18 PM ET",
+   "publishedAt": "2027-01-01T04:18:22.000Z",
+   "image": "https://media.zenfs.com/en/nbcsports.com/ee89f1bdb44f03038a8bc0ecc1fb22d6.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Warriors’ reaction to Stephen Curry’s Draymond Green farewell sums it all up",
+   "summary": "Fifteen years, four championships, and countless battles together made Stephen Curry and Draymond Green more than just teammates . So when the Golden State Warriors sent Green to the Washington Wizards, it marked the…",
+   "url": "https://sports.yahoo.com/nba/articles/warriors-reaction-stephen-curry-draymond-041725254.html",
+   "source": "Yahoo Sports",
+   "time": "Dec 31, 11:17 PM ET",
+   "publishedAt": "2027-01-01T04:17:25.000Z",
+   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/0cc64fdad447f5411a5215c8b71d90b6.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "time": "Dec 31, 11:06 PM ET",
+   "publishedAt": "2027-01-01T04:06:39.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "2026 NFL, CFP Odds: Best Bets For CFP Quarterfinals, Broncos-Patriots",
    "summary": "Sammy P has his eyes on two CFP quarterfinal games and he's picking two NFL Week 17 upsets.",
    "url": "https://www.foxsports.com/stories/college-football/2026-nfl-cfp-odds-best-bets-cfp-quarterfinals-broncos-patriots",
@@ -1250,61 +1305,6 @@
    "publishedAt": "2027-01-01T03:26:45.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/freeman-1223.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Bengals safety leaves game early after a scary collision with Derrick Henry",
-   "summary": "Cook’s head collided with Henry’s left thigh as the 6-foot-3, 252-pound back rumbled into a end zone for a 9-yard touchdown in the first quarter to cap a six-play, 89-yard drive.",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-safety-leaves-game-early-031921985.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 10:19 PM ET",
-   "publishedAt": "2027-01-01T03:19:21.000Z",
-   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/8123760e3429adaebe690b795f942ed3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Ibn McDaniels, Music City Bowl defensive MVP, returning in 2027",
-   "summary": "After picking off two passes in a bowl game victory, cornerback Ibn McDaniels is reportedly returning to Penn State in 2027.",
-   "url": "https://sports.yahoo.com/college-football/articles/ibn-mcdaniels-music-city-bowl-031754959.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 10:17 PM ET",
-   "publishedAt": "2027-01-01T03:17:54.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/0383c8db3a0e2c5ca3686011b553795c7abc668ee5b074da8f1d3c6c4d34e4e3/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnittany_lions_wire_usa_today_articles_595%2Ff1b68815c2020ea42944d44927422d68.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "It's official: Anthony Davis joins Warriors, trade sending Draymond Green to Wizards goes through",
-   "summary": "Green will not report to the Wizards in the short term as the sides look to flip him in another trade.",
-   "url": "https://sports.yahoo.com/nba/articles/official-anthony-davis-joins-warriors-031658150.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 10:16 PM ET",
-   "publishedAt": "2027-01-01T03:16:58.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/be609da58f5239a5e4ebc3adcc01cabcfd96899643924d8aac7746b9d99d6eb0/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnbcsports.com%2Ffba7a7fe6924ae2ce86e8dc61f99ecb3.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Davante Adams remains sidelined Thursday",
-   "summary": "Los Angeles Rams WR Davante Adams misses Thursday's practice",
-   "url": "https://sports.yahoo.com/nfl/articles/davante-adams-remains-sidelined-thursday-031620510.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 10:16 PM ET",
-   "publishedAt": "2027-01-01T03:16:20.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/bd8832cf924cace81dbbf2a579e9a319493ac7388086469eb584c8279c3ea298/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F8175740f20ac1b6f895b8a73fc99aa4e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Derrick Henry joins NFL's exclusive 14,000-yard rushing club",
-   "summary": "Derrick Henry became the seventh player in NFL history to reach 14,000 career rushing yards during Baltimore's matchup against Cincinnati",
-   "url": "https://sports.yahoo.com/nfl/articles/derrick-henry-joins-nfls-exclusive-031447108.html",
-   "source": "Yahoo Sports",
-   "time": "Dec 31, 10:14 PM ET",
-   "publishedAt": "2027-01-01T03:14:47.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/22b8d9c093de9f148c011b1e8813b975a6dd81e06091bed7cd0ea905ee2807cf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbaltimore_ravens_wire_usa_today_sports_articles_532%2Fb6d97f21cf2ec1b89b9d9b3d88f5e1c4.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1353,17 +1353,6 @@
   },
   {
    "cat": "sports",
-   "headline": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "time": "Dec 31, 7:27 PM ET",
-   "publishedAt": "2027-01-01T00:27:34.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/29/2ec050af-5c36-4405-aa45-dc6898559fed/pop-tarts-bowl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Polymarket Promo Code FOX: Claim a $25 Bonus for Bengals vs. Ravens",
    "summary": "Polymarket Promo Code FOX: Claim a $25 Bonus for Bengals vs. Ravens.",
    "url": "https://www.foxsports.com/stories/predictions/polymarket-promo-code-fox-claim-25-bonus-bengals-vs-ravens",
@@ -1372,6 +1361,17 @@
    "publishedAt": "2027-01-01T00:27:15.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/joe-3-scaled-e1798763121412.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Fantasy Football Week 17 Start 'Em & Sit 'Em Running Backs: Add Kaelon Black to every championship lineup",
+   "summary": "Zach Charbonnet and Emanuel Wilson offer championship upside, while Breece Hall and Omarion Hampton are flex options at best",
+   "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-17-start-em-sit-em-running-backs/",
+   "source": "CBS Sports",
+   "time": "Dec 31, 7:26 PM ET",
+   "publishedAt": "2027-01-01T00:26:39.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/11/0ae66f87-00fd-4853-9fbd-a9a0cab98170/derrick-henry-baltimore-ravens-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1384,7 +1384,7 @@
   },
   {
    "name": "Dow",
-   "value": "49,520.78",
+   "value": "49,520.80",
    "change": "−0.88%",
    "dir": "down",
    "note": "Dec 31"
@@ -1398,15 +1398,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,281",
-   "change": "−3.02%",
+   "value": "$49,157",
+   "change": "−3.95%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,594",
-   "change": "−2.75%",
+   "value": "$1,590",
+   "change": "−3.25%",
    "dir": "down",
    "note": "24h"
   },
@@ -1419,17 +1419,17 @@
   }
  ],
  "ticker": [
-  "California high court rejects Newsom's request on death row commutations",
   "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
+  "Trump raises US auto tariffs on Canada in trade war escalation",
+  "California Supreme Court blocks Newsom's death row clemency push",
+  "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
   "California's Rose Parade postponed for first time ever over relentless storm",
   "Trinidad Chambliss Leads Ole Miss Over USC In Las Vegas Bowl Shootout",
-  "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
   "Who Is Kevin Sobieski? Meet Andy Cohen's Fiancé",
-  "Trump hikes Canada auto tariffs to 35%",
   "Russia and Ukraine swap hundreds more prisoners on first day of New Year ceasefire",
+  "Times Square Alliance president on the New Year's organization and festivities",
+  "One man dead from crash caused by driver attempting to flee from a traffic stop",
   "Orlando food distribution center closes out 2026 with free eats for hundreds of families",
-  "Driver fleeing traffic stop ends up in deadly Pine Hills crash, troopers say",
-  "Police: Woman drove off with 5 kids as man clung to SUV roof in Orange City",
-  "The Stock Market Is Showing Something It Has Shown Only 4 Other Times in Almost a Century. History Says How Stocks Fared From There."
+  "Police: Woman drove off with 5 kids as man clung to SUV roof in Orange City"
  ]
 }
