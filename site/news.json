@@ -1,6 +1,72 @@
 {
- "updated": "2027-01-01T22:24:21.388Z",
+ "updated": "2027-01-01T22:56:54.865Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Fort Lauderdale airport closes after plane's nose gear collapses on landing",
+   "summary": "The incident occurred at Fort Lauderdale-Hollywood International Airport.",
+   "url": "https://abcnews.com/US/fort-lauderdale-airport-closes-after-planes-nose-gear/story?id=139302080",
+   "source": "ABC News",
+   "time": "Jan 1, 5:50 PM ET",
+   "publishedAt": "2027-01-01T22:50:40.000Z",
+   "image": "https://s.abcnews.com/images/General/Breaking-News-banner-abc-ps-181024_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Littler to face Humphries in huge semi-final clash",
+   "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+   "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 5:49 PM ET",
+   "publishedAt": "2027-01-01T22:49:28.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/412c/live/e2c17190-062d-11f2-b35e-17ae91c042fd.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+   "summary": "A JetBlue plane was evacuated at Fort Lauderdale-Hollywood International Airport on Friday afternoon when its nose gear collapsed.",
+   "url": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing",
+   "source": "Fox News",
+   "time": "Jan 1, 5:42 PM ET",
+   "publishedAt": "2027-01-01T22:42:23.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/931/524/jetblue-tail.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "These new laws took effect on January 1. Here's what they do.",
+   "summary": "CBS News' Errol Barnett breaks down some of the more than 1,400 new laws that took effect on Friday, Jan. 1, 2027.",
+   "url": "https://www.cbsnews.com/video/these-new-laws-took-effect-on-january-1/",
+   "source": "CBS News",
+   "time": "Jan 1, 5:42 PM ET",
+   "publishedAt": "2027-01-01T22:42:14.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/3bfd9b58-790e-4f07-bcda-7e28730d77c9/thumbnail/1200x630/6ba84f6a6c91e3b116d29e64c65bda05/cbsn-fusion-these-new-laws-took-effect-on-january-1st-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Leeds beat struggling Everton to jump into top four",
+   "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+   "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 5:39 PM ET",
+   "publishedAt": "2027-01-01T22:39:12.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a17e/live/f021dff0-0632-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Watch: Extreme weather events of 2026",
+   "summary": "CBS meteorologist Jessica Burch recaps the more than $20 billion weather disasters the U.S. faced in 2026 and previews what is in the forecast for 2027.",
+   "url": "https://www.cbsnews.com/video/extreme-weather-events-of-2026/",
+   "source": "CBS News",
+   "time": "Jan 1, 5:30 PM ET",
+   "publishedAt": "2027-01-01T22:30:11.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/86ee414a-9b68-4e18-9bda-4f062e633c5e/thumbnail/1200x630/0fe9e0e940b3286157ef5edb685f684e/cbsn-fusion-extreme-weather-events-of-2026-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Investigation into killing of unarmed woman by police officer turned over to DA",
@@ -21,17 +87,6 @@
    "time": "Jan 1, 5:15 PM ET",
    "publishedAt": "2027-01-01T22:15:22.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2027/01/01/1d3ec795-bdbc-4d7e-915f-25924d265232/thumbnail/1200x630/4ef047362e0aa6aceb12dd55151cff5c/cbsn-fusion-relive-the-most-intense-crime-stories-of-2026-from-lindsay-clancy-to-nancy-guthrie-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "A look back at how AI shaped 2026",
-   "summary": "Artificial intelligence was everywhere in 2026. CBS News' Mugo Odigwe looks back at some of the biggest AI stories of the past year, from Anthropic's IPO to Jensen Huang's Senate testimony.",
-   "url": "https://www.cbsnews.com/video/a-look-back-at-how-ai-shaped-2026/",
-   "source": "CBS News",
-   "time": "Jan 1, 5:08 PM ET",
-   "publishedAt": "2027-01-01T22:08:13.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/834ebbd7-378a-40e2-a87f-8ec1a68daebe/thumbnail/1200x630/aaee9da06c5e33cee7dfdad60d6a4785/cbsn-fusion-a-look-back-at-how-ai-shaped-2026-thumbnail.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
@@ -58,24 +113,13 @@
   },
   {
    "cat": "breaking",
-   "headline": "\"The Points Guy\" editor on how to travel more in 2027",
-   "summary": "Clint Henderson, managing editor at \"The Points Guy,\" joins CBS News to share the smartest travel destinations of 2027 for those looking for a good deal on their vacation.",
-   "url": "https://www.cbsnews.com/video/the-points-guy-editor-on-how-to-travel-more-in-2027/",
-   "source": "CBS News",
-   "time": "Jan 1, 5:00 PM ET",
-   "publishedAt": "2027-01-01T22:00:25.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/086d6aff-268a-4dd8-ab56-4dfc0b374d73/thumbnail/1200x630/d647a8187ff80eeba5cc2ede8eb38b2f/cbsn-fusion-the-points-guy-editor-on-how-to-travel-more-in-2027-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-   "summary": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
-   "url": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss",
+   "headline": "Five-year-old boy dies in parents' arms after developing sepsis",
+   "summary": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+   "url": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 1, 4:47 PM ET",
-   "publishedAt": "2027-01-01T21:47:59.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
+   "time": "Jan 1, 4:48 PM ET",
+   "publishedAt": "2027-01-01T21:48:58.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -90,60 +134,59 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Fantasy football owners can exhale as Jahmyr Gibbs 'good to go' for Lions vs Bears NFC North title game",
-   "summary": "Dan Campbell says Jahmyr Gibbs is \"good to go\" for the Detroit Lions' Week 17 NFC North title game in Chicago, while McCaffrey and Lamb owners scramble.",
-   "url": "https://www.foxnews.com/outkick-sports/fantasy-football-owners-exhale-jahmyr-gibbs-good-go-lions-bears-nfc-north-title-game",
-   "source": "Fox News",
-   "time": "Jan 1, 4:22 PM ET",
-   "publishedAt": "2027-01-01T21:22:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/jahmyr-gibbs-touchdown-detroit-lions-scaled.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "'Making a Murderer' subject gets life prison sentence commuted",
-   "summary": "He was convicted of rape and murder as a teenager.",
-   "url": "https://abcnews.com/US/wireStory/making-murderer-subject-gets-life-prison-sentence-commuted-139300507",
-   "source": "ABC News",
-   "time": "Jan 1, 3:50 PM ET",
-   "publishedAt": "2027-01-01T20:50:30.000Z",
-   "image": "https://s.abcnews.com/images/US/wirestory_f0c560131cbf2568693989d2b302995f_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "US intel officials say Cuba is 'moving forward rapidly' with drone capabilities",
-   "summary": "Top US intel officials told lawmakers Cuba's ability to threaten US interests remains, cited concern over it \"moving forward rapidly\" with developing drone capabilities.",
-   "url": "https://abcnews.com/Politics/us-intelligence-officials-cuba-moving-forward-rapidly-drone/story?id=139300504",
-   "source": "ABC News",
-   "time": "Jan 1, 3:21 PM ET",
-   "publishedAt": "2027-01-01T20:21:27.000Z",
-   "image": "https://s.abcnews.com/images/International/cuba-30-gty-gmh-261228_1798474397384_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "California teen arrested in fatal shooting of his parents",
-   "summary": "A California community was in shock Friday after a 17-year-old boy was arrested in connection with the fatal shooting of his parents, who were found dead in their bed.",
-   "url": "https://www.nbcnews.com/news/us-news/california-teen-arrested-fatal-shooting-parents-rcna617382",
-   "source": "NBC News",
-   "time": "Jan 1, 2:50 PM ET",
-   "publishedAt": "2027-01-01T19:50:11.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-nbc-bay-area-shooting-ew-332p-b96122.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+   "cat": "orlando",
+   "headline": "Fort Lauderdale-Hollywood International Airport closed due to aircraft emergency, FAA says",
+   "summary": "A ground stop was issued Friday for Fort Lauderdale-Hollywood International Airport due to an aircraft emergency, according to the Federal Aviation Administration.",
+   "url": "https://www.wesh.com/article/fort-lauderdale-airport-closed-aircraft-emergency/74827995",
+   "source": "WESH 2",
+   "time": "Jan 1, 5:51 PM ET",
+   "publishedAt": "2027-01-01T22:51:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/9189bea7-3c3b-453e-b491-d17ee62d3af8.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
-   "summary": "A massive winter storm is slamming parts of California with more flash flooding on its second day and disrupting New Year's plans.",
-   "url": "https://www.wesh.com/article/blizzard-conditions-and-flooding-hit-northern-california-while-rain-moves-into-southern-areas/74827388",
+   "headline": "Boy wakes up to find stranger wearing his clothes, lying beside him in bed",
+   "summary": "A 13-year-old boy in Florida describes the disturbing encounter with a man who police say climbed through his bedroom window and changed into the child's clothes, including his underwear.",
+   "url": "https://www.wesh.com/article/florida-fort-pierce-intruder-boy-bedroom-wearing-clothes/74826979",
    "source": "WESH 2",
-   "time": "Jan 1, 4:58 PM ET",
-   "publishedAt": "2027-01-01T21:58:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/c3c3765f-6a36-43d2-b5d8-3736d4c4ea66.jpg",
+   "time": "Jan 1, 5:46 PM ET",
+   "publishedAt": "2027-01-01T22:46:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/32f71284-ebb1-4a2e-b7f7-cd501611404b/51b34da9-eac1-46ea-80b9-7aa4957a636b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "St. Cloud road, closed for repairs after washout, nears completion",
+   "summary": "Construction equipment has become a common sight over the last few months in one St. Cloud neighborhood. But soon, that could change.",
+   "url": "https://www.wesh.com/article/st-cloud-road-repairs-after-washout/74827792",
+   "source": "WESH 2",
+   "time": "Jan 1, 5:38 PM ET",
+   "publishedAt": "2027-01-01T22:38:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/0a4fe1c1-6e10-451d-9411-08cace909569/b04a81aa-6607-45d4-bd42-cbfa9fa5446f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Convicted of animal cruelty in Florida? You could still legally own a pet",
+   "summary": "Florida’s newly expanded animal cruelty database can tell you whether someone has been convicted of abusing an animal, what they were convicted of and even what tattoos they have.",
+   "url": "https://www.clickorlando.com/news/local/2027/01/01/convicted-of-animal-cruelty-in-florida-you-could-still-legally-own-a-pet/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 5:32 PM ET",
+   "publishedAt": "2027-01-01T22:32:45.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/a7769f5e-c0a0-4d9b-b97b-82f12f028f40/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "NASA, William Shatner, Pierce Brosnan, Jordin Sparks and other celebs team up for Global Creativity Week",
+   "summary": "As the new year begins, children around the world can put their creativity to work with the help of NASA and several celebrities during Crayola Creativity Week.",
+   "url": "https://www.fox35orlando.com/news/global-crayola-creativity-week-2027",
+   "source": "FOX 35 Orlando",
+   "time": "Jan 1, 5:06 PM ET",
+   "publishedAt": "2027-01-01T22:06:55.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/untitled-december-03-2026-at-11.15.16.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -158,17 +201,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "Multiple New Year's weapons complaints investigated in Volusia, sheriff's office says",
-   "summary": "Volusia County deputies responded to multiple weapons complaints during New Year's as residents reported their homes were being struck by bullets.",
-   "url": "https://www.wesh.com/article/volusia-new-years-weapons-complaints-investigated/74827625",
-   "source": "WESH 2",
-   "time": "Jan 1, 4:44 PM ET",
-   "publishedAt": "2027-01-01T21:44:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/b54008b1-c904-4087-ac71-fdab5526764d.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Marion County retirement community residents fight mandatory HOA fee adding more than $1,400 a year",
    "summary": "Hundreds of residents in a Marion County retirement community are pushing back after a once-optional amenity fee became mandatory at the start of the new year — adding $118 a month to some homeowners’ bills.",
    "url": "https://www.clickorlando.com/news/local/2027/01/01/marion-county-retirement-community-residents-fight-mandatory-hoa-fee-adding-more-than-1400-a-year/",
@@ -180,49 +212,25 @@
   },
   {
    "cat": "orlando",
-   "headline": "Osceola County nonprofit executive director arrested on sexual battery charge",
-   "summary": "The executive director of a Central Florida nonprofit is in jail without bond, facing a felony charge.",
-   "url": "https://www.wesh.com/article/osceola-county-nonprofit-director-arrested-sexual-battery/74827713",
-   "source": "WESH 2",
-   "time": "Jan 1, 4:40 PM ET",
-   "publishedAt": "2027-01-01T21:40:00.000Z",
-   "image": "https://kubrick.htvapps.com/vidthumb/9bd0a6a2-b333-4d78-99da-1fd816ee6517/5c624828-7820-4d6a-8444-0846b88ac38a.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "Louie Pérez, co-founder of 'La Bamba' band Los Lobos, dies at 73",
-   "summary": "Louie Pérez, co-founder of Los Lobos, the Grammy-winning band behind the 1980s hit “La Bamba,” has died at 73.",
-   "url": "https://www.fox35orlando.com/news/louie-perez-co-founder-la-bamba-band-los-lobos-dies-73",
+   "headline": "2027 celestial events you won’t want to miss",
+   "summary": "From meteor showers to planetary encounters, 2027 offers plenty of reasons to look up at the night sky.",
+   "url": "https://www.fox35orlando.com/news/2027-celestial-events-you-wont-want-miss",
    "source": "FOX 35 Orlando",
-   "time": "Jan 1, 1:50 PM ET",
-   "publishedAt": "2027-01-01T18:50:25.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2027/01/gettyimages-2266223327-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
+   "time": "Jan 1, 3:11 PM ET",
+   "publishedAt": "2027-01-01T20:11:42.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2027/01/earth-and-mars.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Patients keep in-network access as AdventHealth, UnitedHealthcare reach agreement",
-   "summary": "AdventHealth and UnitedHealthcare announced Friday that the two companies reached an agreement, allowing Florida patients to keep in-network access.",
-   "url": "https://www.fox35orlando.com/news/adventhealth-unitedhealthcare-reach-agreement-network-access",
+   "headline": "In 2026, there were millions of vehicles and household products recalled - Here's a recap of the top recalls",
+   "summary": "Major automakers and consumer brands issued a wave of recalls in 2026, pulling millions of vehicles and household products off the market nationwide.",
+   "url": "https://www.fox35orlando.com/news/top-product-car-recalls-2026",
    "source": "FOX 35 Orlando",
-   "time": "Jan 1, 12:40 PM ET",
-   "publishedAt": "2027-01-01T17:40:51.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2026/12/41975638426-9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Florida gas tax goes up on New Year’s Day. Here’s what drivers will pay in 2027",
-   "summary": "Starting January 1, Florida’s minimum tax on regular gasoline increases by one cent, going from 38 cents to 39 cents per gallon. The change is part of Florida’s annual fuel-tax adjustment, which is tied to inflation.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/florida-gas-tax-goes-up-on-new-years-day-heres-what-drivers-will-pay-in-2027/",
-   "source": "WKMG News 6",
-   "time": "Jan 1, 12:16 PM ET",
-   "publishedAt": "2027-01-01T17:16:57.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/2ed110b5-e09f-4acf-87eb-32d5cf9582be/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "time": "Jan 1, 2:16 PM ET",
+   "publishedAt": "2027-01-01T19:16:24.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/untitled-december-29-2026-at-15.41.13-1.jpeg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -258,15 +266,15 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
   },
   {
-   "cat": "orlando",
-   "headline": "Nutrition coach says one cheap breakfast staple is worth eating every single day",
-   "summary": "A woman who battled her own weight issues and is now a nutrition coach is sharing how a simple breakfast food swap is helping people eat better and lose pounds more effectively — especially in the age of GLP-1s and…",
-   "url": "https://www.fox35orlando.com/news/nutrition-coach-says-one-cheap-breakfast-staple-is-worth-eating-every-single-day",
-   "source": "FOX 35 Orlando",
-   "time": "Jan 1, 9:33 AM ET",
-   "publishedAt": "2027-01-01T14:33:51.000Z",
-   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2027/01/gettyimages-930148520-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
+   "cat": "politics",
+   "headline": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
+   "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
+   "source": "NPR",
+   "time": "Jan 1, 5:42 PM ET",
+   "publishedAt": "2027-01-01T22:42:56.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "politics",
@@ -378,7 +386,8 @@
    "time": "Jan 1, 8:59 AM ET",
    "publishedAt": "2027-01-01T13:59:28.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/12/31/959ec674-d884-4ad4-b588-a5697dedda9d/thumbnail/1200x630/ac3e1b6e933a63c3c668df94d74c307c/gettyimages-646896630.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
   },
   {
    "cat": "politics",
@@ -392,15 +401,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "EPA head to serve as acting U.S. ambassador to the U.N.",
-   "summary": "President Donald Trump says EPA Administrator Lee Zeldin will also serve as acting U.S. ambassador to the United Nations, the latest example of a Trump cabinet member wearing multiple hats.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6098034/epa-head-to-serve-as-acting-u-s-ambassador-to-the-u-n",
+   "cat": "world",
+   "headline": "UK migrant crossings fall to lowest level in six years in 2026",
+   "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 5:52 PM ET",
+   "publishedAt": "2027-01-01T22:52:42.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/ap_6b381d3c42bd5-1798839612.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+   "summary": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders",
    "source": "NPR",
-   "time": "Jan 1, 4:16 AM ET",
-   "publishedAt": "2027-01-01T09:16:06.000Z",
+   "time": "Jan 1, 5:42 PM ET",
+   "publishedAt": "2027-01-01T22:42:49.000Z",
    "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Did Iran supply Cuba with drones? What we know about US claims",
+   "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+   "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 5:32 PM ET",
+   "publishedAt": "2027-01-01T22:32:50.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3803e8-1798833128.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -483,17 +514,6 @@
   },
   {
    "cat": "world",
-   "headline": "French police investigate new year explosion that injured dozens",
-   "summary": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 4:27 PM ET",
-   "publishedAt": "2027-01-01T21:27:54.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798838867.jpg?resize=1728%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
    "summary": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
@@ -502,17 +522,6 @@
    "publishedAt": "2027-01-01T20:52:08.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Goma residents cling to hope for 2027 amid persistent insecurity",
-   "summary": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 3:41 PM ET",
-   "publishedAt": "2027-01-01T20:41:10.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798836059.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -526,15 +535,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Cuba says drones at military site bombed by U.S. were defensive",
-   "summary": "A military official who showed journalists around shrapnel-shredded buildings rejected President Trump's claim they housed weapons posing a threat to the U.S.",
-   "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/",
-   "source": "CBS News",
-   "time": "Jan 1, 1:11 PM ET",
-   "publishedAt": "2027-01-01T18:11:32.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/01/66d17c78-38f0-4c92-8104-469ab050fec4/thumbnail/1200x630/723b4b290e327119b664bbe816d135f8/ap27001625440029.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "cat": "money",
+   "headline": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+   "summary": "Even some of the stock market's biggest winners have lost half their value while the overall market was doing just fine.",
+   "url": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 5:38 PM ET",
+   "publishedAt": "2027-01-01T22:38:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F8dffd9d9d886d61b54793849eb7f931e5225f5c1-2048x1365.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Your supply chain isn’t resilient—it’s just hiding risk on your smallest supplier’s balance sheet",
+   "summary": "Before the next supply shock hits, companies should have to publish who gets cut first in a shortage—and face penalties if they refuse.",
+   "url": "https://fortune.com/2027/01/01/supply-chain-resilience-myth-small-suppliers-risk/",
+   "source": "Fortune",
+   "time": "Jan 1, 5:00 PM ET",
+   "publishedAt": "2027-01-01T22:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2305284209-e1798613275921.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -557,17 +577,6 @@
    "publishedAt": "2027-01-01T21:35:34.000Z",
    "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1787747647/images/MRNA-stock-2/MRNA-stock-2.png?_i=AA",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "You’re About to Pull Out Your W-2s. $1,000 in H&R Block Five Years Ago Has More Than Doubled",
-   "summary": "H&R Block's stock swung from a spring slump driven by AI fears to a November high, yet one window of returns stands out. Can a tax-prep giant trading at a bargain multiple keep outrunning the market while robots eye…",
-   "url": "https://247wallst.com/investing/2027/01/01/youre-about-to-pull-out-your-w-2s-1000-in-hr-block-five-years-ago-has-more-than-doubled/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Jan 1, 4:33 PM ET",
-   "publishedAt": "2027-01-01T21:33:45.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2021/08/imageForEntry6-hmn.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -659,61 +668,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "‘I’m just scared’: A Virginia family’s power payment is up $91 a month as data centers strain the grid",
-   "summary": "Data centers accounted for an estimated 63% of one grid price spike. Ohio, Amazon, and Microsoft say they have ways to keep costs off household bills.",
-   "url": "https://fortune.com/2027/01/01/data-centers-electricity-bills-who-pays/",
-   "source": "Fortune",
-   "time": "Jan 1, 10:38 AM ET",
-   "publishedAt": "2027-01-01T15:38:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2308533876.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Everyone Embodies A Certain OG MCU Character — Choose Random Foods To Reveal Who You Are",
-   "summary": "Can't take on Doom with an empty stomach!View Entire Post ›",
-   "url": "https://www.buzzfeed.com/docoratedoom/pick-between-these-foods-and-well-reveal-which-mcu-character",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:21 PM ET",
-   "publishedAt": "2027-01-01T22:21:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/15/thumb/VlJSIS-CL.jpg?crop=2994%3A1996%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "My Sister And I Were All We Had. One Morning Changed Everything.",
-   "summary": "“Grandpa Walter’s eyes filled with sadness. He was a deeply Catholic man, and he whispered five words in that hallway that I’ll never forget.”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/tammyrabideau/sisters-sudden-death-family-estranged",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:07 PM ET",
-   "publishedAt": "2027-01-01T22:07:39.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2027-01/01/21/thumb/DGv0fVzgX.png?crop=800:533;0,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "29 Decadent But Affordable Products For Your Cheap Queen Era",
-   "summary": "You don't have to bust up your whole budget to enjoy this new ~confetti cake~ lotion and this handy coffee caddy.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/emmalord9/cheap-queen-era-products-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 5:01 PM ET",
-   "publishedAt": "2027-01-01T22:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/21/01/thumb/7d-5Uk3FV.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Gen Z Can't Seem To Stop Doing This 1 Post In Photos That Certainly Shows Off Their Décolletage",
-   "summary": "Selena Gomez, Dua Lipa and Kylie Jenner have all done it. You’re probably seeing it on your Instagram feed, too.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/brittanywong/gen-z-boob-chest-breast-rest-hand-pose-fs",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 4:49 PM ET",
-   "publishedAt": "2027-01-01T21:49:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-09/18/20/thumb/FMoY4UCN5.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
    "cat": "viral",
    "headline": "Ryan Trahan is quitting YouTube after 10 years with one last $10M challenge",
    "summary": "Ryan Trahan says 2027 will be his final year on YouTube, and he wants to raise at least $10 million for Make-A-Wish.",
@@ -802,6 +756,50 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
+   "cat": "viral",
+   "headline": "Its 2027. Do you understand the Erosion Bird meme yet?",
+   "summary": "The 2027 bird meme, also known as the Opium Bird or Erosion Bird, has been circulating on TikTok since 2023. Here's what it means and why it's back.",
+   "url": "https://mashable.com/life/2027-erosion-opium-bird-meme-explained",
+   "source": "Mashable",
+   "time": "Jan 1, 10:31 AM ET",
+   "publishedAt": "2027-01-01T15:31:03.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/01KNhn06JoyyvbBXObls6Dx/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Man Says His Sister Took Credit for His Christmas Gifts to Her Kids for 4 Years, Then He Told Them the Truth",
+   "summary": "A man said in a Reddit post that he had been buying Christmas gifts for his sister’s children for years, but his sister had been taking credit for the presents. After learning the truth, the man said his sister’s…",
+   "url": "https://dailydot.com/man-says-his-sister-took-credit-for-his-christmas-gifts-to-her-kids-for-4-years-then-he-told-them-the-truth/",
+   "source": "The Daily Dot",
+   "time": "Jan 1, 9:39 AM ET",
+   "publishedAt": "2027-01-01T14:39:51.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Woman-Cries-After-Brother-Reveals-He-Was-Behind-Her-Kids-Christmas-Gifts-All-Along.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Redditor Says Former Dating Partner Wants Them Off a Group Trip Without Refunding Their Money",
+   "summary": "A Reddit user’s post about a former dating partner allegedly pressuring them to withdraw from a trip without reimbursing their costs drew mixed reactions, with some backing the refund request. u/JuniorPersimmon8601…",
+   "url": "https://dailydot.com/redditor-says-former-dating-partner-wants-them-off-a-group-trip-without-refunding-their-money/",
+   "source": "The Daily Dot",
+   "time": "Jan 1, 8:33 AM ET",
+   "publishedAt": "2027-01-01T13:33:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-Reddit-user-describes-a-dispute-over-a-prepaid-group-trip-after-a-falling-out-with-the-person-who-invited-them.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Woman Says Her Bridesmaid Kept Making Excuses Until She Finally Cut Her Out of the Wedding",
+   "summary": "A TikTok creator says her wedding exposed a painful reality about an eight-year friendship. After repeated cancellations and unanswered messages, she asked her college friend to step down as a bridesmaid. Viewers now…",
+   "url": "https://dailydot.com/bride-eight-year-friendship-ends-bridesmaid-drama/",
+   "source": "The Daily Dot",
+   "time": "Jan 1, 7:33 AM ET",
+   "publishedAt": "2027-01-01T12:33:06.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/bride-kicks-friend-out-wedding-party-bridesmaid-drama-tiktok_54737f.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
    "cat": "youtube",
    "headline": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026",
    "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected…",
@@ -814,7 +812,7 @@
   },
   {
    "cat": "movies",
-   "headline": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In SoCal",
+   "headline": "‘Twister’s Sean Whalen Playfully Reprises Role From 1996 Movie Amid Reports Of Tornados In So Cal",
    "summary": "At least Sean Whalen is finding a little levity amid reports of very extreme weather in Southern California. The actor who played a storm chasing navigator named Allan Sanders in the 1996 movie Twister donned a…",
    "url": "https://deadline.com/2027/01/twisters-sean-whalen-spoofs-role-tornados-1237261255/",
    "source": "Deadline",
@@ -946,6 +944,39 @@
   },
   {
    "cat": "celebs",
+   "headline": "Matt Damon’s Daughter Isabella Reacts to His TikToks in Rare Comment",
+   "summary": "That’s a wrap on 2026—and possibly Matt Damon’s favorite Gen Z slang. After The Odyssey star showcased his love for the “6,7,” trend—which has roots in the 2025 Skrilla song \"Doot Doot (6...",
+   "url": "https://www.eonline.com/news/1439213/matt-damons-daughter-isabella-damon-makes-rare-comment-on-odyssey-tiktoks?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Jan 1, 5:27 PM ET",
+   "publishedAt": "2027-01-01T22:27:40.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/471274bc-a3de-47b5-8522-ec797ca737db_1798842076.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "General Hospital’s Kelly Monaco Shares Addiction Battle",
+   "summary": "Kelly Monaco is turning the page on a new chapter. The General Hospital alum—who exited the soap opera in 2024—shared that she has been battling substance addiction and struggling with her mental...",
+   "url": "https://www.eonline.com/news/1439212/kelly-monaco-of-general-hospital-shares-addiction-battle-sobriety?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Jan 1, 5:23 PM ET",
+   "publishedAt": "2027-01-01T22:23:07.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/d124699a-374b-4dcb-98c9-6e799273b80a_1798839384.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Bella Hadid’s Ex Adan Banuelos Engaged To Former GF Months After Splitting From Supermodel",
+   "summary": "2:23 PM PT -- A source close to the couple tells TMZ ... the pair dated years ago for a time before going their separate ways. However, they recently drifted back together and are very much in love and looking forward…",
+   "url": "https://www.tmz.com/2027/01/01/bella-hadid-ex-adan-banuelos-engaged/",
+   "source": "TMZ",
+   "time": "Jan 1, 5:19 PM ET",
+   "publishedAt": "2027-01-01T22:19:48.000Z",
+   "image": "https://imagez.tmz.com/image/9f/16by9/2027/01/01/9ffe85db33c04efc8f5cc4a73be60cea_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Sommer Ray Rings In 2027 As A Sexy Silver Ball Drop!",
    "summary": "Sommer Ray is dropping the jaws -- and the ball -- as she rang in 2027 in seriously sexy style! The fitness hottie turned heads on social media in a dazzling look, proving she's got all the right moves to make this New…",
    "url": "https://www.tmz.com/2027/01/01/sommer-ray-hot-new-years-pictures/",
@@ -1041,39 +1072,6 @@
    "time": "Jan 1, 3:56 PM ET",
    "publishedAt": "2027-01-01T20:56:10.000Z",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20260922/26fa9685-47f2-412d-93a0-7e1103699b16_1790112144.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Olivia Wilde Slays in One-Piece Swimsuit on St. Barts NYE Getaway",
-   "summary": "Olivia Wilde rang in the new year by soaking up the sun in St. Barts ... as she enjoyed yacht life and the beach in a one-piece swimsuit. In the pics, Olivia can be seen running toward the water in the sand with total…",
-   "url": "https://www.tmz.com/2027/01/01/olivia-wilde-stuns-in-bathing-suit-in-st-barts/",
-   "source": "TMZ",
-   "time": "Jan 1, 3:38 PM ET",
-   "publishedAt": "2027-01-01T20:38:14.000Z",
-   "image": "https://imagez.tmz.com/image/ac/16by9/2027/01/01/acda8fe89d5b4db2b16430af96bcf3d1_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Millie Bobby Brown Ushers in 2027 With a Rare Pic of Her 2 Kids",
-   "summary": "Millie Bobby Brown ended her year in an electric state. The Electric State star shared a look into how she and husband Jake Bongiovi rang in 2027, and while they sealed the night with a kiss, the...",
-   "url": "https://www.eonline.com/news/1439209/millie-bobby-brown-shares-photo-of-jake-bongiovi-2-kids-on-new-years?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Jan 1, 3:02 PM ET",
-   "publishedAt": "2027-01-01T20:02:04.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/b132b6d9-e55a-4205-9c0b-eb269b8d4171_1798832449.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Lizzo & Boyfriend Myke Wright Break Up After Over 5 Years of Dating",
-   "summary": "The truth hurts and so does a breakup. Lizzo shared an emotional video reflecting on the past year, revealing that she and boyfriend Myke Wright broke up after more than five years together. \"My...",
-   "url": "https://www.eonline.com/news/1439206/lizzo-boyfriend-myke-wright-break-up-after-dating-5-years?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Jan 1, 2:43 PM ET",
-   "publishedAt": "2027-01-01T19:43:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/202523/rs_1200x1200-250303082921-LizzoThumb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
@@ -1210,47 +1208,80 @@
   },
   {
    "cat": "sports",
-   "headline": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
-   "summary": "After adding quarterback Kirk Cousins following Week 9, the Vikings carried four quarterbacks on the 53-man roster for seven weeks.",
-   "url": "https://sports.yahoo.com/nfl/articles/giants-extra-benefit-adding-carson-221514556.html",
+   "headline": "J.J. McCarthy will not play in Week 17",
+   "summary": "Giants QB J.J. McCarthy will miss at least the Week 17 game because of his thumb injury",
+   "url": "https://sports.yahoo.com/nfl/articles/j-j-mccarthy-not-play-225011862.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:15 PM ET",
-   "publishedAt": "2027-01-01T22:15:14.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/3e7a7183c1e1df0eebb8d2030dc05f3cf5c2199506bce6936dbdce37228128e5/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fprofootballtalk.nbcsports.com%2Fca9a8c68f3444469d0f00ae88581c905.jpg",
+   "time": "Jan 1, 5:50 PM ET",
+   "publishedAt": "2027-01-01T22:50:11.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/07a17b0dbba987575e69acda0056451dda9602f5e16a8ae588fe34457f1e6137/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fb5659995219519e147f3628dbcb1adb9.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Bruins vs. Blackhawks Score, Live Updates, Highlights From NHL Game",
-   "summary": "NESN will provide live coverage of Friday's game between the Bruins and Blackhawks.",
-   "url": "https://sports.yahoo.com/nhl/articles/bruins-vs-blackhawks-score-live-191000441.html",
+   "headline": "Knight shines as Gloucester beat Bristol in snow",
+   "summary": "Will Knight's scintillating form continues as he scores four tries for Gloucester as they rout rivals Bristol 34-5.",
+   "url": "https://sports.yahoo.com/general/articles/knight-shines-gloucester-beat-bristol-221640722.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:15 PM ET",
-   "publishedAt": "2027-01-01T22:15:00.000Z",
-   "image": "https://media.zenfs.com/en/nesn_articles_905/77643a8d43a04de4c005bb44a562af6b",
+   "time": "Jan 1, 5:48 PM ET",
+   "publishedAt": "2027-01-01T22:48:35.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "BYU football fans go crazy for unlimited $2 soda at Peach Bowl vs Georgia",
-   "summary": "Mercedes-Benz Stadium is giving BYU football fans the royal treatment, with $2 unlimited soda during the Peach Bowl.",
-   "url": "https://sports.yahoo.com/college-football/articles/byu-football-fans-crazy-unlimited-221452291.html",
+   "headline": "Calvert-Lewin relishes goal against Everton after death threats",
+   "summary": "Leeds goalscorer Dominic Calvert-Lewin said Friday he was \"representing the Calvert-Lewin household\" after a 3-1 win against Everton -- highlighting death threats made against his family while he was at his former…",
+   "url": "https://sports.yahoo.com/soccer/articles/calvert-lewin-relishes-goal-against-224828933.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:14 PM ET",
-   "publishedAt": "2027-01-01T22:14:52.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/f2521d92941a5dd0cebf305eede4fedbff03f5e648d18f3a4984f034b5e4a3ec/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Fffcbc52f79d679d1553acca080a5292b.jpg",
+   "time": "Jan 1, 5:48 PM ET",
+   "publishedAt": "2027-01-01T22:48:28.000Z",
+   "image": "https://media.zenfs.com/en/afp.com/951651493364523ace20dac7358bb7b9.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "LIVE UPDATES: No. 1 Georgia takes on No. 8 in BYU in Chick-fil-A Peach Bowl",
-   "summary": "The No. 1 Georgia Bulldogs are taking on the No. 8 BYU Cougars in the College Football Playoff Quarterfinal at the Chick-fil-A Peach Bowl.",
-   "url": "https://sports.yahoo.com/college-football/articles/no-1-georgia-no-8-192814432.html",
+   "headline": "Ja'Marr Chase ties Chad Johnson's Bengals record in OT win over Ravens",
+   "summary": "Ja'Marr Chase tied Chad Johnson's franchise record for receiving touchdowns while torching Baltimore for 185 yards and three scores",
+   "url": "https://sports.yahoo.com/nfl/articles/jamarr-chase-ties-chad-johnsons-224816803.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 5:13 PM ET",
-   "publishedAt": "2027-01-01T22:13:45.000Z",
-   "image": "https://media.zenfs.com/en/wsb_cox_articles_232/952c841cb12cb8e953e20f66bb488955.jpg",
+   "time": "Jan 1, 5:48 PM ET",
+   "publishedAt": "2027-01-01T22:48:16.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/99959b6398707b9ad98c47da1b536ec94077e3c4bbbe599ab9da33467590ecf4/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbaltimore_ravens_wire_usa_today_sports_articles_532%2F94699b61787e6aea6c5d230e22f97d73.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Notre Dame Iowa Cotton Bowl Ends 34-21, and the Big Ten’s Title Run Ends With It",
+   "summary": "Notre Dame Iowa ends 34-21 in the Cotton Bowl as CJ Carr throws three TDs, the Irish survive three turnovers and the Big Ten is out of the CFP semifinals.",
+   "url": "https://sports.yahoo.com/college-football/articles/notre-dame-iowa-cotton-bowl-224804123.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 5:48 PM ET",
+   "publishedAt": "2027-01-01T22:48:04.000Z",
+   "image": "https://media.zenfs.com/en/balls_and_banter_792/fdd7ad3df892c0b785d7c0d46dfca654.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "LSU vs. Iowa State prediction, pick, odds, spread: Will Lane Kiffin cap disappointing season with bowl win?",
+   "summary": "The Liberty Bowl features a battle of two first-year coaches trying to build momentum heading into Year 2",
+   "url": "https://www.cbssports.com/college-football/news/lsu-iowa-state-prediction-pick-odds-spread-where-to-watch-live-reliaquest-bowl/",
+   "source": "CBS Sports",
+   "time": "Jan 1, 5:36 PM ET",
+   "publishedAt": "2027-01-01T22:36:40.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/7d67ad82-d182-418c-beb0-e538c3cc0af8/lsu-anxiety-rankings-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Oklahoma vs. Wisconsin prediction, pick, odds, spread: Sooners, Badgers clash in Citrus Bowl",
+   "summary": "The winner of the Citrus Bowl finishes 9-4 and enters the offseason with major momentum",
+   "url": "https://www.cbssports.com/college-football/news/oklahoma-wisconsin-prediction-pick-odds-spread-where-to-watch-live-citrus-bowl/",
+   "source": "CBS Sports",
+   "time": "Jan 1, 5:34 PM ET",
+   "publishedAt": "2027-01-01T22:34:43.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/18/91a17ed9-331c-4459-8536-9fe994bd9333/ou.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1261,7 +1292,8 @@
    "time": "Jan 1, 4:56 PM ET",
    "publishedAt": "2027-01-01T21:56:35.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/wentz.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1272,7 +1304,8 @@
    "time": "Jan 1, 4:49 PM ET",
    "publishedAt": "2027-01-01T21:49:13.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/roushh1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
@@ -1306,39 +1339,6 @@
    "publishedAt": "2027-01-01T21:35:05.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2027/01/01/526d9b89-68f0-402e-9d56-49d36ef55de4/gettyimages-2304364679.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "CFP Quarterfinals Takeaways: Notre Dame Tops Iowa, Utah's Runaway Win vs. Miami",
-   "summary": "Our takeaways from the College Football Playoff quarterfinal games following Notre Dame's and Utah's wins.",
-   "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-takeaways-utah-miami-iowa-notre-dame-texas-wake-forest-georgia-byu",
-   "source": "FOX Sports",
-   "time": "Jan 1, 4:23 PM ET",
-   "publishedAt": "2027-01-01T21:23:08.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/takeaways-cfb-recovered-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalshi cricket 2027: How to trade on cricket prediction markets",
-   "summary": "You can use Kalshi prediction markets to trade event contracts during cricket matches",
-   "url": "https://www.cbssports.com/prediction/news/kalshi-cricket/",
-   "source": "CBS Sports",
-   "time": "Jan 1, 4:21 PM ET",
-   "publishedAt": "2027-01-01T21:21:02.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2021/09/09/e90642d6-f04c-471b-912f-f5319821101f/gettyimages-503147366.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Commanders vs. Jaguars prediction, odds, time: Week 17 NFL Saturday picks from proven model",
-   "summary": "SportsLine's model reveals its Washington vs. Jacksonville picks and NFL best bets for Saturday's matchup",
-   "url": "https://www.cbssports.com/betting/news/commanders-jaguars-prediction-odds-game-time-week-17-nfl-saturday-picks/",
-   "source": "CBS Sports",
-   "time": "Jan 1, 4:17 PM ET",
-   "publishedAt": "2027-01-01T21:17:37.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/02/c3ac3ef1-afa4-4580-aa3d-6ebc3f5c44b8/jayden-daniels-washington-commanders.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1365,15 +1365,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,902",
-   "change": "−3.49%",
+   "value": "$47,610",
+   "change": "−3.97%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,576",
-   "change": "−1.94%",
+   "value": "$1,565",
+   "change": "−2.61%",
    "dir": "down",
    "note": "24h"
   },
@@ -1387,16 +1387,16 @@
  ],
  "ticker": [
   "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+  "Giants Reportedly Claim Vikings QB Carson Wentz Off Waivers",
   "Several injured after truck explodes in New York",
+  "Bears TE Sam Roush On IR With Lacerated Kidney, Coby Bryant Questionable",
   "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-  "'Making a Murderer' subject gets life prison sentence commuted",
   "Rose Bowl game postponed due to Southern California storm",
-  "Louie Pérez, co-founder of 'La Bamba' band Los Lobos, dies at 73",
   "U.S. intel officials reveal details about Cuba drone program",
-  "Patients keep in-network access as AdventHealth, UnitedHealthcare reach agreement",
-  "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-  "Investigation into killing of unarmed woman by police officer turned over to DA",
-  "Relive the most intense crime stories of 2026 from Lindsay Clancy to Nancy Guthrie",
-  "A look back at how AI shaped 2026"
+  "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+  "UK migrant crossings fall to lowest level in six years in 2026",
+  "Fort Lauderdale-Hollywood International Airport closed due to aircraft emergency, FAA says",
+  "Littler to face Humphries in huge semi-final clash",
+  "Boy wakes up to find stranger wearing his clothes, lying beside him in bed"
  ]
 }
