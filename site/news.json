@@ -1,16 +1,93 @@
 {
- "updated": "2027-01-01T14:28:56.626Z",
+ "updated": "2027-01-01T15:16:10.351Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
-   "summary": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
-   "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
+   "headline": "Severe thunderstorm warnings issued for parts of Southern California",
+   "summary": "Severe thunderstorm warnings have been issued for millions in southern California as a major storm hits the West Coast, bringing heavy rain and strong winds.",
+   "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+   "source": "ABC News",
+   "time": "Jan 1, 10:11 AM ET",
+   "publishedAt": "2027-01-01T15:11:45.000Z",
+   "image": "https://s.abcnews.com/images/US/california-storm-main_1798803355486_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
+   "summary": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of…",
+   "url": "https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/",
    "source": "CBS News",
-   "time": "Jan 1, 9:25 AM ET",
-   "publishedAt": "2027-01-01T14:25:31.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/31/5e85133e-9fb5-47b8-8c70-c205c1092813/thumbnail/1200x630/9cce54e37d191005973e47dfb393810b/gettyimages-623232770.jpg",
+   "time": "Jan 1, 10:07 AM ET",
+   "publishedAt": "2027-01-01T15:07:02.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2020/08/31/ec1ec9fd-603f-473c-b0ab-7463c01d633b/thumbnail/1200x630/ec4746ff8ae84a9e89d64efacb2f5db0/gettyimages-520069764.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Mark Wahlberg admits past workouts made him a ‘crash dummy’ after string of painful injuries",
+   "summary": "Mark Wahlberg opens up about the torn labrum, herniated disks and other injuries that taught him recovery matters just as much as training for longevity.",
+   "url": "https://www.foxnews.com/entertainment/mark-wahlberg-admits-past-workouts-made-him-crash-dummy-after-string-painful-injuries",
+   "source": "Fox News",
+   "time": "Jan 1, 10:00 AM ET",
+   "publishedAt": "2027-01-01T15:00:46.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/mark-wahlberg-smiling.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "New laws in 2027: Minimum wage hikes, social media rules and more",
+   "summary": "More than 1,500 new state laws​ are kicking in as 2027 begins. Here's what to expect in the new year.",
+   "url": "https://www.cbsnews.com/news/new-laws-2027-what-to-know/",
+   "source": "CBS News",
+   "time": "Jan 1, 9:59 AM ET",
+   "publishedAt": "2027-01-01T14:59:47.000Z",
+   "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2019/06/23/a238d7c3-27c3-476f-a2ff-6ff61e6c0884/thumbnail/1200x630/10e3855a97e5b1feb40eed03fb1b54d6/court-generic-judge-edit.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Best sportsbook promos for the New Year's Day bowl games: $2000+ from the leading sportsbooks",
+   "summary": "The best sportsbook promos for the New Year's Day CFP quarterfinals, with more than $2,000 in bonuses for the Cotton, Peach and Rose Bowls from BetMGM, Fanatics, FanDuel, bet365 and Betr.",
+   "url": "https://www.foxnews.com/outkick-betting/best-sportsbook-promos-new-years-day-bowl-games-2000-from-leading-sportsbooks",
+   "source": "Fox News",
+   "time": "Jan 1, 9:59 AM ET",
+   "publishedAt": "2027-01-01T14:59:26.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/11/931/524/Dwight-Phillips-Jr-Georgia-Bulldogs.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+   "summary": "Cybersecurity experts say AI has \"democratized\" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.",
+   "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+   "source": "CBS News",
+   "time": "Jan 1, 9:56 AM ET",
+   "publishedAt": "2027-01-01T14:56:29.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/10a8e871-20f4-4d0a-94b3-2f79f16ec822/thumbnail/1200x630/7ba64e2ed6fdf9a71cb6ffb483ab7940/gettyimages-1400563623.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Baylor player unleashes violent curb stomp during ugly college football brawl and fans want him banned forever",
+   "summary": "Baylor's Micah Gifford was caught on video kicking a Missouri player during a massive Texas Bowl brawl, and Chase Daniel says he should never play again.",
+   "url": "https://www.foxnews.com/outkick-sports/baylor-player-unleashes-violent-curb-stomp-ugly-college-football-brawl-fans-want-banned-forever",
+   "source": "Fox News",
+   "time": "Jan 1, 9:55 AM ET",
+   "publishedAt": "2027-01-01T14:55:02.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/chris-graves-jr-demetrius-brisbon-texas-bowl.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "summary": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+   "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+   "source": "NPR",
+   "time": "Jan 1, 9:44 AM ET",
+   "publishedAt": "2027-01-01T14:44:40.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F43%2F08%2F00bfe40e4ca08f5337c31df60263%2Fgettyimages-2295498297.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "breaking",
@@ -21,18 +98,8 @@
    "time": "Jan 1, 9:22 AM ET",
    "publishedAt": "2027-01-01T14:22:43.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/6375/live/de3e7360-05de-11f2-857b-116d6e26972c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
-   "summary": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of…",
-   "url": "https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/",
-   "source": "CBS News",
-   "time": "Jan 1, 9:21 AM ET",
-   "publishedAt": "2027-01-01T14:21:53.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2020/08/31/ec1ec9fd-603f-473c-b0ab-7463c01d633b/thumbnail/1200x630/ec4746ff8ae84a9e89d64efacb2f5db0/gettyimages-520069764.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -47,14 +114,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "How to claim your child’s Trump Account and request $1,000",
-   "summary": "Over 30 million Trump Accounts have money waiting, and Elon Musk and SpaceX have deposited shares into more than 9 million claimed accounts for kids.",
-   "url": "https://www.foxnews.com/tech/how-to-claim-your-childs-trump-account-and-request-1000",
-   "source": "Fox News",
-   "time": "Jan 1, 8:56 AM ET",
-   "publishedAt": "2027-01-01T13:56:06.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2025/12/1200/675/michael-dell-trump-accounts-fox-news.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "headline": "Rose Parade Set for Saturday After Storms Force Postponement",
+   "summary": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for…",
+   "url": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659",
+   "source": "NBC News",
+   "time": "Jan 1, 9:18 AM ET",
+   "publishedAt": "2027-01-01T14:18:54.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/Rose_Parade_Set_for_Saturday_After_Storms_Force_Postponement-2oqr4k.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -62,78 +129,10 @@
    "summary": "The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overwhelming public…",
    "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
    "source": "ABC News",
-   "time": "Jan 1, 8:54 AM ET",
-   "publishedAt": "2027-01-01T13:54:19.000Z",
+   "time": "Jan 1, 9:10 AM ET",
+   "publishedAt": "2027-01-01T14:10:21.000Z",
    "image": "https://s.abcnews.com/images/US/wirestory_983b58e2c0804322a55a67d811a949cb_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
-   "summary": "Tornado warnings are in effect for parts of California as some reel from weather damage. CBS News meteorologist John Elliott has the latest weather forecast.",
-   "url": "https://www.cbsnews.com/video/dangerous-weather-wrecks-parts-of-california/",
-   "source": "CBS News",
-   "time": "Jan 1, 8:50 AM ET",
-   "publishedAt": "2027-01-01T13:50:35.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/800f536d-a818-477a-95e4-28b800f44b73/thumbnail/1200x630/30876cc3b37899003d3ee89176b85ee7/cbsn-fusion-dangerous-weather-wrecks-parts-of-california-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
-   "summary": "The College Football Playoff Cotton Bowl get-in price soared from $255 to $815 as Iowa fans buy a third of tickets, per TickPick via Joe Pompliano.",
-   "url": "https://www.foxnews.com/outkick-sports/cotton-bowl-tickets-remain-cfp-most-expensive-notre-dame-iowa-quarterfinal-kickoff-nears",
-   "source": "Fox News",
-   "time": "Jan 1, 8:46 AM ET",
-   "publishedAt": "2027-01-01T13:46:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/iowa-hawkeyes-tennessee-neyland-stadium.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Could AI crack encryption that protects your money?",
-   "summary": "The National Security Agency urged faster post-quantum encryption moves after AI firms disclosed discoveries. Virtru's John Ackerly says be skeptical.",
-   "url": "https://www.foxnews.com/tech/could-ai-crack-encryption-protects-your-money",
-   "source": "Fox News",
-   "time": "Jan 1, 8:42 AM ET",
-   "publishedAt": "2027-01-01T13:42:33.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hacker-Photo-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
-   "summary": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
-   "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
-   "source": "NBC News",
-   "time": "Jan 1, 7:52 AM ET",
-   "publishedAt": "2027-01-01T12:52:29.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2027-01/270101-smoking-rs-f2ddbb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "We discussed following legends - Maresca on Moyes chat",
-   "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 7:50 AM ET",
-   "publishedAt": "2027-01-01T12:50:54.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/19b4/live/065c36b0-05db-11f2-8a05-a59d269f810f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Rose Parade Set for Saturday After Storms Force Postponement",
-   "summary": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for…",
-   "url": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276166213868",
-   "source": "NBC News",
-   "time": "Jan 1, 7:09 AM ET",
-   "publishedAt": "2027-01-01T12:09:27.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798805363009_tdy_news_7a_patterson_wx_storms_270101_S3_1920x1080-1m1m9g.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=today.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -237,7 +236,7 @@
   },
   {
    "cat": "orlando",
-   "headline": "Volusia County woman charged after driving SUV with five children inside as man clung to roof",
+   "headline": "Woman charged after driving SUV with five children inside as man clung to roof in Volusia County",
    "summary": "A woman faces criminal charges in Volusia County after police said she drove an SUV with five children inside while a man clung to the roof in Orange City.",
    "url": "https://www.wftv.com/news/local/volusia-county-woman-charged-after-driving-suv-with-five-children-inside-man-clung-roof/AM4OKRH3O5DWDFKC246ESHUPKQ/",
    "source": "WFTV 9",
@@ -270,6 +269,29 @@
   },
   {
    "cat": "politics",
+   "headline": "Iran, Cuba conflicts threaten to create a munitions crisis",
+   "summary": "Ramped-up new attacks on either Cuba or Iran will only make the military’s already difficult munitions and readiness situation that much worse.",
+   "url": "https://thehill.com/opinion/national-security/6309265-trump-iran-blockade-costs/",
+   "source": "The Hill",
+   "time": "Jan 1, 10:00 AM ET",
+   "publishedAt": "2027-01-01T15:00:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP23107715959399.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Trump predicts Castros will leave Cuba",
+   "summary": "President Trump late Thursday said he expects the Castro family will flee Cuba after the start of the new year and did not rule out new strikes days after the U.S. launched an attack on a shipyard in Havana. \"I would…",
+   "url": "https://thehill.com/homenews/administration/6311484-donald-trump-cuba-castro-family/",
+   "source": "The Hill",
+   "time": "Jan 1, 9:24 AM ET",
+   "publishedAt": "2027-01-01T14:24:47.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/05/6a0e906622e779.91075167-e1798811444807.jpeg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "politics",
    "headline": "Predictions for 2027: AI, presidential race, Trump and Iran",
    "summary": "In a special New Year's Day edition of “Whole Hog Politics,” The Hill’s senior vice president of editorial content, Bill Sammon, and political editor, Chris Stirewalt, share their predictions for 2027 — including…",
    "url": "https://thehill.com/newsletters/whole-hog-politics/whole-hog-politics-live-briefing/6296416-2027-predictions-ai-trump-iran-2028-presidential-election-discussion/",
@@ -292,17 +314,6 @@
   },
   {
    "cat": "politics",
-   "headline": "2 hospitalized in listeria outbreak linked to recalled cheeses: What to know",
-   "summary": "A California-based cheese company is voluntarily recalling its soft-ripened cheese products after two samples tested positive for Listeria monocytogenes.",
-   "url": "https://thehill.com/policy/healthcare/6311467-california-brie-listeria-outbreak/",
-   "source": "The Hill",
-   "time": "Jan 1, 8:42 AM ET",
-   "publishedAt": "2027-01-01T13:42:01.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/PointReyesBrieCheese.png?w=690",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
-  },
-  {
-   "cat": "politics",
    "headline": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
    "summary": "The National Network on Cuba and its allies tell donors \"do not mention Cuba\" on Venmo or GoFundMe as they raise $100,000 for a caravan of aid.",
    "url": "https://www.foxnews.com/politics/asra-nomani-why-anti-american-network-bans-saying-cuba-fundraising-efforts",
@@ -311,17 +322,6 @@
    "publishedAt": "2027-01-01T13:37:55.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/cuba-protest-us-airstrikes-capitol-scaled.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Trump raises 'real possibility' of 'working' with Democrats in 2027",
-   "summary": "President Trump late Thursday raised the potential for working with the Democratic majority in Congress in 2027, as he faces an opposition poised to conduct sweeping oversight on his administration and its actions. \"I…",
-   "url": "https://thehill.com/homenews/administration/6311443-donald-trump-democrats-2027/",
-   "source": "The Hill",
-   "time": "Jan 1, 8:35 AM ET",
-   "publishedAt": "2027-01-01T13:35:14.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP27001079506171-e1798808322173.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
@@ -403,6 +403,83 @@
   },
   {
    "cat": "world",
+   "headline": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
+   "summary": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:57 AM ET",
+   "publishedAt": "2027-01-01T14:57:25.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798815408.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
+   "summary": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:51 AM ET",
+   "publishedAt": "2027-01-01T14:51:36.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/wide-thumb-msf-0101-1798815059.png?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+   "summary": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:47 AM ET",
+   "publishedAt": "2027-01-01T14:47:35.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b37b0d9e451-1798811866.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "As war drags on, what are Russians' hopes and fears for 2027?",
+   "summary": "The BBC's Steve Rosenberg speaks to people in Moscow to get their thoughts on the year ahead.",
+   "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 9:39 AM ET",
+   "publishedAt": "2027-01-01T14:39:55.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0f20/live/4f775550-05ef-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "France hit with travel disruptions as storm Éric brings blast of wind, rain and snow",
+   "summary": "Storm Éric hit France on Friday causing travel disruption in the north and west as the national weather service issued weather warnings for two-thirds of the country.",
+   "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow",
+   "source": "France 24",
+   "time": "Jan 1, 9:39 AM ET",
+   "publishedAt": "2027-01-01T14:39:32.000Z",
+   "image": "https://s.france24.com/media/display/7996e238-057c-11f2-b062-59ec80bf33d0/w:1024/p:16x9/f5d58de325301e030e6ebb6445a55ffc6e817119.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
+   "summary": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:35 AM ET",
+   "publishedAt": "2027-01-01T14:35:31.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798814123.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Just how dangerous is the theft of Google’s most advanced AI models?",
+   "summary": "Google on Tuesday revealed that “copies of code” belonging to two of its most advanced Gemini AI models had been stolen by hackers. It’s a first for the booming artificial intelligence sector, and one that raises…",
+   "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
+   "source": "France 24",
+   "time": "Jan 1, 9:33 AM ET",
+   "publishedAt": "2027-01-01T14:33:31.000Z",
+   "image": "https://s.france24.com/media/display/1609402c-0521-11f2-8b9a-59ec80bf33d0/w:1024/p:16x9/geminitheft.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "Pope in New Year's message condemns recent slaughter of Christians",
    "summary": "Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month.",
    "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
@@ -414,28 +491,6 @@
   },
   {
    "cat": "world",
-   "headline": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-   "summary": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:54 AM ET",
-   "publishedAt": "2027-01-01T13:54:17.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-13.49.40-1798811484.png?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "UK labour law reforms go ahead, but hated ‘zero-hours’ contracts remain",
-   "summary": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:46 AM ET",
-   "publishedAt": "2027-01-01T13:46:44.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/getty_6b37a335b7-1798808373.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Israeli strikes in Gaza kill 15, including two children, in grisly start to 2027",
    "summary": "Rescue workers in Gaza said Israeli forces killed more than a dozen people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the government of…",
    "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027",
@@ -444,28 +499,6 @@
    "publishedAt": "2027-01-01T13:34:34.000Z",
    "image": "https://s.france24.com/media/display/9bbed0bc-05e7-11f2-8b01-59ec80bf33d0/w:1024/p:16x9/AFP-20270101-E3RQ3CX-v1-MidRes-PalestinianIsraelConflictGaza.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Pope Leo warns against ‘worship of power’ in New Year address",
-   "summary": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:25 AM ET",
-   "publishedAt": "2027-01-01T13:25:57.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798809944.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "The new year brings new wages, healthcare cuts and tariffs to the US",
-   "summary": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-   "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:22 AM ET",
-   "publishedAt": "2027-01-01T13:22:14.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-02-01T170257Z_299585730_RC22DJA16M48_RTRMADP_3_USA-TRUMP-IRS-LAWSUIT-1798643963.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -491,29 +524,6 @@
   },
   {
    "cat": "world",
-   "headline": "Trump raises Castro family on Cuba",
-   "summary": "US President Donald Trump addressed tensions with Cuba as he arrived at his Mar-a-Lago estate in Florida to host a New Year's Eve gala. Earlier this week, the US military launched a strike in Cuba which Trump said…",
-   "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba",
-   "source": "France 24",
-   "time": "Jan 1, 8:03 AM ET",
-   "publishedAt": "2027-01-01T13:03:19.000Z",
-   "image": "https://s.france24.com/media/display/13b0c88c-05e3-11f2-b81c-59ec80bf33d0/w:1024/p:16x9/EN-20270101-131402-132148-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "2026 in Review: The year's best sports moments",
-   "summary": "Incredible feats, records and tears: a look back at the sporting moments that defined 2026",
-   "url": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-   "source": "France 24",
-   "time": "Jan 1, 7:46 AM ET",
-   "publishedAt": "2027-01-01T12:46:27.000Z",
-   "image": "https://s.france24.com/media/display/b1c996ae-05d2-11f2-8283-dda51d11c6f2/w:1024/p:16x9/AFP-20260119-AA-19012026-2609754-v1-MidRes-SenegalBeatsHostsMoroccoToClaim2ndAf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "world",
    "headline": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
    "summary": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\"",
    "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
@@ -524,16 +534,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "Ukraine accuses Russia of killing 6 people during New Year truce",
-   "summary": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
-   "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
-   "source": "CBS News",
-   "time": "Jan 1, 7:26 AM ET",
-   "publishedAt": "2027-01-01T12:26:21.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/868471cc-f87f-4a2b-a431-fc86f91a7b2d/thumbnail/1200x630/be5e27dff11324c1422077d66c966c23/ukraine-russia-frontline.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
+   "cat": "money",
+   "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
+   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Jan 1, 9:51 AM ET",
+   "publishedAt": "2027-01-01T14:51:00.000Z",
+   "image": "https://images.mktw.net/im-30559177",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+   "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
+   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Jan 1, 9:48 AM ET",
+   "publishedAt": "2027-01-01T14:48:00.000Z",
+   "image": "https://images.mktw.net/im-00756195",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Opinion: Nvidia and Micron Are “Grossly Under Appreciated” While Carrying Half of 2027 Profit Growth, per Daniel Newman",
+   "summary": "Key TakeawaysFuturum CEO Daniel Newman says Nvidia and Micron are set to bring about half of the S&P 500’s 2027 earnings growth, and he’s bullish after both stocks fell. Analysts expect Nvidia’s normalized EPS to rise…",
+   "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8&.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 9:42 AM ET",
+   "publishedAt": "2027-01-01T14:42:33.000Z",
+   "image": "https://res.cloudinary.com/tikr/images/w_600,h_400,c_scale/f_webp,q_auto/v1792408508/images/FEATURED-IMAGE-MAKER-1839_14104022478/FEATURED-IMAGE-MAKER-1839_14104022478.png?_i=AA",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tikr.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+   "summary": "Nvidia doubled its quarterly revenue, yet the stock just suffered its worst quarter in years and fewer analysts are cheering. One reading says the market is wrong, the other says the bargain price is a trap. Which one…",
+   "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 9:37 AM ET",
+   "publishedAt": "2027-01-01T14:37:14.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2022/02/imageForEntry10-KvA.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "From Mark Zuckerberg’s Kauai shelter to the family go-bag: 27% of Americans identify as preppers—spanning income, education, and race",
+   "summary": "A University of Miami study finds self-identified preppers across income, education, and race. The Red Cross advises keeping two weeks of supplies at home.",
+   "url": "https://fortune.com/2027/01/01/disaster-prepping-mainstream-americans-preppers/",
+   "source": "Fortune",
+   "time": "Jan 1, 9:06 AM ET",
+   "publishedAt": "2027-01-01T14:06:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2284934270.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Warren Buffett’s Simple Investing Bet Returned 125.8%. 1 of Wall Street’s Handpicked Funds Managed Just 2.8%",
+   "summary": "Linda has $100,000 to roll over and an advisor with a two-page fee schedule. Buffett's decade-long charity bet reveals the question she should ask first, and the answer may change what you pay to own the market.",
+   "url": "https://247wallst.com/investing/2027/01/01/warren-buffetts-simple-investing-bet-returned-125-8-1-of-wall-streets-handpicked-funds-managed-just-2-8/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 9:03 AM ET",
+   "publishedAt": "2027-01-01T14:03:16.000Z",
+   "image": "https://247wallst.com/wp-content/uploads/2017/10/warren-buffett.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
   },
   {
    "cat": "money",
@@ -545,39 +609,6 @@
    "publishedAt": "2027-01-01T13:40:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2Fd282cf569052a2a321cb828ed3cd217692fe33dc-6667x5000.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Warren Buffett Had Access to the Best Money Managers on Earth. His Investing Instructions for His Wife Were Almost Ridiculously Simple",
-   "summary": "Buffett's instructions for his wife's trustee fit in two sentences, but a retiree named Carol shows why copying them can go wrong when the market drops and the bills keep coming. What does his plan quietly assume about…",
-   "url": "https://247wallst.com/investing/2027/01/01/warren-buffett-had-access-to-the-best-money-managers-on-earth-his-investing-instructions-for-his-wife-were-almost-ridiculously-simple/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Jan 1, 8:33 AM ET",
-   "publishedAt": "2027-01-01T13:33:51.000Z",
-   "image": "https://247wallst.com/wp-content/uploads/2018/12/imageforentry153.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=247wallst.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Can T-Mobile Stock Hit $220?",
-   "summary": "A 30% rise would take T-Mobile US stock from Wednesday's close of about $168 to about $220. That is a long climb for shares that lost about 15% over the past year, counting dividends, while the S&P 500 gained about 7%…",
-   "url": "https://www.trefis.com/stock/tmus/articles/640705/can-t-mobile-stock-hit-220-2/2026-12-31?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Jan 1, 8:31 AM ET",
-   "publishedAt": "2027-01-01T13:31:45.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/10100859/close-up-of-us-federal-reserve-symbol-on-currency-stockpack-pexels-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "$100,000 In Micron Became $811,000. Hold A Third Year?",
-   "summary": "Say you put $100,000 in Micron, the memory-chip maker, two years ago. By the end of 2026, you had about $811,000 before tax. Do you hold on for a third year, or take some of your money out.",
-   "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Jan 1, 8:31 AM ET",
-   "publishedAt": "2027-01-01T13:31:45.000Z",
-   "image": "https://s3.amazonaws.com/wp-uploads-trefis/articles/wp-content/uploads/2026/12/21120718/memory-modules-on-a-circuit-board-stockpack-pexels-scaled.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=trefis.com&sz=64"
   },
   {
    "cat": "money",
@@ -625,17 +656,6 @@
   },
   {
    "cat": "money",
-   "headline": "Larry Ellison bought eight homes for his staff. Now a British billionaire wants to build eight cottages for workers who must be ‘available 24/7’",
-   "summary": "Hedge-fund founder Chris Rokos wants to house key employees near his 100-room English mansion. Some locals call the plan 'feudal.'",
-   "url": "https://fortune.com/2027/01/01/larry-ellison-chris-rokos-billionaire-staff-homes-cottages/",
-   "source": "Fortune",
-   "time": "Jan 1, 7:35 AM ET",
-   "publishedAt": "2027-01-01T12:35:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2309246811-e1798659202306.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
    "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
    "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
@@ -646,48 +666,70 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Jan 1, 7:15 AM ET",
-   "publishedAt": "2027-01-01T12:15:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "source": "MarketWatch",
-   "time": "Jan 1, 6:30 AM ET",
-   "publishedAt": "2027-01-01T11:30:00.000Z",
-   "image": "https://images.mktw.net/im-88436405",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
-  },
-  {
    "cat": "viral",
-   "headline": "“I Am So Grateful You Were Born”: Sandra Bullock’s Rare — And Seriously Emotional — Post About Her Adopted Son Has People In Tears",
-   "summary": "“The dream is for all children to be as loved as he is.”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/stephaniesoteriou/sandra-bullock-emotional-birthday-tribute-adopted-son",
+   "headline": "People Are Losing It After Kourtney Kardashian Seemingly Edited Herself So Much That She Accidentally Distorted Travis Barker In An Awkward Photoshop Fail",
+   "summary": "“She wasn't paying any attention to what he looked like in the photo after her editing.”View Entire Post ›",
+   "url": "https://www.buzzfeed.com/stephaniesoteriou/kourtney-kardashian-distorts-travis-barker-photoshop-fail",
    "source": "BuzzFeed",
-   "time": "Jan 1, 9:03 AM ET",
-   "publishedAt": "2027-01-01T14:03:28.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2027-01/01/13/thumb/AcbbJ3R8V.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Jan 1, 10:08 AM ET",
+   "publishedAt": "2027-01-01T15:08:17.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2027-01/01/14/subbuzz/9m0f8MfG6.png?crop=382%3A255%3B117%2C167",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "Just 33 Things That’ll Make A Difference Overnight, According To Reviewers",
-   "summary": "\"Overnight cleanup!\" —one satisfied reviewer about some Internet-famous pore padsView Entire Post ›",
-   "url": "https://www.buzzfeed.com/elizabethlilly/just-33-things-thatll-make-a-difference-overnight-according",
+   "headline": "17 Fashion Storage Solutions If You’re Running Out Of Closet Space",
+   "summary": "The \"I'll move it off the chair later\" era ends here.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/mariagutierrezorozco/fashion-storage-solutions-january-2027-an",
    "source": "BuzzFeed",
-   "time": "Jan 1, 9:01 AM ET",
-   "publishedAt": "2027-01-01T14:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/22/thumb/pZEw4ZMAa.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Jan 1, 10:01 AM ET",
+   "publishedAt": "2027-01-01T15:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/23/thumb/wF6dePQU1.jpg?crop=2985:1990;8,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "I Have 26 Daily Games Competing For My Attention — So I Decided To Rank Them From \"I'll Survive Without It\" To \"I Need This To Continue Functioning\"",
+   "summary": "Somewhere between guessing the origins of obscure foods, investigating fictional murders, and becoming irrationally competitive over Wordle, my daily gaming routine got a little out of hand...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/crispyghost2727/i-have-26-daily-games-competing-for-my-attention-i",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 9:51 AM ET",
+   "publishedAt": "2027-01-01T14:51:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/21/thumb/Zo9IYxNJX.jpg?crop=2998%3A1999%3B0%2C1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Man Says His Sister Took Credit for His Christmas Gifts to Her Kids for 4 Years, Then He Told Them the Truth",
+   "summary": "A man said in a Reddit post that he had been buying Christmas gifts for his sister’s children for years, but his sister had been taking credit for the presents. After learning the truth, the man said his sister’s…",
+   "url": "https://dailydot.com/man-says-his-sister-took-credit-for-his-christmas-gifts-to-her-kids-for-4-years-then-he-told-them-the-truth/",
+   "source": "The Daily Dot",
+   "time": "Jan 1, 9:39 AM ET",
+   "publishedAt": "2027-01-01T14:39:51.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Woman-Cries-After-Brother-Reveals-He-Was-Behind-Her-Kids-Christmas-Gifts-All-Along.jpg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "38 Products That Are Actually Smart To Impulse Buy, Because Boy, Will They Come In Handy",
+   "summary": "You're gonna be smug when you have these new holy grail Sharpie gel pens and moisturizing heel socks just when you need them.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/smart-impulse-buy-products",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 9:31 AM ET",
+   "publishedAt": "2027-01-01T14:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/22/00/thumb/F2Z-JDbeU.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Dunkin’ is giving away 1 million free coffees today only: How to claim yours",
+   "summary": "Dunkin’ is giving Rewards members 1 million free coffees on New Year’s Day. Here’s the code and how to claim one",
+   "url": "https://www.dexerto.com/entertainment/dunkin-is-giving-away-1-million-free-coffees-today-only-how-to-claim-yours-3441223/",
+   "source": "Dexerto",
+   "time": "Jan 1, 9:14 AM ET",
+   "publishedAt": "2027-01-01T14:14:27.000Z",
+   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/dunkin-free-coffee-featured.jpg?width=1080&quality=75&format=auto",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
    "cat": "viral",
@@ -710,28 +752,6 @@
    "publishedAt": "2027-01-01T13:33:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/A-Reddit-user-describes-a-dispute-over-a-prepaid-group-trip-after-a-falling-out-with-the-person-who-invited-them.jpg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "\"I Don't Care That You Dropped $5,000 On It\": People Are Calling Out Expensive Items That Supposedly Signal \"Wealth,\" But Honestly, Just Look Incredibly Tacky",
-   "summary": "\"They're just cars with constant maintenance and mechanical issues that are expensive to fix every single time.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/alicelahoda/luxury-status-symbols-that-are-tacky",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 8:31 AM ET",
-   "publishedAt": "2027-01-01T13:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/13/16/thumb/P8PXCrt5l.jpg?crop=3000%3A2000%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "29 Products That Will Earn A Permanent Spot In Your Life After Just One Use",
-   "summary": "The migraine beanie is about to become your new bestie.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/karlyjacklin/products-youll-use-one-time-and-then-vow-to-never-go-without",
-   "source": "BuzzFeed",
-   "time": "Jan 1, 8:31 AM ET",
-   "publishedAt": "2027-01-01T13:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/22/thumb/MPxJGBOPX.jpg?crop=2988%3A1992%3B6%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -778,39 +798,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Riot Games promises AI cheating crackdown as TFT devs look to overhaul gameplay",
-   "summary": "Riot Games’ Global Head of Teamfight Tactics Esports has warned that competitive players who use AI tools to play on their behalf will face heavy punishment.",
-   "url": "https://www.dexerto.com/gaming/riot-games-promises-ai-cheating-crackdown-as-tft-devs-look-to-overhaul-gameplay-3441122/",
-   "source": "Dexerto",
-   "time": "Jan 1, 5:29 AM ET",
-   "publishedAt": "2027-01-01T10:29:28.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/TFT.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Skyblivion gets a release date after 14 years of development",
-   "summary": "Skyblivion, a massive conversion mod that adds Oblivion to Skyrim’s engine, finally has a release date after over 14 years of development.",
-   "url": "https://www.dexerto.com/gaming/skyblivion-gets-a-release-date-after-14-years-of-development-3441121/",
-   "source": "Dexerto",
-   "time": "Jan 1, 5:27 AM ET",
-   "publishedAt": "2027-01-01T10:27:54.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/skyblivion-release-date.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "youtube",
-   "headline": "Dunkin’ is giving away 1 million free coffees today only: How to claim yours",
-   "summary": "Dunkin’ is giving Rewards members 1 million free coffees on New Year’s Day. Here’s the code and how to claim one",
-   "url": "https://www.dexerto.com/entertainment/dunkin-is-giving-away-1-million-free-coffees-today-only-how-to-claim-yours-3441223/",
-   "source": "Dexerto",
-   "time": "Jan 1, 9:14 AM ET",
-   "publishedAt": "2027-01-01T14:14:27.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/dunkin-free-coffee-featured.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
    "cat": "youtube",
    "headline": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026",
    "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected…",
@@ -842,6 +829,28 @@
    "publishedAt": "2026-12-30T19:39:13.000Z",
    "image": "https://www.tubefilter.com/wp-content/uploads/2026/12/Tubefilter_Uscreen_Featurejpg.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=tubefilter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "The Great Authors We’ve Lost to Social Media",
+   "summary": "Stephen King, J.K. Rowling, Joyce Carol Oates and the unwritten stories we might have gotten if not for the lure of X.",
+   "url": "https://www.hollywoodreporter.com/news/general-news/stephen-king-jk-rowling-joyce-carol-oates-authors-social-media-1236787417/",
+   "source": "The Hollywood Reporter",
+   "time": "Jan 1, 10:00 AM ET",
+   "publishedAt": "2027-01-01T15:00:00.000Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Stephen-King-JK-Rowling-Joyce-Carol-Oates-Split-Getty-H-2026.jpg?w=1296&h=730&crop=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Ink’ Stars Jack O’Connell & Guy Pearce Talk The Birth Of Clickbait, Old Fleet Street & The Magic Of Danny Boyle: “He’s Indefatigable”",
+   "summary": "When Danny Boyle brought James Graham’s play Ink to the screen, he locked in two major talents as his key players: Jack O’Connell as Larry Lamb, the editor who overhauled UK tabloid paper The Sun, and Guy Pearce as…",
+   "url": "https://deadline.com/2027/01/ink-jack-oconnell-guy-pearce-danny-boyle-interview-1237253433/",
+   "source": "Deadline",
+   "time": "Jan 1, 9:30 AM ET",
+   "publishedAt": "2027-01-01T14:30:00.000Z",
+   "image": "https://deadline.com/wp-content/uploads/2026/11/INK-02.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -954,26 +963,37 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Taylor Swift Delivers Surprise Message to Fans on ‘Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest’",
-   "summary": "Taylor Swift stayed home, but she still took part in ABC’s “Dick Clark’s New Year’s Rockin’ Eve With Ryan Seacrest” special this time around. Swift delivered a prerecorded message for the annual ABC broadcast that…",
-   "url": "https://variety.com/2026/music/news/taylor-swift-dick-clarks-new-years-rockin-eve-seacrest-1236987136/",
-   "source": "Variety",
-   "time": "Dec 31, 11:41 PM ET",
-   "publishedAt": "2027-01-01T04:41:15.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-9.12.53-PM.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "$15 & Up Slippers So Cozy, You’ll Never Want to Take Them Off",
+   "summary": "As the temps are dropping, we’re thinking about all things that keep us nice and toasty, and slippers are very high on the list! If you’re on the same page, it’s definitely time to treat yourself...",
+   "url": "https://www.eonline.com/news/1424305/best-cozy-slippers-to-keep-your-feet-warm-all-winter-long?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "E! News",
+   "time": "Jan 1, 10:00 AM ET",
+   "publishedAt": "2027-01-01T15:00:00.000Z",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261230/cfef94d6-3b8b-4921-92f0-dcad6c26825c_1798651635.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "Taylor Swift Surprises New Year’s Rockin’ Eve Audience With Special Message",
-   "summary": "After a big year for Taylor Swift, the newlywed graced fans with a special message to help them ring in 2027. With 30 minutes left in the year, the 14x Grammy winner made a surprise video appearance during Dick Clark’s…",
-   "url": "https://deadline.com/2026/12/taylor-swift-surprises-new-years-rockin-eve-audience-video-1237261113/",
-   "source": "Deadline",
-   "time": "Dec 31, 11:34 PM ET",
-   "publishedAt": "2027-01-01T04:34:51.000Z",
-   "image": "https://deadline.com/wp-content/uploads/2026/12/P108ZBFC-e1798776857631.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
+   "cat": "celebs",
+   "headline": "Bryan Kohberger’s Sister Reveals His Eerie Reaction to Her Theory on Idaho Killer",
+   "summary": "Bryan Kohberger's sister shared his eerie reaction after she told him the Myers-Briggs personality type that she felt was responsible for the Idaho murders. In the full audio of her interview with investigators…",
+   "url": "https://www.tmz.com/2027/01/01/bryan-kohberger-sister-reveals-his-reaction-idaho-killer-theory/",
+   "source": "TMZ",
+   "time": "Jan 1, 9:53 AM ET",
+   "publishedAt": "2027-01-01T14:53:12.000Z",
+   "image": "https://imagez.tmz.com/image/d4/16by9/2027/01/01/d4716aca979243dcbc6dca223fb569c2_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Former FBI Agent and James 'Whitey' Bulger Confidant John Connolly Dead at 86",
+   "summary": "John Connolly Jr. -- the former FBI agent convicted of being in cahoots with notorious Boston mobster James \"Whitey\" Bulger -- has died from cancer, according to his lawyer. Attorney E. Peter Mulane announced that…",
+   "url": "https://www.tmz.com/2027/01/01/john-connolly-dead/",
+   "source": "TMZ",
+   "time": "Jan 1, 9:25 AM ET",
+   "publishedAt": "2027-01-01T14:25:12.000Z",
+   "image": "https://imagez.tmz.com/image/b0/16by9/2027/01/01/b0324c1e82604e89b133e9467b6ce27d_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1034,17 +1054,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Tupac Murder Case Lawyer: Family Calls BS on Autopsy Results After His Sudden Death",
-   "summary": "The family of the lawyer who represented Duane \"Keffe D\" Davis in Tupac Shakur's murder case is calling BS on the coroner's autopsy results after his sudden death. The Clark County Coroner ruled Tuesday that Las Vegas…",
-   "url": "https://www.tmz.com/2027/01/01/tupac-trial-defense-lawyer-family-questions-cause-of-death/",
-   "source": "TMZ",
-   "time": "Jan 1, 8:47 AM ET",
-   "publishedAt": "2027-01-01T13:47:08.000Z",
-   "image": "https://imagez.tmz.com/image/46/16by9/2027/01/01/46549448e42f45e7ae67d9e4e691c5c6_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Taylor Swift breaks cover in surprise New Year’s Eve 2027 appearance",
    "summary": "The pop star came out of the woodwork during the final hour of 2026.",
    "url": "https://pagesix.com/2027/01/01/entertainment/taylor-swift-breaks-cover-in-surprise-new-years-eve-2027-appearance/",
@@ -1053,17 +1062,6 @@
    "publishedAt": "2027-01-01T13:31:46.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Ftaylor-swift-new-years-rocking-153443520.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Naked Val Chmerkovskiy Chases 2 Intruders With a Gun in Harrowing Footage",
-   "summary": "'DWTS' pro Val Chmerkovskiy has a lot to be thankful for in the New Year ... namely that a scary home invasion, which saw him chase 2 masked intruders down while he was naked and armed, is behind him. Val made the…",
-   "url": "https://www.tmz.com/2027/01/01/naked-val-chmerkovskiy-chases-intruders-with-gun/",
-   "source": "TMZ",
-   "time": "Jan 1, 8:25 AM ET",
-   "publishedAt": "2027-01-01T13:25:01.000Z",
-   "image": "https://imagez.tmz.com/image/da/16by9/2027/01/01/da84dd3b79854156b85a7af28a9ed4c8_xl.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1096,17 +1094,6 @@
    "time": "Jan 1, 2:18 AM ET",
    "publishedAt": "2027-01-01T07:18:12.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/Nick-Cannons-Partners-Alyssa-Scott-and-Bre-Tiesi-Take-Swipes-at-Each-Other.jpg?crop=0px%2C27px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Taylor Swift Surprises 'Rockin’ New Years Eve' Crowd With Video Appearance",
-   "summary": "Taylor Swift is kicking off 2027 with a special message for revelers ringing in the new year. The “Patient Zero” singer, 37, made a surprise appearance via a video message during Dick Clark’s Rockin’ New Year’s Eve…",
-   "url": "https://www.usmagazine.com/entertainment/news/taylor-swift-shares-surprise-rockin-new-years-eve-message/",
-   "source": "Us Weekly",
-   "time": "Jan 1, 12:59 AM ET",
-   "publishedAt": "2027-01-01T05:59:36.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2307345315Taylor-Swift-Surprises-Rockin-New-Years-Eve-Crowd-With-Video-Appearance.jpg?crop=123px%2C66px%2C1140px%2C645px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
@@ -1243,134 +1230,136 @@
   },
   {
    "cat": "sports",
-   "headline": "2026-27 CFP Title Odds: UGA Favored; Utah Surges After Routing Miami",
-   "summary": "Check out the updated national title board now that the 12-team Playoff field is making its way to four.",
-   "url": "https://www.foxsports.com/stories/college-football/2026-cfp-title-odds",
-   "source": "FOX Sports",
-   "time": "Jan 1, 9:16 AM ET",
-   "publishedAt": "2027-01-01T14:16:09.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/16x9-5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "3 potential X-factors for the Raiders vs. the Cardinals in Week 17",
-   "summary": "Identifying three potential X-factors for the Las Vegas Raiders versus the Arizona Cardinals in Week 17.",
-   "url": "https://sports.yahoo.com/nfl/articles/3-potential-x-factors-raiders-141544323.html",
+   "headline": "'Nothing happens in a week': Sahibzada Farhan reveals what took him from domestic cricket to T20I summit",
+   "summary": "Sahibzada Farhan ended 2026 tied with Abhishek Sharma atop the ICC Men's T20I batting rankings. He credited domestic cricket and persistence for earning recognition after years outside Pakistan's national team…",
+   "url": "https://sports.yahoo.com/general/articles/nothing-happens-week-sahibzada-farhan-151400225.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 9:15 AM ET",
-   "publishedAt": "2027-01-01T14:15:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/9402e4bed5b37efa120e1b61f1643558c5b5776d76b4fc2f490609ece3d63acf/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flas_vegas_raiders_wire_usa_today_sports_articles_842%2Fa21c42d24cac53567db091587b0cce5c.jpg",
+   "time": "Jan 1, 10:14 AM ET",
+   "publishedAt": "2027-01-01T15:14:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/48d1d50582fc36dde5bd8e35ae8f503b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "MMA Junkie's 2026 Gym of the Year: City Kickboxing",
-   "summary": "What a year for Eugene Bareman and Co.",
-   "url": "https://sports.yahoo.com/mma/articles/mma-junkies-2026-gym-city-141526447.html",
+   "headline": "USC defensive end Luke Wafle agrees to new two-year deal after considering transfer portal move",
+   "summary": "The freshman reportedly planned to enter the portal, but changed his mind days later facing possible legal action over his original two-year contract with USC.",
+   "url": "https://sports.yahoo.com/college-football/article/usc-defensive-end-luke-wafle-agrees-to-new-two-year-deal-after-considering-transfer-portal-move-151344846.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 9:15 AM ET",
-   "publishedAt": "2027-01-01T14:15:26.000Z",
-   "image": "https://media.zenfs.com/en/mma_junkie_usa_today_articles_344/f58256c99c609f9b6fafbc6a5e7576ae.jpg",
+   "time": "Jan 1, 10:13 AM ET",
+   "publishedAt": "2027-01-01T15:13:44.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/70199bde58bdab6138738b7495a0f69c2568b453f4ffa213bbf38498e731ec70/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2027-01%2F8948d83d-ef7e-4001-8e33-6b80e5005282",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "2027 WJC Road to Gold: Exclusive With Jets Prospect on His Role With Sweden",
-   "summary": "Winnipeg Jets prospect Viktor Klingsell has had an interesting week at the World Juniors. The 19-year-old started the tournament as",
-   "url": "https://sports.yahoo.com/college-sports/articles/2027-wjc-road-gold-exclusive-141500685.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:15 AM ET",
-   "publishedAt": "2027-01-01T14:15:00.000Z",
-   "image": "https://media.zenfs.com/en/sportsnaut_articles_397/fd6c26b5ff724311b49c8ac4e169d3a9.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Mets' Juan Soto Leaves Door Open For Dominican Winter League Debut",
-   "summary": "New York Mets superstar Juan Soto is not closing the door on playing winter ball",
-   "url": "https://sports.yahoo.com/mlb/articles/mets-juan-soto-leaves-door-141428463.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:14 AM ET",
-   "publishedAt": "2027-01-01T14:14:28.000Z",
-   "image": "https://media.zenfs.com/en/baseball_now_articles_641/eae5d1c5d967cc04d9d6c57173e17cbf.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Chuba Hubbard sets unfortunate piece of NFL history with Pro Bowl snub",
-   "summary": "Hubbard has had an amazing season, but was not recognized for it in one big way.",
-   "url": "https://sports.yahoo.com/nfl/articles/chuba-hubbard-sets-unfortunate-piece-141321761.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:13 AM ET",
-   "publishedAt": "2027-01-01T14:13:21.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/bb48f128ea8f3d7daa8498f72e5d37b2ad9c4077d5d4fa48efe80916f46036a7/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftouchdown_wire_usa_today_sports_articles_829%2Fcda901d95992f16e3115c6a8e8d4f27d.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 CFP Quarterfinal Odds: Lines, Spreads, What To Know For All 4 Games",
-   "summary": "Check out the odds and what to know for the second round of the College Football Playoff, which continues on Friday.",
-   "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
-   "source": "FOX Sports",
-   "time": "Jan 1, 9:05 AM ET",
-   "publishedAt": "2027-01-01T14:05:18.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-7-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "How To Bet Today's Best Games: The CFP Quarterfinals Continue — Jan. 1",
-   "summary": "What to know about and how to bet the three CFP QF games on New Year's Day. Dive in.",
-   "url": "https://www.foxsports.com/stories/college-football/how-bet-todays-best-games-cfp-quarterfinals-continue-jan-1",
-   "source": "FOX Sports",
-   "time": "Jan 1, 8:58 AM ET",
-   "publishedAt": "2027-01-01T13:58:01.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/arch-11.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Prisco's Week 17 NFL picks: Jaguars over Commanders, Chiefs edge Chargers",
-   "summary": "Pete Prisco reveals all of his Week 17 picks, including the Cowboys to beat the Giants",
-   "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/",
+   "headline": "NBA bold predictions for 2027: A busy trade deadline, Cooper Flagg's liftoff, a surprising champ and more",
+   "summary": "2027 is officially here, which means everyone gets a fresh start (kind of)",
+   "url": "https://www.cbssports.com/nba/news/nba-bold-predictions-2027/",
    "source": "CBS Sports",
-   "time": "Jan 1, 8:32 AM ET",
-   "publishedAt": "2027-01-01T13:32:10.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/26/d02fd7b5-1cae-42d2-abeb-59432648fa0c/trevor-lawrence-jacksonville-jaguars-imagn-images.jpg",
+   "time": "Jan 1, 10:12 AM ET",
+   "publishedAt": "2027-01-01T15:12:33.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/30/74023887-f38d-42ec-94fd-ddab8f64ebc9/flagg-getty-2.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Texas vs. Wake Forest odds, spread, time: 2027 CFP predictions, Rose Bowl picks by expert on 9-0 run",
-   "summary": "Matt Severance is on a perfect 9-0 run on Texas picks and has locked in his 2027 Rose Bowl prediction for Wake Forest vs. Texas in the CFP Quarterfinals",
-   "url": "https://www.cbssports.com/betting/news/texas-wake-forest-odds-spread-time-2027-cfp-quarterfinal-predictions-rose-bowl-picks/",
+   "headline": "Denny Hamlin’s 64 Wins Prove Titles Don’t Define Greatness",
+   "summary": "Denny Hamlin has 64 wins but no championship. Yahoo Sports argues his legacy stands tall without the title, citing stats and peer respect.",
+   "url": "https://sports.yahoo.com/nascar/articles/denny-hamlin-64-wins-prove-150921654.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:09 AM ET",
+   "publishedAt": "2027-01-01T15:09:21.000Z",
+   "image": "https://media.zenfs.com/en/off_day_chatter_601/cf3156bda6d2851a2e7471d463392356.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Winter Transfer Updates: Yan Couto Departure Imminent; United Want Schlotterbck",
+   "summary": "Happy New Year! I hope everyone had a great Christmas and New Year’s Eve. I have unfortunately been very sick with some unknown virus, so I apologize for not being very active recentoly. Things tend to be a little…",
+   "url": "https://sports.yahoo.com/soccer/articles/winter-transfer-updates-yan-couto-150713081.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:07 AM ET",
+   "publishedAt": "2027-01-01T15:07:13.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/8d306c51cd143d20f39d4f30b1ac8174.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College football TV schedule 2027: Bowl games today, January 1",
+   "summary": "The College Football Playoff quarterfinals wrap up on Friday, with a busy slate of games .",
+   "url": "https://sports.yahoo.com/college-football/articles/college-football-tv-schedule-2027-150645543.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:06 AM ET",
+   "publishedAt": "2027-01-01T15:06:45.000Z",
+   "image": "https://media.zenfs.com/en/the_big_lead_articles_114/93333a0236f5beb7d1da4c77e4e82a9e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Iowa vs. Notre Dame prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model",
+   "summary": "SportsLine's model has locked in its 2027 Cotton Bowl best bets for Notre Dame vs. Iowa in a CFP Quarterfinal matchup on New Year's Day",
+   "url": "https://www.cbssports.com/betting/news/iowa-notre-dame-prediction-odds-time-2027-college-football-playoff-quarterfinal-picks-best-bets/",
    "source": "CBS Sports",
-   "time": "Jan 1, 8:31 AM ET",
-   "publishedAt": "2027-01-01T13:31:10.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/12/04/7a7a4956-6fe7-4a22-91e6-017f8530f784/arch-manning-texas-longhorns-imagn-images.jpg",
+   "time": "Jan 1, 10:03 AM ET",
+   "publishedAt": "2027-01-01T15:03:32.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/01/bfe44b2a-59e5-4a53-8d53-fea0961f3eb6/hank-brown-iowa-hawkeyes-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Use DraftKings promo code to get $150 in bonus bets for Texas-Wake Forest, College Football Playoff picks",
+   "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for the College Football Playoff quarterfinals on New Year's Day",
+   "url": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-texas-wake-forest-college-football-playoff-picks/",
+   "source": "CBS Sports",
+   "time": "Jan 1, 9:53 AM ET",
+   "publishedAt": "2027-01-01T14:53:07.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/21/58c9328c-818f-4a6b-9b3d-2f7d7296573e/draftkings-150-promo.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "NFL Week 17 expert picks, best bets, odds: Will Commanders upset Jaguars? Who wins Lions-Bears?",
-   "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 17",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-17-expert-picks-best-bets-odds-picks/",
+   "headline": "2027 Rose Bowl Game weather forecast: Heavy rain expected during Texas vs. Wake Forest as downpour continues",
+   "summary": "Rain has only impacted the Rose Bowl three times in the game's illustrious history",
+   "url": "https://www.cbssports.com/college-football/news/rose-bowl-2027-weather-forecast-rain-texas-wake-forest/",
    "source": "CBS Sports",
-   "time": "Jan 1, 8:29 AM ET",
-   "publishedAt": "2027-01-01T13:29:10.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2026/11/23/fb6e9ae6-f49a-43c4-89e2-98b770bd8c90/jayden-daniels-washington-commanders-imagn-images.jpg",
+   "time": "Jan 1, 9:52 AM ET",
+   "publishedAt": "2027-01-01T14:52:58.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/28/7bce888c-0567-4905-83a2-2e09e06a98dd/rosebwol.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Over/Under betting: What is it, how it works and best strategies for betting totals",
-   "summary": "We'll go over what Over/Under betting is and how bettors should approach totals when making wagers in January 2027",
-   "url": "https://www.cbssports.com/betting/news/over-under-betting/",
+   "headline": "How to Watch Texas vs. Wake Forest: CFP Rose Bowl TV Channel, Live Stream, Time",
+   "summary": "Texas vs. Wake Forest kicks off Friday, Jan. 1, at 8 p.m. ET on ESPN. Get the ESPN Bundle streaming info and players to watch for the College Football Playoff Quarterfinal at the Rose Bowl Game in Pasadena.",
+   "url": "https://www.foxsports.com/stories/college-football/how-to-watch-texas-vs-wake-forest-tv-channel-live-stream-time-jan-01-2027",
+   "source": "FOX Sports",
+   "time": "Jan 1, 9:52 AM ET",
+   "publishedAt": "2027-01-01T14:52:15.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/9f59dc477624c79de55bfaa3cc020e9de2294fb350f7d44767a7167793758478.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "How to Watch Oregon vs. Penn State Women's Basketball: TV Channel, Live Stream, Time",
+   "summary": "Oregon vs. Penn State tips off Friday, Jan. 1, at 4 p.m. ET on Big Ten Network. Get the FOX One streaming info and players to watch for this women's basketball game in University Park.",
+   "url": "https://www.foxsports.com/stories/womens-college-basketball/how-to-watch-oregon-vs-lady-lions-tv-channel-live-stream-time-jan-1-2027",
+   "source": "FOX Sports",
+   "time": "Jan 1, 9:51 AM ET",
+   "publishedAt": "2027-01-01T14:51:35.000Z",
+   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/how-to-watch-oregon-ducks-vs-penn-state-lady-lions-horizontal.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "College football betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks on New Year's Day",
+   "summary": "Best college football betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics and Hard Rock Bet for 2026-27 college football bowl games",
+   "url": "https://www.cbssports.com/betting/news/college-football-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-new-years-day/",
    "source": "CBS Sports",
-   "time": "Jan 1, 8:28 AM ET",
-   "publishedAt": "2027-01-01T13:28:44.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2021/12/07/add42f4c-9b02-4249-ba64-46e74f923472/footballadapproved1.jpg",
+   "time": "Jan 1, 9:48 AM ET",
+   "publishedAt": "2027-01-01T14:48:09.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/12/31/e3d82cbf-8e0b-4d52-948b-6027f31e7fe7/arch-manning-texas.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
@@ -1398,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,261",
-   "change": "−2.93%",
+   "value": "$49,026",
+   "change": "−2.73%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,615",
-   "change": "−1.57%",
+   "value": "$1,614",
+   "change": "−0.80%",
    "dir": "down",
    "note": "24h"
   },
@@ -1419,17 +1408,17 @@
   }
  ],
  "ticker": [
+  "Iowa vs. Notre Dame prediction, odds, time: 2027 College Football Playoff Quarterfinal picks by proven model",
+  "How to Watch Texas vs. Wake Forest: CFP Rose Bowl TV Channel, Live Stream, Time",
+  "Trump predicts Castros will leave Cuba",
   "Actor faces criminal charges nearly one year after alleged Uber driver assault",
+  "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
   "Dave Chappelle Makes Cringeworthy Joke About Andy Cohen After His Engagement",
   "Taylor Swift Makes Surprise 'New Year's Rockin' Eve' Appearance Amid Pregnancy Rumors",
-  "Planning commission approves Trump's DC golf course project despite public opposition",
-  "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
-  "2026 in Review: The year's best sports moments",
-  "Ukraine accuses Russia of killing 6 people during New Year truce",
   "California high court rejects Newsom's request on death row commutations",
-  "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+  "Severe thunderstorm warnings issued for parts of Southern California",
   "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
-  "Cheltenham's New Year's Day meet abandoned after rain and snow",
-  "Disney rings in the new year with full trailer for Ahsoka S2"
+  "Mark Wahlberg admits past workouts made him a ‘crash dummy’ after string of painful injuries",
+  "Iran, Cuba conflicts threaten to create a munitions crisis"
  ]
 }
