@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01T07:51:19.410Z",
+ "updated": "2027-01-01T08:40:07.852Z",
  "items": [
+  {
+   "cat": "breaking",
+   "headline": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 3:26 AM ET",
+   "publishedAt": "2027-01-01T08:26:42.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
   {
    "cat": "breaking",
    "headline": "Woman has to wear stoma bag after developing E. coli following Egypt holiday",
@@ -21,17 +32,6 @@
    "time": "Jan 1, 2:01 AM ET",
    "publishedAt": "2027-01-01T07:01:52.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3199/live/46f41eb0-056b-11f2-86bc-5f84e64d2081.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
-   "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
-   "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 1:56 AM ET",
-   "publishedAt": "2027-01-01T06:56:01.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/acee/live/985efa30-053a-11f2-857b-116d6e26972c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -67,6 +67,17 @@
    "publishedAt": "2027-01-01T04:55:14.000Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Cincinnati-Bengals-defense.jpg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Trump hits copper with 15% tariff, potentially adding to inflationary pressure",
+   "summary": "The Trump administration will impose a 15% tariff on refined copper imports starting Jan. 1, the White House said late Wednesday, a decision that sent copper prices soaring and could boost costs for U.S. consumers",
+   "url": "https://abcnews.com/Business/wireStory/trump-hits-copper-15-tariff-potentially-adding-inflationary-139284211",
+   "source": "ABC News",
+   "time": "Dec 31, 10:54 PM ET",
+   "publishedAt": "2027-01-01T03:54:21.000Z",
+   "image": "https://s.abcnews.com/images/US/wirestory_88066bd6a635b91e5f14e7f0351b4995_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -125,15 +136,27 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
-   "summary": "Roberts warns that \"intimidation clothed in verbal threats\" would be dangerous.",
-   "url": "https://abcnews.com/Politics/chief-justice-urges-mutual-respect-close-collaboration-democrats/story?id=139289414",
-   "source": "ABC News",
-   "time": "Dec 31, 8:20 PM ET",
-   "publishedAt": "2027-01-01T01:20:39.000Z",
-   "image": "https://s.abcnews.com/images/Politics/john-roberts-ap-gmh-230705_1688579501500_hpMain_2_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64",
+   "cat": "orlando",
+   "headline": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+   "summary": "At least 65 people were killed after an avalanche buried a remote village in Indian-controlled Kashmir, an Indian minister said Thursday.",
+   "url": "https://www.wesh.com/article/at-least-65-people-killed-by-avalanche-in-himalayan-village-in-kashmir/74822694",
+   "source": "WESH 2",
+   "time": "Jan 1, 2:57 AM ET",
+   "publishedAt": "2027-01-01T07:57:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/e309adb1-540b-4103-95e1-d7bc8399fd93.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "orlando",
+   "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "summary": "Russia and Ukraine have entered a New Year ceasefire and are prepared to finalize a massive prisoner exchange on Thursday.",
+   "url": "https://www.wesh.com/article/ukraine-russia-ceasefire-prisoner-swap/74822447",
+   "source": "WESH 2",
+   "time": "Jan 1, 2:50 AM ET",
+   "publishedAt": "2027-01-01T07:50:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/20876a14-5c6e-4364-a78d-3ae88ca1982a.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
    "top": true
   },
   {
@@ -145,30 +168,6 @@
    "time": "Jan 1, 2:28 AM ET",
    "publishedAt": "2027-01-01T07:28:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod/images/bb4adcaf-a2de-4e18-9a43-c9e00b8938fb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "Alicia Keys to host 2027 Grammys",
-   "summary": "Entertainment icon Alicia Keys kicked off 2027 by announcing she will host the 69th annual Grammy Awards in February",
-   "url": "https://www.wesh.com/article/alicia-keys-grammys-2027/74826046",
-   "source": "WESH 2",
-   "time": "Jan 1, 1:36 AM ET",
-   "publishedAt": "2027-01-01T06:36:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/0ae1565c-45d2-4f23-877d-101225a0291c.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "orlando",
-   "headline": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace",
-   "summary": "Auckland in New Zealand became the first major city in the world to welcome 2027, setting the stage for New Year celebrations across the globe.",
-   "url": "https://www.wesh.com/article/first-nations-welcome-in-2027-as-world-celebrates-a-new-year/74822644",
-   "source": "WESH 2",
-   "time": "Jan 1, 1:31 AM ET",
-   "publishedAt": "2027-01-01T06:31:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/a7536689-f43e-4e53-a5f9-0e1185cfd4c1.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -406,6 +405,39 @@
   },
   {
    "cat": "world",
+   "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
+   "summary": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.",
+   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+   "source": "CBS News",
+   "time": "Jan 1, 3:22 AM ET",
+   "publishedAt": "2027-01-01T08:22:17.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "From Havana: Cuba on edge amid fears of another US attack",
+   "summary": "Cubans face uncertainty after a US strike on Havana, amid unconfirmed reports of possible further attacks.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-reported-galiano-in-havana?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 3:12 AM ET",
+   "publishedAt": "2027-01-01T08:12:45.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798790741.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Iran to host foreign ministers of five nations for regional security talks",
+   "summary": "The move comes as tensions between Washington and Tehran mount amid fears of renewed US military action against Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 3:07 AM ET",
+   "publishedAt": "2027-01-01T08:07:19.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
    "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
    "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
@@ -450,28 +482,6 @@
   },
   {
    "cat": "world",
-   "headline": "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount",
-   "summary": "Sudan said it has evidence of the RSF launching drone attacks from Ethiopia, raising fears of a larger conflict.",
-   "url": "https://www.aljazeera.com/news/2027/1/1/as-sudan-war-shifts-to-ethiopian-border-fears-of-a-wider-conflict-mount?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 2:10 AM ET",
-   "publishedAt": "2027-01-01T07:10:27.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b351622bab7-1798641186.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Nigerian capital welcomes 2027 with first New Year fireworks",
-   "summary": "Nigeria’s capital Abuja welcomed 2027 with its first ever official New Year fireworks show.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/nigerian-capital-welcomes-2027-with-first-new-year-fireworks?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 2:08 AM ET",
-   "publishedAt": "2027-01-01T07:08:24.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b3750c2-1798787266.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "France’s 2027 presidential election has the country and Europe on edge",
    "summary": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election promises to be…",
    "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
@@ -491,17 +501,6 @@
    "publishedAt": "2027-01-01T06:10:28.000Z",
    "image": "https://s.france24.com/media/display/e36fb8ec-05a9-11f2-ab92-c96e65c7c051/w:1024/p:16x9/2026-12-31T235119Z-356984875-RC2AJPAZ71KA-RTRMADP-3-NEW-YEAR-UKRAINE.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-   "url": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "source": "CBS News",
-   "time": "Jan 1, 12:32 AM ET",
-   "publishedAt": "2027-01-01T05:32:58.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/12/31/4c81a65e-ed05-4752-bf88-17dd996b09fd/thumbnail/1200x630/e9ae7d7dcc3b4fa8a74746f1d24229e2/gettyimages-2311684878.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
@@ -539,6 +538,39 @@
   },
   {
    "cat": "money",
+   "headline": "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+   "summary": "ASML is expensive for all the right reasons.",
+   "url": "https://www.fool.com/investing/2027/01/01/i-m-picking-the-best-stock-in-every-sector-for-2027-here-s-my-top-technology-stock/?.tsrc=rss",
+   "source": "Yahoo Finance",
+   "time": "Jan 1, 3:35 AM ET",
+   "publishedAt": "2027-01-01T08:35:01.000Z",
+   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F12cbf7a9645e7d5384f8e18a4ff396dbae9d3375-1290x860.jpg&w=1200&op=resize",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "source": "CNBC",
+   "time": "Jan 1, 3:05 AM ET",
+   "publishedAt": "2027-01-01T08:05:30.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108568870-1796971802913-gettyimages-2270296232-aw1a0094_zokagd31.jpeg?v=1798790721&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Wall Street suffered some nasty surprises in 2026: From a recession to oil at $60 a barrel, these are the 2027 shocks analysts want to get ahead of",
+   "summary": "An optimistic investor may hope for a calmer ride next year, but more realistic analysts are already prepping for a shock or two.",
+   "url": "https://fortune.com/2027/01/01/wall-street-2027-surprise-predictions-oil-recession-fed/",
+   "source": "Fortune",
+   "time": "Jan 1, 3:00 AM ET",
+   "publishedAt": "2027-01-01T08:00:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-83052246-e1798472581634.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
    "headline": "Hong Kong’s private jet hub is already back to pre-COVID levels. Its CEO says the city’s IPO comeback is fueling the surge",
    "summary": "HKBAC CEO Vivien Lau says IPO hopefuls and mainland dealmakers pass through her terminal, where passengers can board a jet in three minutes.",
    "url": "https://fortune.com/2027/01/01/hong-kong-private-jet-hub-ipo-comeback-hkbac-vivien-lau/",
@@ -547,6 +579,17 @@
    "publishedAt": "2027-01-01T05:30:00.000Z",
    "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2234668277-e1798618274858.jpg?w=2048",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+   "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
+   "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+   "source": "CNBC",
+   "time": "Jan 1, 12:01 AM ET",
+   "publishedAt": "2027-01-01T05:01:01.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108575390-1797855913251-gettyimages-2310259827-AFP_E34A3CQ.jpeg?v=1797959810&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
    "cat": "money",
@@ -626,48 +669,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "summary": "Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran.",
-   "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "source": "CNBC",
-   "time": "Dec 31, 3:07 PM ET",
-   "publishedAt": "2026-12-31T20:07:56.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108577740-1798470144344-gettyimages-2311013134-AFP_E3JB9KX.jpeg?v=1798470169&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "Flex Your Nerd Muscles With This Quick Little Pop Culture Puzzle",
+   "summary": "New year, fresh puzzle, and another chance to put your wonderfully random pop culture knowledge to good use.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/syd_mills/fandom-4x4-daily-vol-127",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 3:01 AM ET",
+   "publishedAt": "2027-01-01T08:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/00/thumb/7hyz4T229.jpg?crop=2490%3A1660%3B5%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-   "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
-   "url": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
-   "source": "CNBC",
-   "time": "Dec 31, 2:29 PM ET",
-   "publishedAt": "2026-12-31T19:29:07.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108363239-1789497350920-gettyimages-2294936463-DREAMFORCE_2026.jpeg?v=1795450780&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "If Your Bank Account Has Been Side-Eyeing You Lately, Try These 41 Cheap Swaps For Expensive Products",
+   "summary": "Close the Lululemon and Clinique tabs and open this list of affordable gems instead.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/bank-account-side-eye-products-an",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 3:01 AM ET",
+   "publishedAt": "2027-01-01T08:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/19/thumb/KqEA26jJd.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "The bond market hasn’t ended a year like this since 1999—and you and your 7% mortgage are the loser",
-   "summary": "If you bought at 7% and bet you could refinance, you lost. The highest year-end Treasury yield since 1999 is hurting Washington, too.",
-   "url": "https://fortune.com/article/10-year-treasury-yield-highest-since-1999-mortgage-national-debt-interest/",
-   "source": "Fortune",
-   "time": "Dec 31, 12:36 PM ET",
-   "publishedAt": "2026-12-31T17:36:59.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/nyse-closing-bell-december-31-1999.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "New Year, New Grid: Can You Beat The First Jigsaw Sudoku Of 2027?",
+   "summary": "Jigsaw Sudoku #32 · Jan 1, 2027View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-january-1-2027",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 3:00 AM ET",
+   "publishedAt": "2027-01-01T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/d_RA8RS9J.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Meetings are not work, says Southwest Airlines CEO—and he took action by blocking his calendar every afternoon from Wednesday to Friday",
-   "summary": "Southwest Airlines CEO Bob Jordan says too many execs mistake packed calendars for productivity. He’s found a “crazy” solution.",
-   "url": "https://fortune.com/article/southwest-airlines-ceo-bob-jordan-meetings-not-work-blocks-off-calendar-productivity-hacks-leadership-strategy/",
-   "source": "Fortune",
-   "time": "Dec 31, 12:23 PM ET",
-   "publishedAt": "2026-12-31T17:23:20.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2025/12/GettyImages-2250440047-e1765811979605.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+   "cat": "viral",
+   "headline": "Start 2027 Strong By Clearing These 5 Traffic Jams In 42 Moves",
+   "summary": "Gridlock Shuffle #50 · Jan 1, 2027View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-january-1-2027",
+   "source": "BuzzFeed",
+   "time": "Jan 1, 3:00 AM ET",
+   "publishedAt": "2027-01-01T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/q3jQXhfUe.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -758,50 +801,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Pink Power Ranger hacker fills hidden-camera site with videos of herself on the toilet",
-   "summary": "Martha Root said she overwrote 4.6TB of secretly filmed videos, then handed police evidence on the site’s operators.",
-   "url": "https://www.dexerto.com/entertainment/pink-power-ranger-hacker-fills-hidden-camera-site-with-videos-of-herself-on-the-toilet-3440538/",
-   "source": "Dexerto",
-   "time": "Dec 31, 1:36 PM ET",
-   "publishedAt": "2026-12-31T18:36:08.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Pink-Power-Ranger-congresss.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "World of Warcraft Uber mod shuts down after pay-to-win claims",
-   "summary": "The creator of WoW Forever’s Uber-style mod shut it down days after claims that donors got priority.",
-   "url": "https://www.dexerto.com/gaming/world-of-warcraft-uber-mod-shuts-down-after-pay-to-win-claims-3440490/",
-   "source": "Dexerto",
-   "time": "Dec 31, 11:33 AM ET",
-   "publishedAt": "2026-12-31T16:33:46.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/09/22/Dwarf-w-gold-world-of-warcraft.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Asmongold dares devs to make a better game than Concord in 28 days for $100,000",
-   "summary": "Asmongold’s AI game jam has $100,000 in prizes, but voters will judge entries by their trailers, not the games.",
-   "url": "https://www.dexerto.com/gaming/asmongold-dares-devs-to-make-a-better-game-than-concord-in-28-days-for-100000-3440472/",
-   "source": "Dexerto",
-   "time": "Dec 31, 10:14 AM ET",
-   "publishedAt": "2026-12-31T15:14:56.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/31/Asmongold-game-jam.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Erling Haaland admits he’s surprised by YouTube success & explains why he started it",
-   "summary": "Football superstar Erling Haaland admitted he is a little surprised by his YouTube success, even though he expected it to “go well.”",
-   "url": "https://www.dexerto.com/youtube/erling-haaland-admits-hes-surprised-by-youtube-success-explains-why-he-started-it-3440473/",
-   "source": "Dexerto",
-   "time": "Dec 31, 9:34 AM ET",
-   "publishedAt": "2026-12-31T14:34:51.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/07/15/erling-haaland-texas-shopping-spree.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
    "cat": "youtube",
    "headline": "Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/27/2026",
    "summary": "[Editor’s Note: Tubefilter Charts is a weekly rankings column from Tubefilter with data provided by GospelStats. It’s exactly what it sounds like; a top number ranking of YouTube channels based on statistics collected…",
@@ -865,7 +864,8 @@
    "time": "Jan 1, 12:20 AM ET",
    "publishedAt": "2027-01-01T05:20:00.000Z",
    "image": "https://variety.com/wp-content/uploads/2026/12/184507_1838_v4-e1798756394765.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -968,7 +968,29 @@
   },
   {
    "cat": "celebs",
-   "headline": "Dave Chappelle makes awkward ‘wife’ remark about Andy Cohen’s engagement on NYE live broadcast",
+   "headline": "Tom In 'Bridget Jones's Diary' 'Memba Him?!",
+   "summary": "English actor James Callis was 30 years old when \"Bridget Jones's Diary\" hit theaters back in 2001. James played Tom -- one of Bridget Jones' closest friends, known for his sharp wit and impeccable style -- in the…",
+   "url": "https://www.tmz.com/2027/01/01/james-callis-as-tom-in-bridget-jones-diary/",
+   "source": "TMZ",
+   "time": "Jan 1, 3:01 AM ET",
+   "publishedAt": "2027-01-01T08:01:53.000Z",
+   "image": "https://imagez.tmz.com/image/5f/16by9/2026/12/29/5f1d55e87ae9478e8fcdce69497166db_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Babes Rockin' Beanies ... Khloé, Gabi, More!",
+   "summary": "Beanies on, worries gone and celebs are making hats a fashion staple during these cold winter months ... Khloé Kardashian stayed snug in her beanie bubble, and Gabi Moura's ear-warming selfie is like a hug for your…",
+   "url": "https://www.tmz.com/2027/01/01/hot-celebrities-and-influencers-in-beanies/",
+   "source": "TMZ",
+   "time": "Jan 1, 3:01 AM ET",
+   "publishedAt": "2027-01-01T08:01:39.000Z",
+   "image": "https://imagez.tmz.com/image/7f/16by9/2026/12/18/7f96e8b7244e4c48a0f06b27c2ab0d77_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Dave Chappelle stuns Andy Cohen with awkward ‘wife’ remark on live NYE broadcast after engagement",
    "summary": "Dave Chappelle ended 2026 with a dud.",
    "url": "https://pagesix.com/2027/01/01/celebrity-news/dave-chappelle-makes-awkward-wife-remark-about-andy-cohens-engagement-on-new-years-eve-live-broadcast/",
    "source": "Page Six",
@@ -998,6 +1020,17 @@
    "publishedAt": "2027-01-01T02:22:42.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F2006-itv-london-television-studios-152137316_6f841c.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "49ers' Christian McCaffrey Reportedly Misses Practice for 'Kidney Issue'",
+   "summary": "Christian McCaffrey is likely to be sidelined for the San Francisco 49ers’ upcoming game against the Philadelphia Eagles after missing practice with a reported health concern. The star running back, 30, was absent from…",
+   "url": "https://www.usmagazine.com/sports/news/why-san-francisco-49ers-christian-mccaffrey-missed-practice/",
+   "source": "Us Weekly",
+   "time": "Dec 31, 9:02 PM ET",
+   "publishedAt": "2027-01-01T02:02:54.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-224732801649ers-Christian-McCaffrey-Reportedly-Misses-Practice-for-Kidney-Issue-Might-Sit-Out-Eagles-Game.jpg?crop=407px%2C85px%2C2195px%2C1242px&resize=1000%2C563&quality=86&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1056,28 +1089,6 @@
   },
   {
    "cat": "celebs",
-   "headline": "Ethan Klein Says He's Seeking Restraining Order Against Alleged Mistress Tamara Joseph",
-   "summary": "Ethan Klein says he's had enough of his alleged mistress, Tamara Joseph ... announcing he's heading to the police to get a restraining order against her. The \"H3 Podcast\" host shared a fiery message on social media…",
-   "url": "https://www.tmz.com/2026/12/31/ethan-klein-seeking-restraining-order-against-tamara-joseph/",
-   "source": "TMZ",
-   "time": "Dec 31, 7:50 PM ET",
-   "publishedAt": "2027-01-01T00:50:16.000Z",
-   "image": "https://imagez.tmz.com/image/3b/16by9/2026/12/31/3b202aa86deb42398d253e8c1011362d_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "'Love & Hip Hop' Star Brooke Valentine Suffered Heart Attack After Giving Birth to Twins",
-   "summary": "\"Love & Hip Hop\" star Brooke Valentine suffered a heart attack just days after giving birth to twin boys ... according to her husband, Marcus Black, who's opening up about the terrifying medical ordeal. Marcus shared…",
-   "url": "https://www.tmz.com/2026/12/31/brooke-valentine-suffered-heart-attack-after-giving-birth/",
-   "source": "TMZ",
-   "time": "Dec 31, 7:45 PM ET",
-   "publishedAt": "2027-01-01T00:45:55.000Z",
-   "image": "https://imagez.tmz.com/image/c3/16by9/2026/12/31/c3b552baf7b74cd1bdeafc21d6040ace_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
-  },
-  {
-   "cat": "celebs",
    "headline": "Nick Cannon and Bre Tiesi Enjoy Bahamas Getaway With Son to Celebrate NYE",
    "summary": "Nick Cannon jetted off to the Bahamas with Bre Tiesi and their son, Legendary, just in time to ring in the new year. Tiesi, 35, documented the trio’s excursions at the Baha Mar Resorts in Nassau, Bahamas, via her…",
    "url": "https://www.usmagazine.com/celebrity-moms/news/nick-cannon-bre-tiesi-enjoy-bahamas-getaway-with-son-legendary/",
@@ -1086,17 +1097,6 @@
    "publishedAt": "2027-01-01T00:29:37.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Nick-Cannon-and-Selling-Sunset-Bre-Tiesi-Take-Son-Legendary-to-Bahamas-for-New-Years-Eve-Raising_The_Cannons_n_S1_E5_00_00_04_11R.jpg?crop=625px%2C80px%2C1311px%2C740px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "2026 Was the Foundation Glow-Up Year: We're Taking These Into 2027",
-   "summary": "From beauty editors to makeup enthusiasts, everyone knows 2026 is the year that the serum foundation went mainstream. No longer are our complexion products heavy, cakey, or drying; they're...",
-   "url": "https://www.eonline.com/news/1439191/the-best-serum-foundations-of-2026-to-shop-in-2027?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Dec 31, 7:00 PM ET",
-   "publishedAt": "2027-01-01T00:00:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261231/902ea1b9-8ba5-4054-b9db-2d1fac946342_1798745702.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1232,57 +1232,57 @@
   },
   {
    "cat": "sports",
-   "headline": "Bengals’ Ja’Marr Chase ties Chad Johnson’s all-time record with monster TNF game",
-   "summary": "The Cincinnati Bengals avoided complete humiliation inside Paycor Stadium on Thursday, surviving a serious scare from the Baltimore Ravens, and it only took a historic performance from Ja’Marr Chase to make it happen…",
-   "url": "https://sports.yahoo.com/nfl/articles/bengals-ja-marr-chase-ties-074051350.html",
+   "headline": "Opposition Lowdown: Resurgent MK Dons",
+   "summary": "Reading’s first game of 2027 sees them take on MK Dons at home on New Year’s Day. Join us as we take a closer look at the opposition.",
+   "url": "https://sports.yahoo.com/college-football/articles/opposition-lowdown-resurgent-mk-dons-083108100.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 2:40 AM ET",
-   "publishedAt": "2027-01-01T07:40:51.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/4419adf49e7da237b38facf1091dd476.jpg_up.jpg",
+   "time": "Jan 1, 3:31 AM ET",
+   "publishedAt": "2027-01-01T08:31:08.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/67aa595ef3c0afa6b0206178779b291a.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "The adventure of an unlikely GB team before the padel boom",
-   "summary": "How two Spaniards and a nearly 80-year-old Briton took Great Britain to the padel World Championships when hardly anyone knew what the sport was.",
-   "url": "https://sports.yahoo.com/college-sports/articles/adventure-unlikely-gb-team-padel-073844249.html",
+   "headline": "Iker Casillas praises Barcelona’s academy and hopes Real Madrid follow their example: ‘I’m actually quite envious’",
+   "summary": "Iker Casillas has a reason to envy Barcelona, and it has little to do with the eight-point gap separating the Catalans from Real Madrid in the La Liga title race.The former Real Madrid captain is impr...",
+   "url": "https://sports.yahoo.com/soccer/articles/iker-casillas-praises-barcelona-academy-083000368.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 2:38 AM ET",
-   "publishedAt": "2027-01-01T07:38:44.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/bcc6e83171003e9851d5c69ce3eaceee038359d69252700e7316e61d0dc12c53/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1d69aec1af02949b24063ee8a5c0d6c7.png_up.jpg",
+   "time": "Jan 1, 3:30 AM ET",
+   "publishedAt": "2027-01-01T08:30:00.000Z",
+   "image": "https://media.zenfs.com/en/barca_universal_articles_732/76eef7876d4c916ac6e06071484f1389.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Memorable 2026 sporting moments in the West",
-   "summary": "We've put together a list of some of the most memorable sporting moments of 2026 in the West.",
-   "url": "https://sports.yahoo.com/olympics/articles/memorable-2026-sporting-moments-west-073832466.html",
+   "headline": "Real Madrid start 2027 without Courtois and Endrick after training-ground injuries",
+   "summary": "Thibaut Courtois has a grade-two ankle sprain, and Endrick has a broken foot that needs surgery. Real Madrid now face Getafe and CE Europa without their first-choice goalkeeper while sitting eight poi...",
+   "url": "https://sports.yahoo.com/soccer/articles/real-madrid-start-2027-without-082800914.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 2:38 AM ET",
-   "publishedAt": "2027-01-01T07:38:32.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/d6b882342a12fe258676ea15d4423465.png",
+   "time": "Jan 1, 3:28 AM ET",
+   "publishedAt": "2027-01-01T08:28:00.000Z",
+   "image": "https://media.zenfs.com/en/football_espana_articles_993/7892ccd9a4eaf6724bad52234e7541fb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Tee Higgins tops the century mark yet again in thrilling Week 17 win",
-   "summary": "Tee Higgins finished with seven catches for 106 yards against the Ravens in Week 17, helping the Bengals clinch the AFC North title.",
-   "url": "https://sports.yahoo.com/nfl/articles/tee-higgins-tops-century-mark-073719786.html",
+   "headline": "Dead-ball delight! Alonso hails 'detailed' set-piece drills as Blues hammer Ipswich",
+   "summary": "Xabi Alonso has hailed the patience behind Chelsea's dead-ball threat after three of their four goals at Ipswich Town came from set pieces. The manager also singled out Moises Caicedo's volley as proof that his…",
+   "url": "https://sports.yahoo.com/soccer/articles/dead-ball-delight-alonso-hails-082605244.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 2:37 AM ET",
-   "publishedAt": "2027-01-01T07:37:19.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/fbc366a1aa8df01019e4145c51983caf9f458e2760cf02730308e207ec10d086/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fc2d5f6d72526c2eb81b6edf5c6641c9d.jpg",
+   "time": "Jan 1, 3:26 AM ET",
+   "publishedAt": "2027-01-01T08:26:05.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/fabd004b66e5cef40cda3309148b77c6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Leeds United predicted XI vs Everton: Daniel Farke faces late selection calls after 5-0 win",
-   "summary": "Leeds United welcome Everton to Elland Road on New Year’s Day, looking to continue their impressive run of form with another Premier League victory.The Whites thrashed Hull City 5-0 in their previou...",
-   "url": "https://sports.yahoo.com/soccer/articles/leeds-united-predicted-xi-vs-073700381.html",
+   "headline": "Lakers fill-in starter reacts to Pelicans messing up his Jumbotron photo",
+   "summary": "Carson Cooper’s first start in the NBA didn’t get off to the smoothest introduction. And it wasn’t his fault.",
+   "url": "https://sports.yahoo.com/nba/articles/lakers-fill-starter-reacts-pelicans-082555404.html",
    "source": "Yahoo Sports",
-   "time": "Jan 1, 2:37 AM ET",
-   "publishedAt": "2027-01-01T07:37:00.000Z",
-   "image": "https://media.zenfs.com/en/sportsview_articles_932/2d434404ff2975026a1ffd2719dcb024.jpg",
+   "time": "Jan 1, 3:25 AM ET",
+   "publishedAt": "2027-01-01T08:25:55.000Z",
+   "image": "https://media.zenfs.com/en/ny_post_sports_articles_389/254d43b45bd7e6e9e4636a211598f7c6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1373,7 +1373,7 @@
   },
   {
    "name": "Dow",
-   "value": "49,520.78",
+   "value": "49,520.80",
    "change": "−0.88%",
    "dir": "down",
    "note": "Dec 31"
@@ -1387,15 +1387,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$49,320",
-   "change": "−3.79%",
+   "value": "$49,349",
+   "change": "−3.35%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,599",
-   "change": "−2.98%",
+   "value": "$1,601",
+   "change": "−2.26%",
    "dir": "down",
    "note": "24h"
   },
@@ -1408,17 +1408,17 @@
   }
  ],
  "ticker": [
-  "Louie Pérez, co-founder of Los Lobos, dies at 73",
-  "Alicia Keys to host 2027 Grammys",
+  "At least 65 people killed by avalanche in Himalayan village in Kashmir",
+  "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
   "WATCH LIVE: New Year’s Eve fireworks ring in 2027 around the world",
+  "Alicia Keys Set to Return as Grammys Host for First Time Since 2020",
   "The biggest pop culture and viral moments of 2026",
   "Trump raises US auto tariffs on Canada in trade war escalation",
   "Trump says 'nothing imminent' planned for Iran, but they're 'misbehaving'",
   "California Supreme Court rejects Newsom’s request to commute all death sentences",
-  "Chief justice urges 'mutual respect' as Democrats prepare to take control of Congress",
-  "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
-  "Wembanyama makes San Antonio Spurs history in win over Charlotte Hornets",
-  "Eisenkot is carrying on Netanyahu’s settlement project",
-  "As Sudan war shifts to Ethiopian border, fears of a wider conflict mount"
+  "I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Technology Stock.",
+  "From Havana: Cuba on edge amid fears of another US attack",
+  "Iran to host foreign ministers of five nations for regional security talks",
+  "Will the Iran war end in 2027? Why experts see a prolonged standoff"
  ]
 }
