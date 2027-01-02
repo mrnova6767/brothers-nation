@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T08:13:19.875Z",
+ "updated": "2027-01-02T08:51:40.217Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,8 +7,8 @@
    "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
    "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
    "source": "Fox News",
-   "time": "Jan 2, 3:13 AM ET",
-   "publishedAt": "2027-01-02T08:13:16.357Z",
+   "time": "Jan 2, 3:51 AM ET",
+   "publishedAt": "2027-01-02T08:51:36.928Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
@@ -401,35 +401,57 @@
   },
   {
    "cat": "world",
+   "headline": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
+   "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 3:42 AM ET",
+   "publishedAt": "2027-01-02T08:42:48.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=1200%2C675",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Iranians take to streets in show of defiance following US-Israel strikes",
+   "summary": "Iranians gathered in the streets in the early hours of Saturday in a show of defiance",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 3:37 AM ET",
+   "publishedAt": "2027-01-02T08:37:02.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/clean-wide-1798878997.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
    "headline": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "time": "Jan 2, 3:07 AM ET",
-   "publishedAt": "2027-01-02T08:07:16.000Z",
+   "time": "Jan 2, 3:33 AM ET",
+   "publishedAt": "2027-01-02T08:33:23.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
-   "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 3:01 AM ET",
-   "publishedAt": "2027-01-02T08:01:11.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38693c-1798859068.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+   "headline": "Storm Eric: France lifts red flood alerts as heavy rain and snow persist",
+   "summary": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations. Thirteen departments remained on orange alert, with heavy snowfall and…",
+   "url": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+   "source": "France 24",
+   "time": "Jan 2, 3:33 AM ET",
+   "publishedAt": "2027-01-02T08:33:13.000Z",
+   "image": "https://s.france24.com/media/display/f8f3ebb6-0685-11f2-a4aa-dda51d11c6f2/w:1024/p:16x9/AP27001443019158.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Children among the dead as US-Israeli strikes hit Iranian homes",
-   "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
+   "headline": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+   "summary": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 2:57 AM ET",
-   "publishedAt": "2027-01-02T07:57:35.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798876637.jpg?resize=1920%2C1078&quality=80",
+   "time": "Jan 2, 3:32 AM ET",
+   "publishedAt": "2027-01-02T08:32:40.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798878718.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -438,31 +460,21 @@
    "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
    "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 2, 2:48 AM ET",
-   "publishedAt": "2027-01-02T07:48:16.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+   "time": "Jan 2, 3:23 AM ET",
+   "publishedAt": "2027-01-02T08:23:17.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "world",
-   "headline": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
-   "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "headline": "US-Israeli strikes hit cities across Iran as casualties mount",
+   "summary": "US-Israeli strikes hit Iranian cities, including residential areas, triggering explosions and air defence activity.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 2:40 AM ET",
-   "publishedAt": "2027-01-02T07:40:24.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af5af1ca5-1794486044.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-   "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 2:13 AM ET",
-   "publishedAt": "2027-01-02T07:13:47.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__2311921594__v1__HighRes__SanAntonioSpursVWashingtonWizards-1798872530.jpg?resize=1920%2C1440",
+   "time": "Jan 2, 3:13 AM ET",
+   "publishedAt": "2027-01-02T08:13:06.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798877544.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -521,27 +533,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "US and Israel launch strikes on Iran",
-   "summary": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
-   "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran",
-   "source": "France 24",
-   "time": "Jan 1, 9:29 PM ET",
-   "publishedAt": "2027-01-02T02:29:23.000Z",
-   "image": "https://s.france24.com/media/display/7db2fb68-0653-11f2-a0ce-595a5dbdf734/w:1024/p:16x9/EN-20270102-030208-030409-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64",
-   "top": true
-  },
-  {
    "cat": "money",
    "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC",
-   "time": "Jan 2, 3:09 AM ET",
-   "publishedAt": "2027-01-02T08:09:38.000Z",
+   "time": "Jan 2, 3:16 AM ET",
+   "publishedAt": "2027-01-02T08:16:55.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -666,6 +667,28 @@
   },
   {
    "cat": "viral",
+   "headline": "31 Personal Care Products That Might Just Make You Feel A Little Bit Better Throughout The Day",
+   "summary": "Don't let a sunburn or B.O. ruin the good vibes.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/danielboan/personal-care-products-feel-better-an",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 3:31 AM ET",
+   "publishedAt": "2027-01-02T08:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/01/thumb/sS5NmpLhe.jpg?crop=2999:1999;1,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Krillion answers today: One in a Krillion questions, answers for Jan. 2, 2027",
+   "summary": "The daily Krillion game rewards the rarest answers to questions. See the questions and best answers here.",
+   "url": "https://mashable.com/entertainment/krillion-game-answers-today-one-in-a-krillion-jan-2-2027",
+   "source": "Mashable",
+   "time": "Jan 2, 3:10 AM ET",
+   "publishedAt": "2027-01-02T08:10:26.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/02MQMJyOvWUybA30un7kkRb/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "33 Easy-To-Use Cleaning Products That Will Make You Say “Well Hey, That Wasn’t So Bad”",
    "summary": "You might be dreading all the gunk on your windows and the stains on your cast irons, but these handy products will get them fixed up in a snap.View Entire Post ›",
    "url": "https://www.buzzfeed.com/emmalord9/cleaning-products-not-so-bad-an",
@@ -699,17 +722,6 @@
   },
   {
    "cat": "viral",
-   "headline": "Most Adults Are Not Up For The Test This Unscramble Game Presents — Are You Brainy Enough For It?",
-   "summary": "How many words can you make from A, C, H, M, O, T, and Y?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-january-2-2027",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 3:00 AM ET",
-   "publishedAt": "2027-01-02T08:00:05.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/xd9WHilUT.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
    "headline": "How to watch Oklahoma vs. Wisconsin online for free",
    "summary": "How to watch college football bowl games for free. Live stream Oklahoma vs. Wisconsin in 2027 without cable.",
    "url": "https://mashable.com/entertainment/oklahoma-wisconsin-college-football-2027-live-stream-for-free",
@@ -739,17 +751,6 @@
    "time": "Jan 2, 12:00 AM ET",
    "publishedAt": "2027-01-02T05:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/006lNlj0agNISmqLJhIubCY/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "NYT Strands hints, answers for January 2, 2027",
-   "summary": "The NYT Strands hints and answers you need to make the most of your puzzling experience.",
-   "url": "https://mashable.com/entertainment/strands-nyt-hint-january-2-2027",
-   "source": "Mashable",
-   "time": "Jan 1, 10:00 PM ET",
-   "publishedAt": "2027-01-02T03:00:00.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/014nP1eEu7219eWrgRFm859/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
@@ -931,6 +932,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Stars and Scars -- You Be the Judge",
+   "summary": "Prince William really raked in the dough in 2026, and give us an answer -- is she pregnant?!? So we gotta ask ...",
+   "url": "https://www.tmz.com/2027/01/02/polls-you-be-the-judge/",
+   "source": "TMZ",
+   "time": "Jan 2, 3:25 AM ET",
+   "publishedAt": "2027-01-02T08:25:56.000Z",
+   "image": "https://imagez.tmz.com/image/e7/16by9/2026/12/31/e756743b6958490c9f3aaef193cfedfa_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Ryan Seacrest and Rita Ora Ring In 2027",
    "summary": "Long hair, don't care 'cuz it's a New Year and the same 'Dick Clark's New Year's Rockin' Eve' hosts featured Ryan Seacrest and Rita Ora ... Can you find the sneaky switches we made to these two images? Both celebs…",
    "url": "https://www.tmz.com/2027/01/02/ryan-seacrest-and-rita-ora-sneaky-switch-game/",
@@ -1052,17 +1064,6 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2282105084.jpg?crop=0px%2C86px%2C1333px%2C753px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64",
    "top": true
-  },
-  {
-   "cat": "celebs",
-   "headline": "Brooke Shields' Slimming Jeans Are the Rich-Looking Basic Every Woman Needs",
-   "summary": "If you think wide-leg jeans are the ‘it’ style this season, think again! Rich moms are switching it up in 2027, opting for a sleeker, classier, much more flattering alternative. Brooke Shields wore this trendy denim…",
-   "url": "https://www.usmagazine.com/shopping/news/brooke-shields-straight-leg-jeans-look-for-less/",
-   "source": "Us Weekly",
-   "time": "Jan 1, 5:30 PM ET",
-   "publishedAt": "2027-01-01T22:30:27.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2157051125.jpg?crop=0px%2C0px%2C2827px%2C1597px&resize=1000%2C563&quality=86&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1198,58 +1199,57 @@
   },
   {
    "cat": "sports",
-   "headline": "☕️ The most valuable South American and Saturday’s 5️⃣ top stories",
-   "summary": "The first Saturday of the year brings grim injury news in Chamartín, a Catalan derby on the horizon and a look at South America's most valuable players. 😞 Endrick's (sad) clubThe Spanish front p...",
-   "url": "https://sports.yahoo.com/soccer/articles/most-valuable-south-american-saturday-080500860.html",
+   "headline": "'Certainly isn't the case': India coach backs Shreyas Iyer to tackle short-ball challenge",
+   "summary": "With India’s regular staff preparing for the Australia Test series, VVS Laxman will lead the side against Zimbabwe. Hrishikesh Kanitkar takes responsibility for batting in the ODI series, carrying forward familiar…",
+   "url": "https://sports.yahoo.com/cricket/articles/certainly-isnt-case-india-coach-084000968.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 3:05 AM ET",
-   "publishedAt": "2027-01-02T08:05:00.000Z",
-   "image": "https://media.zenfs.com/en/onefootball_articles_802/1507f9228928e4ee39ed0bbf242a3e04.jpg_up.jpg",
+   "time": "Jan 2, 3:40 AM ET",
+   "publishedAt": "2027-01-02T08:40:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/b0f373c587522c2b3a651c4173cf9859.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "'Put on some music!' - Luis de la Fuente reveals private World Cup chats no other coach gives",
-   "summary": "Luis de la Fuente has lifted the lid on the deeply personal relationships he shares with Spain's World Cup winners. From defusing tension after facing Cape Verde to checking in during club slumps, his approach goes far…",
-   "url": "https://sports.yahoo.com/soccer/articles/put-music-luis-la-fuente-080456097.html",
+   "headline": "Olivia Dunne Shares Admiring Reaction As Tommy Paul’s Wife Paige Recaps 2026 With Fond Memories Of Their Marriage",
+   "summary": "American ATP star Tommy Paul’s wife, Paige, a prominent lifestyle and fashion influencer and entrepreneur, shared her 2026 recap as she ushered in the new year. The 28-year-old’s recap focused on her marriage to Paul…",
+   "url": "https://sports.yahoo.com/tennis/articles/olivia-dunne-shares-admiring-reaction-083640172.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 3:04 AM ET",
-   "publishedAt": "2027-01-02T08:04:56.000Z",
-   "image": "https://media.zenfs.com/en/goal_com_505/fe9a3185085b3a4a0d4f7bd98c216e95.jpg",
+   "time": "Jan 2, 3:36 AM ET",
+   "publishedAt": "2027-01-02T08:36:40.000Z",
+   "image": "https://media.zenfs.com/en/college_football_network_979/0d3e1b21d1c7f73d18f4917d0da33106.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Warriors' Steph Curry and Anthony Davis expected to play Saturday vs. Nets",
-   "summary": "Golden State's newest big man is expected to make his debut on Saturday against the Nets at Chase Center.",
-   "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-anthony-davis-080423141.html",
+   "headline": "‘Tone-Deaf,’ ‘Read The Room’ — Former Steeler Questions Why Mike McCarthy Can Never ‘Be Able to Admit’ His Downfalls With Season on the Line",
+   "summary": "The standard for Mike McCarthy’s struggling Pittsburgh Steelers offense seems to be getting lower with every passing week. Following the 16-6 loss to the Carolina Panthers last Sunday, they have reached a more…",
+   "url": "https://sports.yahoo.com/nfl/articles/tone-deaf-read-room-former-083400097.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 3:04 AM ET",
-   "publishedAt": "2027-01-02T08:04:23.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/ad2bd070d544dd4dc33da8b82f533555595a4e6963c58c61aaaf8a7445dd105c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarriors_wire_usa_today_sports_articles_759%2Fd7fbb1cbc614a064310ff7b644f3de51.jpg",
+   "time": "Jan 2, 3:34 AM ET",
+   "publishedAt": "2027-01-02T08:34:00.000Z",
+   "image": "https://media.zenfs.com/en/pro_football_network_512/dd86f99709d8c6d0658943486f168de3.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Littler to face Humphries in titanic semi-final tie",
-   "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
-   "url": "https://sports.yahoo.com/general/articles/superb-smith-dismantles-anderson-book-161245265.html",
+   "headline": "'If Wankhede is my mother, Eden is my mausi': From 177 on debut to a record 264, Rohit Sharma’s 300th ODI in Kolkata is an emotional homecoming",
+   "summary": "Ahead of his 300th ODI at Eden Gardens on Jan 3, revisit why Rohit Sharma calls Kolkata his 'mausi', his iconic records there, and CAB's special matchday tribute.",
+   "url": "https://sports.yahoo.com/cricket/articles/wankhede-mother-eden-mausi-177-083316456.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 3:00 AM ET",
-   "publishedAt": "2027-01-02T08:00:39.000Z",
-   "image": "https://media.zenfs.com/en/bbc_us_articles_995/3122c50e83466c6d4b9ec54e609377c6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
-   "top": true
+   "time": "Jan 2, 3:33 AM ET",
+   "publishedAt": "2027-01-02T08:33:16.000Z",
+   "image": "https://media.zenfs.com/en/the_cricket_news_articles_506/8400b59fe6bd95a920b04e7a20a5f85c",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Kieran McKenna tipped to snub Premier League interest in favour of Celtic job",
-   "summary": "Celtic managerial target Kieran McKenna has been tipped to reject interest from Fulham in favour of a move to Paradise this summer. The former Ipswich Town manager remains out of work after leaving Po...",
-   "url": "https://sports.yahoo.com/soccer/articles/kieran-mckenna-tipped-snub-premier-080000111.html",
+   "headline": "'If Wankhede is my mother, Eden is my mausi': Rohit Sharma's special date with destiny",
+   "summary": "Rohit Sharma will play his 300th ODI at Eden Gardens, perhaps his final India appearance. Eden hosted his 2013 Test debut and unbeaten 264-run ODI, the format’s highest score. Five runs separate him from Mohammad…",
+   "url": "https://sports.yahoo.com/cricket/articles/wankhede-mother-eden-mausi-rohit-083300144.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 3:00 AM ET",
-   "publishedAt": "2027-01-02T08:00:00.000Z",
-   "image": "https://media.zenfs.com/en/the_celtic_star_articles_180/77f2cbfa2bf837f77feec934a91556fc.jpg",
+   "time": "Jan 2, 3:33 AM ET",
+   "publishedAt": "2027-01-02T08:33:00.000Z",
+   "image": "https://media.zenfs.com/en/willow_sports_articles_673/410e874761aa59eb1c3097ecf5744885.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,963",
-   "change": "−4.87%",
+   "value": "$46,821",
+   "change": "−5.14%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,525",
-   "change": "−4.67%",
+   "value": "$1,520",
+   "change": "−5.00%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "Littler to face Humphries in titanic semi-final tie",
+  "What we know about US and Israel's latest strikes on Iran",
+  "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
   "4 people injured in Brevard County gas station shooting",
   "Rose Bowl Game postponed to Saturday amid Southern California storm",
-  "US and Israel launch strikes on Iran",
   "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
   "Making a Murderer’s Brendan Dassey Gets Life Prison Sentence Commuted",
   "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
   "Lions' Jack Campbell Shares 'Positive' Update 2 Months After Injury",
-  "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+  "Storm Eric: France lifts red flood alerts as heavy rain and snow persist",
   "Five-year-old boy dies in parents' arms after developing sepsis",
-  "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
-  "Storm Eric brings snow and ice for parts of the UK"
+  "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
+  "David Miliband says 2027 'shaping up to be year of living dangerously'"
  ]
 }
