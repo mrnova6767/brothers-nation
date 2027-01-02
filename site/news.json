@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:28:32.146Z",
+ "updated": "2027-01-02T08:13:19.875Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,8 +7,8 @@
    "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
    "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
    "source": "Fox News",
-   "time": "Jan 2, 2:28 AM ET",
-   "publishedAt": "2027-01-02T07:28:27.255Z",
+   "time": "Jan 2, 3:13 AM ET",
+   "publishedAt": "2027-01-02T08:13:16.357Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
@@ -18,8 +18,8 @@
    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 2, 2:20 AM ET",
-   "publishedAt": "2027-01-02T07:20:06.000Z",
+   "time": "Jan 2, 2:31 AM ET",
+   "publishedAt": "2027-01-02T07:31:51.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
@@ -136,6 +136,17 @@
   },
   {
    "cat": "orlando",
+   "headline": "Video shows a US strike on an Iranian island with ‘mother of all bombs,' CENTCOM says",
+   "summary": "A new CENTCOM video shows what it says was a “mother of all bombs” strike on an Iranian island threatening traffic in the Strait of Hormuz.",
+   "url": "https://www.wesh.com/article/centcom-video-us-strike-iranian-island-moab/74829005",
+   "source": "WESH 2",
+   "time": "Jan 2, 2:30 AM ET",
+   "publishedAt": "2027-01-02T07:30:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/dc109991-8d26-4b41-8562-de83c5f3e32b.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
    "headline": "US, Israel launch new joint strikes against Iran, targeting key leaders as regional tensions surge",
    "summary": "President Donald Trump says US and Israel have launched joint campaign against Iran.",
    "url": "https://www.wesh.com/article/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/74828073",
@@ -154,17 +165,6 @@
    "time": "Jan 2, 1:39 AM ET",
    "publishedAt": "2027-01-02T06:39:00.000Z",
    "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/rawimage-1532088170756646381.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "President Trump cites threat of chemical weapons and aerosolized fentanyl in justifying Iran strikes",
-   "summary": "President Donald Trump justified strikes on Iran by citing chemical weapons fears and claims of aerosolized fentanyl. A declassified report was heavily redacted",
-   "url": "https://www.wesh.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851",
-   "source": "WESH 2",
-   "time": "Jan 2, 12:37 AM ET",
-   "publishedAt": "2027-01-02T05:37:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/be7c5b97-8ca5-4e79-aa72-7c7db16063f6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
@@ -232,8 +232,7 @@
    "time": "Jan 1, 9:46 PM ET",
    "publishedAt": "2027-01-02T02:46:12.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/21146c25-a23a-46ca-b6be-3dac6e7f9ac4/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -402,46 +401,68 @@
   },
   {
    "cat": "world",
-   "headline": "What we know about US and Israel's latest strikes on Iran",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 2:20 AM ET",
-   "publishedAt": "2027-01-02T07:20:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "time": "Jan 2, 2:13 AM ET",
-   "publishedAt": "2027-01-02T07:13:56.000Z",
+   "time": "Jan 2, 3:07 AM ET",
+   "publishedAt": "2027-01-02T08:07:16.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Condemn loudly, act never: Why the US gets away with striking Cuba",
-   "summary": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss",
+   "headline": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+   "summary": "Jalili was considered one of the most rigid representatives of conservative politics in Iran.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 2:00 AM ET",
-   "publishedAt": "2027-01-02T07:00:06.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2025-05-12T020750Z_1072737563_RC21GEA6176J_RTRMADP_3_CHINA-CUBA-1798873147.jpg?resize=1920%2C1440",
+   "time": "Jan 2, 3:01 AM ET",
+   "publishedAt": "2027-01-02T08:01:11.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/reuters_6b38693c-1798859068.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Trump wants all of Latin America to do as he says",
-   "summary": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss",
+   "headline": "Children among the dead as US-Israeli strikes hit Iranian homes",
+   "summary": "At least three children have been killed in US-Israeli strikes on Iran, including a 1-year-old boy in Bandar Abbas.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 1:55 AM ET",
-   "publishedAt": "2027-01-02T06:55:13.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b35f5e819d1-1798698472.jpg?resize=1920%2C1440",
+   "time": "Jan 2, 2:57 AM ET",
+   "publishedAt": "2027-01-02T07:57:35.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798876637.jpg?resize=1920%2C1078&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 2:48 AM ET",
+   "publishedAt": "2027-01-02T07:48:16.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/0698/live/19631f60-0655-11f2-83aa-1be806eb3ef7.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+   "summary": "President Masoud Pezeshkian condemns renewed US-Israeli attacks across Iran as he vows a 'crushing' response.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 2:40 AM ET",
+   "publishedAt": "2027-01-02T07:40:24.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6af5af1ca5-1794486044.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+   "summary": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 2:13 AM ET",
+   "publishedAt": "2027-01-02T07:13:47.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__2311921594__v1__HighRes__SanAntonioSpursVWashingtonWizards-1798872530.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -468,30 +489,8 @@
   },
   {
    "cat": "world",
-   "headline": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
-   "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 1:01 AM ET",
-   "publishedAt": "2027-01-02T06:01:19.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/afp_6b3880ddb7ec-1798865117.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
-   "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
-   "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 12:59 AM ET",
-   "publishedAt": "2027-01-02T05:59:33.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2025-06-17T232344Z_1162475666_MT1USATODAY26477494_RTRMADP_3_SOCCER-FIFA-CLUB-WORLD-CUP-2025-GROUP-STAGE-MAMELODI-SUNDOWNS-FC-AT-ULSAN-HD-1798868316_2d80e9-1798868484.jpg?resize=1200%2C630&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
-   "summary": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President Donald Trump. He also…",
+   "headline": "Live: US embassy in Riyadh hit by drones as Iran launches counterattack on US and Israel",
+   "summary": "The US embassy in Riyadh was hit by drones on Saturday, diplomatic sources said, as Tehran launched regional counterattacks in the wake of renewed US-Israeli strikes in Iran. US President Donald Trump said the return…",
    "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
    "source": "France 24",
    "time": "Jan 1, 11:41 PM ET",
@@ -539,8 +538,8 @@
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC",
-   "time": "Jan 2, 2:11 AM ET",
-   "publishedAt": "2027-01-02T07:11:40.000Z",
+   "time": "Jan 2, 3:09 AM ET",
+   "publishedAt": "2027-01-02T08:09:38.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
@@ -667,13 +666,46 @@
   },
   {
    "cat": "viral",
-   "headline": "Just Go Ahead And Buy A Couple Of These 30 *Really Good* Beauty Products",
-   "summary": "A fan-fave cleansing oil, a ridiculously good mascara, an amazing detangling brush, and so many other products that are about to transform your beauty routine.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/samanthawieder/really-good-beauty-products-to-buy-an",
+   "headline": "33 Easy-To-Use Cleaning Products That Will Make You Say “Well Hey, That Wasn’t So Bad”",
+   "summary": "You might be dreading all the gunk on your windows and the stains on your cast irons, but these handy products will get them fixed up in a snap.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/emmalord9/cleaning-products-not-so-bad-an",
    "source": "BuzzFeed",
-   "time": "Jan 2, 2:01 AM ET",
-   "publishedAt": "2027-01-02T07:01:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/14/01/thumb/zqnMMQ_zk.jpg?crop=1245:830;3,0&resize=1250:830",
+   "time": "Jan 2, 3:01 AM ET",
+   "publishedAt": "2027-01-02T08:01:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/03/19/thumb/OAtVOWQes.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "If Your 2027 Resolution Is To Get Smarter, Start With Today's Jigsaw Sudoku",
+   "summary": "Jigsaw Sudoku #33 · Jan 2, 2027View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-january-2-2027",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 3:00 AM ET",
+   "publishedAt": "2027-01-02T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/9V_bbgawc.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "New Year, Same Gridlock: Can You Free All 5 Vehicles In 40 Moves?",
+   "summary": "Gridlock Shuffle #51 · Jan 2, 2027View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarahaspler/gridlock-shuffle-january-2-2027",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 3:00 AM ET",
+   "publishedAt": "2027-01-02T08:00:06.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/aFe_TUPkB.jpg?crop=1245:830;3,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Most Adults Are Not Up For The Test This Unscramble Game Presents — Are You Brainy Enough For It?",
+   "summary": "How many words can you make from A, C, H, M, O, T, and Y?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/sarathompson1/soup-of-the-day-january-2-2027",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 3:00 AM ET",
+   "publishedAt": "2027-01-02T08:00:05.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/17/thumb/xd9WHilUT.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -686,39 +718,6 @@
    "publishedAt": "2027-01-02T07:00:00.000Z",
    "image": "https://helios-i.mashable.com/imagery/articles/03a04yihRcfB6k0rkJsozCb/hero-image.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "30 Hobbies To Try If You Struggle To Answer “So, What Do You Do For Fun?”",
-   "summary": "Your next obsession could involve homemade sushi, tiny nail art, or wandering around a park with a metal detector like there’s treasure to be found.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/daphne_ruiz/hobbies-to-try-what-do-you-do-for-fun-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 1:31 AM ET",
-   "publishedAt": "2027-01-02T06:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-07/30/09/thumb/ZQ_GqUy1M.jpg?crop=2988:1992;6,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "27 Cheerful Products That Are As Close To Buying Happiness As You Can Get",
-   "summary": "Life can be *ugh* sometimes — let these sheep toilet paper holders lift your spirits.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/marielguzman/cheerful-products-buying-happiness-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 1:01 AM ET",
-   "publishedAt": "2027-01-02T06:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-08/11/23/thumb/gRakJ4LhB.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "These 31 Budget-Friendly Alternatives To Expensive Brands Are Truly Worth Celebrating",
-   "summary": "Three cheers for this gorgeous laptop tote bag, these comfy viral sneakers, and this customizable rope light that's about to make your winter ridiculously cozy.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jenae_sitzes/budget-friendly-alternatives-january-2027-an",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 12:31 AM ET",
-   "publishedAt": "2027-01-02T05:31:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/02/thumb/URoAPWSQN.png?crop=1038:692;0,292&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -796,6 +795,17 @@
    "publishedAt": "2027-01-01T16:54:49.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/waterfall1.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
+  },
+  {
+   "cat": "movies",
+   "headline": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+   "summary": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the…",
+   "url": "https://variety.com/2027/film/box-office/spiderman-odyssey-avengers-2026-uk-ireland-box-office-1236987599/",
+   "source": "Variety",
+   "time": "Jan 2, 3:08 AM ET",
+   "publishedAt": "2027-01-02T08:08:08.000Z",
+   "image": "https://variety.com/wp-content/uploads/2026/12/08-Spider-Man-Brand-New-Day.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
   },
   {
    "cat": "movies",
@@ -920,15 +930,26 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
-   "cat": "movies",
-   "headline": "K-Pop Star Rain Plays Yangon on New Year’s Eve, Agency Insists Myanmar Concert Had No Political Aim",
-   "summary": "K-pop star Rain went ahead with a New Year’s Eve concert in Yangon, Myanmar, despite appeals from a United Nations human rights expert and pro-democracy campaigners, with his agency saying on Friday that the appearance…",
-   "url": "https://variety.com/2027/music/news/kpop-star-rain-plays-myanmar-show-un-expert-plea-1236987520/",
-   "source": "Variety",
-   "time": "Jan 1, 12:28 PM ET",
-   "publishedAt": "2027-01-01T17:28:30.000Z",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "cat": "celebs",
+   "headline": "Ryan Seacrest and Rita Ora Ring In 2027",
+   "summary": "Long hair, don't care 'cuz it's a New Year and the same 'Dick Clark's New Year's Rockin' Eve' hosts featured Ryan Seacrest and Rita Ora ... Can you find the sneaky switches we made to these two images? Both celebs…",
+   "url": "https://www.tmz.com/2027/01/02/ryan-seacrest-and-rita-ora-sneaky-switch-game/",
+   "source": "TMZ",
+   "time": "Jan 2, 3:01 AM ET",
+   "publishedAt": "2027-01-02T08:01:59.000Z",
+   "image": "https://imagez.tmz.com/image/cf/16by9/2026/12/29/cf8c45e4d65b4d4ca4c5aaf64707d83a_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Stars With Snowmen -- Kim Kardashian, Bella Hadid ... Frosty And Fabulous!",
+   "summary": "It's the simple things in life ... like goin' outside in the snow, and building a snowman! Kim Kardashian and Xochitl Gomez are bringing the cool factor with their crafty creations -- turning a chilly day into a…",
+   "url": "https://www.tmz.com/2027/01/02/kim-kardashian-bella-hadid-and-more-celebrities-with-snowmen/",
+   "source": "TMZ",
+   "time": "Jan 2, 3:01 AM ET",
+   "publishedAt": "2027-01-02T08:01:58.000Z",
+   "image": "https://imagez.tmz.com/image/32/16by9/2026/12/18/32f573668c494fc1b1c90e10d7f9092f_xl.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -951,6 +972,17 @@
    "publishedAt": "2027-01-02T02:08:42.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fbella-hadid-s-cowboy-ex-153478315.jpg?w%3D1024",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
+  },
+  {
+   "cat": "celebs",
+   "headline": "Jen Affleck Says She ‘Hit Rock Bottom' in 2026 Amid Zac Affleck Divorce",
+   "summary": "Jen Affleck is reflecting on her difficult year as she waves goodbye to 2026. The Secret Lives of Mormon Wives star, 27, admitted she was at her lowest last year in poignant posts that she shared via her Instagram on…",
+   "url": "https://www.usmagazine.com/entertainment/news/jen-affleck-hit-rock-bottom-in-2026-amid-zac-affleck-divorce/",
+   "source": "Us Weekly",
+   "time": "Jan 1, 8:27 PM ET",
+   "publishedAt": "2027-01-02T01:27:26.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2247290270Jen-Affleck-Says-She-Hit-Rock-Bottom-in-2026-Amid-Zac-Affleck-Divorce.jpg?crop=39px%2C123px%2C1161px%2C657px&resize=1000%2C563&quality=40&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1031,39 +1063,6 @@
    "publishedAt": "2027-01-01T22:30:27.000Z",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2157051125.jpg?crop=0px%2C0px%2C2827px%2C1597px&resize=1000%2C563&quality=86&strip=all",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Matt Damon’s Daughter Isabella Reacts to His TikToks in Rare Comment",
-   "summary": "That’s a wrap on 2026—and possibly Matt Damon’s favorite Gen Z slang. After The Odyssey star showcased his love for the “6,7,” trend—which has roots in the 2025 Skrilla song \"Doot Doot (6...",
-   "url": "https://www.eonline.com/news/1439213/matt-damons-daughter-isabella-damon-makes-rare-comment-on-odyssey-tiktoks?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Jan 1, 5:27 PM ET",
-   "publishedAt": "2027-01-01T22:27:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/471274bc-a3de-47b5-8522-ec797ca737db_1798842076.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "General Hospital’s Kelly Monaco Shares Addiction Battle",
-   "summary": "Kelly Monaco is turning the page on a new chapter. The General Hospital alum—who exited the soap opera in 2024—shared that she has been battling substance addiction and struggling with her mental...",
-   "url": "https://www.eonline.com/news/1439212/kelly-monaco-of-general-hospital-shares-addiction-battle-sobriety?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "E! News",
-   "time": "Jan 1, 5:23 PM ET",
-   "publishedAt": "2027-01-01T22:23:00.000Z",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20270101/d124699a-374b-4dcb-98c9-6e799273b80a_1798839384.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=eonline.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Bella Hadid’s Ex Adan Banuelos Engaged To Former GF Months After Splitting From Supermodel",
-   "summary": "2:23 PM PT -- A source close to the couple tells TMZ ... the pair dated years ago for a time before going their separate ways. However, they recently drifted back together and are very much in love and looking forward…",
-   "url": "https://www.tmz.com/2027/01/01/bella-hadid-ex-adan-banuelos-engaged/",
-   "source": "TMZ",
-   "time": "Jan 1, 5:19 PM ET",
-   "publishedAt": "2027-01-01T22:19:48.000Z",
-   "image": "https://imagez.tmz.com/image/9f/16by9/2027/01/01/9ffe85db33c04efc8f5cc4a73be60cea_xl.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=tmz.com&sz=64"
   },
   {
    "cat": "tech",
@@ -1199,57 +1198,58 @@
   },
   {
    "cat": "sports",
-   "headline": "Man United Starting XI vs Brighton: Confirmed Team News and Predicted Lineup",
-   "summary": "Manchester United Predicted XI vs Brighton as Marcus Rashford Leads the AttackManchester United have given themselves a bit of breathing room. Two straight 2-0 wins over Nottingham Forest and Sunderla...",
-   "url": "https://sports.yahoo.com/soccer/articles/man-united-starting-xi-vs-072000960.html",
+   "headline": "☕️ The most valuable South American and Saturday’s 5️⃣ top stories",
+   "summary": "The first Saturday of the year brings grim injury news in Chamartín, a Catalan derby on the horizon and a look at South America's most valuable players. 😞 Endrick's (sad) clubThe Spanish front p...",
+   "url": "https://sports.yahoo.com/soccer/articles/most-valuable-south-american-saturday-080500860.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 2:20 AM ET",
-   "publishedAt": "2027-01-02T07:20:00.000Z",
-   "image": "https://media.zenfs.com/en/epl_index_articles_253/c4a87157e82ef71d5da30cc7f75674e0.jpg",
+   "time": "Jan 2, 3:05 AM ET",
+   "publishedAt": "2027-01-02T08:05:00.000Z",
+   "image": "https://media.zenfs.com/en/onefootball_articles_802/1507f9228928e4ee39ed0bbf242a3e04.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "🗞️ Front pages: 2027 kicks off with Catalan derby and major injuries",
-   "summary": "January 2 kicks off the year with a red-hot Espanyol-Barça derby, medical setbacks for Real Madrid and several key moves behind the scenes. 🚑 Madrid: medical update and a fresh testAS, Marca, Mu...",
-   "url": "https://sports.yahoo.com/soccer/articles/front-pages-2027-kicks-off-071800687.html",
+   "headline": "'Put on some music!' - Luis de la Fuente reveals private World Cup chats no other coach gives",
+   "summary": "Luis de la Fuente has lifted the lid on the deeply personal relationships he shares with Spain's World Cup winners. From defusing tension after facing Cape Verde to checking in during club slumps, his approach goes far…",
+   "url": "https://sports.yahoo.com/soccer/articles/put-music-luis-la-fuente-080456097.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 2:18 AM ET",
-   "publishedAt": "2027-01-02T07:18:00.000Z",
-   "image": "https://media.zenfs.com/en/onefootball_articles_802/0161a96b9b3dabf8b5dde7d6cd81517c.jpg_up.jpg",
+   "time": "Jan 2, 3:04 AM ET",
+   "publishedAt": "2027-01-02T08:04:56.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/fe9a3185085b3a4a0d4f7bd98c216e95.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Celtic interested in signing £8m-rated Premier League captain",
-   "summary": "Celtic are reportedly interested in signing Nottingham Forest skipper Ryan Yates. The Scottish Champions are in the market for a central midfielder and have been linked with 29-year-old Yates, who has...",
-   "url": "https://sports.yahoo.com/soccer/articles/celtic-interested-signing-8m-rated-071800959.html",
+   "headline": "Warriors' Steph Curry and Anthony Davis expected to play Saturday vs. Nets",
+   "summary": "Golden State's newest big man is expected to make his debut on Saturday against the Nets at Chase Center.",
+   "url": "https://sports.yahoo.com/nba/articles/warriors-steph-curry-anthony-davis-080423141.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 2:18 AM ET",
-   "publishedAt": "2027-01-02T07:18:00.000Z",
-   "image": "https://media.zenfs.com/en/the_celtic_star_articles_180/ddc6f3b2c1904fd26dee6b615079d611.jpg_up.jpg",
+   "time": "Jan 2, 3:04 AM ET",
+   "publishedAt": "2027-01-02T08:04:23.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/ad2bd070d544dd4dc33da8b82f533555595a4e6963c58c61aaaf8a7445dd105c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwarriors_wire_usa_today_sports_articles_759%2Fd7fbb1cbc614a064310ff7b644f3de51.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Celtics’ Paul George takes ‘washed guy’ victory lap after perfect 1st half vs. Jazz",
-   "summary": "At 36 years of age, Paul George is not the superstar talent he once was back in his athletic prime. But this version of George remains a pretty good player nonetheless, and playing for the Boston Celtics has…",
-   "url": "https://sports.yahoo.com/nba/articles/celtics-paul-george-takes-washed-071238601.html",
+   "headline": "Littler to face Humphries in titanic semi-final tie",
+   "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+   "url": "https://sports.yahoo.com/general/articles/superb-smith-dismantles-anderson-book-161245265.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 2:12 AM ET",
-   "publishedAt": "2027-01-02T07:12:38.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/0f35ec4c29f9b092ce32737aad56b4e0.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "time": "Jan 2, 3:00 AM ET",
+   "publishedAt": "2027-01-02T08:00:39.000Z",
+   "image": "https://media.zenfs.com/en/bbc_us_articles_995/3122c50e83466c6d4b9ec54e609377c6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
   },
   {
    "cat": "sports",
-   "headline": "Returning Real Madrid winger set to benefit from compatriot’s long-term injury",
-   "summary": "The start of 2027 has not been memorable for Real Madrid, as the team have seemingly lost some big stars in a matter of days.Thibaut Courtois’ injury rules the player out for close to a month and me...",
-   "url": "https://sports.yahoo.com/soccer/articles/returning-real-madrid-winger-set-071000512.html",
+   "headline": "Kieran McKenna tipped to snub Premier League interest in favour of Celtic job",
+   "summary": "Celtic managerial target Kieran McKenna has been tipped to reject interest from Fulham in favour of a move to Paradise this summer. The former Ipswich Town manager remains out of work after leaving Po...",
+   "url": "https://sports.yahoo.com/soccer/articles/kieran-mckenna-tipped-snub-premier-080000111.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 2:10 AM ET",
-   "publishedAt": "2027-01-02T07:10:00.000Z",
-   "image": "https://media.zenfs.com/en/madrid_universal_articles_561/f6d24463f4fb2c73550165adc9b2f96c.jpg",
+   "time": "Jan 2, 3:00 AM ET",
+   "publishedAt": "2027-01-02T08:00:00.000Z",
+   "image": "https://media.zenfs.com/en/the_celtic_star_articles_180/77f2cbfa2bf837f77feec934a91556fc.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,002",
-   "change": "−4.63%",
+   "value": "$46,963",
+   "change": "−4.87%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,529",
-   "change": "−4.25%",
+   "value": "$1,525",
+   "change": "−4.67%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Littler to face Humphries in titanic semi-final tie",
   "4 people injured in Brevard County gas station shooting",
   "Rose Bowl Game postponed to Saturday amid Southern California storm",
-  "Head of Osceola County nonprofit arrested on sexual battery charge",
   "US and Israel launch strikes on Iran",
   "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
   "Making a Murderer’s Brendan Dassey Gets Life Prison Sentence Commuted",
   "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
   "Lions' Jack Campbell Shares 'Positive' Update 2 Months After Injury",
+  "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
   "Five-year-old boy dies in parents' arms after developing sepsis",
-  "Storm Eric brings snow and ice for parts of the UK",
-  "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back",
-  "Condemn loudly, act never: Why the US gets away with striking Cuba"
+  "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+  "Storm Eric brings snow and ice for parts of the UK"
  ]
 }
