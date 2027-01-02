@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T12:09:19.316Z",
+ "updated": "2027-01-02T12:51:30.922Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,10 +7,22 @@
    "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
    "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
    "source": "Fox News",
-   "time": "Jan 2, 7:09 AM ET",
-   "publishedAt": "2027-01-02T12:09:15.606Z",
+   "time": "Jan 2, 7:51 AM ET",
+   "publishedAt": "2027-01-02T12:51:26.992Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
+   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 7:48 AM ET",
+   "publishedAt": "2027-01-02T12:48:39.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
   },
   {
    "cat": "breaking",
@@ -18,10 +30,54 @@
    "summary": "The IDF said it was assessing a strike that targeted Iran's Mojtaba Khamenei.",
    "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
    "source": "ABC News",
-   "time": "Jan 2, 7:00 AM ET",
-   "publishedAt": "2027-01-02T12:00:53.000Z",
+   "time": "Jan 2, 7:25 AM ET",
+   "publishedAt": "2027-01-02T12:25:31.000Z",
    "image": "https://s.abcnews.com/images/International/KHAMENEI-MAIN_1798882684460_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Arrests after 52 dogs stolen from research site",
+   "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+   "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 7:16 AM ET",
+   "publishedAt": "2027-01-02T12:16:20.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4db1/live/5a919540-0699-11f2-b95c-3b742ce37f43.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "New snow and ice warnings issued as cold weather continues to grip UK",
+   "summary": "Storm Eric has moved away from the UK but cold weather continues, with ice and snow set to bring more travel disruption for some.",
+   "url": "https://www.bbc.co.uk/weather/articles/cmgqq3kwnpp2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 7:10 AM ET",
+   "publishedAt": "2027-01-02T12:10:21.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/75d7/live/1f1166e0-0693-11f2-8018-9be350f8c68e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Trump’s Cuba airstrikes treated as pointless and almost universally condemned",
+   "summary": "Fidel Castro once charmed network anchors, but Donald Trump's Cuba airstrikes drew skeptical coverage, with NBC's Garrett Haake citing Trump's politics.",
+   "url": "https://www.foxnews.com/opinion/trumps-cuba-airstrikes-treated-pointless-almost-universally-condemned",
+   "source": "Fox News",
+   "time": "Jan 2, 7:00 AM ET",
+   "publishedAt": "2027-01-02T12:00:46.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/trump-presser-cuba-mar-a-lago.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Unearthed tape revisits disgraced televangelist scandal, accuser says she felt 'like a prostitute'",
+   "summary": "The $265,000 payoff to keep Jessica Hahn quiet triggered Jim Bakker's PTL collapse. An unearthed tape tells her side of what happened in Florida.",
+   "url": "https://www.foxnews.com/us/unearthed-tape-revisits-disgraced-televangelist-scandal-accuser-says-felt-like-prostitute",
+   "source": "Fox News",
+   "time": "Jan 2, 7:00 AM ET",
+   "publishedAt": "2027-01-02T12:00:31.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/Jim-Bakker-Tammy-Faye-Bakker-Jessica-Hahn.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -36,59 +92,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
-   "summary": "Rafael Benitez is appointed the new manager of Ipswich Town on a deal until the summer of 2029.",
-   "url": "https://www.bbc.co.uk/sport/football/articles/c9m22yp3gm28o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 6:50 AM ET",
-   "publishedAt": "2027-01-02T11:50:34.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3756/live/f5434560-069f-11f2-b95c-3b742ce37f43.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "Woman sprinkles father's cremated remains in plant at Michelin star restaurant in San Francisco",
-   "summary": "Brittney Reynolds says she sprinkled her late chef dad's ashes into a plant at Michelin-starred restaurant Nari in San Francisco, sparking fierce debate.",
-   "url": "https://www.foxnews.com/lifestyle/woman-sprinkles-fathers-cremated-remains-plant-michelin-star-restaurant-san-francisco",
-   "source": "Fox News",
-   "time": "Jan 2, 6:30 AM ET",
-   "publishedAt": "2027-01-02T11:30:28.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/northumberland-restaurant-interior.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 6:21 AM ET",
-   "publishedAt": "2027-01-02T11:21:44.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Dangerous drivers who kill could face lifetime driving ban",
-   "summary": "Transport Secretary Heidi Alexander says while causing death by dangerous driving can carry a heavy prison sentence, it is \"simply not right or fair\" those convicted can drive again under existing laws.",
-   "url": "https://www.bbc.co.uk/news/articles/c9144kmm5emyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 6:11 AM ET",
-   "publishedAt": "2027-01-02T11:11:36.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/c6dc/live/bbf40d50-0684-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "7 underrated Buc-ee's snacks beyond brisket that regular customers swear by",
-   "summary": "Beyond Beaver Nuggets and brisket, Buc-ee's hides underrated road trip snacks, from its zesty key lime pie cup to candied jalapeños, Tasting Table says.",
-   "url": "https://www.foxnews.com/food-drink/7-underrated-buc-ees-snacks-beyond-brisket-regular-customers-swear",
-   "source": "Fox News",
-   "time": "Jan 2, 6:00 AM ET",
-   "publishedAt": "2027-01-02T11:00:47.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/buc-ees-brisket-counter.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+   "headline": "You don’t have to fix yourself in 2027. Here’s what experts recommend instead.",
+   "summary": "It’s a new year, and you know what that means: Social media is suddenly filled with optimism, gratitude and earnest vows to improve ourselves in 2027, no matter how frazzled many are feeling.",
+   "url": "https://www.nbcnews.com/health/mental-health/dont-fix-2027-s-experts-recommend-instead-rcna617251",
+   "source": "NBC News",
+   "time": "Jan 2, 7:00 AM ET",
+   "publishedAt": "2027-01-02T12:00:00.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/rockcms/2026-12/261231-2027-gratitude-lr-c80f53.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -99,19 +110,7 @@
    "time": "Jan 2, 5:51 AM ET",
    "publishedAt": "2027-01-02T10:51:47.000Z",
    "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/02/79dda53e-3c76-40fc-8663-48f376611fc6/thumbnail/1200x630/97f6aa541082847c48344c78e4f7f143/ap27002009279612.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "What to do if you're having trouble getting your estrogen patch",
-   "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
-   "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
-   "source": "NPR",
-   "time": "Jan 2, 5:00 AM ET",
-   "publishedAt": "2027-01-02T10:00:00.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2F7a%2F121b25b94e2aa0aefc223af726d1%2Fgettyimages-2308438077.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -126,14 +125,14 @@
   },
   {
    "cat": "breaking",
-   "headline": "Congress is getting younger after Democratic victories, AP analysis shows",
-   "summary": "The new U.S. Congress is set to mark a major generational shift",
-   "url": "https://abcnews.com/Politics/wireStory/congress-younger-after-democratic-victories-ap-analysis-shows-139309477",
-   "source": "ABC News",
-   "time": "Jan 2, 2:14 AM ET",
-   "publishedAt": "2027-01-02T07:14:49.000Z",
-   "image": "https://s.abcnews.com/images/US/wirestory_17746a78574d45040f73cbf6a08b1f1c_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+   "headline": "What to do if you're having trouble getting your estrogen patch",
+   "summary": "Do call your pharmacist and doctor — but don't just cut the patch in half.",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6097376/estrogen-patch-shortage-faq",
+   "source": "NPR",
+   "time": "Jan 2, 5:00 AM ET",
+   "publishedAt": "2027-01-02T10:00:00.000Z",
+   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8192x5464+0+0/resize/8192x5464!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2F7a%2F121b25b94e2aa0aefc223af726d1%2Fgettyimages-2308438077.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
   },
   {
    "cat": "orlando",
@@ -141,32 +140,32 @@
    "summary": "President Donald Trump says US and Israel have launched joint campaign against Iran.",
    "url": "https://www.wesh.com/article/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/74828073",
    "source": "WESH 2",
-   "time": "Jan 2, 6:58 AM ET",
-   "publishedAt": "2027-01-02T11:58:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/75c92fc8-0576-4b17-9f0a-b6700b62ca35.jpg",
+   "time": "Jan 2, 7:45 AM ET",
+   "publishedAt": "2027-01-02T12:45:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/1a84b5c7-444f-421a-9e8c-91cb59d9791f.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Here's where things stand as US and Israel attack Iran and Tehran responds",
-   "summary": "Here is a look of where things stand hours after the United States and Israel launched new strikes on Iran.",
-   "url": "https://www.wesh.com/article/where-things-stand-us-israel-attack-iran/74829177",
+   "headline": "Crisp morning and comfy afternoon for Central Florida| Forecast Video 1/2",
+   "summary": "Track the high tempertures in your area with meteorologist Victoria Wisniewski",
+   "url": "https://www.wesh.com/article/crisp-morning-and-comfy-afternoon-for-central-florida-forecast-video-12/74829361",
    "source": "WESH 2",
-   "time": "Jan 2, 5:37 AM ET",
-   "publishedAt": "2027-01-02T10:37:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/4bb2f9c6-3d32-4e02-b3cc-ea8b34138d50.jpg",
+   "time": "Jan 2, 7:45 AM ET",
+   "publishedAt": "2027-01-02T12:45:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/13d8dd39-88e1-4913-b3f2-daad476d43e2/e53d2811-0236-4f16-b7af-8e0c3807716d.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
-   "headline": "Here are the upcoming policies for Florida Gov.-Elect Byron Donalds",
-   "summary": "Republican Byron Donalds is set to replace current Florida Gov. Ron DeSantis on Tuesday. But ahead of his inauguration, many residents may be wondering: what does he plan to do?",
-   "url": "https://www.clickorlando.com/news/florida/2027/01/02/here-are-the-upcoming-policies-for-florida-gov-elect-byron-donalds/",
-   "source": "WKMG News 6",
-   "time": "Jan 2, 5:00 AM ET",
-   "publishedAt": "2027-01-02T10:00:01.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3ce0cfcd-37a5-4f75-9764-a3af6834d846/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
+   "headline": "President Trump cites threat of chemical weapons and aerosolized fentanyl in justifying Iran strikes",
+   "summary": "President Donald Trump justified strikes on Iran by citing chemical weapons fears and claims of aerosolized fentanyl. A declassified report was heavily redacted",
+   "url": "https://www.wesh.com/article/trump-iran-strikes-chemical-weapons-fentanyl/74828851",
+   "source": "WESH 2",
+   "time": "Jan 2, 7:40 AM ET",
+   "publishedAt": "2027-01-02T12:40:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/be7c5b97-8ca5-4e79-aa72-7c7db16063f6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -181,14 +180,14 @@
   },
   {
    "cat": "orlando",
-   "headline": "Video shows a US strike on an Iranian island with ‘mother of all bombs,' CENTCOM says",
-   "summary": "A new CENTCOM video shows what it says was a “mother of all bombs” strike on an Iranian island threatening traffic in the Strait of Hormuz.",
-   "url": "https://www.wesh.com/article/centcom-video-us-strike-iranian-island-moab/74829005",
-   "source": "WESH 2",
-   "time": "Jan 2, 2:30 AM ET",
-   "publishedAt": "2027-01-02T07:30:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/dc109991-8d26-4b41-8562-de83c5f3e32b.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+   "headline": "Here are the upcoming policies for Florida Gov.-Elect Byron Donalds",
+   "summary": "Republican Byron Donalds is set to replace current Florida Gov. Ron DeSantis on Tuesday. But ahead of his inauguration, many residents may be wondering: what does he plan to do?",
+   "url": "https://www.clickorlando.com/news/florida/2027/01/02/here-are-the-upcoming-policies-for-florida-gov-elect-byron-donalds/",
+   "source": "WKMG News 6",
+   "time": "Jan 2, 5:00 AM ET",
+   "publishedAt": "2027-01-02T10:00:01.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/3ce0cfcd-37a5-4f75-9764-a3af6834d846/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -270,6 +269,28 @@
   },
   {
    "cat": "politics",
+   "headline": "NPR special coverage: Trump holds press conference on renewed Iran strikes",
+   "summary": "NPR will carry live special coverage of President Trump's press conference on the resumption of strikes against Iran, along with expert analysis of the developing situation.",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6099705/npr-special-coverage-trump-holds-press-conference-on-renewed-iran-strikes",
+   "source": "NPR",
+   "time": "Jan 2, 7:40 AM ET",
+   "publishedAt": "2027-01-02T12:40:42.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Week in Politics: Democratic-led Congress; Iran strikes; Trump tariffs; high costs",
+   "summary": "We'll take a look at how the incoming Democratic-dominated Congress will tackle President Trump's attack on Iran, his tariffs, and the affordability crisis facing millions of American families.",
+   "url": "https://www.npr.org/2027/01/02/nx-s1-6095303/week-in-politics-democratic-led-congress-iran-strikes-trump-tariffs-high-costs",
+   "source": "NPR",
+   "time": "Jan 2, 7:40 AM ET",
+   "publishedAt": "2027-01-02T12:40:27.000Z",
+   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+  },
+  {
+   "cat": "politics",
    "headline": "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
    "summary": "White nationalist Nick Fuentes’ supporters have seized on young men’s disillusionment with the GOP and Trump administration this year.",
    "url": "https://www.politico.com/news/2027/01/02/groypers-fuentes-gop-young-men-2028-01231672",
@@ -278,6 +299,17 @@
    "publishedAt": "2027-01-02T12:00:00.000Z",
    "image": "https://static.politico.com/2a/27/0dbf42574f08812507d36532974e/https-delivery-gettyimages.com/downloads/2252641851",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=politico.com&sz=64"
+  },
+  {
+   "cat": "politics",
+   "headline": "Mike Johnson says he thinks history will be kind to Trump",
+   "summary": "Outgoing House Speaker Mike Johnson talked about the future of the GOP in an interview with CBS News' Robert Costa.",
+   "url": "https://www.cbsnews.com/news/mike-johnson-house-speaker-interview-trump-republican-future/",
+   "source": "CBS News",
+   "time": "Jan 2, 7:00 AM ET",
+   "publishedAt": "2027-01-02T12:00:00.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/18/98f3e2ed-2809-4632-bb3b-fae20ffb7ffc/thumbnail/1200x630g2/700a2274dfddcad08ba156b3c67d5d10/img-4234-1.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "politics",
@@ -368,69 +400,81 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
   },
   {
-   "cat": "politics",
-   "headline": "Democrats furious, promise swift response after Trump renews Iran strikes",
-   "summary": "Donald Trump's new strikes on Iran sparked fury from Democrats, with Hakeem Jeffries vowing binding legislation to end the war early next week.",
-   "url": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
-   "source": "Fox News",
-   "time": "Jan 1, 7:23 PM ET",
-   "publishedAt": "2027-01-02T00:23:08.000Z",
-   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hakeem-Jeffries-Donald-Trump-1.jpg?ve=1&tl=1",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "1/1: CBS Evening News",
-   "summary": "U.S., Israel launch new strikes on Iran; JetBlue flight's emergency landing in Florida.",
-   "url": "https://www.cbsnews.com/video/010127-cbs-evening-news/",
-   "source": "CBS News",
-   "time": "Jan 1, 6:30 PM ET",
-   "publishedAt": "2027-01-01T23:30:00.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/1a7d361a-6b50-464a-a907-f88b73179270/thumbnail/1200x630/d25d2a892763333484971e389aa1d889/11-en-thumb.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "politics",
-   "headline": "Before ordering strikes on Cuba, Trump had been ratcheting up pressure on the island",
-   "summary": "NPR's Ailsa Chang speaks with American University Professor William LeoGrande about the Trump administration's pressure on the Cuban economy and government through the years.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6096538/before-ordering-strikes-on-cuba-trump-had-been-ratcheting-up-pressure-on-the-island",
-   "source": "NPR",
-   "time": "Jan 1, 5:42 PM ET",
-   "publishedAt": "2027-01-01T22:42:56.000Z",
-   "image": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
-  },
-  {
    "cat": "world",
    "headline": "U.S., Israel resume major attacks on Iran after 10 months of war",
    "summary": "President Trump says declassified intelligence will show he \"had an absolute duty to act,\" as U.S. and Israeli strikes hit Tehran and Iran's holy city of Mashhad.",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "time": "Jan 2, 7:03 AM ET",
-   "publishedAt": "2027-01-02T12:03:25.000Z",
+   "time": "Jan 2, 7:47 AM ET",
+   "publishedAt": "2027-01-02T12:47:14.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "Iran’s top security official vows retaliation",
-   "summary": "‘We will strike them so hard’, Iran’s top security official vows an unprecedented response to US-Israeli strikes.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/irans-top-security-official-vows-retaliation?traffic_source=rss",
+   "headline": "Rafael Benitez appointed relegation-threatened Ipswich Town’s new manager",
+   "summary": "Ex-Real Madrid boss Benitez will be tasked with navigating Ipswich out of the Premier League relegation zone.",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/rafael-benitez-ipswich-town-new-manager-relegation-premier-league?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 6:38 AM ET",
-   "publishedAt": "2027-01-02T11:38:43.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798889818.jpg?resize=1920%2C1080&quality=80",
+   "time": "Jan 2, 7:39 AM ET",
+   "publishedAt": "2027-01-02T12:39:03.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/GettyImages-2259024305-1798892038.jpg?resize=1920%2C1440",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
-   "headline": "World reacts to renewed US-Israeli attacks on Iran",
-   "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss",
+   "headline": "Trump says ‘easier to defeat Iran than do a deal’ – but what would it take?",
+   "summary": "Diplomacy has been deadlocked for months, with no breakthrough for a peace deal in sight.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/trump-says-easier-to-defeat-iran-than-do-a-deal-but-what-would-it-take?traffic_source=rss",
    "source": "Al Jazeera",
-   "time": "Jan 2, 6:19 AM ET",
-   "publishedAt": "2027-01-02T11:19:59.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517582-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878465.jpg?resize=1920%2C1440",
+   "time": "Jan 2, 7:36 AM ET",
+   "publishedAt": "2027-01-02T12:36:43.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6ae2f179-1793257849-1-1796652163.jpg?resize=1920%2C1312",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Iran's health ministry says US-Israeli strikes killed 97, wounded hundreds",
+   "summary": "Iran's health ministry said on Saturday that renewed US-Israeli strikes had so far killed 97 people and wounded hundreds of others. In a post on X, ministry spokesman Hossein Kermanpour gave a toll of 97 killed and 389…",
+   "url": "https://www.france24.com/en/iran-s-health-ministry-says-us-israeli-strikes-killed-97-wounded-hundreds",
+   "source": "France 24",
+   "time": "Jan 2, 7:34 AM ET",
+   "publishedAt": "2027-01-02T12:34:56.000Z",
+   "image": "https://s.france24.com/media/display/9620c582-06a7-11f2-aef3-59ec80bf33d0/w:1024/p:16x9/EN-20270102-130118-130352-CS.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 7:31 AM ET",
+   "publishedAt": "2027-01-02T12:31:31.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Photos: Aftermath of US-Israeli strikes on Iran",
+   "summary": "Explosions in Tehran, Mashhad and Isfahan provoke fears of escalation as Iran vows retaliation for new attacks.",
+   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-aftermath-of-us-israeli-strikes-on-iran?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 7:08 AM ET",
+   "publishedAt": "2027-01-02T12:08:01.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517580-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878459.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "National emergency alert interrupts Al Jazeera broadcast in Qatar",
+   "summary": "A National emergency alert blared from phones inside the Al Jazeera newsroom in Doha.",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/national-emergency-alert-interrupts-al-jazeera-broadcast-in-qatar?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 6:54 AM ET",
+   "publishedAt": "2027-01-02T11:54:55.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798890821.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -443,18 +487,6 @@
    "publishedAt": "2027-01-02T11:15:04.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/fb56/live/a8834a90-069f-11f2-b95c-3b742ce37f43.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "What we know about US and Israel's latest strikes on Iran",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 6:13 AM ET",
-   "publishedAt": "2027-01-02T11:13:58.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
   },
   {
    "cat": "world",
@@ -481,17 +513,6 @@
   },
   {
    "cat": "world",
-   "headline": "America’s military supremacy is exposing the limits of its power",
-   "summary": "From Cuba to Iran, Washington is demonstrating its capacity to destroy, but not to secure the political outcomes it wants.",
-   "url": "https://www.aljazeera.com/opinions/2027/1/2/americas-military-supremacy-is-exposing-the-limits-of-its-power?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 6:02 AM ET",
-   "publishedAt": "2027-01-02T11:02:26.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AA-20270102-43517594-43517578-USISRAELI_AIRSTRIKE_HITS_SHAHID_KHARRAZI_COMPLEX_IN_TEHRAN-1798878446.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Israel and the United States launched joint strikes against Iran",
    "summary": "Ershad Alijani, observers journalist for France 24, joins us on set.",
    "url": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
@@ -499,28 +520,6 @@
    "time": "Jan 2, 5:59 AM ET",
    "publishedAt": "2027-01-02T10:59:19.000Z",
    "image": "https://s.france24.com/media/display/255507bc-069a-11f2-a203-c96e65c7c051/w:1024/p:16x9/EN-20270102-110338-110821-CS.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "New wave of US-Iran strikes disrupts air travel across Middle East",
-   "summary": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 5:43 AM ET",
-   "publishedAt": "2027-01-02T10:43:57.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2021/04/2019-02-15T101344Z_1018502762_RC1263A11080_RTRMADP_3_EMIRATES-DRONES.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
-   "summary": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
-   "url": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
-   "source": "France 24",
-   "time": "Jan 2, 5:42 AM ET",
-   "publishedAt": "2027-01-02T10:42:26.000Z",
-   "image": "https://s.france24.com/media/display/05531fae-0699-11f2-973a-c96e65c7c051/w:1024/p:16x9/2027-01-02T050606Z-1988365070-RC24KPA5QSTQ-RTRMADP-3-IRAM-CRISIS-USA.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
@@ -540,10 +539,54 @@
    "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
    "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
    "source": "CNBC",
-   "time": "Jan 2, 6:37 AM ET",
-   "publishedAt": "2027-01-02T11:37:56.000Z",
+   "time": "Jan 2, 7:38 AM ET",
+   "publishedAt": "2027-01-02T12:38:25.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
+   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "source": "MarketWatch",
+   "time": "Jan 2, 7:15 AM ET",
+   "publishedAt": "2027-01-02T12:15:00.000Z",
+   "image": "https://images.mktw.net/im-17085806",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=marketwatch.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Buy now, pay later can cost stores up to 3x a card swipe. Shoppers who pay cash may be footing the bill",
+   "summary": "Pay-in-four loans from Klarna and Affirm are typically free for shoppers who pay on time. The stores cover the cost, and economists say some of it may end up in everyone’s prices.",
+   "url": "https://fortune.com/2027/01/02/buy-now-pay-later-klarna-affirm-merchant-fees-cash-shoppers/",
+   "source": "Fortune",
+   "time": "Jan 2, 6:51 AM ET",
+   "publishedAt": "2027-01-02T11:51:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2300633888.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Pete Hegseth said recruiting is ‘through the roof.’ The Pentagon may struggle to cover the cost",
+   "summary": "The military brought in thousands more recruits than planned. The stopgap budget now funding the Pentagon expires March 19.",
+   "url": "https://fortune.com/2027/01/02/hegseth-military-recruiting-boom-pentagon-budget-iran-war/",
+   "source": "Fortune",
+   "time": "Jan 2, 6:47 AM ET",
+   "publishedAt": "2027-01-02T11:47:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-2311013148.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "Americans need $110,000 a year to buy a typical home. Here’s what $140,000 gets you in 5 big cities",
+   "summary": "The same income that supported a $708,000 home in late 2021 supports about $494,000 now. In New York and Los Angeles, even $140,000 falls short.",
+   "url": "https://fortune.com/2027/01/02/140000-salary-home-affordability-biggest-us-cities/",
+   "source": "Fortune",
+   "time": "Jan 2, 6:39 AM ET",
+   "publishedAt": "2027-01-02T11:39:00.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/12/GettyImages-1494320034.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -613,17 +656,6 @@
   },
   {
    "cat": "money",
-   "headline": "United Airlines CEO Scott Kirby reads 3 hours a day—and warns Gen Z that using AI to summarize is ‘guaranteeing that you’re going to be mediocre’",
-   "summary": "Even as United brings Starlink to its fleet, CEO Scott Kirby still makes the case for an old-fashioned habit: reading three hours a day.",
-   "url": "https://fortune.com/2027/01/02/united-airlines-ceo-scott-kirby-reads-books-daily-warning-for-gen-z-against-ai-overreliance/",
-   "source": "Fortune",
-   "time": "Jan 2, 5:29 AM ET",
-   "publishedAt": "2027-01-02T10:29:00.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2026/10/GettyImages-2265837750-e1792952003268.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
    "summary": "Oil prices jumped on Thursday, after The New York Times reported President Donald Trump was considering a fresh wave of major strikes on Iran.",
    "url": "https://www.cnbc.com/2027/01/02/oil-prices-could-top-100-analysts-say-amid-new-us-strikes-on-iran.html",
@@ -634,47 +666,58 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
   },
   {
-   "cat": "money",
-   "headline": "Warren Buffett Said Buy This Vanguard Index Fund -- It Could Turn $500 Per Month Into $961,000",
-   "summary": "Investors can make a fortune in the stock market by simply holding an S&P 500 index fund for decades.",
-   "url": "https://www.fool.com/investing/2027/01/02/warren-buffett-said-buy-vanguard-index-fund-turn-500-to-961100/?.tsrc=rss",
-   "source": "Yahoo Finance",
-   "time": "Jan 2, 5:13 AM ET",
-   "publishedAt": "2027-01-02T10:13:02.000Z",
-   "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F2251b185a603aa8b01e8bd5c54ceb96c0e6e1611-1280x853.jpg&w=1200&op=resize",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Trump admits the U.S. naval blockade wasn’t working fast enough and would take too long to win the war as he renews major combat operations",
-   "summary": "\"They don’t need money to the same extent as other places need,” Trump said.",
-   "url": "https://fortune.com/2027/01/02/iran-economy-us-naval-blockade-sanctions-take-too-long-oil-revenue-trump-talks/",
-   "source": "Fortune",
-   "time": "Jan 2, 12:03 AM ET",
-   "publishedAt": "2027-01-02T05:03:14.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2027/01/10181379-e1798862011649.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Domain experts: How industry experience can help you land your dream AI job",
-   "summary": "AI startups are hiring for industry know-how, not just engineering skills.",
-   "url": "https://www.cnbc.com/2027/01/02/ai-jobs-industry-experience-domain-experts.html",
-   "source": "CNBC",
-   "time": "Jan 2, 12:01 AM ET",
-   "publishedAt": "2027-01-02T05:01:01.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108579832-1798795561042-gettyimages-1398879410-doner5_21872retocada.jpeg?v=1798795592&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
+   "cat": "viral",
+   "headline": "\"It Honestly Feels Culty Sometimes\": Flight Attendants Are Sharing What Working In The Skies Is REALLY Like, And I'm Downright Fascinated By These Tell-All Tales",
+   "summary": "\"When someone was really rude, I’d go to the computer we had to reset the in-flight TV screens, and I’d keep resetting theirs sporadically so that they couldn’t watch their movie.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jake_farrington/flight-attendant-industry-secrets-reddit",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 7:31 AM ET",
+   "publishedAt": "2027-01-02T12:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/12/00/thumb/zcyRXRAxZk.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "If Organizing Is Not Your Strong Suit, These 37 Products Will Help",
-   "summary": "You'll feel calmer (and maybe inspired) just looking at the results.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/melanie_aman/organization-products-help",
+   "headline": "28 K-Beauty Finds That Address All Your Dry, Irritated Skin Needs",
+   "summary": "Why travel to Korea to test out random products when you can get all these tried-and-true products delivered straight to your doorstep?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/rachelleyang1/k-beauty-finds-for-dry-irritated-skin",
    "source": "BuzzFeed",
-   "time": "Jan 2, 7:01 AM ET",
-   "publishedAt": "2027-01-02T12:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/17/20/thumb/SKZCGzlQa.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Jan 2, 7:31 AM ET",
+   "publishedAt": "2027-01-02T12:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/18/05/thumb/JQ1RrJU89o.jpg?crop=1245%3A830%3B3%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "‘I Would Have Left’: Guests Drive Six Hours for a Wedding, Only to Face an Unexpected Reception Twist",
+   "summary": "A Reddit user’s account of a cousin’s unusual wedding reception has sparked discussion online. According to the post, the reception had no dancing, insufficient food and separate seating areas for the two families. The…",
+   "url": "https://dailydot.com/strange-wedding-reception-bride-cries-no-dancing/",
+   "source": "The Daily Dot",
+   "time": "Jan 2, 7:30 AM ET",
+   "publishedAt": "2027-01-02T12:30:00.000Z",
+   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2027/01/strange-wedding-reception-bride-cries-reddit.jpeg?w=564",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "I Bet You Can't Pick The Right Side In All 7 Of These Game Night Arguments",
+   "summary": "When is it too late to take the move back?View Entire Post ›",
+   "url": "https://www.buzzfeed.com/payamprivate/does-a-die-on-the-floor-count-settle-these-7-game-night-argu",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 7:21 AM ET",
+   "publishedAt": "2027-01-02T12:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/16/thumb/zJRz_BS0q.jpg?crop=1245%3A830%3B2%2C0",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "18 Jaw-Dropping Ways Workers Quit Their Super Toxic Job On The Spot, And Honestly, I Don't Blame Any One Of Them",
+   "summary": "\"People there at the time said that her reply-all went out, and she made a loud squeak when she realized her mistake.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/joyannjeffrey/shocking-ways-people-quit-jobs",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 7:16 AM ET",
+   "publishedAt": "2027-01-02T12:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/13/04/thumb/D0LFKYtWq.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -687,39 +730,6 @@
    "publishedAt": "2027-01-02T12:00:00.000Z",
    "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2027/01/reddit-woman-eats-strangers-leftovers-restaurant-etiquette.jpeg?w=564",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "“I Actually Find This Really Upsetting”: Chris Pratt And Katherine Schwarzenegger's Family Gingerbread House Had 11 Names On It — And People Are Horrified That His Son With Anna…",
-   "summary": "The move comes just days after Katherine said that stepparents need to leave their “ego at the door.”View Entire Post ›",
-   "url": "https://www.buzzfeed.com/stephaniesoteriou/chris-pratt-son-excluded-by-stepmom-katherine-schwarzenegger",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 6:52 AM ET",
-   "publishedAt": "2027-01-02T11:52:01.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2027-01/02/11/thumb/vdslIvOHR.jpg?crop=1245%3A830%3B3%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If You Were Obsessed With Disney Movies In The '90s You'll Probably Get Full Marks In This Quiz",
-   "summary": "Who does James chill with in his giant peach?View Entire Post ›",
-   "url": "https://www.buzzfeed.com/valezabakolli/90s-disney-movies-quiz-fs",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 6:34 AM ET",
-   "publishedAt": "2027-01-02T11:34:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2020-11/12/14/enhanced/b537877860a1/original-2261-1605192900-2.jpg?crop=1243%3A829%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "21 Everyday Things People Over 40 Are Happy To Give Up",
-   "summary": "\"I will never again pay to attend a concert without seats.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/ravenishak/everyday-things-people-are-too-old-for-fs2",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 6:31 AM ET",
-   "publishedAt": "2027-01-02T11:31:03.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2024-10/26/17/enhanced/da6f2ab54e1d/original-421-1729964000-2.jpg?crop=1243%3A829%3B0%2C0",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
@@ -788,17 +798,6 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
   },
   {
-   "cat": "viral",
-   "headline": "Pepito’s 24/7 cat cam catches mystery cat breaking into his owner’s home",
-   "summary": "Pepito’s 24/7 cat cam caught a mystery cat sneaking in twice and announced it as Pepito both times, prompting fans to add Community Notes.",
-   "url": "https://www.dexerto.com/entertainment/pepitos-24-7-cat-cam-catches-mystery-cat-breaking-into-his-owners-home-3441338/",
-   "source": "Dexerto",
-   "time": "Jan 1, 12:08 PM ET",
-   "publishedAt": "2027-01-01T17:08:47.000Z",
-   "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/pepito-cat-cam-header-1600x900-1.jpg?width=1080&quality=75&format=auto",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
    "cat": "movies",
    "headline": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
    "summary": "“Spider-Man: Brand New Day,” “The Odyssey” and “Avengers: Doomsday” carried the U.K. and Ireland box office to £1.33 billion ($1.78 billion) in 2026, up 24% on the previous year and the fourth-highest annual total the…",
@@ -818,8 +817,7 @@
    "time": "Jan 1, 11:27 PM ET",
    "publishedAt": "2027-01-02T04:27:53.000Z",
    "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/rose-parade.jpg?crop=0px%2C503px%2C5000px%2C2798px&resize=1440%2C810",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=hollywoodreporter.com&sz=64"
   },
   {
    "cat": "movies",
@@ -853,8 +851,7 @@
    "time": "Jan 1, 6:40 PM ET",
    "publishedAt": "2027-01-01T23:40:54.000Z",
    "image": "https://deadline.com/wp-content/uploads/2016/08/brendan-dassey-making-a-murderer.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=deadline.com&sz=64"
   },
   {
    "cat": "movies",
@@ -909,7 +906,8 @@
    "time": "Jan 1, 1:53 PM ET",
    "publishedAt": "2027-01-01T18:53:21.000Z",
    "image": "https://variety.com/wp-content/uploads/2027/01/GettyImages-2312510941.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64"
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=variety.com&sz=64",
+   "top": true
   },
   {
    "cat": "movies",
@@ -979,6 +977,17 @@
   },
   {
    "cat": "celebs",
+   "headline": "Cause of Death Revealed for Mexican Soccer Star Julian Quinones’s Wife",
+   "summary": "The cause of death has reportedly been revealed for Ana Gabriela Amato, the wife of Mexican soccer star Julián Quiñones. Mexican media outlet Univision reported that Amato had been privately battling colon cancer for…",
+   "url": "https://www.usmagazine.com/sports/news/influencer-ana-gabriela-amatos-cause-of-death-revealed/",
+   "source": "Us Weekly",
+   "time": "Jan 2, 1:43 AM ET",
+   "publishedAt": "2027-01-02T06:43:44.000Z",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Influencer-Ana-Gabriela-Amato-Wife-of-Mexico-Soccer-Star-Julian-Quinones-Dead.jpg?crop=508px%2C502px%2C616px%2C347px&resize=1000%2C563&quality=40&strip=all",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
+  },
+  {
+   "cat": "celebs",
    "headline": "Aaryn Williams Breaks Silence on ‘Small Town Trouble: Texas’ Disappearance",
    "summary": "Controversial Small Town Trouble: Texas star Aaryn Williams is speaking out after her reality show disappeared without warning from Bravo and Peacock. Taking to her Instagram on Friday, January 1, Williams, 36…",
    "url": "https://www.usmagazine.com/entertainment/news/aaryn-williams-blindsided-by-small-town-trouble-texas-news/",
@@ -1031,17 +1040,6 @@
    "publishedAt": "2027-01-02T02:08:42.000Z",
    "image": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2027%2F01%2Fbella-hadid-s-cowboy-ex-153478315.jpg?w%3D1024",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=pagesix.com&sz=64"
-  },
-  {
-   "cat": "celebs",
-   "headline": "Jen Affleck Says She ‘Hit Rock Bottom' in 2026 Amid Zac Affleck Divorce",
-   "summary": "Jen Affleck is reflecting on her difficult year as she waves goodbye to 2026. The Secret Lives of Mormon Wives star, 27, admitted she was at her lowest last year in poignant posts that she shared via her Instagram on…",
-   "url": "https://www.usmagazine.com/entertainment/news/jen-affleck-hit-rock-bottom-in-2026-amid-zac-affleck-divorce/",
-   "source": "Us Weekly",
-   "time": "Jan 1, 8:27 PM ET",
-   "publishedAt": "2027-01-02T01:27:26.000Z",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2247290270Jen-Affleck-Says-She-Hit-Rock-Bottom-in-2026-Amid-Zac-Affleck-Divorce.jpg?crop=39px%2C123px%2C1161px%2C657px&resize=1000%2C563&quality=40&strip=all",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=usmagazine.com&sz=64"
   },
   {
    "cat": "celebs",
@@ -1199,58 +1197,82 @@
   },
   {
    "cat": "sports",
-   "headline": "Travis Head breaks silence on Rs 140 crore PSL offer: 'You have to give it a thought, don't you?'",
-   "summary": "The 33-year-old also discussed the possibility of becoming Australia's Test captain in the future. Head said he was comfortable playing a leadership role within the team but was unsure about taking up the captaincy.",
-   "url": "https://sports.yahoo.com/cricket/articles/travis-head-breaks-silence-rs-120600254.html",
+   "headline": "Aqib Talib says whether the Denver Broncos can win the 2027 Super Bowl",
+   "summary": "Former Denver Broncos player Aqib Talib has been asked whether he thinks the Denver Broncos are capable of winning the Super Bowl this year. Talib spent three years with the Broncos and during that period he helped…",
+   "url": "https://sports.yahoo.com/nfl/articles/aqib-talib-says-whether-denver-124200398.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 7:06 AM ET",
-   "publishedAt": "2027-01-02T12:06:00.000Z",
-   "image": "https://media.zenfs.com/en/willow_sports_articles_673/c5d1b7e49466e586414b18c19606de5d.jpg",
+   "time": "Jan 2, 7:42 AM ET",
+   "publishedAt": "2027-01-02T12:42:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/51e98c8952602274f78f8ef91552e4d0.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Washington Commanders vs. Jacksonville Jaguars: How to watch the NFL Saturday game today",
-   "summary": "Here's how to tune into the Week 17 game between the Commanders and the Jaguars without cable.",
-   "url": "https://sports.yahoo.com/nfl/article/washington-commanders-vs-jacksonville-jaguars-how-to-watch-the-nfl-saturday-game-today-120500007.html",
+   "headline": "Sent off twice in three weeks, he gets sacked by his club !",
+   "summary": "This looks like a sacking for two instances of gross misconduct.On December 5, Tyrese Dyce, who plays for Aldershot Town in England’s fifth tier, made this dangerous tackle on an opponent near the e...",
+   "url": "https://sports.yahoo.com/soccer/articles/sent-off-twice-three-weeks-124100770.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 7:05 AM ET",
-   "publishedAt": "2027-01-02T12:05:00.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/74463b07e792d58ae66f0210b560c9fdc241490de817ad4ae221b430251849a9/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fe7605df1-f9bd-4659-b845-e48d18ab8561",
+   "time": "Jan 2, 7:41 AM ET",
+   "publishedAt": "2027-01-02T12:41:00.000Z",
+   "image": "https://media.zenfs.com/en/onefootball_articles_802/792089f370337f3091bce6c74bda829b.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Rafa Benítez hired as manager of Ipswich with club in relegation battle",
-   "summary": "IPSWICH, England (AP) — Ipswich has hired former Real Madrid and Liverpool coach Rafa Benítez as manager in a bid to escape the Premier League’s relegation zone.The 66-year-old Spaniard was expected to attend the…",
-   "url": "https://sports.yahoo.com/soccer/articles/rafa-ben-tez-hired-manager-120418711.html",
+   "headline": "Myles Garrett ruled out for Week 17",
+   "summary": "Myles Garrett to miss Buccaneers game due to knee injury",
+   "url": "https://sports.yahoo.com/nfl/articles/myles-garrett-ruled-week-17-124022556.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 7:04 AM ET",
-   "publishedAt": "2027-01-02T12:04:18.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/704c0dd93f8fd8ef935ddb0ec0ca64cc3870b56ed966d1b2bc10ca4b871a36cc/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F2bc635ef7ef4b3e8b422ad3cf2e3bc17.jpg",
+   "time": "Jan 2, 7:40 AM ET",
+   "publishedAt": "2027-01-02T12:40:22.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/961d9feac87148ae58a52657563e4d5e9944379ccaea3a202527bbf9c7925a0f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fb2e4597d7ba7d3414224fa29b63be261.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "MLB may never play a 162-game season again",
+   "summary": "The sun appears to be setting on one of baseball’s biggest constants over the last six and a half decades.",
+   "url": "https://sports.yahoo.com/mlb/articles/mlb-may-never-play-162-124001723.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 2, 7:40 AM ET",
+   "publishedAt": "2027-01-02T12:40:01.000Z",
+   "image": "https://media.zenfs.com/en/sb_nation_articles_115/197ff7c73ead64380c3bce88b0aab717.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Tennessee Titans vs. Pittsburgh Steelers: Behind Enemy Lines",
-   "summary": "The Steelers turn to rookie quarterback Drew Allar to jump-start their offense against the Tennessee Titans.",
-   "url": "https://sports.yahoo.com/nfl/articles/tennessee-titans-vs-pittsburgh-steelers-120246547.html",
+   "headline": "🚨 Lamine Yamal returns to Barça squad for the derby",
+   "summary": "Barcelona have named a 23-man squad for their trip to Espanyol. The derby takes place tonight at 9 p.m. at the RCDE Stadium. The big news is the return of Lamine Yamal after a month out injured. Eric ...",
+   "url": "https://sports.yahoo.com/soccer/articles/lamine-yamal-returns-bar-squad-123800620.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 7:02 AM ET",
-   "publishedAt": "2027-01-02T12:02:46.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/68765c0b9189cd6a97b138137218a614e148b2331b5b63835d3b2a9839e56f5a/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftennessee_titans_wire_usa_today_sports_articles_954%2F55d2c81b789a49f7af18961e578a6717.png",
+   "time": "Jan 2, 7:38 AM ET",
+   "publishedAt": "2027-01-02T12:38:00.000Z",
+   "image": "https://media.zenfs.com/en/onefootball_articles_802/a097016b64d5654a2f6f4c4f30ebf22a.jpg_up.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "Ohio State receiver room looks very different without Jeremiah Smith",
-   "summary": "Jeremiah Smith's stay-or-go decision will shape Ohio State's entire 2027 receiver room, with or without the Heisman winner. Slug:",
-   "url": "https://sports.yahoo.com/college-football/articles/ohio-state-receiver-room-looks-120243047.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 2, 7:02 AM ET",
-   "publishedAt": "2027-01-02T12:02:43.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/d8e05e1b8ba66f7f72850df5581c31d1c71939e34066f26c53eecf1de29add4c/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuckeyes_wire_usa_today_articles_592%2F4dbe7cad66d993535ce23329c8b7e689.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+   "headline": "Wake Forest vs. Texas odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
+   "summary": "SportsLine's model has locked in its Rose Bowl best bets for the Texas Longhorns vs. Wake Forest Demon Deacons matchup on Saturday, Jan. 2, at 4 p.m. ET",
+   "url": "https://www.cbssports.com/betting/news/wake-forest-texas-prediction-odds-time-2027-college-football-playoff-quarterfinal-rose-bowl-picks/",
+   "source": "CBS Sports",
+   "time": "Jan 2, 7:23 AM ET",
+   "publishedAt": "2027-01-02T12:23:17.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2027/01/02/20192a76-f42d-4444-82d2-9252fbd7d81f/gio-lopez-wake-forest-demon-deacons-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Oklahoma vs. Wisconsin odds, prediction, time: 2027 Citrus Bowl picks from 10,000 simulations",
+   "summary": "SportsLine's model has locked in best bets for the Citrus Bowl 2027 matchup on Saturday between the Oklahoma Sooners and Wisconsin Badgers",
+   "url": "https://www.cbssports.com/betting/news/oklahoma-wisconsin-odds-prediction-time-2027-citrus-bowl-picks-bets/",
+   "source": "CBS Sports",
+   "time": "Jan 2, 7:20 AM ET",
+   "publishedAt": "2027-01-02T12:20:55.000Z",
+   "image": "https://sportshub.cbsistatic.com/i/2026/09/11/165a717f-853c-47d2-aa77-512f4fc6bea3/john-mateer-oklahoma-sooners-imagn-images.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1298,17 +1320,6 @@
   },
   {
    "cat": "sports",
-   "headline": "Week 17 injury report: 49ers' Christian McCaffrey ruled out with kidney injury, Rams' Myles Garrett also out",
-   "summary": "Here's a full breakdown of what players are out and who's questionable for the Week 17 slate",
-   "url": "https://www.cbssports.com/nfl/news/nfl-week-17-injury-report-inactives-49ers-christian-mccaffrey-myles-garrett/",
-   "source": "CBS Sports",
-   "time": "Jan 1, 9:55 PM ET",
-   "publishedAt": "2027-01-02T02:55:17.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/02/173a6dff-fc65-483d-8b09-e43be5f5a1af/gettyimages-2312014172.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
    "headline": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance.",
    "summary": "Marcus Freeman has a championship-caliber Notre Dame team. But can the Fighting Irish win their first title in decades?",
    "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-notre-dame-marcus-freeman-national-championship-history",
@@ -1317,17 +1328,6 @@
    "publishedAt": "2027-01-02T02:49:52.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/artboard-1-98.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Georgia star DT Elijah Griffin feared to have suffered season-ending injury in CFP win over BYU, per report",
-   "summary": "The sophomore defensive tackle may miss the rest of the College Football Playoff for the top-seeded Bulldogs",
-   "url": "https://www.cbssports.com/college-football/news/elijah-griffin-injury-update-georgia-lower-body-season-ending/",
-   "source": "CBS Sports",
-   "time": "Jan 1, 8:44 PM ET",
-   "publishedAt": "2027-01-02T01:44:43.000Z",
-   "image": "https://sportshub.cbsistatic.com/i/2027/01/02/ec3fc3ff-9c68-4acd-abea-cecd50f30ad8/eliajhgriffin.png",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,118",
-   "change": "−4.76%",
+   "value": "$46,975",
+   "change": "−4.66%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,532",
-   "change": "−5.09%",
+   "value": "$1,525",
+   "change": "−5.33%",
    "dir": "down",
    "note": "24h"
   },
@@ -1376,16 +1376,16 @@
  ],
  "ticker": [
   "Ex-Liverpool manager Rafael Benitez appointed Ipswich boss",
+  "Myles Garrett ruled out for Week 17",
   "What we know about US and Israel's latest strikes on Iran",
+  "Wake Forest vs. Texas odds, time: 2027 College Football Playoff picks, Rose Bowl prediction from proven model",
   "GBU-43: What is the 'mother of all bombs' used in Iran?",
-  "Storm batters California with flash floods, tornadoes and a blizzard",
-  "When and Where to Watch the 2027 Rose Parade and Rose Bowl Game After Historic Weather Delay",
   "4 people injured in Brevard County gas station shooting",
   "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
-  "Brendan Dassey’s Life Sentence Commuted; Wisconsin Man Was Featured In ‘Making a Murderer’",
-  "Extended interview: Outgoing Speaker Mike Johnson",
-  "‘A cancer’: The Groyper movement can no longer be ignored, Republicans say",
-  "Iran’s top security official vows retaliation",
-  "Woman sprinkles father's cremated remains in plant at Michelin star restaurant in San Francisco"
+  "Rose Bowl Game Delayed to Jan. 2 Due to Heavy Rain",
+  "Crisp morning and comfy afternoon for Central Florida| Forecast Video 1/2",
+  "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+  "Arrests after 52 dogs stolen from research site",
+  "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?"
  ]
 }
