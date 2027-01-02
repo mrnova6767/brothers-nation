@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T09:25:29.801Z",
+ "updated": "2027-01-02T10:00:48.258Z",
  "items": [
   {
    "cat": "breaking",
@@ -7,21 +7,10 @@
    "summary": "Israel says regime change in the Islamic Republic is not a military objective as the U.S.-Israeli campaign targets Iran's military and new nuclear sites.",
    "url": "https://www.foxnews.com/world/israel-braces-prolonged-iran-war-rules-out-regime-change-military-objective",
    "source": "Fox News",
-   "time": "Jan 2, 4:25 AM ET",
-   "publishedAt": "2027-01-02T09:25:26.213Z",
+   "time": "Jan 2, 5:00 AM ET",
+   "publishedAt": "2027-01-02T10:00:46.405Z",
    "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/Gadi-Eisenkot-cabinet.png.jpeg?ve=1&tl=1",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Iran live updates: US strikes Iran, Israel says supreme leader was target",
-   "summary": "Trump cited \"rapid development of chemical weapons\" by Iran.",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-   "source": "ABC News",
-   "time": "Jan 2, 4:19 AM ET",
-   "publishedAt": "2027-01-02T09:19:09.000Z",
-   "image": "https://s.abcnews.com/images/International/iran-22-ht-gmh-260101_1798852484154_hpMain_16x9_1600.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -29,9 +18,31 @@
    "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
    "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
-   "time": "Jan 2, 2:31 AM ET",
-   "publishedAt": "2027-01-02T07:31:51.000Z",
+   "time": "Jan 2, 4:57 AM ET",
+   "publishedAt": "2027-01-02T09:57:02.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Iran live updates: US strikes Iran, Israel says supreme leader was target",
+   "summary": "The IDF said it was assessing a strike that targeted Iran's Mojtaba Khamenei.",
+   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "source": "ABC News",
+   "time": "Jan 2, 4:43 AM ET",
+   "publishedAt": "2027-01-02T09:43:01.000Z",
+   "image": "https://s.abcnews.com/images/International/KHAMENEI-MAIN_1798882684460_hpMain_16x9_1600.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Arrests after 52 dogs stolen from research site",
+   "summary": "Police detain seven people after dogs are taken from a company that breeds beagles for testing.",
+   "url": "https://www.bbc.co.uk/news/articles/c68jjgx81r8po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 4:15 AM ET",
+   "publishedAt": "2027-01-02T09:15:18.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4e2f/live/b1e01ef0-068c-11f2-8018-9be350f8c68e.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -43,17 +54,6 @@
    "time": "Jan 2, 2:14 AM ET",
    "publishedAt": "2027-01-02T07:14:38.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/3050/live/960754c0-02ac-11f2-842d-97e6dbca8917.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Storm Eric brings snow and ice for parts of the UK",
-   "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
-   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 2:05 AM ET",
-   "publishedAt": "2027-01-02T07:05:48.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
@@ -402,6 +402,63 @@
   },
   {
    "cat": "world",
+   "headline": "Colombia’s president says strike on drug trafficking group kills 31",
+   "summary": "President Abelardo De la Espriella says a drug trafficking group in the northern La Guajira department was targeted.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/colombias-president-says-strike-on-drug-trafficking-group-kills-31?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 4:48 AM ET",
+   "publishedAt": "2027-01-02T09:48:13.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26338711310301-1797305682.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+   "summary": "President Joseph Aoun urges people 'not to embroil Lebanon' into other peoples' wars as US and Israel attack Iran again.",
+   "url": "https://www.aljazeera.com/news/2027/1/2/lebanon-president-warns-country-cannot-be-drawn-into-new?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 4:43 AM ET",
+   "publishedAt": "2027-01-02T09:43:48.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20260916__C8FG863__v3__HighRes__LebanonIsraelIranUsWar-1795281239.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "US and Israel relaunch campaign against Iran: Two people hurt in Jerusalem",
+   "summary": "One of two people injured by falling debris from a missile interception in Jerusalem was in serious condition on Saturday, Israel’s rescue services said. Noga Tarnopolsky has more.",
+   "url": "https://www.france24.com/en/us-and-israel-relaunch-campaign-against-iran-two-people-hurt-in-jerusalem",
+   "source": "France 24",
+   "time": "Jan 2, 4:41 AM ET",
+   "publishedAt": "2027-01-02T09:41:07.000Z",
+   "image": "https://s.france24.com/media/display/760406fe-0690-11f2-9b6d-b345180e84f4/w:1024/p:16x9/2027-01-01T235228Z-648453084-RC2ZJPAP45XF-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "What we know about US and Israel's latest strikes on Iran",
+   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 2, 4:33 AM ET",
+   "publishedAt": "2027-01-02T09:33:32.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
+   "headline": "Brighton vs Manchester United LIVE: Premier League",
+   "summary": "Follow updates with build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+   "url": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 2, 4:32 AM ET",
+   "publishedAt": "2027-01-02T09:32:50.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2026-12-30T202227Z_1788199880_UP1EMCU1KLDHE_RTRMADP_3_SOCCER-ENGLAND-MUN-SUN-1798853764.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "world",
    "headline": "U.S., Israel launch airstrikes on Iran targeting Iranian supreme leader",
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
@@ -424,28 +481,6 @@
   },
   {
    "cat": "world",
-   "headline": "Photos: Iranians rally against new wave of US and Israeli strikes",
-   "summary": "Demonstrations erupt across Tehran as citizens accuse US and Israel of violating Iran's sovereignty with recent attacks.",
-   "url": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 3:57 AM ET",
-   "publishedAt": "2027-01-02T08:57:50.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20270102__E3TL23D__v3__HighRes__TopshotIranUsIsraelWar-1798877390.jpg?resize=1920%2C1440",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Three reasons the US used the ‘Mother of All Bombs’ on Iran",
-   "summary": "The US used its largest non-nuclear bomb against an Iranian island in the Strait of Hormuz.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 3:48 AM ET",
-   "publishedAt": "2027-01-02T08:48:47.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798879641.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
    "headline": "Smokejumping and other unusual career paths to new US Congress",
    "summary": "New members to be sworn in on Sunday include a firefighter, a musician and a sticker boss.",
    "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
@@ -454,17 +489,6 @@
    "publishedAt": "2027-01-02T08:45:58.000Z",
    "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Alerts issued as Iran attacks Gulf nations in response to US-Israel strikes",
-   "summary": "Iran's IRGC says it has targeted US bases and a radar site in four Gulf countries.",
-   "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 2, 3:42 AM ET",
-   "publishedAt": "2027-01-02T08:42:48.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/2027-01-02T081747Z_1288420349_RC28KPA7JTHE_RTRMADP_3_IRAN-CRISIS-1798879214.jpg?resize=1200%2C675",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -479,15 +503,25 @@
   },
   {
    "cat": "world",
-   "headline": "What we know about US and Israel's latest strikes on Iran",
-   "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-   "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 3:23 AM ET",
-   "publishedAt": "2027-01-02T08:23:17.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/4ca7/live/02d945b0-0684-11f2-a8b9-5b0bac4d155f.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64",
-   "top": true
+   "headline": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+   "summary": "US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran. \"In a couple of days Democrats will take control of the House of Representatives and the…",
+   "url": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+   "source": "France 24",
+   "time": "Jan 2, 2:48 AM ET",
+   "publishedAt": "2027-01-02T07:48:09.000Z",
+   "image": "https://s.france24.com/media/display/102cce64-0691-11f2-968f-dda51d11c6f2/w:1024/p:16x9/2027-01-02T031130Z-345891150-RC21KPALTZTL-RTRMADP-3-IRAN-CRISIS-WASHINGTON.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Air raid sirens sound amid sense of 'massive attack' across Israel",
+   "summary": "As Iran responded to joint Israeli-US strikes on Saturday, air raid sirens sounded across Israel giving the sense that a \"massive attack\" was underway said FRANCE 24's Jerusalem correspondent Noga Tarnopolsky.",
+   "url": "https://www.france24.com/en/air-raid-sirens-sound-amid-sense-of-massive-attack-across-israel",
+   "source": "France 24",
+   "time": "Jan 2, 2:01 AM ET",
+   "publishedAt": "2027-01-02T07:01:22.000Z",
+   "image": "https://s.france24.com/media/display/0d4ea6dc-0690-11f2-b0fd-59ec80bf33d0/w:1024/p:16x9/2027-01-02T084243Z-990554046-RC28KPAXJIVR-RTRMADP-3-IRAN-CRISIS-USA-ISRAEL.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
   },
   {
    "cat": "world",
@@ -501,37 +535,16 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
   },
   {
-   "cat": "world",
-   "headline": "David Miliband warns of 'dangerous' 2027 for world with 'no-one really in charge'",
-   "summary": "The former foreign secretary says \"a world without policemen is a very dangerous world\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
-   "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 2, 1:01 AM ET",
-   "publishedAt": "2027-01-02T06:01:22.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/e3b6/live/8a893770-0677-11f2-bb9b-e7b0e20627d1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Live: US embassy in Riyadh hit by drones as Iran launches counterattack on US and Israel",
-   "summary": "The US embassy in Riyadh was hit by drones on Saturday, diplomatic sources said, as Tehran launched regional counterattacks in the wake of renewed US-Israeli strikes in Iran. US President Donald Trump said the return…",
-   "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
-   "source": "France 24",
-   "time": "Jan 1, 11:41 PM ET",
-   "publishedAt": "2027-01-02T04:41:36.000Z",
-   "image": "https://s.france24.com/media/display/6934928a-068c-11f2-b8ff-b345180e84f4/w:1024/p:16x9/AFP-20270102-E3TX2NR-v3-HighRes-TopshotUsIranIsraelWar.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=france24.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
-   "summary": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
-   "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
-   "source": "NPR",
-   "time": "Jan 1, 10:38 PM ET",
-   "publishedAt": "2027-01-02T03:38:24.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F94%2F20%2F3b24f63d4e6aa1627e3fee0d1ac8%2Fdsc8786-copy.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64"
+   "cat": "money",
+   "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
+   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "source": "CNBC",
+   "time": "Jan 2, 4:37 AM ET",
+   "publishedAt": "2027-01-02T09:37:55.000Z",
+   "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
+   "top": true
   },
   {
    "cat": "money",
@@ -543,18 +556,6 @@
    "publishedAt": "2027-01-02T08:56:20.000Z",
    "image": "https://image.cnbcfm.com/api/v1/image/107078067-1655725789748-gettyimages-1241064424-TPRUDENCIO_220601_AVION_DELT_LLOB-28.jpeg?v=1744113888&w=1920&h=1080",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64"
-  },
-  {
-   "cat": "money",
-   "headline": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-   "summary": "President Donald Trump warned Tehran the U.S. would obliterate its infrastructure if the regime retaliates by targeting regional energy assets.",
-   "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "source": "CNBC",
-   "time": "Jan 2, 3:16 AM ET",
-   "publishedAt": "2027-01-02T08:16:55.000Z",
-   "image": "https://image.cnbcfm.com/api/v1/image/108579872-1798846681268-2027-01-01T232355Z_156052137_RC2ZJPAPC5T5_RTRMADP_3_IRAN-CRISIS-USA-ISRAEL.JPG?v=1798846884&w=1920&h=1080",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cnbc.com&sz=64",
-   "top": true
   },
   {
    "cat": "money",
@@ -668,6 +669,17 @@
   },
   {
    "cat": "viral",
+   "headline": "If Warmth Is Your Top Priority This Winter, Here Are 19 Coats And Jackets Reviewers From Cold Climates Love",
+   "summary": "I trust all these winter warriors with their recs.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/racheldunkel/winter-coats-jackets-reviewers-from-cold-climates-love-an",
+   "source": "BuzzFeed",
+   "time": "Jan 2, 4:31 AM ET",
+   "publishedAt": "2027-01-02T09:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/16/thumb/q9TWGYBW7.jpg?crop=2988:1992;6,0&resize=1250:830",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
    "headline": "If You’re Looking For A Product To Truly ~Wow~ You, Let Me Introduce You To These 31 Game-Changers",
    "summary": "Just some little treats that go a long way to upgrade your daily routines.View Entire Post ›",
    "url": "https://www.buzzfeed.com/ashleyschumacher/if-youre-looking-product-to-truly-wow-you-january-2027-an",
@@ -708,17 +720,6 @@
    "time": "Jan 2, 3:01 AM ET",
    "publishedAt": "2027-01-02T08:01:02.000Z",
    "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/03/19/thumb/OAtVOWQes.jpg?crop=1245:830;3,0&resize=1250:830",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "If Your 2027 Resolution Is To Get Smarter, Start With Today's Jigsaw Sudoku",
-   "summary": "Jigsaw Sudoku #33 · Jan 2, 2027View Entire Post ›",
-   "url": "https://www.buzzfeed.com/sarahaspler/jigsaw-sudoku-january-2-2027",
-   "source": "BuzzFeed",
-   "time": "Jan 2, 3:00 AM ET",
-   "publishedAt": "2027-01-02T08:00:06.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/26/12/thumb/9V_bbgawc.jpg?crop=1245:830;3,0&resize=1250:830",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
@@ -1198,24 +1199,57 @@
   },
   {
    "cat": "sports",
-   "headline": "They read maybe a book a week. That’s not at my speed of literacy so I’m gonna decline that one",
-   "summary": "Tobias Harris was asked if Wemby gave him an invite to his and Harrison Barnes’ book club: “They read maybe a book a week. That’s not at my speed of",
-   "url": "https://sports.yahoo.com/general/articles/read-maybe-book-week-not-091738187.html",
+   "headline": "Kid Messi to Madrid! Mourinho opens door for United starlet JJ Gabriel as Cestero eyes minutes",
+   "summary": "Jose Mourinho has welcomed Real Madrid's agreement to bring Manchester United academy forward JJ Gabriel to Valdebebas while outlining Jorge Cestero's path. The Portuguese boss stressed that potential and character…",
+   "url": "https://sports.yahoo.com/college-sports/articles/kid-messi-madrid-mourinho-opens-095203587.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 4:17 AM ET",
-   "publishedAt": "2027-01-02T09:17:38.000Z",
-   "image": "",
+   "time": "Jan 2, 4:52 AM ET",
+   "publishedAt": "2027-01-02T09:52:03.000Z",
+   "image": "https://media.zenfs.com/en/goal_com_505/f1b876dadad5a8ca1c369c3fa5d7f2c7.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
-   "headline": "“Now that he’s gone and he’s not with us, I feel that I do have a responsibility to honor him, to honor his legacy, and to honor his messagi",
-   "summary": "Duncan Robinson on his responsibility to honor his brother Eli’s legacy: “Now that he’s gone and he’s not with us, I feel that I do have a",
-   "url": "https://sports.yahoo.com/nba/articles/now-gone-not-us-feel-091652608.html",
+   "headline": "Serie A: Monza vs. Milan – Probable line-ups and where to watch on TV",
+   "summary": "Ruben Amorim has some major personnel issues to contend with when Milan take on Monza in a local derby in Serie A on Saturday evening, as Christian Pulisic and Diego Moreira are both expected to be un...",
+   "url": "https://sports.yahoo.com/soccer/articles/serie-monza-vs-milan-probable-095100549.html",
    "source": "Yahoo Sports",
-   "time": "Jan 2, 4:16 AM ET",
-   "publishedAt": "2027-01-02T09:16:52.000Z",
-   "image": "",
+   "time": "Jan 2, 4:51 AM ET",
+   "publishedAt": "2027-01-02T09:51:00.000Z",
+   "image": "https://media.zenfs.com/en/football_italia_articles_132/554d1a084bc478d5f5877c360d82e365.jpg_up.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "‘It’s over’ - Steelers fans react as ‘Fire McCarthy’ chants break out during Penguins game",
+   "summary": "It seems that all of Pittsburgh is over Mike McCarthy being head coach of the Pittsburgh Steelers, with the latest viral example coming from a Penguins game. The situation has gone off the rails a bit for Mike McCarthy…",
+   "url": "https://sports.yahoo.com/nfl/articles/over-steelers-fans-react-fire-095000537.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 2, 4:50 AM ET",
+   "publishedAt": "2027-01-02T09:50:00.000Z",
+   "image": "https://media.zenfs.com/en/hitc_articles_832/f4bca9cea2f5657aedb826b7bc17fe5f.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Arsenal Starting XI vs Ipswich Town: Confirmed Team News and Predicted Lineup",
+   "summary": "Arsenal vs Ipswich: Bukayo Saka Return Nears as Arteta Balances RotationArsenal head into the visit of Ipswich with a familiar issue for Mikel Arteta, workload management. Three matches in six days le...",
+   "url": "https://sports.yahoo.com/soccer/articles/arsenal-starting-xi-vs-ipswich-095000230.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 2, 4:50 AM ET",
+   "publishedAt": "2027-01-02T09:50:00.000Z",
+   "image": "https://media.zenfs.com/en/epl_index_articles_253/b3010a736479c16fea46f39692959bbb.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Lions release game status report vs. Bears, rule 2 key starters out",
+   "summary": "The Detroit Lions released their game status report, ruling out a pair of key defensive starters for Sunday's trip to the Chicago Bears.",
+   "url": "https://sports.yahoo.com/nfl/articles/lions-release-game-status-report-094601181.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 2, 4:46 AM ET",
+   "publishedAt": "2027-01-02T09:46:01.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/446cf4878a466c7b82d850a977c6fcb0fa32fe10c97645aa9a37d09fed0b8969/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdetroit_lines_wire_usa_today_sports_articles_856%2F4d5587d6b773572505a7587da8070c36.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
@@ -1249,8 +1283,7 @@
    "time": "Jan 1, 10:26 PM ET",
    "publishedAt": "2027-01-02T03:26:07.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2026/11/19/4d08a445-2d4f-40c6-9828-2f62bb65f0cf/melvin-council-jr-cbs.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64",
-   "top": true
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1295,39 +1328,6 @@
    "publishedAt": "2027-01-02T01:44:43.000Z",
    "image": "https://sportshub.cbsistatic.com/i/2027/01/02/ec3fc3ff-9c68-4acd-abea-cecd50f30ad8/eliajhgriffin.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbssports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 CFP Quarterfinal Odds: Lines, Spreads, What To Know For All 4 Games",
-   "summary": "Check out the odds and what to know for the second round of the College Football Playoff, which continues on Friday.",
-   "url": "https://www.foxsports.com/stories/college-football/2026-27-cfp-quarterfinal-odds-lines-spreads-what-know-all-4-games",
-   "source": "FOX Sports",
-   "time": "Jan 1, 8:12 PM ET",
-   "publishedAt": "2027-01-02T01:12:18.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/12/16x9-7-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "CFP Quarterfinals Takeaways: Georgia, Notre Dame, Utah To The Semifinals",
-   "summary": "Our takeaways from the College Football Playoff quarterfinal games.",
-   "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-takeaways-utah-miami-iowa-notre-dame-texas-wake-forest-georgia-byu",
-   "source": "FOX Sports",
-   "time": "Jan 1, 8:05 PM ET",
-   "publishedAt": "2027-01-02T01:05:44.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/cfb-16x9-6.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "2026-27 CFP Title Odds: Georgia, Notre Dame Shorten After Quarterfinal Wins",
-   "summary": "Check out the updated national title board now that the 12-team Playoff field is making its way to four.",
-   "url": "https://www.foxsports.com/stories/college-football/2026-cfp-title-odds",
-   "source": "FOX Sports",
-   "time": "Jan 1, 8:02 PM ET",
-   "publishedAt": "2027-01-02T01:02:17.000Z",
-   "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2026/11/16x9-5.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
   }
  ],
  "markets": [
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$46,981",
-   "change": "−4.96%",
+   "value": "$46,909",
+   "change": "−5.15%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,526",
-   "change": "−4.87%",
+   "value": "$1,521",
+   "change": "−5.57%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
-  "What we know about US and Israel's latest strikes on Iran",
   "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+  "What we know about US and Israel's latest strikes on Iran",
+  "Brighton vs Manchester United LIVE: Premier League",
   "4 people injured in Brevard County gas station shooting",
-  "Kansas vs. West Virginia prediction, pick, odds, spread: No. 12 Jayhawks face Mountaineers in Big 12 opener",
   "Rose Bowl Game postponed to Saturday amid Southern California storm",
   "Head of Osceola County nonprofit arrested on sexual battery charge",
   "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
   "Making a Murderer’s Brendan Dassey Gets Life Prison Sentence Commuted",
-  "Smokejumping and other unusual career paths to new US Congress",
-  "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
-  "Five-year-old boy dies in parents' arms after developing sepsis",
-  "The 3 Best ETFs to Buy for 2027 in Case the Sell-Off Comes Back"
+  "Colombia’s president says strike on drug trafficking group kills 31",
+  "Lebanon president warns country cannot be drawn into new ‘confrontation’",
+  "Arrests after 52 dogs stolen from research site",
+  "Smokejumping and other unusual career paths to new US Congress"
  ]
 }
