@@ -1,16 +1,72 @@
 {
- "updated": "2027-01-02T02:55:42.884Z",
+ "updated": "2027-01-02T03:33:00.620Z",
  "items": [
   {
    "cat": "breaking",
-   "headline": "Iran live updates: US strikes Iran in launch of 'major combat operations'",
-   "summary": "In part, Trump cited \"rapid development of chemical weapons\" by Iran.",
-   "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
+   "headline": "What we know Iran strikes, including US using 'Mother of All Bombs' and B-1 bombers",
+   "summary": "The US used the Massive Ordnance Air Blast bomb, nicknamed the \"Mother of All Bombs,\" in Friday’s strikes against Iran, according to a source familiar with the attack.",
+   "url": "https://abcnews.com/Politics/iran-strikes-including-us-mother-bombs-1-bombers/story?id=139305779",
    "source": "ABC News",
-   "time": "Jan 1, 9:51 PM ET",
-   "publishedAt": "2027-01-02T02:51:42.000Z",
-   "image": "https://s.abcnews.com/images/International/iran-22-ht-gmh-260101_1798852484154_hpMain_16x9_1600.jpg",
+   "time": "Jan 1, 10:28 PM ET",
+   "publishedAt": "2027-01-02T03:28:43.000Z",
+   "image": "https://s.abcnews.com/images/International/iran-35-ht-gmh-260101_1798858798704_hpMain_16x9_1600.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Storm Eric brings snow and ice for parts of the UK",
+   "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+   "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "time": "Jan 1, 10:28 PM ET",
+   "publishedAt": "2027-01-02T03:28:08.000Z",
+   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+   "summary": "Iran fired missiles and drones at U.S. and Israeli targets across the Middle East under Operation Fath al-Mubin, triggering sirens in Israel and Kuwait.",
+   "url": "https://www.foxnews.com/world/iran-fires-us-israeli-targets-khamenei-plan-we-decide-when-it-ends-not-you",
+   "source": "Fox News",
+   "time": "Jan 1, 10:00 PM ET",
+   "publishedAt": "2027-01-02T03:00:56.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/06/1200/675/iran-missiles-strike-israel.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+   "summary": "Communist groups pivoted from \"HANDS OFF CUBA!\" to \"HANDS OFF IRAN!\" just nine minutes after Donald Trump announced new U.S. strikes on Iran.",
+   "url": "https://www.foxnews.com/world/asra-nomani-pro-cuba-protest-groups-pivot-iran-nine-minutes-after-word-new-air-strikes",
+   "source": "Fox News",
+   "time": "Jan 1, 9:54 PM ET",
+   "publishedAt": "2027-01-02T02:54:48.000Z",
+   "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2027/01/1200/675/iran-strikes-israel-01.jpg?ve=1&tl=1",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=foxnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
+   "headline": "Rose Bowl Game postponed to Saturday amid Southern California storm",
+   "summary": "The game is set to feature Wake Forest against Texas in a College Football Playoff Quarterfinal.",
+   "url": "https://www.cbsnews.com/news/rose-bowl-game-postponed-southern-california-storm/",
+   "source": "CBS News",
+   "time": "Jan 1, 9:51 PM ET",
+   "publishedAt": "2027-01-02T02:51:43.000Z",
+   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/2cb3c669-fb7c-45aa-8198-8b4d6c69dd57/thumbnail/1200x630/7eac92c0ec0d66a9610cd9506ffc6bc0/gettyimages-2311800746.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "breaking",
+   "headline": "Lawmakers react to U.S. and Israel's new strikes on Iran",
+   "summary": "Democratic lawmakers responded critically after President Trump announced that the U.S. launched a new wave of strikes against Iran with Israel on the first day of the new year. Retired Navy Vice Admiral Robert Murrett…",
+   "url": "https://www.cbsnews.com/video/lawmakers-react-to-us-and-israels-new-strikes-on-iran/",
+   "source": "CBS News",
+   "time": "Jan 1, 9:48 PM ET",
+   "publishedAt": "2027-01-02T02:48:32.000Z",
+   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/0c23c612-5ba0-40ee-b605-55c69c09e697/thumbnail/1200x630/a73681f01ac9a23ea4959b0132c2141a/cbsn-fusion-lawmakers-react-to-us-and-israels-new-strikes-on-iran-thumbnail.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -25,6 +81,17 @@
   },
   {
    "cat": "breaking",
+   "headline": "Eisenkot says strikes alongside U.S. are focused on Iran's nuclear and military capabilities",
+   "summary": "Israeli Prime Minister Gadi Eisenkot said in a statement that the strikes on Iran alongside the U.S. were \"aimed at inflicting significant, long-term damage on the Iranian regime’s nuclear and military capabilities.\"…",
+   "url": "https://www.nbcnews.com/now/video/eisenkot-says-strikes-alongside-u-s-are-focused-on-iran-s-nuclear-and-military-capabilities-276186693776",
+   "source": "NBC News",
+   "time": "Jan 1, 9:34 PM ET",
+   "publishedAt": "2027-01-02T02:34:13.000Z",
+   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/eisenkot-bradley-ts-cln-g5hml5.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
+  },
+  {
+   "cat": "breaking",
    "headline": "Trump alleges that Iran was trying to develop chemical weapons",
    "summary": "President Trump alleges that that Iran was trying to rapidly develop chemical weapons and planning terrorist attacks. NBC News' Gabe Gutierrez discusses the questions that Democrats in Congress will bring in response…",
    "url": "https://www.nbcnews.com/now/video/trump-alleges-that-iran-was-trying-to-develop-chemical-weapons-276186181777",
@@ -33,28 +100,6 @@
    "publishedAt": "2027-01-02T02:01:03.000Z",
    "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/trump-iran-axdfzo.png",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Man charged in NYC truck explosion that injured 8, sources say",
-   "summary": "The explosion destroyed the box truck and damaged several nearby buildings, photos from the scene show.",
-   "url": "https://www.cbsnews.com/news/truck-explosion-new-york-city-east-village/",
-   "source": "CBS News",
-   "time": "Jan 1, 8:57 PM ET",
-   "publishedAt": "2027-01-02T01:57:33.000Z",
-   "image": "https://assets3.cbsnewsstatic.com/hub/i/r/2027/01/01/35c8ae0a-0916-4e7b-81be-a8d93e3b3f51/thumbnail/1200x630/8e42113b85a3a3413e144c75bbfa0a5a/ha9tep8xcaaojjk.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Checking in on the doctor who adopted a little heart patient, then found homes for his siblings",
-   "summary": "Anesthesiologist Amy Beethe and her husband adopted a little boy who showed up alone for a major heart procedure. Nine months later, the boy and his five siblings are all in loving homes. Steve Hartman has an update on…",
-   "url": "https://www.cbsnews.com/video/checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings/",
-   "source": "CBS News",
-   "time": "Jan 1, 8:55 PM ET",
-   "publishedAt": "2027-01-02T01:55:37.000Z",
-   "image": "https://assets2.cbsnewsstatic.com/hub/i/r/2027/01/02/9f5616e4-7a04-45a6-9bda-45dbb2e48690/thumbnail/1200x630/cae4a6598d406106a519d438c0bb8210/cbsn-fusion-checking-in-on-the-doctor-who-adopted-a-little-heart-patient-then-found-homes-for-his-siblings-thumbnail.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
   },
   {
    "cat": "breaking",
@@ -90,60 +135,48 @@
    "sourceLogo": "https://www.google.com/s2/favicons?domain=abcnews.com&sz=64"
   },
   {
-   "cat": "breaking",
-   "headline": "Eisenkot says U.S. and Israel fighting hand in hand against Iran",
-   "summary": "Israel's Prime Minister Gadi Eisenkot released a statement on the joint U.S. strikes on Iran, focusing on why the countries decided to carry out new attacks. NBC News' Matt Bradley has more on Eisenkot's decision to…",
-   "url": "https://www.nbcnews.com/video/eisenkot-says-u-s-and-israel-fighting-hand-in-hand-against-iran-276185157677",
-   "source": "NBC News",
-   "time": "Jan 1, 8:18 PM ET",
-   "publishedAt": "2027-01-02T01:18:18.000Z",
-   "image": "https://media-cldnry.s-nbcnews.com/image/upload/t_fit_1500w/mpx/2704722219/2027_01/1798852692927_now_topstory_eisenkot_iran_strikes_270101_S3_1920x1080-usfr19.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=nbcnews.com&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
-   "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
-   "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 8:17 PM ET",
-   "publishedAt": "2027-01-02T01:17:07.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/5e46/live/5c0a22c0-f7b7-11f1-be2c-e9bf5c9acdce.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
-   "cat": "breaking",
-   "headline": "Rose Bowl Game postponed as severe weather pummels Southern California",
-   "summary": "With more storms headed to the area, organizers decided to push the game to Saturday just hours before it was scheduled to kick off.",
-   "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
-   "source": "NPR",
-   "time": "Jan 1, 8:13 PM ET",
-   "publishedAt": "2027-01-02T01:13:46.000Z",
-   "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6911x4404+0+0/resize/6911x4404!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F42%2F81%2F186434c048e39355b4508886944c%2Fgettyimages-2312518243.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=npr.org&sz=64",
-   "top": true
-  },
-  {
-   "cat": "breaking",
-   "headline": "I kept my new year's resolution all year - here's how I did it",
-   "summary": "Four people who set goals at the start of this year and achieved them reveal how they did it.",
-   "url": "https://www.bbc.co.uk/news/articles/cm4gglgdkk92o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "time": "Jan 1, 8:12 PM ET",
-   "publishedAt": "2027-01-02T01:12:28.000Z",
-   "image": "https://ichef.bbci.co.uk/ace/standard/800/cpsprodpb/a9d6/live/8c262670-0536-11f2-83aa-1be806eb3ef7.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=bbc.co.uk&sz=64"
-  },
-  {
    "cat": "orlando",
-   "headline": "US and Israel launch joint campaign against Iran; Sources say Israel targeted Iran’s supreme leader",
+   "headline": "U.S. and Israel launch new strikes on Iran as regional tensions surge in the Middle East",
    "summary": "President Donald Trump says US and Israel have launched joint campaign against Iran.",
    "url": "https://www.wesh.com/article/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/74828073",
    "source": "WESH 2",
-   "time": "Jan 1, 9:50 PM ET",
-   "publishedAt": "2027-01-02T02:50:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/c803eee4-9087-4d2a-8bfb-f20caaf025ae.jpg",
+   "time": "Jan 1, 10:27 PM ET",
+   "publishedAt": "2027-01-02T03:27:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod/images/0a9ed501-aee3-4664-b0a1-7b6085fa3904.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "4 hurt after reported shooting at Brevard gas station, sheriff's office says",
+   "summary": "Brevard County deputies are investigating a shooting Friday night that left four people hurt, according to the sheriff's office.",
+   "url": "https://www.wesh.com/article/brevard-gas-station-shooting-malabar-road/74828723",
+   "source": "WESH 2",
+   "time": "Jan 1, 10:23 PM ET",
+   "publishedAt": "2027-01-02T03:23:00.000Z",
+   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/brevard-sheriff-1604442697.png",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "5 hospitalized after JetBlue landing gear fails to deploy in South Florida",
+   "summary": "A ground stop was issued Friday for Fort Lauderdale-Hollywood International Airport due to an aircraft emergency, according to the Federal Aviation Administration.",
+   "url": "https://www.wesh.com/article/fort-lauderdale-airport-closed-aircraft-emergency/74827995",
+   "source": "WESH 2",
+   "time": "Jan 1, 10:10 PM ET",
+   "publishedAt": "2027-01-02T03:10:00.000Z",
+   "image": "https://kubrick.htvapps.com/vidthumb/78ccc7b7-914f-4af3-88aa-85a940486e8f/88bffc5b-96b0-4451-80bc-35071152c822.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Traffic shut down along I-95 after deadly crash in Volusia County",
+   "summary": "A fatal crash along Interstate 95 caused traffic to shut down on Friday night, according to the Florida Highway Patrol.",
+   "url": "https://www.clickorlando.com/news/local/2027/01/02/traffic-shut-down-along-i-95-after-deadly-crash-in-volusia-county/",
+   "source": "WKMG News 6",
+   "time": "Jan 1, 9:58 PM ET",
+   "publishedAt": "2027-01-02T02:58:30.000Z",
+   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/gmg/C75EWYSKBRGP7GJZQAIZWBT6R4.png?api_key=clickorlando_488cff2bcc157b2e",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -159,28 +192,6 @@
   },
   {
    "cat": "orlando",
-   "headline": "U.S. dropped 'Mother of All Bombs' on Iran during latest strikes, reports say",
-   "summary": "The Massive Ordnance Air Blast bomb, also known as the mother of all bombs, is the largest non-nuclear bomb in the military’s arsenal.",
-   "url": "https://www.wesh.com/article/mother-of-all-bombs-3d-model/74262977",
-   "source": "WESH 2",
-   "time": "Jan 1, 9:25 PM ET",
-   "publishedAt": "2027-01-02T02:25:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod-media.s3.amazonaws.com/images/rawimage-1532088170756646381.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-   "summary": "United States intelligence agencies told Congress on Friday that Cuba has been developing drones with more urgency over the past year to protect against potential U.S. military action, but they provided no evidence…",
-   "url": "https://www.wesh.com/article/us-intel-agencies-brief-congress-on-cuba/74827906",
-   "source": "WESH 2",
-   "time": "Jan 1, 9:11 PM ET",
-   "publishedAt": "2027-01-02T02:11:00.000Z",
-   "image": "https://kubrick.htvapps.com/htv-prod/images/5c5da873-432c-4b02-b507-0c378ad4eeaa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=wesh.com&sz=64"
-  },
-  {
-   "cat": "orlando",
    "headline": "Celebratory gunfire damages home and leads to teenage arrest in Volusia County",
    "summary": "Volusia County deputies investigated celebratory gunfire in DeLand and arrested an 18-year-old in Pierson on New Year's Day.",
    "url": "https://www.wftv.com/news/local/deputies-volusia-county-respond-multiple-gunfire-calls-new-years-eve/SRRKLEZE6JBYVAN6TG3CFGCM4M/",
@@ -189,6 +200,17 @@
    "publishedAt": "2027-01-02T01:56:51.000Z",
    "image": "https://www.wftv.com/resizer/v2/D622L6J2BBB2DH5SK66HVANMTM.jpeg?auth=dd0a1a8453e80ab4d326c4a4042cfaaf571bd787ecc0903b32ba9481e41338c7&smart=true&width=1280&height=720",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=wftv.com&sz=64"
+  },
+  {
+   "cat": "orlando",
+   "headline": "Christmas baby teethers sold at Target, Amazon recalled for possible choking risk",
+   "summary": "Pearhead is recalling Christmas-themed teething toys over a choking hazard that could cause serious injury or death.",
+   "url": "https://www.fox35orlando.com/news/christmas-baby-teethers-sold-target-amazon-recalled-possible-choking-risk",
+   "source": "FOX 35 Orlando",
+   "time": "Jan 1, 8:38 PM ET",
+   "publishedAt": "2027-01-02T01:38:15.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2027/01/christmas-teethers.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
    "cat": "orlando",
@@ -203,24 +225,13 @@
   },
   {
    "cat": "orlando",
-   "headline": "JetBlue plane’s nose gear collapses while landing at Fort Lauderdale airport, five injured",
-   "summary": "An aircraft accident shut down Fort Lauderdale-Hollywood International Airport until further notice Friday after a plane suffered a collapsed nose gear while landing and passengers were evacuated, according to airport…",
-   "url": "https://www.fox35orlando.com/news/jetblue-planes-nose-gear-collapses-while-landing-fort-lauderdale-airport",
+   "headline": "From 'pervert glasses' to 'agency,' here's what dictionaries picked as the words that defined 2026",
+   "summary": "Each year, major dictionaries around the world choose a word of the year, creating a linguistic time capsule of terms that became popular or picked up added traction over the past 12 months.",
+   "url": "https://www.fox35orlando.com/news/words-of-the-year-2026-ai-dictionaries",
    "source": "FOX 35 Orlando",
-   "time": "Jan 1, 7:31 PM ET",
-   "publishedAt": "2027-01-02T00:31:02.000Z",
-   "image": "https://static.fox35orlando.com/www.fox35orlando.com/content/uploads/2027/01/jetblue-1.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "FWC red-tags abandoned boats in the Indian River Lagoon",
-   "summary": "Owners of abandoned boats in the Indian River Lagoon could soon face fines and criminal charges for dumping their vessels in the water.",
-   "url": "https://www.fox35orlando.com/video/fmc-kny8wss06seri1cf",
-   "source": "FOX 35 Orlando",
-   "time": "Jan 1, 7:11 PM ET",
-   "publishedAt": "2027-01-02T00:11:26.000Z",
-   "image": "https://static-media.fox.com/fmcv3/prod/fts/n5xc3klrdvbebwex/lkyqt7afyvh0g91b.jpg",
+   "time": "Jan 1, 7:51 PM ET",
+   "publishedAt": "2027-01-02T00:51:32.000Z",
+   "image": "https://static.livenowfox.com/www.livenowfox.com/content/uploads/2026/12/1231_getty-dictionary-scaled.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fox35orlando.com&sz=64"
   },
   {
@@ -232,17 +243,6 @@
    "time": "Jan 1, 6:56 PM ET",
    "publishedAt": "2027-01-01T23:56:44.000Z",
    "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/b3396314-fe2e-4f6f-a498-bd1192d2be2d/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
-  },
-  {
-   "cat": "orlando",
-   "headline": "OCSO: Triple homicide was ‘targeted, isolated event’",
-   "summary": "A triple homicide at a house on Old Dominion Road was a “targeted, isolated event,” according to the Orange County Sheriff’s Office.",
-   "url": "https://www.clickorlando.com/news/local/2027/01/01/ocso-triple-homicide-was-targeted-isolated-event/",
-   "source": "WKMG News 6",
-   "time": "Jan 1, 6:53 PM ET",
-   "publishedAt": "2027-01-01T23:53:13.000Z",
-   "image": "https://bc.gmg.io/image/upload/f_jpg/q_auto/c_thumb,w_700/media/video/wkmg/7b575374-bd8a-4858-97c1-0e24fc11fdf5/image.jpg?api_key=clickorlando_488cff2bcc157b2e",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=clickorlando.com&sz=64"
   },
   {
@@ -269,47 +269,46 @@
   },
   {
    "cat": "politics",
-   "headline": "Greene rips renewed Iran strikes: ‘I’m afraid this is going to really escalate’",
-   "summary": "Former Rep. Marjorie Taylor Greene (R-Ga.) criticized the Trump administration’s Friday strikes on Iran and said she feared the new military operations could escalate the ongoing war, making her one of few Republicans…",
-   "url": "https://thehill.com/homenews/house/6312421-greene-criticizes-trump-iran-strikes/",
+   "headline": "US military drops 'Mother of All Bombs' for first time against Iran",
+   "summary": "The U.S. military dropped the so-called “Mother of All Bombs” — the U.S.'s largest non-nuclear bomb — on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC), the U.S. Central Command (Centcom) said…",
+   "url": "https://thehill.com/policy/defense/6312471-us-mother-all-bombs-iran-irgc/",
    "source": "The Hill",
-   "time": "Jan 1, 9:37 PM ET",
-   "publishedAt": "2027-01-02T02:37:01.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2025/12/taylorgeenemarjorie_121125gn05_w.jpg?w=900",
+   "time": "Jan 1, 10:20 PM ET",
+   "publishedAt": "2027-01-02T03:20:02.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP03031107424-e1798859100908.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
-   "headline": "GOP's Cotton, Thune jump to defend New Year's Day strikes against Iran",
-   "summary": "Senate Armed Services Committee Chair Tom Cotton (R-Ark.) was among the first of a group of GOP lawmakers to come to President Trump's defense shortly after the administration confirmed it had resumed major combat…",
-   "url": "https://thehill.com/homenews/senate/6312380-cotton-thune-trump-iran-strike-reactions/",
+   "headline": "Incoming House Intelligence panel chair worried about 'crazy' Iran response after US strikes",
+   "summary": "Incoming House Intelligence Committee Chair Jim Himes (D-Conn.) on Friday said he was concerned Iran will retaliate with “unconventional, asymmetric” ways after the U.S. and Israel earlier in the evening resumed major…",
+   "url": "https://thehill.com/homenews/house/6312465-jim-himes-trump-iran-military-strikes-retaliation/",
    "source": "The Hill",
-   "time": "Jan 1, 9:18 PM ET",
-   "publishedAt": "2027-01-02T02:18:50.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_091526gn04_w.jpg?w=900",
+   "time": "Jan 1, 10:13 PM ET",
+   "publishedAt": "2027-01-02T03:13:13.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/07/hill_nation_071526gn130_w.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
-   "headline": "Republican lawmakers line up behind Trump's action against Iran",
-   "summary": "Congressional Republicans were quick to back President Trump's renewed military action against Iran on New Year's Day. Senate Majority Leader John Thune (R-S.D.) reiterated his support for trying to end the Islamic…",
-   "url": "https://thehill.com/homenews/senate/6312347-republicans-trump-iran-strikes/",
+   "headline": "Trump's Iran strikes set up showdown with incoming Democratic Congress",
+   "summary": "President Trump’s decision to launch new strikes against Iran less than 48 hours before new Democratic majorities take power in Washington is as much a message to the new congressional majorities as it is to Tehran…",
+   "url": "https://thehill.com/the-120/6312464-trump-strikes-iran-democrats/",
    "source": "The Hill",
-   "time": "Jan 1, 8:53 PM ET",
-   "publishedAt": "2027-01-02T01:53:01.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_092226gn08_w.jpg?w=900",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64",
-   "top": true
+   "time": "Jan 1, 10:08 PM ET",
+   "publishedAt": "2027-01-02T03:08:00.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2025/09/trumpdonald_schumercharles_jeffrieshakeem_092425gn01_w.jpg?w=900",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
    "cat": "politics",
-   "headline": "Live updates: Trump will address US strikes against Iran in morning briefing; Dems pledge quick action against war",
-   "summary": "The U.S. and Israel launched strikes against Iran on Friday, a resumption of major combat operations. Explosions were heard in the capital, Tehran, and across the Islamic republic. “This evening, the United States…",
-   "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/",
+   "headline": "Vance wishes troops goodwill, stops short of backing renewed Iran strikes",
+   "summary": "Vice President Vance wished goodwill on U.S. troops Friday as strikes resumed on Iran but stopped short of expressing support for the renewed military action. “God bless our troops. They're the best in the world at…",
+   "url": "https://thehill.com/homenews/administration/6312448-vance-prays-us-troops-iran-strikes/",
    "source": "The Hill",
-   "time": "Jan 1, 8:33 PM ET",
-   "publishedAt": "2027-01-02T01:33:17.000Z",
-   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b34681f694c32.98784213-e1798753579346.jpeg?w=900",
+   "time": "Jan 1, 9:58 PM ET",
+   "publishedAt": "2027-01-02T02:58:02.000Z",
+   "image": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Vance_Wilson_AP_MarkSchiefelbein.jpg?w=900",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=thehill.com&sz=64"
   },
   {
@@ -406,10 +405,32 @@
    "summary": "The strikes in Mashhad and Tehran come after President Trump said Iran was \"misbehaving\" and he was considering further military action.",
    "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
    "source": "CBS News",
-   "time": "Jan 1, 9:53 PM ET",
-   "publishedAt": "2027-01-02T02:53:44.000Z",
+   "time": "Jan 1, 10:07 PM ET",
+   "publishedAt": "2027-01-02T03:07:01.000Z",
    "image": "https://assets1.cbsnewsstatic.com/hub/i/r/2026/03/10/574de3cd-9c23-45a3-a569-a001ebcbd370/thumbnail/1200x630/fc13c305eb320b0dbf9115e91efabeec/iran.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=cbsnews.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+   "summary": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:47 PM ET",
+   "publishedAt": "2027-01-02T02:47:19.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798857898.jpg?resize=1920%2C1080&quality=80",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
+  },
+  {
+   "cat": "world",
+   "headline": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+   "summary": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+   "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss",
+   "source": "Al Jazeera",
+   "time": "Jan 1, 9:43 PM ET",
+   "publishedAt": "2027-01-02T02:43:38.000Z",
+   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/AFP__20261230__E3NZ4R8__v1__HighRes__FblEngPrManUtdSunderland-1798856021.jpg?resize=1920%2C1440",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
    "cat": "world",
@@ -444,28 +465,6 @@
    "time": "Jan 1, 8:30 PM ET",
    "publishedAt": "2027-01-02T01:30:16.000Z",
    "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853302.jpg?resize=1620%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
-   "summary": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:29 PM ET",
-   "publishedAt": "2027-01-02T01:29:08.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798853283.jpg?resize=1920%2C1080&quality=80",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
-  },
-  {
-   "cat": "world",
-   "headline": "California hit by flash floods on New Year’s Day",
-   "summary": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
-   "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-   "source": "Al Jazeera",
-   "time": "Jan 1, 8:07 PM ET",
-   "publishedAt": "2027-01-02T01:07:09.000Z",
-   "image": "https://www.aljazeera.com/wp-content/uploads/2027/01/image-1798851984.jpg?resize=1920%2C1080&quality=80",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=aljazeera.com&sz=64"
   },
   {
@@ -547,17 +546,6 @@
   },
   {
    "cat": "money",
-   "headline": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
-   "summary": "President Donald Trump confirmed the attacks Sunday evening in a Truth Social post, saying the U.S. attack consisted of missiles, aircraft, and drones.",
-   "url": "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/",
-   "source": "Fortune",
-   "time": "Jan 1, 9:09 PM ET",
-   "publishedAt": "2027-01-02T02:09:37.000Z",
-   "image": "https://fortune.com/img-assets/wp-content/uploads/2027/01/10179887-e1798845061710.jpg?w=2048",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
-  },
-  {
-   "cat": "money",
    "headline": "U.S. drops its most powerful non-nuclear weapon on Iran, report says. ‘It is probably designed more for the psychological impact’",
    "summary": "Bombers flew from U.S. bases and dropped “big bombs, including a MOAB,” an official told CNN on Friday night.",
    "url": "https://fortune.com/2027/01/01/us-iran-war-moab-mother-of-all-bombs-pickaxe-mountain-nuclear-site/",
@@ -588,6 +576,17 @@
    "publishedAt": "2027-01-02T00:50:02.000Z",
    "image": "https://g.foolcdn.com/image/?url=https%3A%2F%2Fcdn.content.foolcdn.com%2Fimages%2F1umn9qeh%2Fproduction%2F4354dec1201c66070091929557109bed9bc49a82-3862x2575.jpg&w=1200&op=resize",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=fool.com&sz=64"
+  },
+  {
+   "cat": "money",
+   "headline": "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
+   "summary": "President Donald Trump confirmed the attacks Sunday evening in a Truth Social post, saying the U.S. attack consisted of missiles, aircraft, and drones.",
+   "url": "https://fortune.com/2027/01/01/us-israel-iran-war-senior-leaders-mojtaba-khamenei-democratic-congress/",
+   "source": "Fortune",
+   "time": "Jan 1, 7:20 PM ET",
+   "publishedAt": "2027-01-02T00:20:57.000Z",
+   "image": "https://fortune.com/img-assets/wp-content/uploads/2027/01/10179887-e1798845061710.jpg?w=2048",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=fortune.com&sz=64"
   },
   {
    "cat": "money",
@@ -668,47 +667,69 @@
   },
   {
    "cat": "viral",
-   "headline": "35 Problem-Solving Products For Those Winter Issues You Didn’t Even Know Had Legit Solutions",
-   "summary": "Yes, it *is* possible to walk outside in the winter without experiencing dry skin, a stuffy nose, and goosebumps that just won't quit.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/rachelleyang1/problem-solving-products-for-winter-issues",
+   "headline": "If You Can Identify 9/13 Of These '90s Cartoon Characters, You Probably Spent Every Saturday Morning In Front Of The TV",
+   "summary": "Let's see if all of those Saturday mornings paid off...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/carleysuthers/90s-cartoon-characters-trivia-quiz",
    "source": "BuzzFeed",
-   "time": "Jan 1, 9:31 PM ET",
-   "publishedAt": "2027-01-02T02:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/22/thumb/nd79zIuot.jpg?crop=2999%3A1999%3B0%2C1",
+   "time": "Jan 1, 10:31 PM ET",
+   "publishedAt": "2027-01-02T03:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/21/20/thumb/mmlLi7D1W.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "27 Walmart Parenting Products That’ll Pay For Themselves In The Time You Get Back For Yourself",
-   "summary": "Even if it's saving you just a few seconds, these products are worth it because those micro-moments add up.View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jmihaly/walmart-parenting-products-to-free-up-time",
+   "headline": "From SPF To Anti-Blister Balm, Here Are 26 Personal Care Items You Won’t Regret Taking Along On Vacation",
+   "summary": "The term \"travel buddies\" now has a whole new meaning...View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jasminnina/personal-care-products-take-on-vacation",
    "source": "BuzzFeed",
-   "time": "Jan 1, 9:01 PM ET",
-   "publishedAt": "2027-01-02T02:01:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/23/17/thumb/Tx6Hiv2nf.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Jan 1, 10:31 PM ET",
+   "publishedAt": "2027-01-02T03:31:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/18/02/thumb/CCf9GDOhe.jpg?crop=2988%3A1992%3B6%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"They're A 10, But…\" Poll Edition!",
-   "summary": "I have a feeling we're going to disagree...View Entire Post ›",
-   "url": "https://www.buzzfeed.com/gem758/theyre-a-10-butpoll-edition",
+   "headline": "S.H.I.E.L.D. Has Built A Profile On You, And These 10 Choices Will Reveal Exactly What It Says",
+   "summary": "Your S.H.I.E.L.D. file is getting interesting.View Entire Post ›",
+   "url": "https://www.buzzfeed.com/alpacagalore/the-avengers-are-profiling-you-make-10-choices-and-find-out-",
    "source": "BuzzFeed",
-   "time": "Jan 1, 8:51 PM ET",
-   "publishedAt": "2027-01-02T01:51:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/10/23/thumb/iSVDzMexP.jpg?crop=1245%3A830%3B3%2C0",
+   "time": "Jan 1, 10:21 PM ET",
+   "publishedAt": "2027-01-02T03:21:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-12/16/16/thumb/VHx4yfPjr.jpg?crop=1245%3A830%3B2%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
   },
   {
    "cat": "viral",
-   "headline": "\"It Matters WAY More Than People Want To Admit\": People Are Sharing Their \"I'd Never Admit This Out Loud, But...\" Dating Opinions, But I'm Quietly Nodding My Head In Agreement On…",
-   "summary": "\"Some people just should not be dating, because the type of person they're attracted to simply does not exist.\"View Entire Post ›",
-   "url": "https://www.buzzfeed.com/jake_farrington/unpopular-dating-opinions-reddit",
+   "headline": "27 Awkward Sex Stories That Are Only Funny Because They Didn't Happen To Me",
+   "summary": "\"Ever been in a tent and had it collapse from all your energetic thrusting? I wouldn't recommend it.\"View Entire Post ›",
+   "url": "https://www.buzzfeed.com/jake_farrington/awkward-funny-sex-stories-reddit",
    "source": "BuzzFeed",
-   "time": "Jan 1, 8:31 PM ET",
-   "publishedAt": "2027-01-02T01:31:02.000Z",
-   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-11/12/19/thumb/wuB68jnq4.jpg?crop=2988%3A1992%3B6%2C0",
+   "time": "Jan 1, 10:16 PM ET",
+   "publishedAt": "2027-01-02T03:16:02.000Z",
+   "image": "https://img.buzzfeed.com/buzzfeed-static/static/2026-10/30/22/thumb/Q8l-nZXs4.jpg?crop=1245%3A830%3B3%2C0",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=buzzfeed.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "NYT Strands hints, answers for January 2, 2027",
+   "summary": "The NYT Strands hints and answers you need to make the most of your puzzling experience.",
+   "url": "https://mashable.com/entertainment/strands-nyt-hint-january-2-2027",
+   "source": "Mashable",
+   "time": "Jan 1, 10:00 PM ET",
+   "publishedAt": "2027-01-02T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/014nP1eEu7219eWrgRFm859/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
+  },
+  {
+   "cat": "viral",
+   "headline": "Wordle today: Answer, hints for January 2, 2027",
+   "summary": "Here's the answer for \"Wordle\" #2023 on January 2 as well as a few hints, tips, and clues to help you solve it yourself.",
+   "url": "https://mashable.com/entertainment/wordle-today-answer-january-2-2027",
+   "source": "Mashable",
+   "time": "Jan 1, 10:00 PM ET",
+   "publishedAt": "2027-01-02T03:00:00.000Z",
+   "image": "https://helios-i.mashable.com/imagery/articles/00fTxIGWIhaDSKuzjvohzMh/hero-image.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
   },
   {
    "cat": "viral",
@@ -775,28 +796,6 @@
    "publishedAt": "2027-01-01T16:54:49.000Z",
    "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2027/01/01/waterfall1.jpg?width=1080&quality=75&format=auto",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=dexerto.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Californias new social media law takes effect today. Heres what it means for teens.",
-   "summary": "California bill AB 1709 goes into effect today, barring social media platforms from offering \"addictive features\" to teens.",
-   "url": "https://mashable.com/tech/california-social-media-law-what-it-bans",
-   "source": "Mashable",
-   "time": "Jan 1, 11:32 AM ET",
-   "publishedAt": "2027-01-01T16:32:31.000Z",
-   "image": "https://helios-i.mashable.com/imagery/articles/047H52ufnvMUFrKd0amna2y/hero-image.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=mashable.com&sz=64"
-  },
-  {
-   "cat": "viral",
-   "headline": "Man Says His Hinge Match Called Him ‘Weird’ for Complimenting Her Outfits",
-   "summary": "A man shared his experience chatting with a woman he matched with on Hinge. In the chat screenshots he shared, the woman lashed out at him after he complimented her outfits. The exchange stunned the man, who eventually…",
-   "url": "https://dailydot.com/man-says-his-hinge-match-called-him-weird-for-complimenting-her-outfits/",
-   "source": "The Daily Dot",
-   "time": "Jan 1, 10:39 AM ET",
-   "publishedAt": "2027-01-01T15:39:00.000Z",
-   "image": "https://lede-admin.dailydot.com/wp-content/uploads/sites/69/2026/12/Mans-Hinge-Match-Turns-A-Simple-Outfit-Compliment-Into-An-Ugly-Argument.jpg?w=564",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=dailydot.com&sz=64"
   },
   {
    "cat": "movies",
@@ -1199,6 +1198,62 @@
   },
   {
    "cat": "sports",
+   "headline": "Player grades: Sixers earn gritty win over Bucks to end long road trip",
+   "summary": "The Philadelphia 76ers earn a gritty win over the Milwaukee Bucks on Friday to end a lengthy road trip.",
+   "url": "https://sports.yahoo.com/nba/articles/player-grades-sixers-earn-gritty-032606193.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:26 PM ET",
+   "publishedAt": "2027-01-02T03:26:06.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb4711b70a28f2195112c22f54ecd237c021460817544a533f86670984668fb6/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsixers_wire_usa_today_sports_articles_847%2Fec05818b921519f4331ab01545407918.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64",
+   "top": true
+  },
+  {
+   "cat": "sports",
+   "headline": "Daniss Jenkins leads balanced scoring for Pistons in 119-104 win over Magic",
+   "summary": "DETROIT (AP) — Daniss Jenkins scored 25 points and the Detroit Pistons won their fourth straight game with a 119-104 victory over the Orlando Magic on Friday night.Ausar Thompson added 14 points, 10 rebounds and six…",
+   "url": "https://sports.yahoo.com/nba/articles/daniss-jenkins-leads-balanced-scoring-032552144.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:25 PM ET",
+   "publishedAt": "2027-01-02T03:25:52.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/cbd5c3386b4c2ecf1db33053a1dba98ace38c435580c96b16a6e0b7ae670e293/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F941a9577604c54468d08787b48c9fc66.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "What Georgia coach Kirby Smart said after beating BYU in the Peach Bowl",
+   "summary": "Georgia head coach Kirby Smart celebrates after the Peach Bowl NCAA college football playoff quarterfinal game against BYU, Friday, Jan. | Mike Stewart ATLANTA — At one point earlier this season, Georgia ran a practice…",
+   "url": "https://sports.yahoo.com/college-football/articles/georgia-coach-kirby-smart-said-032416624.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:24 PM ET",
+   "publishedAt": "2027-01-02T03:24:16.000Z",
+   "image": "https://media.zenfs.com/en/deseret_news_992/2015c7922287dd09ef6d8408262cefa4.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Jeremiah Smith’ 80/20 Return Rumor Forces Miami Dolphins Into A Major No.1 Pick Pivot",
+   "summary": "Miami holds the top pick and a chance to trade down. New reports suggest Smith might stay in college, changing everything for the Dolphins.",
+   "url": "https://sports.yahoo.com/nfl/articles/jeremiah-smith-80-20-return-032400190.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:24 PM ET",
+   "publishedAt": "2027-01-02T03:24:00.000Z",
+   "image": "https://media.zenfs.com/en/sportswire_miami_241/e17e88beaf166ee28f7c4c898997af94.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
+   "headline": "Georgia briefly looked vulnerable. Then Gunner Stockton took over | Opinion",
+   "summary": "BYU made things interesting. Then Georgia's Gunner Stockton stepped in.",
+   "url": "https://sports.yahoo.com/college-football/articles/georgia-briefly-looked-vulnerable-then-032139825.html",
+   "source": "Yahoo Sports",
+   "time": "Jan 1, 10:21 PM ET",
+   "publishedAt": "2027-01-02T03:21:39.000Z",
+   "image": "https://s.yimg.com/lo/mysterio/api/1e6450fa9a009dcf0c80455f7ad0ae5f1c681fbec4532d5fc5f276de9a24c266/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2F9df3d2373721067b44d3b919315b707e.jpg",
+   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
+  },
+  {
+   "cat": "sports",
    "headline": "Notre Dame Is In A Familiar Position. Marcus Freeman Can't Squander This Chance.",
    "summary": "Marcus Freeman has a championship-caliber Notre Dame team. But can the Fighting Irish win their first title in decades?",
    "url": "https://www.foxsports.com/stories/college-football/playoff-cfp-notre-dame-marcus-freeman-national-championship-history",
@@ -1207,61 +1262,6 @@
    "publishedAt": "2027-01-02T02:49:52.000Z",
    "image": "https://statics.foxsports.com/www.foxsports.com/content/uploads/2027/01/artboard-1-98.jpg",
    "sourceLogo": "https://www.google.com/s2/favicons?domain=foxsports.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "AmEast Preview: Week 1",
-   "summary": "Conference play begins with four games Saturday",
-   "url": "https://sports.yahoo.com/mens-college-basketball/articles/ameast-preview-week-1-024716222.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:47 PM ET",
-   "publishedAt": "2027-01-02T02:47:16.000Z",
-   "image": "https://media.zenfs.com/en/sb_nation_articles_115/6336d021c4b948bd82ebf8611674a1fa.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Former UNC Football staff member hired by UTEP as youngest GM",
-   "summary": "Brandon Boone is following Bobby Petrino to UTEP as he will be the team's general manager.",
-   "url": "https://sports.yahoo.com/college-football/articles/former-unc-football-staff-member-024702849.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:47 PM ET",
-   "publishedAt": "2027-01-02T02:47:02.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/71f79b9711bcb453fdc7a8ffaa467a47980092a01d269813b39cfdcb3119e708/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftar_heels_wire_usa_today_articles_552%2Fceaaa8b55e7dc6da6c6e03a65a16369e.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Josh Hines-Allen on a roll",
-   "summary": "Jacksonville Jaguars LB Josh Hines-Allen terrorizing quarterbacks",
-   "url": "https://sports.yahoo.com/nfl/articles/josh-hines-allen-roll-024529011.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:45 PM ET",
-   "publishedAt": "2027-01-02T02:45:29.000Z",
-   "image": "https://s.yimg.com/lo/mysterio/api/2c97e4db2ced450d629d52eb4e26a3d6fa4c19e09c31d96293a24279f9966e6f/lightyear_networkapi/resizefill_w1200_h675%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_sports_articles_558%2Fff9705360c5225e3d9e919853d425004.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "Kalani Sitake keeps it real on how he can keep improving BYU football program",
-   "summary": "BYU football’s season came to an end on Friday, as the Cougars were defeated 31-15 by Georgia. It was still a memorable season for BYU, who entered the College Football Playoff ranked No. 8 overall and kicked things…",
-   "url": "https://sports.yahoo.com/college-football/articles/kalani-sitake-keeps-real-keep-024450342.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:44 PM ET",
-   "publishedAt": "2027-01-02T02:44:50.000Z",
-   "image": "https://media.zenfs.com/en/clutchpoints_articles_939/96e13d22864c09c563fe3d8b981e4ae0.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
-  },
-  {
-   "cat": "sports",
-   "headline": "NFL Week 17 Saturday Player Props—Parker Washington And Travis Kelce",
-   "summary": "Find out the two compelling player props from NFL Week 17's Saturday action, featuring the Jaguars hosting the Commanders and the Chargers hosting the Chiefs.",
-   "url": "https://sports.yahoo.com/betting/articles/nfl-week-17-saturday-player-024422564.html",
-   "source": "Yahoo Sports",
-   "time": "Jan 1, 9:44 PM ET",
-   "publishedAt": "2027-01-02T02:44:22.000Z",
-   "image": "https://media.zenfs.com/en/forbes_contributor_845/6ed23f4d8ba3e6461f74312f3bb2fc51.jpg_up.jpg",
-   "sourceLogo": "https://www.google.com/s2/favicons?domain=sports.yahoo.com&sz=64"
   },
   {
    "cat": "sports",
@@ -1354,15 +1354,15 @@
   },
   {
    "name": "Bitcoin",
-   "value": "$47,215",
-   "change": "−4.15%",
+   "value": "$47,285",
+   "change": "−3.98%",
    "dir": "down",
    "note": "24h"
   },
   {
    "name": "Ethereum",
-   "value": "$1,543",
-   "change": "−3.05%",
+   "value": "$1,546",
+   "change": "−2.89%",
    "dir": "down",
    "note": "24h"
   },
@@ -1375,17 +1375,17 @@
   }
  ],
  "ticker": [
+  "Player grades: Sixers earn gritty win over Bucks to end long road trip",
+  "Rose Bowl Game postponed to Saturday amid Southern California storm",
   "Head of Osceola County nonprofit arrested on sexual battery charge",
   "US and Israel launch strikes on Iran",
   "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
-  "Republican lawmakers line up behind Trump's action against Iran",
-  "Rose Bowl Game postponed as severe weather pummels Southern California",
   "‘Small Town Trouble: Texas’ Unexpectedly Pulled From Peacock, Bravo On Demand",
   "Making a Murderer’s Brendan Dassey Gets Life Prison Sentence Commuted",
   "JetBlue Flight's Landing Gear Collapses Leading to Ground Stop at Florida Airport",
-  "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-  "U.S. and Israel renew widespread bombing across Iran and target Supreme Leader Khamenei. Incoming House Speaker vows bill to end war early next week",
-  "U.S. drops its most powerful non-nuclear weapon on Iran, report says. ‘It is probably designed more for the psychological impact’",
-  "Man charged in NYC truck explosion that injured 8, sources say"
+  "4 hurt after reported shooting at Brevard gas station, sheriff's office says",
+  "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+  "Traffic shut down along I-95 after deadly crash in Volusia County",
+  "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters"
  ]
 }
